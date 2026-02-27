@@ -1,0 +1,25 @@
+{
+  "rank": 8,
+  "score": 0.4289972484111786,
+  "paper_id": "2503_22910v1",
+  "title": "Concept and Demonstration of a Low-cost Compact Electron Microscope Enabled by a Photothermionic Carbon Nanotube Cathode",
+  "published": "2025-03-28T23:26:14Z",
+  "pdf_url": "https://arxiv.org/pdf/2503.22910v1",
+  "arxiv_id": "http://arxiv.org/abs/2503.22910v1",
+  "authors": [
+    "Casimir Kuzyk",
+    "Alexander Dimitrakopoulos",
+    "Alireza Nojeh"
+  ],
+  "categories": [
+    "physics.app-ph",
+    "cond-mat.mes-hall",
+    "physics.ins-det",
+    "physics.optics"
+  ],
+  "summary": "The scanning electron microscope (SEM) delivers high resolution, high depth of focus and an image quality as if microscopic objects are seen by the naked eye. This makes it not only a powerful scientific instrument, but a tool inherently applicable to nearly all fields of study and curiosity involving the small scale. However, SEMs have remained complex, expensive, and beyond the reach of many. To broaden access, we demonstrate an SEM using simple, low-cost, off-the-shelf components, and hobby-level electromechanics; this has been enabled by a unique thermionic electron source based on a carbon nanotube array excited by low optical power. The instrument offers sub-micrometer resolution, a depth of focus of several hundred micrometers, and an image quality comparable to commercial SEMs; it also tolerates poor vacuum and moist specimens, making it broadly applicable. It has a flexible design that lends itself to easy customization for different use scenarios. We provide the conceptual approach and high-level design in this paper; the detailed blueprints of our specific implementation will be provided separately online. We hope that specialists and non-specialists alike will build variations that fit their own needs and interests, helping electron microscopy expand into diverse new sectors of society and industry.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

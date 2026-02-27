@@ -1,0 +1,21 @@
+{
+  "run_id": "ab1a8964aa",
+  "topic": "ion propulsion",
+  "query": "(ti:\"ion propulsion\" OR abs:\"ion propulsion\") AND (cat:physics.plasm-ph OR cat:physics.app-ph OR cat:physics.flu-dyn OR cat:physics.acc-ph OR cat:physics.space-ph OR cat:astro-ph.IM OR cat:eess.SP OR cat:eess.SY OR cat:cs.RO OR cat:cs.AI)",
+  "created_at": "2026-02-05 17:55:37",
+  "saved": [
+    {
+      "paper_id": "fc13643517",
+      "title": "Chaos Control with Ion Propulsion",
+      "pdf_url": "https://arxiv.org/pdf/1702.06581v1",
+      "published": "2017-02-17T20:47:44Z"
+    },
+    {
+      "paper_id": "44c26492ce",
+      "title": "On the microscopic mechanism of ion-extraction of a gridded ion propulsion thruster",
+      "pdf_url": "https://arxiv.org/pdf/1312.5629v1",
+      "published": "2013-12-19T16:45:04Z"
+    }
+  ],
+  "failed": []
+}

@@ -1,0 +1,34 @@
+{
+  "rank": 13,
+  "score": 0.41107404232025146,
+  "paper_id": "2511_20135v1",
+  "title": "A laboratory plasma experiment for X-ray astronomy using a compact electron beam ion trap (EBIT)",
+  "published": "2025-11-25T09:56:14Z",
+  "pdf_url": "https://arxiv.org/pdf/2511.20135v1",
+  "arxiv_id": "http://arxiv.org/abs/2511.20135v1",
+  "authors": [
+    "Yuki Amano",
+    "Leo Hirata",
+    "Moto Togawa",
+    "Hiromasa Suzuki",
+    "Hiroyuki A. Sakaue",
+    "Naoki Kimura",
+    "Nobuyuki Nakamura",
+    "Makoto Sawada",
+    "Masaki Oura",
+    "Jonas Danisch",
+    "Joschka Goes",
+    "Marc Botz",
+    "José R. Crespo López-urrutia",
+    "Hiroya Yamaguchi"
+  ],
+  "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE"
+  ],
+  "summary": "We present the basic performance and experimental results of an electron beam ion trap (JAXA-EBIT), newly introduced to the Japanese astronomical community. Accurate atomic data are indispensable for the reliable interpretation of high-resolution X-ray spectra of astrophysical plasmas. The JAXA-EBIT generates highly charged ions under well-controlled laboratory conditions, providing experimental benchmarks for atomic data. The JAXA-EBIT shows performance comparable to the Heidelberg compact EBIT through dielectronic recombination measurements of highly charged Ar ions. Furthermore, we conducted resonant photoexcitation spectroscopy of highly charged ions using the soft X-ray beamline BL17SU at the synchrotron radiation facility SPring-8. As a result, we successfully detected resonance transitions of He-like O$^{6+}$ and Ne-like Fe$^{16+}$. These results demonstrate the capability of the JAXA-EBIT for precise measurement of atomic data and show that it serves as a powerful tool for advancing astrophysical research.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

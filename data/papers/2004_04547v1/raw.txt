@@ -1,0 +1,960 @@
+Submitted to ‘Frontiers of Physics’
+Experimental Search for Dark Matter in China
+Li Zhao1,∗, Jianglai Liu1,2,†
+1School of Physics and Astronomy, Shanghai Jiao Tong University, Shanghai 200240, China
+2Tsung-Dao Lee Institute, Shanghai 200240, China
+Corresponding authors. E-mail: ∗zhaoli78@sjtu.edu.cn, †jianglai.liu@sjtu.edu.cn
+Abstract:
+The nature of dark matter is one of the greatest mysteries in modern physics and astronomy. A wide
+variety of experiments have been carried out worldwide to search for the evidence of particle dark matter. Chinese
+physicists started experimental search for dark matter about ten years ago, and have produced results with high
+scientiﬁc impact. In this paper, we present an overview of the dark matter program in China, and discuss recent
+results and future directions.
+Key words:
+Dark matter, Weakly Interacting Massive Particle (WIMP), Direct detection, Indirect detection,
+Xenon, Germanium
+PACS:
+95.35.+d, 29.40.-n, 95.55.Vj
+Contents
+1
+Introduction
+1
+2
+Direct detection experiments underground
+2
+2.1
+PandaX dark matter experiment
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3
+2.2
+CDEX dark matter program . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+7
+3
+Indirect detection in space: DAMPE satellite
+10
+4
+Summary and perspectives
+11
+5
+Acknowledgment
+11
+1
+Introduction
+The original concept of galactic invisible matter, the dark matter, has existed for almost a century, traditionally
+credited to Fritz Zwicky [1]. Convincing observations came around in 1970s from Vera Rubin and Kent Ford [2] on
+the rotation curves of many diﬀerent galaxies, which strongly indicated the dominance of galactic dark matter over
+the normal stars and gases. To date, the gravitational eﬀects of dark matter is evident from galaxies to galaxy clusters
+and superclusters (see, for example, Ref. [3]). During the past two decades, a standard model of the cosmology, the
+so-called ΛCDM model, has emerged [4]. This simple theoretical paradigm gives remarkable agreements to a diverse
+set of astrophysical data from the early universe (cosmic microwave background), large structure of the universe,
+galactic dynamics, etc. Precision cosmology studies using the data, e.g. by the Planck satellite [5], reveal that the
+universe is composed of 4.9% of baryonic matter, 26.8% of cold dark matter, and 68.3% of dark energy.
+Microscopically, all known matters are made out of elementary particles, described elegantly by the Standard
+Model of particle physics [6]. The latest triumph of the theory is the discovery of the Higgs particle, the last missing
+particle in the theory, in 2012 [7, 8]. However, the Standard Model does not have any viable dark matter candidates.
+Many classes of theories on the physics beyond the Standard Model have been proposed in the past a few decades,
+for example, Supersymmetry [9], Extra Dimensions [10, 11], etc. These theories naturally predict heavy, neutral, and
+stable particles, which can be the particle dark matter candidates [12, 13]. Most of these theories also predict a feeble
+non-gravitational interactions among the dark matter particles and between the dark matter and normal matter.
+Generically, these dark matter particles are referred to as the Weakly Interacting Massive Particles (WIMPs), with
+a typical mass range between tens of GeV/c2 to a few TeV/c2.
+The WIMP paradigm ﬁts elegantly with the thermal history of the universe in the ΛCDM [4]. In the very early
+hot universe, WIMPs were in thermal equilibrium with ordinary matters, with a balance between the annihilation
+1
+arXiv:2004.04547v1  [astro-ph.IM]  9 Apr 2020
+
+of WIMPs into ordinary particle-antiparticle pairs and backwards. Then as the universe expanded and cooled down,
+the annihilation reaction rates fell below the expansion, so WIMPs became a thermal relic. Coincidentally, most
+WIMP theories can reproduce the observed relic density of the dark matter - this so-called “WIMP Miracle” oﬀers
+very compelling motivation for this class of models.
+The feeble interactions between the WIMPs and normal matters also allow experimental studies in laboratories.
+There are three complementary approaches to identify WIMP dark matters. The ﬁrst is the so-called direct detection,
+in which galactic WIMPs can interact with atomic nuclei in the target, resulting in nuclear recoils (NRs). Background
+gamma rays will result in electron recoils (ERs), which may be rejected experimentally. The second is the so-called
+indirect detections, to search for high energy particles produced by WIMP annihilations (e.g. from the center of the
+Galaxy). The third type is to produce “man-made” dark matter in high energy particle colliders. All three directions
+are pursued intensively worldwide. In China, experimental programs on dark matter direct and indirect detections
+have gained signiﬁcant momentum in the past ten years. We shall present a review in these two areas in the rest of
+this paper.
+2
+Direct detection experiments underground
+Due to the gravitational attractions, our Galaxy is surrounded by a large dark matter halo, extended far beyond the
+range of visible stars. The spacial distribution of the halo can be derived from the dynamics of our Galaxy. Close to
+the solar orbit, the nominal value for the dark matter mass density ρ0 is 0.3±0.1 GeV/cm3 [14, 15]. The cold dark
+matter conjecture implies that these particles are ideal-gas-like with no preferred direction of motion except being
+gravitationally bound. Their velocity distribution is a Maxwell-Boltzmann distribution with a velocity cutoﬀat 650
+km/s, corresponding to the galactic escape velocity [14, 15].
+The direct detection of the dark matter utilizes the fact that the solar system orbits the Galactic center (and
+the dark matter halo on average) with a nearly circular velocity υ0 = 220 km/s [14, 15]. Therefore, relatively to
+the terrestrial detectors, the incoming dark matter particles carry an average momentum. The scattering of these
+dark matter particles with known matters in a standard target can be approximated as a non-relativistic two-body
+scattering. Direct detection experiments are designed to observe the low-energy (∼10 keV) recoils of the nucleus
+struck rarely by an incoming WIMP. In principle, the electrons can also interact with the WIMPs, but the recoil
+energy is kinematically suppressed.
+The recoil energy will be deposited in the target and converted into excitations such as photons, ionization
+electrons, or phonons, and can be detected by sensitive detectors. For example, one class of experiments operating
+at very low temperature (below 100 mK, also known as the micro-bolometer) is designed to detect the phonons.
+Representative experiments are CDMS (Si [16] and Ge [17]) and CRESST-II [18](CaWO4), which, at the same time,
+detect the ionization and phonon signals, respectively. Another class of low noise semi-conductor experiments, for
+example CoGeNT [19] and CDEX [20], detects the ioniziation signals only. These experiments are sensitive to low
+mass WIMPs (10 GeV/c2 and below), which produce relatively small recoil energy. On the other hand, noble liquid
+detectors such as XENON [21], LUX [22], PandaX [23] (xenon), DarkSide [24] and DEAP [25] (argon) typically
+detect scintillation photons, some in conjunction with ionization electrons. These experiments are powerful for the
+high mass WIMPs at the typical electroweak symmetry breaking scale (100 GeV/c2 and above).
+For a given WIMP mass and the number of nuclear targets in a detector, the detected rate (limit) can be converted
+to a measurement (limit) of the scattering cross section between the WIMP and the nucleon. Recent world results
+are shown in Fig. 1. Despite very active search worldwide, none of the experiment has observed a convincing signal
+yet. Ultimately, the sensitivity of the direct detection experiments will be limited by the irreducible background due
+to coherent nuclear scattering of solar and atmospheric neutrinos - this is the so-called “neutrino ﬂoor” [31].
+Due to the rarity of the dark matter signals, it is crucial to maintain an ultralow background environment. All dark
+matter direct detection experiments operate deep underground to reduce background events from the cosmic rays.
+The development of the underground laboratory provided a strong boost to the domestic dark matter experimental
+program. The initial development started in 2009, jointly by the Yalong River Hydropower Development Company
+and Tsinghua University, utilizing the 17.5 km horizontal access tunnels through the Jinping Mountain in Sichuan,
+China[32]. With a rock overburden of about 2400 meters, it is the deepest operating underground laboratory in
+the world. The muon ﬂux is measured to be about 1/m2/week [33], which minimizes the cosmogenically induced
+background. The horizontal tunnel facilitates the access.
+The CJPL Phase-I (CJPL-I) lab consists of an experimental hall with an approximate dimension of 6 m(W)×
+6 m(H)×40 m(L). The space is currently occupied by CDEX [20] and PandaX [23], the ﬁrst generation dark matter
+2
+
+1
+10
+2
+10
+3
+10
+4
+10
+)
+2
+WIMP mass (GeV/c
+50
+−
+10
+49
+−
+10
+48
+−
+10
+47
+−
+10
+46
+−
+10
+45
+−
+10
+44
+−
+10
+43
+−
+10
+42
+−
+10
+41
+−
+10
+40
+−
+10
+39
+−
+10
+38
+−
+10
+)
+2
+SI WIMP-nucleon cross section (cm
+14
+−
+13
+−
+12
+−
+11
+−
+10
+−
+9
+−
+8
+−
+7
+−
+6
+−
+5
+−
+4
+−
+3
+−
+2
+−
+ [pb]
+SI
+σ
+CRESST-III 2019
+DarkSide 2018 Bionomial Quenching
+XENON1T 2018
+LUX 2017
+Neutrino coherent scattering
+Post LHC1 mSUSY constraint
+PandaX-II 2016
+PandaX-II 2017
+Fig. 1.
+The current 90% upper limits on WIMP-nucleon SI cross-section. See legend for the leading exclusion limits
+from PandaX-II [26, 27], XENON1T [28], DarkSide [29], and CRESST-III [30]. The dotted region at the lower left
+indicates the “limiting ﬂoor” to the sensitivity below which one could not identify dark matter from the coherent
+nuclear recoil background from the solar and atmospheric neutrinos.
+direct detection experiments in China. A general purpose low radiopurity screening facility with a few high purity
+Germanium detectors is also operating in CJPL-I.
+In 2015, much more experimental space has been excavated about 1500 m away from CJPL-I. This new space
+is now called CJPL-II, with eight experimental halls, each with dimensions of 14 m(W)×14 m(H)×65 m(L) [34].
+China has committed a major development project to make CJPL-II a general purpose, deep underground, ultralow
+background national facility. Future projects in dark matter, neutrinos, nuclear astrophysics, geomechanics, etc., are
+being considered by the scientiﬁc committee of the laboratory.
+2.1
+PandaX dark matter experiment
+The PandaX (Particle AND Astrophysical Xenon observatory) is a staged experimental program aiming to use xenon
+as the target to search for WIMP dark matter and to study the nature of neutrinos. The ﬁrst (PandaX-I, 120 kg) and
+second stage (PandaX-II, 580 kg) experiments were completed in 2014 and 2019, respectively. Both experiments were
+located in CJPL-I. PandaX-I and PandaX-II utilized the so-called two-phase xenon time projection chamber (TPC)
+technique to detect the energy and position of the WIMP-nucleus scattering. The operation principle is shown in
+Fig. 2. A cryostat is ﬁlled with liquid xenon, with two closely-packed arrays of photomultiplier (PMTs) located at the
+top (gas) and bottom (liquid) of the chamber. The prompt scintillation photons collected by the PMTs is referred as
+the S1 signal. To collect the ionization electrons, a drift electric ﬁeld is applied between a light transmitting cathode
+and gate electrodes, located at bottom and top of the liquid xenon, respectively. A much stronger electrical ﬁeld is
+set between the gate (in liquid) and anode (in gas). This so-called extraction ﬁeld extracts the ionized electrons into
+the gaseous xenon, in which region secondary electroluminescence photons are subsequently produced close to the
+top PMT array. This delayed ﬂash of photons is referred to as the S2 signal. A three-dimensional imaging of the
+interaction vertex can be achieved by using the pattern of S2 collected by the top PMT array (horizontal position)
+and the time separation between the S1 and S2 (vertical position). Peripheral background coming from outside of the
+detector can be signiﬁcantly suppressed by ﬁducialization. Events with multiple S2s (Fig.2) from multiscattering of
+the background gammas or neutrons are also rejected. For the remaining single-scatter events, due to the diﬀerence
+in the ionization capability of the recoiling electron (stronger) and nucleus (weaker), the fraction of energy carried
+by ionized electrons is diﬀerent between the two. Therefore the ratio S2/S1 is another powerful discriminant against
+the ER background. The superior potential of the liquid xenon TPC had been demonstrated by several experiments,
+3
+
+Fig. 2.
+The schematics of a two-phase xenon time projection chamber. Also shown are the illustrative signals for a
+gamma and WIMP event that cause either an electron or nuclear recoil.
+including XENON10 [35], XENON100 [21], ZEPLIN [36], and LUX [22].
+At CJPL-I, a passive shielding to suppress ambient neutrons and gamma rays was constructed and used in both
+PandaX-I and PandaX-II. From outside to inside, it consisted of 40 cm of Polyethylene (PE), 20 cm of lead, 20 cm
+of PE, and 5 cm oxygen-free high thermal conductivity copper (OFHC). The innermost shield is a vacuum copper
+vessel, which is also a vacuum jacket for the cryostat and an ambient radon barrier.
+The PandaX-I TPC was specially designed for a high light yield thus low energy threshold, to search for low-mass
+WIMPs. The TPC ﬁeld cage was enclosed by a cylindrical polytetraﬂuoroethylene (PTFE) wall with 15 cm in height
+and 60 cm in diameter. The pancake-shaped target was to reduce photon loss before it reached the PMTs. For the
+PMTs arrays, there were 143 Hamamatsu R8520-406 1-inch square PMTs at the top and 37 Hamamatsu R11410-
+MOD 3-inch PMTs at the bottom. After series of engineering runs, the dark matter search data were collected
+between March and October of 2014 [37, 38]. The total exposure was 54×80.1 kg-day. A blind analysis was carried
+out. Seven events in the signal region were found with 6.9 ± 0.6 expected background events, consistent with no
+excess over background. The exclusion limit to the spin-independent (SI) isoscalar WIMP-nucleon scattering cross
+section is shown in Fig. 3. At the 90% conﬁdence level, the limit for WIMP mass below 5.5 GeV/c2 was the tightest
+reported constraints among all liquid xenon experiments by that time. The exclusion limit strongly disfavored the
+claimed signal regions by DAMA-LIBRA [39], CoGeNT [40], CRESST-II [18], and CDMS-Si [16]. This result was a
+major milestone in the development of the PandaX program.
+Fig. 3.
+The 90% conﬁdence level upper limit for SI isoscalar WIMP-nucleon cross section for the PandaX-I exper-
+iment (red curve). Results from other experiments are overlaid for comparison (see legend, contours are claimed
+signal regions, lines are exclusion limits). Figure from Ref. [38].
+To improve the sensitivity to WIMPs, an immediate upgrade towards PandaX-II was carried out in 2015. The
+4
+
+key diﬀerence in PandaX-II was an enlarged TPC to accommodate a 580 kg liquid xenon target. The TPC was
+60 cm high with a diameter of 60 cm. A total of 110 Hamamatsu 3-inch R11410-20 PMTs with improved quantum
+eﬃciency were implemented. To suppress background, a new cryostat was made by radiopure stainless steel [41]. In
+the region between the TPC ﬁeld cage and the inner cryostat, two rings of 24 Hamamatsu 1-inch R8520-406 PMTs
+were installed at the top and bottom to further veto external background events.
+Initial dark matter data in PandaX-II were collected from November to December in 2015 (Run 8). The run
+was stopped after the identiﬁcation of a high 85Kr background (a β-emitter with an abundance of about 2×10−11
+in natural krypton), likely introduced by an air leak. The krypton-to-xenon atomic ratio inferred from the data
+was about 400 part-per-trillion or ppt. The data taking was resumed in March 2016 after a krypton distillation
+campaign, which reduced the krypton level by about a factor of 10, leading to a record low background rate of
+2.0×10−3 evt/(day∗kg∗kev) by that time. A low background data set was collected between March and June 2016
+(Run 9), which, in combination with Run 8, provided a leading WIMP exposure of 33 ton-day. In the NR signal
+region, only one event was identiﬁed with a mean expected background of 2.5 events. A stringent upper limit was
+set on the elastic SI WIMP-nucleon scattering cross section, with the lowest excluded cross section of 2.5×10−46cm2
+for a WIMP mass of 40 GeV/c2 [26], which improved from the previous best limit from LUX [42] by a factor of 2.5.
+In addition, since the net spin of the xenon nucleus is mostly carried the odd-neutron isotopes, 129Xe and 131Xe, the
+same data provided a leading limit on the spin-dependent (SD) WIMP-neutron interaction [43].
+After Run 9, to make an accurate calibration of the detector response to ER events, a tritiated methane injection
+was carried out, a technique pioneered by the LUX collaboration [44]. After the calibration, to remove the residual
+tritium left in the detector and to further suppress krypton background, a second distillation campaign was carried
+out in CJPL-II. The tritium was largely removed and the krypton level was reduced to about 6 ppt. Another low
+background data set (Run 10) was collected from March to July 2017.
+The ER background level of was 0.8 ×
+10−3 evt/(day∗kg∗kev), 2.5 times suppressed from that in Run 9, yet no excess was found in the signal region. The
+new limit to spin-independent WIMP-nucleon interaction (Fig.4) was released in Ref. [27] by combining Run 9 and
+Run 10, with a dark matter exposure of 54 ton-day. This represented the most stringent limit for a WIMP mass
+greater than 100 GeV/c2 by that time.
+Fig. 4.
+The 90% C.L. upper limits for the SI WIMP-nucleon cross section from the combination of the data from
+PandaX-II Run 9 and Run 10 (red solid). The 1-σ sensitivity band is shown in green respectively. Data from
+XENON1T 2017 [45] and LUX 2017 [46] are overlaid for comparison. Figure from Ref. [27].
+The data from PandaX-II were also used to study non-WIMP dark matter particles and interactions. For example,
+axion is a pseudoscalar particle dark matter candidate, originally proposed to mandate the observed charge-parity
+or CP symmetry in the strong interactions [47, 48]. Assuming that axions can couple to electrons, solar axion or
+5
+
+galactic axion-like particles(ALPs) were searched using the PandaX-II data in the ER region [49]. Due to the low ER
+background rate and large exposure, stringent limits on the dimensionless axion-electron coupling constant gAe for
+both scenarios were set, shown in Fig. 5. The PandaX-II data were also used, the ﬁrst time, to search for a special
+dark matter-nucleon interactions in which the interaction portal is a light mediator particle with a ﬁnite kinematic
+mixing to the known standard model gauge particles, e.g. a photon [50]. The self-interaction between dark matters
+carried by such light mediator is of particular interest to solve the so-called “diversity problem” in the galactic
+rotational curves [51]. For other more complex interactions between the WIMP and nucleon beyond the standard SI
+and SD interactions, a more general analysis under the eﬀective ﬁeld theory framework is presented in Ref. [52], in
+which the state-of-art nuclear matrix element calculations for xenon nuclei is applied. Leading constraints were set
+on many diﬀerent forms of interactions.
+)
+2
+Axion mass (keV/c
+5
+−
+10
+4
+−
+10
+3
+−
+10
+2
+−
+10
+1
+−
+10
+1
+10
+Ae
+g
+13
+−
+10
+12
+−
+10
+11
+−
+10
+10
+−
+10
+9
+−
+10
+PandaX-II
+Fe
+57
+PandaX-II
+XENON100
+LUX
+CDEX-1
+CDEX-1
+KIMS
+SolarNeutrino
+XMASS
+Si(Li)
+RedGiant
+KSVZ
+DFSZ
+EDELWEISS-II
+EDELWEISS-II
+MAJORANA
+)
+2
+Axion mass (keV/c
+1
+2
+3
+4
+5
+6 7 8 9 10
+20
+Ae
+g
+14
+−
+10
+13
+−
+10
+12
+−
+10
+11
+−
+10
+10
+−
+10
+PandaX-II
+Solar Neutrino
+CoGeNT
+EDELWEISS-II
+CDMS
+CDEX-1
+XENON100
+LUX
+MAJORANA
+Fig. 5.
+Axion-electron coupling constant gAe vs. the axion mass, from PandaX-II Run 9 data, for solar axion (top)
+and galactic axion-like particles (bottom). Figure taken from Ref. [49].
+The PandaX-II operation was completed in July 2019, with an approximate total accumulated exposure of 140
+ton-day for dark matter search. The WIMP analysis on the full data set is ongoing. Series of detector systematics
+studies and technological development were also carried out. Since natural xenon contains 8.9% of 136Xe, a double β-
+decay isotope (simultaneous conversion of two neutrons into two protons and electrons in the nucleus), the PandaX-II
+collaboration also published a new result on the neutrinoless double-beta decay (NLDBD) search of 136Xe (with a
+decay Q value of 2.458 MeV) using the data [53]. Such a decay, if found in nature, is a direct proof that neutrino is its
+own anti-particle (so-called Majorana particle), which would also have profound consequence in particle physics and
+cosmology. With the PandaX-II data, a lower limit for the decay half-life of 2.1×1023 year was set at 90% conﬁdence
+level, corresponding to an upper limit of the eﬀective Majorana neutrino mass between 1.4 to 3.7 eV/c2. This is the
+ﬁrst NLDBD result from a liquid xenon dark matter experiment, which also demonstrates the feasibility to carry out
+more sensitive searches in future experiments.
+The new generation of the PandaX dark matter experiment is a liquid xenon TPC with a sensitive target of
+4-ton in mass, the PandaX-4T. The expected lowest sensitivity to WIMP-nucleon spin-independent cross section is
+6×10−48cm2 at 40 GeV/c2 with a 6-ton-year exposure [54]. PandaX-4T is located in the B2 hall of the CJPL-II.
+From the fall of 2019, the subsystem components of PandaX-4T detector were transported gradually to CJPL-II.
+The assembly of the detector is expected to take a full year, then the experiment will switch to its commissioning
+phase. The future generation of the PandaX experiment is also being planned as a multi-purpose dark matter and
+neutrino observatory, with an ultimate WIMP sensitivity to the “neutrino ﬂoor” [55].
+6
+
+2.2
+CDEX dark matter program
+In 2009, the China Dark matter EXperiment (CDEX) collaboration was established. The main goal of CDEX is to
+pursue studies on low mass WIMPs (<10 GeV/c2). To achieve this, it is necessary to develop a dark matter detector
+with a ultra-low energy threshold. The CDEX experiment employs the so-called P-type point-contact high purity
+Germanium as the detector. Its modular structure and simple cryogenic system make it relatively easy to scale up
+to large detector arrays.
+The point-contact technology was developed several decades ago based on the more generally-used coaxial Ger-
+manium detector. In order to achieve an ultra-low energy threshold, the area of the electrode is made to be only of a
+mm-scale, so its capacitance can achieve the level of few pF. This technology provides the possibility to decrease the
+energy threshold down to a level of a couple of hundreds eV. Collaborating with the Canberra Company, the CDEX
+collaboration developed a P-type point-contact Germanium (PPCGe) detector with a mass of 1 kg (CDEX-1). The
+structure of CDEX-1 is shown in Fig. 6. The crystal cylinder has a n+ type contact on the outer surface and a tiny
+p+ type contact as the central electrode. The electron-hole pairs are produced as particles interact with Ge atoms.
+Under electrical ﬁeld, electrons and holes drift to the opposite electrodes. During the drift, signals will be induced in
+the p+ and n+ electrodes. Due to the structure of the electrode, holes close to the surface drift much slower, therefore
+the signal pulse has a long rise time and a relatively small amplitude. Therefore, such detector has the ability to
+diﬀerentiate surface (background-like) and bulk (signal-like) events.
+Fig. 6.
+Diagram of the PPCGe detector and sketches of the waveform for the surface and bulk events. Figure from
+Ref. [56].
+To shield the gamma rays or neutron backgrounds from the ambient environment, a passive shielding structure
+has been set up for CDEX. The outer shielding is a 1 m thick PE “house”, containing the entire CDEX setup.
+The structure of the inner shielding is shown in Fig. 7, including a 20 cm of lead layer to stop gamma rays and a
+20 cm layer of boron-loaded PE for neutron absorption, from outside to inside. A 20 cm thick OFHC surrounds the
+cryostat of the PPCGe detector to further decrease the residual gamma background. At the same time, the volume
+is purged by dry nitrogen to suppress radon contamination. In order to further reduce the background, an active
+anti-coincidence NaI(Tl) detector enclosing the PPCGe was later implemented during the operation.
+In the initial data taking period of CDEX (CDEX-1A), in order to study the background, the bulk surface cut
+was not applied, nor was the anti-coincidence detector installed. In total, 14.6 kg-days of data were collected in 2012.
+This led to the ﬁrst scientiﬁc result of CDEX-1A [57], in which 400 eVee (electron-equivalent energy) was chosen as
+the analysis energy threshold. The upper limits on WIMP SI cross section at diﬀerent WIMP masses were close to
+the bounds from the TEXONO [58] experiment, using the same PPCGe detector approach. The second operation
+period started in 2014, with the anti-coincidence detector implemented. CDEX-1A collected a complete exposure
+of 335.6 kg-day, with a rate and spectrum above the 475 eVee threshold consistent with the background model.
+New constraints on the SI and SD WIMP-nucleon interactions were set in Ref. [59, 61], which excluded the claimed
+signal region from CoGeNT using identical PPCGe technology [40]. The claimed signal region from the excess of the
+DAMA-LIBRA experiment [39] was also strongly disfavored.
+To further improve the energy threshold, a new 1-kg PPCGe (CDEX-1B) was deployed in 2014. An analysis
+threshold of 160 eVee [60] was achieved, a signiﬁcant step forward from CDEX-1A. With a total stable data taking
+7
+
+P
+Preamp
+30 L Dewar
+20cm Pb
+20cm PE(B)
+1
+N2 gas
+Liquid N2
+N2 gas
+NaI(Tl)
+Plastic Bag
+OFHC Cu
+1kg-PPCGe
+Fig. 7.
+Schematic diagram of the design of CDEX-1. The PPCGe detector was enclosed by an active shielding with
+NaI(Tl) crystal scintillator and a passive shielding. Figure from Ref. [61].
+span of 4.2 years, CDEX-1B was able to make an analysis on the annual modulation of the detected event rate.
+Due to Earth’s motion in solar orbit, an annual modulation in the Earth’s velocity relative to the galactic DM halo
+thereby the collision rate with target nucleus is expected for galactic dark matters. Both DAMA-LIBRA and the
+CoGeNT experiments have claimed such evidence in their data [39, 62]. The WIMP-nucleon SI interaction derived
+from the CDEX-1B annual modulation analysis excluded the claims from DAMA-LIBRA and CoGeNT by 99.99%
+and 98.0% conﬁdence level [63] (Fig. 8).
+)
+2
+ (GeV/c
+χ
+m
+4
+5
+6
+7
+8
+9 10
+20
+)
+2
+ (cm
+SI
+σ
+-41
+10
+-40
+10
+90%
+CoGeNT 90%
+XMASS 2018
+CDEX-1B AM (this work)
+CDEX-1B 2018
+,
+σ
+DAMA/LIBRA-phase1, Na-recoil:  5-
+Fig. 8.
+Limits at 90% C.L. from CDEX-1B annual modulation analysis (red) on spin-independent WIMP-nucleon
+cross section. Also shown are other annual modulation-based results: upper limits of XMASS-1 (dark gray) [64],
+and the allowed regions from DAMA/LIBRA phase1 [39] and CoGeNT [62].
+Constraints from the CDEX-1B
+time-integrated spectral analysis [60] are also displayed (black dotted line) as comparison. Figure from Ref. [63].
+For dark matter with lower masses (less than 1 GeV/c2), the elastic collision energy with atomic nucleus would be
+too small to be detected by traditional technology. An interesting subdominant atomic eﬀect, the so-called Migdal
+eﬀect [65], was recently brought up to great attention. In short, the displacement between the struck nucleus and the
+surrounding electrons could sometimes produce additional detectable excitation energy above the detector threshold,
+which in eﬀect widens the dark matter mass range toward the lower end. The CDEX collaboration performed this
+analysis (Fig. 9), which lowered the mass range by more than one order of magnitude (to about 50 MeV/c2) in
+comparison to the traditional analysis [69].
+In addition to the improvement in energy threshold, the CDEX collaboration also made signiﬁcant progress in
+scaling up the detector. The upgraded CDEX experiment with a total detector mass of about 10 kg, CDEX-10, was
+under operation since 2017. Three triple-unit PPCGe strings (C10A,B,C) were directly immersed in liquid nitrogen
+8
+
+1
+−
+10
+1
+10
+]
+2
+ [GeV/c
+χ
+m
+43
+−
+10
+41
+−
+10
+39
+−
+10
+37
+−
+10
+35
+−
+10
+33
+−
+10
+31
+−
+10
+29
+−
+10
+27
+−
+10
+]
+2
+ [cm
+SI
+N
+χ
+σ
+This work
+CDEX-1B 2018
+CDEX-10 2018
+CRESST-III 2019
+CRESST surface
+CDMSLite 2018
+Darkside 2018
+LUX (Migdal effect)
+NEWSG
+EDELWEISS (Migdal effect)
+Fig. 9.
+Upper limits at 90% C.L. on the SI dark matter-nucleon cross section derived by binned Poisson analysis
+using the CDEX-1B experiment data, with several benchmark experiments [29, 66–68] superimposed. Limits from
+nuclear recoil-only analysis with the same data set is shown as well (black dash line). The limit with the Migdal
+eﬀect incorporated (red solid line) provides the best sensitivities for a dark matter mass between 50 and 180
+MeV/c2. Figure from Ref. [69].
+(see Fig. 10). The ﬁrst physics dataset (102.8 kg-days) from one detector (C10B-Ge1) was obtained with an analysis
+threshold of 160 eVee. This results into a leading constraint on SI WIMP-nucleon cross section at 8×10−42 cm2 for
+a WIMP mass of 5 GeV/c2 [67].
+C10B-Ge1
+C10B-Ge2
+C10B-Ge3
+HV
+signal
+P+
+N+
+vacuum
+LN2
+20 cm copper
+1.5 m
+1.9 m
+Fig. 10.
+Conﬁguration of CDEX-10 experimental setup (left) and C10B detector layout in the string (right). Each
+detector string has three PPCGe detectors. Figure from Ref. [67].
+The data from CDEX was also used to search for other rare process. For example, CDEX-1A and CDEX-1B data
+provided constraints on axion-electron gAe for ALPs and vector bosonic dark matter at keV-scale and below [70, 71].
+Since the natural Germanium contains 7.8% of 76Ge, another double β-decay isotope, the full CDEX-1A data set
+was analyzed to set a lower limit on the half-life of NLDBD of 76Ge to be 6.4×1022 years [72], translating into an
+9
+
+upper limit on the eﬀective Majorana neutrino mass of about 5.0 eV/c2. Lately the results of dark photon searches
+were reported based on the CDEX-10 data, probing new parameter space with masses from 10 to 300 eV/c2 in direct
+detection experiments [73].
+The long-term goal of CDEX program is a ton-scale Germanium experiment (CDEX-1T) searching for dark
+matter and NLDBD. In the C1 hall of CJPL-II, a pit with a diameter of 18 m and a depth of 18 m was constructed
+to house the future experiment. Gearing toward the future, CDEX researchers are developing critical technologies
+such as detector-grade Germanium crystal growth and ultralow background techniques.
+3
+Indirect detection in space: DAMPE satellite
+As mentioned in the introduction, two WIMP particles, when encounter, have a ﬁnite probability to annihilate and
+produce the standard model particles. Therefore, one can look for the signature of dark matter by observing energetic
+γ rays, neutrinos or charged cosmic ray particles as the annihilation or decay products. However, these high energy
+particles could also be produced by standard astrophysical processes. Since dark matter particle has a speciﬁc mass,
+the direct annihilation products should have a narrow line feature. The decay products or secondary particles from
+the annihilation would be distributed in a particular energy range. The dark matter indirect detection is to look for
+excess and features in the energy spectrum of the detected particles, on top of the expected background spectrum
+from known astrophysical processes.
+The satellite-borne particle/astroparticle physics experiments started several decades ago.
+The cosmic elec-
+trons, positrons, and gamma rays have been measured by a number of satellite-borne experiments, for example,
+PAMELA [74], FERMI [75], AMS-02 [76], CALET [77], and ISS-CREAM [78]. These experiments covered an energy
+range up to 3 TeV. An intriguing broad excess in the positron to electron ratio above a few tens GeV was found by
+PAMELA [79]. This triggers broad interests in the community to understand both the dark matter signals as well
+as that from the local astrophysical background.
+The DArk Matter Particle Explorer (DAMPE) collaboration, led by the Purple Mountain Observatory of the Chi-
+nese Academy of Sciences (CAS), includes nine participating institutes from China, Switzerland and Italy. DAMPE
+is one of the ﬁve satellite missions funded by the Strategic Pioneer Research Program in Space Science of the CAS.
+The main scientiﬁc objective of DAMPE is to measure electrons and gammas with much higher energy resolution
+and energy range than previous experiments to identify possible Dark Matter signatures.
+A schematics of the DAMPE detector is shown in Fig. 11. It consists of a Plastic Scintillator strip Detector
+(PSD), a Silicon-Tungsten tracKer-converter (STK), a BGO imaging calorimeter and a NeUtron Detector (NUD).
+The PSD measures the charge of incident particles and provides charged-particle background rejection for gamma
+rays (anti-coincidence detector). The STK measures the charges and the trajectories of charged particles. The BGO
+calorimeter, with a total depth of about 32 radiation lengths, allows the measurement of the energy of incident
+particles with high resolution and to provide eﬃcient electron/hadron identiﬁcation. Finally, the NUD provides an
+independent measurement to further improve the electron/hadron identiﬁcation. With the combination of these four
+sub-detectors, DAMPE has achieved a very eﬀective rejection of the hadronic cosmic-ray background, and a much
+improved energy resolution for cosmic ray measurements.
+Fig. 11.
+Schematic view of the DAMPE detector. Figure from Ref. [80].
+In between 2014 and 2015, the DAMPE engineering qualiﬁcation model was tested using test beams at CERN.
+These tests demonstrated excellent energy resolution for electrons and gamma ray (less than 1.2% for energy >
+10
+
+100 GeV), and veriﬁed its powerful electron/proton discrimination capabilities.
+DAMPE was launched on Dec. 17, 2015 into a sun-synchronous orbit at the altitude of 500 km. The e+e−
+analysis result from the data between 27 December 2015 and 8 June 2017 was published in 2017. The total cosmic
+ray e+e−spectrum measured by DAMPE is shown in Fig.12. In the energy range from hundreds GeV to a few TeV,
+these data have unprecedented high energy resolution and low background. Interestingly, the data can be ﬁtted with
+a broken power-law (with a break at 0.9 GeV) rather than a single power law. In addition, a new feature was found
+at around 1.4 TeV, which has triggered many theoretical discussions on the possible dark matter origin (see, for
+example, Refs. [82–87]). DAMPE is continuing with data taking, and the data with more statistics are expected in
+the near future. Future upgrade is also under consideration by the collaboration.
+Fig. 12.
+The summed cosmic ray electrons and positrons spectrum (×E3) measured by DAMPE.The red dashed
+line represents a smoothly broken power-law model that best ﬁts the DAMPE data in the range from 55 GeV to
+2.63 TeV. Some results from HESS, AMS-02, and Fermi-LAT are overlaid for comparison (see legend). Figure from
+Ref. [81].
+4
+Summary and perspectives
+After almost a century since it was initially proposed, the nature of dark matter remains mysterious. In the past
+decade, there is an increasing involvement from the Chinese community in the experimental pursue of the dark matter,
+with great incentive from the development of the Jinping underground laboratory and the Chinese scientic satellite
+programs. In this paper, we present the progress of the China-led experiments in the direct and indirect dark matter
+searches. The sensitivity of these highly complementary eﬀorts reach the forefront of the global dark matter hunt,
+demonstrating also the technical capability and scientiﬁc expertise of the Chinese community. Ambitious upgrades
+are also being planned for the future, which may open up the window for a major scientiﬁc discovery.
+5
+Acknowledgment
+The authors thank Prof. Qian Yue and Dr. Litao Yang from Tsinghua University, and also appreciate Prof.
+Jin Chang from Purple Mountain Observatory for their generous help with the content of this paper. This work
+is supported in part by the Double First Class plan of the Shanghai Jiao Tong University, the Key Laboratory for
+Particle Physics and Cosmology, Ministry of Education, and the Chinese Academy of Sciences Center for Excellence
+in Particle Physics. We also thank supports from the Natural Science Foundation of China, Ministry of Science
+and Technology, Oﬃce of Science and Technology, Shanghai Municipal Government, and the Hongkong Hongwen
+Foundation and Tencent Foundation in China.
+References
+1
+Fritz Zwicky, On the Masses of Nebulae and of Clusters of Nebulae, Astrophysical Journal, 86, 217(1937).
+11
+
+2
+Vera C. Rubin, W. Kent Ford Jr, Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions, Astrophysical
+Journal, 159, 379 (1970).
+3
+Steven W. Allen et al. Cosmolgical Parameters from Observations of Galaxy Clusters, Annual Review of Astronomy and Astrophysics,
+49, 409-470 (2011).
+4
+Edward W. Kolb, Michael S. Turner, The Early Universe, Addison-Wesley Publishing Company (1990).
+5
+P. A. R. Ade et al. (Planck Collaboration), Planck 2013 Results. XVI. Cosmological Parameters, Astronomy and Astrophysics, 57,
+A16 (2013)
+6
+R. Oerter, The Theory of Almost Everything: The Standard Model, the Unsung Triumph of Modern Physics, Penguin Group (2006).
+7
+G. Aad et al. (ATLAS Collaboration), Observation of a New Particle in the Search for the Standard Model Higgs boson with the
+ATLAS Detector at the LHC, Physics Letter B, 716, 1-29 (2012)
+8
+S. Chatrchyan et al. (CMS Collaboration), Observation of a New Boson at a Mass of 125 GeV with the CMS Experiment at the LHC,
+Physics Letter B, 716, 30-61 (2012)
+9
+G. Kane and M. Shifman (editors), The Supersymmetric WorldThe Beginnings of the Theory, World Scientiﬁc, Singapore (2000).
+10
+Nima Arkani-Hamed, Savas Dimopoulos, Gia Dvali, The Hierarchy Problem and New Dimensions at a Millimeter, Physics Letter B,
+429, 263 (1998).
+11
+Lisa Randall and Raman Sundrum, Large Mass Hierarchy from a Small Extra Dimension, Physical Review Letters, 83, 3370 (1999)
+12
+Gerard Jungman, Marc Kamionkowski, Kim Griest, Supersymmetric Dark Matters, Physics Reports, 267, 5-6, 195 (1996).
+13
+Geraldine Servant, Tim M. P. Tait, Is the Lightest Kaluza-Klein Particle a Viable Dark Matter Candidate?, Nuclear Physics B, 650,
+391-419 (2003)
+14
+Smith M C, Ruchti G R, Helmi A, et al, The RAVE Survey: Constraining the Local Galactic Escape Speed, Monthly Notices of the
+Royal Astronomical Society, 379, 755-772 (2007).
+15
+Savage C, Freese K, Gondolo P, Annual Modulation of Dark Matter in the Presence of Streams, Physical Review D, 74, 043531
+(2006).
+16
+R. Agnese et al. (CDMS Collaboration), Silicon Detector Dark Matter Results from the Final Exposure of CDMS II, Physical Review
+Letters, 111, 251301 (2013).
+17
+Z. Ahmed et al. (CDMS Collaboration), Results from a Low-energy Analysis of the CDMS II Germanium Data, Physical Review
+Letters, 106, 131302 (2011).
+18
+G. Angloher et al. (CRESST Collaboration) Results on Low Mass WIMPs Using an Upgraded CRESST-II Detector, The European
+Physical Journal C, 774, 3184 (2014).
+19
+C. E. Aalseth et al. (CoGeNT Collaboration), CoGeNT: A Search for Low-mass Dark Matter using p-type Point Contact Germanium
+Detectors, Physical Review D, 88, 012002 (2013).
+20
+K. J. Kang et al. Introduction to the CDEX Experiment, Frontiers of Physics, 8, 412-437 (2013).
+21
+E. Aprile et al. (XENON100 Collaboration), Dark Matter Results from 225 Live Days of XENON100 Data, Physical Review Letters,
+109, 181301 (2012).
+22
+D. S. Akerib et al. (LUX Collaboration), First Results from the LUX Dark Matter Experiment at the Sanford Underground Research
+Facility, Physical Review Letters, 112, 091303 (2014).
+23
+XiGuang Cao et al. (PandaX Collaboration), PandaX: A Liquid Xenon Dark Matter Experiment at CJPL, Science China Physics,
+Mechanics & Astronomy, 57, 1476 (2014)
+24
+T Alexander et al. (DarkSide Collaboration) DarkSide Search for Dark Matter, Journal of Instrumentation, 8, C11021 (2014).
+25
+Mark Boulay et al. (DEAP/CLEAN Collaboration), Dark Matter Search at SNOLAB with DEAP-1 and DEAP/CLEAN-3600,
+Journal of Physics: Conference Series, 136, 042081 (2008).
+26
+Andi Tan et al. (PandaX Collaboration), Dark Matter Results from First 98.7 Days of Data from the PandaX-II Experiment, Physical
+Review Letters, 117, 121303 (2016).
+27
+Xiangyi Cui et al. (PandaX Collaboration), Dark Matter Results from 54-Ton-Day Exposure of PandaX-II Experiment, Physical
+Review Letters, 119, 181302 (2017).
+28
+E. Aprile et al. (XENON Collaboration) Dark Matter Search Results from a One Ton-Year Exposure of XENON1T, Physical Review
+Letters, 121, 111302 (2018)
+29
+P. Agnes et al. (DarkSide Collaboration), Low-mass Dark Matter Search with the DarkSide-50 Experiment, Physical Review Letters,
+121, 081307 (2018).
+30
+A. H. Abdelhameed et al. (CRESST collaboration), First Results from the CRESST-III Low-mass Dark Matter Program, Physical
+Review D, 100, 102002 (2019)
+31
+J. Billard, L. Strigari, and E. Figueroa-Feliciano, Implication of Neutrino Backgrounds on the Reach of Next Generation Dark Matter
+Direct Detection Experiments, Physical Review D, 89, 023524 (2014)
+32
+K. J. Kang et al. Status and Prospects of a Deep Underground Laboratory in China, Journal of Physics: Conference Series, 203,
+012028 (2010).
+33
+Wu Yu-Cheng et al. Measurement of Cosmic Ray Flux in the China JinPing Underground Laboratory, Chinese Physics C, 37, 086001
+(2013).
+34
+Jian-Ping Cheng et al. The China Jinping Underground Laboratory and Its Early Science, Annual Review of Nuclear and Particle
+Science, 67, 231-251 (2017).
+35
+J. Angle, et al. (XENON Collaboration), First Results from the XENON10 Dark Matter Experiment at the Gran Sasso National
+Laboratory, Physical Review Letters, 100, 021303 (2008)
+36
+G. J. Alner et al. (ZEPLIN-II Collaboration), Limits on Spin-dependent WIMP-nucleon Cross-section from the ZEPLIN-II Data,
+Physics Letters B, 653, 161-166 (2007).
+37
+MengJiao Xiao et al. (PandaX Collaboration) First Dark Matter Search Results from the PandaX-I Experiment, Science China
+Physics, Mechanics & Astronomy, 57, 2024-2030 (2014).
+38
+Xiang Xiao et al. (PandaX Collaboration), Low-mass Dark Matter Search Results from Full Exposure of the PandaX-I Experiment,
+Physical Review D, 92, 052004 (2015).
+39
+R. Bernabei et al. (DAMA Collaboration), Final Model Independent Result of DAMA/LIBRA-phase1, The European Physical Journal
+12
+
+C, 73, 2648 (2013).
+40
+C. E. Aalseth et al. (CoGeNT Collaboration), Maximum Likelihood Signal Extraction Method Applied to 3.4 Years of CoGeNT Data,
+arXiv:1401.6234v3 (2014).
+41
+T.Zhang et al. Low Background Stainless Steel for the Pressure Vessel in the PandaX-II Dark Matter Experiment, Journal of
+Instrumentation, 11, T09004 (2016).
+42
+D. S. Akerib et al. (LUX Collaboration), Improved Limits on Scattering of Weakly Interacting Massive Particles from Reanalysis of
+2013 LUX Data, Physical Review Letters, 116, 161301 (2015).
+43
+Changbo Fu et al. (PandaX Collaboration), Spin-Dependent WIMP-Nucleon Cross Section Limits from First Data of PandaX-II
+Experiment, Physical Review Letters, 118, 071301 (2017).
+44
+D. S. Akerib et al. (LUX Collaboration) Tritium Calibration of the LUX Dark Matter Experiment, Physical Review D, 93, 072009
+(2016).
+45
+E. Aprile et al. (XENON Collaboration), First Dark Matter Search Results from the XENON1T Experiment, Physical Review Letters,
+119, 181301 (2017).
+46
+D. S. Akerib et al. (LUX Collaboration), Results from a Search for Dark Matter in the Complete LUX Exposure, Physical Review
+Letters, 118, 021303 (2017).
+47
+Steven Weinberg, A New Light Boson?, Physical Review Letters, 40, 223 (1978).
+48
+F. Wilczek, Problem of Strong P and T Invariance in the Presence of Instantons, Physical Review Letters, 40, 279 (1978).
+49
+Changbo Fu et al. (PandaX Collaboration), Limits on Axion Couplings from the First 80 Days of Data of the PandaX-II Experiment,
+Physical Review Letters, 119, 181806 (2017).
+50
+Xiangxiang Ren et al. (PandaX Collaboration), Constraining Dark Matter Models with a Light Mediator at the PandaX-II Experiment,
+Physical Review Letters, 121, 021304 (2018).
+51
+Ayuki Kamada, Manoj Kaplinghat, Andrew B. Pace, and Hai-Bo Yu, Self-Interacting Dark Matter Can Explain Diverse Galactic
+Rotation Curves, Physical Review Letters, 119, 111102 (2017).
+52
+Jingkai Xia et al. (PandaX Collaboration), PandaX-II Constraints on Spin-dependent WIMP-nucleon Eﬀective Interactions, Physics
+Letters B, 792, 193-198 (2019).
+53
+Kaixiang Ni et al. (PandaX Collaboration), Searching for Neutrino-less Double Beta Decay of Xe-136 with PandaX-II Liquid Xenon
+Detector, Chinese Physics C, 43, 113001 (2019).
+54
+Hongguang Zhang et al. (PandaX Collaboration), Dark Matter Direct Search Sensitivity of the PandaX-4T Experiment, Science
+China Physics, Mechanics & Astronomy, 43, 113001 (2019).
+55
+Jianglai Liu, Xun Chen, Xiangdong Ji Current Status of Direct Dark Matter Detection Experiments, Nature Physics, 13, 212-216
+(2017).
+56
+W. Zhao et al. (CDEX Collaboration), Progress in the China Dark Matter Experiment (CDEX), Science China Press, 60, 2376-2386
+(2015).
+57
+W. Zhao et al. (CDEX Collaboration), First Results on Low-mass WIMPs from the CDEX-1 Experiment at the China Jinping
+Underground Laboratory, Physical Review D, 88, 052004 (2013).
+58
+H. B. Li et al. (TEXONO Collaboration), Limits on Spin-independent Couplings of WIMP Dark Matter with a P-type Point-contact
+Germanium Detector, Physical Review Letters, 110, 261301 (2013.)
+59
+Q. Yue et al. (CDEX Collaboration), Limits on light weakly interacting massive particles from the CDEX-1 experiment with a p-type
+point-contact germanium detector at the China Jinping Underground Laboratory, Physical Review D, 90, 091701(2014).
+60
+Li-Tao Yang et al. (CDEX Collaboration), Limits on Light WIMPs with a 1 kg-scale Germanium Detector at 160 eVee Physics
+Threshold at the China Jinping Underground Laboratory, Chinese Physics C, 42, 023002 (2018).
+61
+W. Zhao et al. (CDEX Collaboration), Search of Low-mass WIMPs with a P-type Point Contact Germanium Detector in the CDEX-1
+Experiment, Physical Review D, 93, 092003 (2016).
+62
+C. E. Aalseth et al. (CoGeNT Collaboration) Search for An Annual Modulation in Three Years of CoGeNT Dark Matter Detector
+Data, arXiv:1401.3295 (2014).
+63
+L. T. Yang et al. (CDEX Collaboration), Search for Light Weakly-Interacting-Massive-Particle Dark Matter by Annual Modulation
+Analysis with a Point-Contact Germanium Detector at the China Jinping Underground Laboratory, Physical Review Letters, 123,
+221301 (2019).
+64
+M. Kobayashi et al. (XMASS Collaboration), Search for Sub-GeV Dark Matter by Annual Modulation Using XMASS-I Detector,
+Physics Letters B, 795, 308-313 (2019).
+65
+Masahiro Ibe et al. Migdal Eﬀect in Dark Matter Direct Detection Experiments, Journal of High Energy Physics, 2018, 194 (2018).
+66
+R. Agnese et al. (SuperCDMS Collaboration), Low-mass Dark Matter Search with CDMSlite, Physical Review D, 97, 022002 (2018).
+67
+H. Jiang et al. (CDEX Collaboration), Limits on Light Weakly Interacting Massive Particles from the First 102.8 kg
+day Data of
+the CDEX-10 Experiment, Physical Review Letters, 120, 241301 (2018).
+68
+E. Armengaud et al. (EDELWEISS Collaboration), Searching for Low-mass Dark Matter Particles with a Massive Ge Bolometer
+Operated Above Ground, Physical Review D, 99, 082003 (2019).
+69
+Z. Z. Liu et al. (CDEX Collaboration), Constraints on Spin-Independent Nucleus Scattering with Sub-GeV Weakly Interacting Massive
+Particle Dark Matter from the CDEX-1B Experiment at the China Jinping Underground Laboratory, Physical Review Letters, 123,
+161301 (2019).
+70
+S. K. Liu et al. (CDEX Collaboration), Constraints on Axion Couplings from the CDEX-1 Experiment at the China Jinping Under-
+ground Laboratory, Physical Review D, 95, 052006 (2017).
+71
+Y. Wang et al. (CDEX Collabration), Improved limits on solar axions and bosonic dark matter from the CDEX-1B experiment using
+the proﬁle likelihood ratio method, Physical Review D, 101, 052003 (2020).
+72
+Wang Li et al. (CDEX Collaboration), The First Result on 76Ge Neutrinoless Double Beta Decay from CDEX-1 Experiment, Science
+China Physics, Mechanics and Astronomy, 60, 071011 (2017).
+73
+Z. She et al. (CDEX Collaboration), Direct detection constraints on dark photon with CDEX-10 experiment at CJPL, arXiv:
+1910.13234(accepted by Physical Review Letters on Feb. 26, 2020).
+74
+O. Adriani et al. (PAMELA Collaboration), The Cosmic-ray Electron Flux Measured by the PAMELA Experiment Between 1 and
+13
+
+625 GeV, Physical Review Letters, 106, 201101 (2011).
+75
+S. Abdollahi et al. (Fermi-LAT Collaboration), Cosmic-ray Electron-positron Spectrum from 7 GeV to 2 TeV with the Fermi Large
+Area Telescope, Physical Review D, 95, 082007 (2017).
+76
+M. Aguilar et al. (AMS Collaboration), Precision Measurement of the (e+ +e−) Flux in Primary Cosmic Rays from 0.5 GeV to 1
+TeV with the Alpha Magnetic Spectrometer on the International Space Station, Physical Review Letters, 113, 221102 (2014).
+77
+O. Adriani et al. (CALET Collaboration), Energy Spectrum of Cosmic-ray Electron and Positron from 10 GeV to 3 TeV Observed
+with the Calorimetric Electron Telescope on the International Space Station, Physical Review Letters, 119, 181101 (2017).
+78
+E. S. Seo et al. (CREAM Collaboration), Cosmic Ray Energetics and Mass for the International Space Station (ISS-CREAM),
+Advances in Space Research , 53, 1451-1455 (2014).
+79
+O. ADriani, et al. (PAMELA Collaboration), An anomalous positron abundance in cosmic rays with energies 1.5C100 GeV, Nature
+, Vol 458, 07942(2009).
+80
+J. Chang et al. (DAMPE Collaboration), The DArk Matter Particle Explorer mission, Astroparticle Physics, 95, 6-24 (2017).
+81
+G. Ambrosi et al. (DAMPE Collaboration), Direct Detection of a Break in the Teraelectronvolt Cosmic-ray Spectrum of Electrons
+and Positrons, Nature, 552, 63-66 (2017).
+82
+Yi-Zhong Fan et al. A Model Explaining Neutrino Masses and the DAMPE Cosmic Ray Electron Excess, Physics Letters B, 781,
+83-87 (2018).
+83
+Pei-Hong Gu, Xiao-Gang He, Electrophilic Dark Matter with Dark Photon: From DAMPE to Direct Detection, Physics Letters B,
+778, 292-295 (2018).
+84
+Peter Athron et al. Model-independent Analysis of the DAMPE Excess, Journal of High Energy Physics, 2018, 121 (2018).
+85
+Tong Li et al. Scalar Dark Matter, Type II Seesaw and the DAMPE Cosmic Ray e+e−Excess, Physics Letters B, 779, 130-135
+(2018).
+86
+Guoli Liu et al. Explaining DAMPE Results by Dark Matter with Hierarchical Lepton-speciﬁc Yukawa Interactions, Chinese Physics
+C, 42, 035101 (2018).
+87
+Shaofeng Ge et al. Flavor Structure of the Cosmic-ray Electron/Positron Excesses at DAMPE, Physics Letters B, 781, 88-94 (2018).
+14

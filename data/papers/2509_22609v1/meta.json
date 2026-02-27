@@ -1,0 +1,24 @@
+{
+  "rank": 1,
+  "score": 0.7493127584457397,
+  "paper_id": "2509_22609v1",
+  "title": "Overview of the ESCAPE Dark Matter Test Science Project for Astronomers",
+  "published": "2025-09-26T17:36:05Z",
+  "pdf_url": "https://arxiv.org/pdf/2509.22609v1",
+  "arxiv_id": "http://arxiv.org/abs/2509.22609v1",
+  "authors": [
+    "James Pearson",
+    "Hugh Dickinson",
+    "Sukanya Sinha",
+    "Stephen Serjeant"
+  ],
+  "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+  ],
+  "summary": "The search for dark matter has been ongoing for decades within both astrophysics and particle physics. Both fields have employed different approaches and conceived a variety of methods for constraining the properties of dark matter, but have done so in relative isolation of one another. From an astronomer's perspective, it can be challenging to interpret the results of dark matter particle physics experiments and how these results apply to astrophysical scales. Over the past few years, the ESCAPE Dark Matter Test Science Project has been developing tools to aid the particle physics community in constraining dark matter properties; however, ESCAPE itself also aims to foster collaborations between research disciplines. This is especially important in the search for dark matter, as while particle physics is concerned with detecting the particles themselves, all of the evidence for its existence lies solely within astrophysics and cosmology. Here, we present a short review of the progress made by the Dark Matter Test Science Project and their applications to existing experiments, with a view towards how this project can foster complementary with astrophysical observations.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

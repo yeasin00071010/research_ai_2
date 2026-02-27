@@ -1,0 +1,13 @@
+{
+  "paper_title": "Optimization of the characteristics of a relativistic electron beam based on laser wake-field acceleration using a non-symmetric gas target profile",
+  "one_line": "We demonstrate a high-energy, high-charge, electron source produced by the irradiation of a novel gaseous target by an ultra-intense femtosecond laser pulse. By",
+  "problem": "INTRODUCTION Particle acceleration is a research field that has been developing continuously for more than a century. The scientific and practical interest in charged particles and photon beams is wide; thus, huge investments have pushed the limits of accelerators’ capabilities and po- tential. However, conventional accelerators are progress- ing by creating larger facilities, where longer acceler",
+  "method": "Not clearly stated",
+  "key_results": "RESULTS AND DISCUSSION The LWFA experimental setup layout is shown in Fig. 133,39. The main beam of the 45 TW Zeus laser system with a central wavelength at 807 nm , is focused 300 µm downstream of the exit of the nozzle. The fo- cal spot of 28 µm diameter at Full Width Half Maxi- mum (FWHM) is obtained using a 1.008 m focal length gold-coated off-axis parabola. The duration of the laser pulse is 24 fs, resulting in a mean intensity of the order of 1019 W/cm2 (a0 ∼2.5). The NS nozzle is attached",
+  "limitations": "Mentions limitations or future work",
+  "missing_info": [],
+  "reliability_score": 85,
+  "kid_explanation": "We demonstrate a high-energy, high-charge, electron source produced by the irradiation of a novel gaseous target by an ultra-intense femtosecond laser pulse. By exploiting a nonsymmetrical nozzle, we increased the total charge of the electron beam by at least an order of magnitude with respect to our previous experiments using symmetrical nozzles. In addition, the maximum energy of the accelerated electrons was enhanced by a factor of two. The electrons are accelerated via the Laser Wake-Field Acceleration mechanism. Particle-in-cell simulations indicate that electrons are injected via the ionization and the downramp injection mechanisms. Our measurements indicate that the demonstrated electron source is a considerable candidate for high dose, Very High Energy Electrons applications, such as radiotherapy.",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

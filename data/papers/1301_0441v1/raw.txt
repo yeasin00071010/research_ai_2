@@ -1,0 +1,411 @@
+Proceedings of the PIC 2012, ˇStrbsk´e Pleso, Slovakia
+DARK MATTER SEARCHES
+FRANCESCO ARNEODO
+INFN - Laboratori Nazionali del Gran Sasso, and GSSI, L’Aquila, Italy
+I will review the present status of Dark Matter searches. The experimental scenario
+is presently very active and controversial, as some experiments do ﬁnd positive
+signals, while others set strong limits. More data are needed, and a discovery may
+be very near.
+1
+Introduction: evidence of Dark Matter
+The existence of ”dark matter” (DM in the following) was ﬁrst pointed out by F.
+Zwicki [1,2]. The remarkable Swiss astronomer demonstrated that inferring the
+mass of a galaxy from its luminosity can provide, at best, only lower limits. In-
+stead, by applying the virial theorem of classical mechanics to the Coma cluster, he
+concluded that the galaxies in that cluster should have an average mass of 4.5×1010
+solar masses, corresponding to mass/ luminosity (γ) ratio of about 500, in striking
+contrast with values of γ = 3 considered as normal. Several years after, Rubin,
+Ford, and Thonnard [3] measured the rotational proﬁles of several spiral galax-
+ies. The shape of those curves (Fig. 1) ”implies that the mass is not centrally
+condensed” and that ”the conclusion is inescapable that non-luminous matter ex-
+ists beyond the optical galaxy” [3] (p. 485). Further evidence of the existence of
+Dark Matter comes from the measurements of the Cosmic Microwave Background
+anisotropies, and particularly from the WMAP experiment [4]. According to the
+presently widely accepted cosmological model ΛCDM [5] the total contribution of
+matter to the overall energy density is 23%, while only 4% is contributed by bary-
+onic matter, this gap being ﬁlled by ”cold dark matter”.
+One of the most popular proposed solutions to the Dark Matter problem is the
+existence of massive particles characterised by extremely weak interactions with
+ordinary matter, normally referred to as ’Weakly Interacting Massive Particles’
+(WIMPs). A natural candidate for WIMPs is the lightest supersymmetric particle,
+the neutralino (χ). Many techniques for WIMP search assume a ≈100 GeV neu-
+tralino with a χ-nucleon cross section of ≈10−40 cm2 or less.
+2
+Indirect searches
+In the supersymmetry framework, neutralinos are Majorana particles, meaning the
+possibility of annihilation in neutralino-neutralino scattering. We should then ex-
+pect annihilation products from regions of the sky where the abundance of dark
+matter is presumably high. Depending on models, the annihilation may produce
+several kinds of Standard Model particles. To have a detectable signal, one has
+c⃝Institute of Experimental Physics SAS, Koˇsice, Slovakia
+1
+arXiv:1301.0441v1  [astro-ph.IM]  3 Jan 2013
+
+2
+F. Arneodo
+to identify annihilation messengers that can reach our detectors and that can be
+reasonably disentangled from the background. There are only four viable possibil-
+ities: gamma rays, neutrinos, antiprotons and positrons. I will brieﬂy discuss four
+cases: dwarf spheroidal galaxies, the galactic center, antimatter in cosmic rays, and
+neutrinos from the Sun.
+Figure 1. Rotational curves of 21 spiral galaxies as measured by [3]
+2.1
+Dwarf spheroidal galaxies
+These are faint objects that are considered as satellites of the Milky Way. Some
+suggest that they could be the most common galaxy type in the Universe, but their
+faintness makes them hard to identify [6]. They appear to have a very high γ (of
+the order of 100), the current explanation being a high DM content, making them
+an ideal target for observation of gamma rays from neutralino annihilation. The
+FERMI Large Area Telescope has recently published [7] a survey of the observation
+of 10 of these galaxies using 24 month of data. No signiﬁcant excess of gamma ra-
+diation is observed. This result excludes the existence of WIMPs with annihilation
+cross section down to 10−25cm3s−1 for masses between 10 and 1000 GeV.
+2.2
+Galactic center
+The centre of the Milky Way is another candidate for the accumulation of Dark
+Matter, albeit a signal could be hampered by the diﬀuse gamma ray emission from
+surrounding sources. There has been considerable attention when an analysis of
+FERMI-LAT public data has been published [8], showing a 130 GeV gamma bump
+in the spectrum from the galactic center. It might be that, at the time of the pub-
+lication, other analysis have discarded this feature as a statistical or instrumental
+eﬀect, however at the moment this feature is consistent with the annihilation of
+DM particles with a signiﬁcance of 3.2 σ. More data are needed on this front, and
+a conﬁrmation may come from ground-based Cherenkov arrays, such as the new
+HESS-II instrument [9].
+
+Dark Matter Searches
+3
+2.3
+Anti-matter in cosmic rays
+Neutralino annihilation may give origin to an excess of antimatter in the galaxy that
+may be revealed locally by experiments ﬂown on satellites, such as PAMELA [10], or
+FERMI [11]. There are two main disadvantages in this method. First, directionality
+is lost, as charged particles are deﬂected by the galaxy’s magnetic ﬁeld; second, the
+background ﬂux of antiprotons and positrons is not so well known. That said, both
+PAMELA and FERMI do see an excess of positrons in their data (see Fig. 2, from
+[12]). There are two diﬃculties in accepting this as a DM signal. First, no excess is
+seen in the antiproton ﬂux, that would mean a kind of ”leptophily” by neutralinos.
+Second, the ﬁt shown in Fig. 2 is compatible with a DM particle with somewhat
+too high mass (3 TeV) and too high annihilation cross section.
+Figure 2.
+Figure and caption by M. Cirelli [12]: the positron fraction of charged cosmic ray data
+interpreted in terms of Dark Matter annihilations: the ﬂux from the best ﬁt DM candidate (a
+3 TeV DM particle annihilating into τ +τ −with a cross section of 2 · 1022 cm3s−1) is the lower
+dashed line and is summed to the supposed background (solid black), giving the pink ﬂux which
+ﬁts the data.
+2.4
+Neutrinos from the Sun
+In its motion through the galaxy during the last ﬁve billions years the Sun has
+swept diﬀerent regions of the DM halo. Given the high density of solar matter,
+once they start interacting with it, WIMPs start to lose energy, albeit very slowly,
+eventually accumulating in the Sun’s core.
+Their annihilation should be visible
+by observing high energy neutrinos from the Sun, whose ordinary neutrino energy
+spectrum extends up to around 20 MeV. The advantage of this technique is mainly
+
+4
+F. Arneodo
+its independency from halo models, because the Sun’s motion through the Milky
+Way should have averaged out most halo substructures. The best apparatus to
+carry out this kind of observations is IceCube [13,14]. No excess has been observed,
+and this translates to a very competitive limit for SD interactions (the Sun being
+essentially a proton target), excluding SD cross section down to almost 10−40cm2
+for masses around 100 GeV [13,15].
+3
+Direct Searches
+Assuming a local density of the DM halo of the order of 0.3 GeV/cm3, a candidate
+WIMP with 100 GeV, and a speed of the Earth through the DM halo of 230
+km/s, we get a local WIMP ﬂux of about 105cm−2s−1. This would seem like a
+reasonable ﬂux, if only the cross section wouldn’t be so small! The simple idea of
+direct detection is based on the possibility to detect the nuclear recoils originated
+by the rare interactions, if any, of the DM particles with the target nuclei. Two
+kinds of interactions can be envisaged, a scalar coupling (”spin independent ” - SI),
+where the WIMP couples to the nucleus as a whole (∝A2), or a vector coupling
+(∝J(J + 1)) normally referred to as ”spin dependent” (SD). The expected rate of
+interaction is:
+R ≈N ρχ
+mχ
+σχN < v >
+(1)
+where N is the number of target nuclei in the target; ρχ the density of DM parti-
+cles; mχ the mass of the DM particle; σχN is the cross section for WIMP-nucleus
+elastic scattering; < v > is the speed of the Earth with respect to the DM halo.
+Working out R for the values of mχ and σχN still allowed for supersymmetry by
+LHC [16], we get a rate of little more than one event per 1 t per year. The typical
+recoil energy would be of the order of 10 keV. Such a low rate of extremely low
+energy events would never be detectable in any above ground location because of
+the constant ﬂux of charged cosmic rays. This is why all direct Dark Matter ex-
+periments are located in underground laboratories. The underground environment
+takes advantage of a reduced, but deﬁnitely not zero, residual ﬂux of high energy
+muons [17]. The residual muons and associated neutron ﬂux, and the radioactivity
+of the rocks motivate the need for further shielding of the apparatuses looking for
+DM interactions. The typical DM detector has an ’onion-like’ shielding structure
+where each layer targets a speciﬁc background. Water or polyethylene, given their
+hydrogen content, stop neutrons and, if the water is made active with photomulti-
+pliers, also may tag muons and associated particles. High purity copper and lead,
+typically placed in the inner layers, stop gamma radiation to enter the detector.
+Finally, discrimination techniques, based either on the shape of the pulses or on the
+use of multiple detection channels (scintillation light, ionisation charge or phonons)
+further enhance the signal to noise ratio, allowing to single out samples of nuclear
+recoil events with high eﬃciency. This is illustrated in Fig. 3.
+The current experimental scenario is shown in Fig. 4. This is the usual plot
+where many experiments compare their results in the space of WIMP-nucleus elastic
+cross section vs WIMP mass. This implies the assumption of an interaction model
+that may distort the true comparison of diﬀerent results. In fact, in the same ﬁgure
+
+Dark Matter Searches
+5
+Figure 3. Many DM direct search experiments use two detection channels out of the three available
+(scintillation light, ionisation charge, phonons). Because the yield of nuclear recoils in one of the
+channels is usually diﬀerent from electron recoils, two separated events populations are identiﬁable
+in the Ch1 vs Ch2 phase space (left). A rejection criterion can then be deﬁned (right) base on
+pre-deﬁned acceptance regions. More advanced analysis approaches (e.g. likelihood ratio [18]) are
+often used. Image courtesy of E. Pantic [19].
+we can see positive results (see DAMA, CRESST, and COGeNT, described in the
+next paragraphs) along with exclusion curves from other experiments. It would be
+Figure 4. Current experimental situation of direct dark matter searches in the framework of spin-
+independent, WIMP-nucleus elastic interaction. Figure taken from [53].
+impossible in this short paper to give a full account of the intense experimental ac-
+tivity in this ﬁeld. I will give some highlights, referring the interested reader to the
+bibliography section. I begin with the DAMA-LIBRA experiment [20,21]. This one
+
+6
+F. Arneodo
+uses scintillation light only, with 250 kg of high purity NaI organised in a matrix of
+25 crystals seen by photomultipliers. The whole setup is characterised by extremely
+stable conditions that allow to reach a threshold as low as 2 keV. DAMA-LIBRA
+observes a seasonal variation of the event rate with a maximum around end of May
+and one year phase. This modulation is indeed what is expected from the relative
+motion of the Earth with respect to the DM halo [22]. DAMA-LIBRA’s signal is
+now ﬁrmly established over more than 8 years. However, to accept this as a true
+DM signal, an independent conﬁrmation is needed. A ﬁrst approach to investigate
+the nature of the signal could be to repeat the experiment elsewhere, and possibly
+in a diﬀerent hemisphere, to rule out local eﬀects. This is what the DM-Ice [23]
+program is trying to achieve. The idea is to deploy NaI crystals into the South Pole
+ice, using the same infrastructure of the IceCube experiment. The program has
+started with a pilot phase with two 8.5 kg crystals with the ﬁnal goal of deploying
+a 250 kg detector.
+Other experiments using inorganic crystals as DM targets are:
+ANAIS [24],
+presently taking data with a 9.6 kg NaI detector at the Canfranc Laboratory
+[27]; and KIMS [28], with 100 kg of CsI operated at the relatively shallow site
+of Yangyang [25], in South Korea.
+3.1
+Charge only: CoGeNT
+CoGeNT, at the Soudan Laboratory [26], makes use of commercial Ge detectors
+from Canberra [29,30]. Thanks to the very low input capacitance of these crystals,
+they are able to achieve thresholds as low as 400 eV. In 15 months of data taking
+(interrupted by a ﬁre accident in the laboratory) CoGeNT has observed an uniden-
+tiﬁed excess of events below 3 keV [29,30] and a hint (2.8 σ) of seasonal modulation
+that could be compatible with DAMA. To investigate further these intriguing ef-
+fects, the collaboration has started a second generation detector (called C-4 [31])
+that makes use of four heavier (1.3 kg) detectors.
+3.2
+Charge and phonons: CDMS at Soudan
+In the same Soudan laboratory, and a short distance from CoGeNT, we can ﬁnd
+another experiment, CDMS, started in 2002 (initially in a shallow site at Stanford).
+The present setup, named CDMS-II, has been installed and operated since 2006 [34].
+It is composed by 19 Ge (250 g each) and 11 Si detectors (100 g each) cooled at
+≈40 mK. The detectors have a disk shape (7.6 cm diameter, 1 cm thick). The
+ionisation electrons are drifted by a 3 V/cm ﬁeld and collected by two concentric
+electrodes on one face. On the other face, four superconducting transducers collect
+the athermal phonons generated as well by the interaction. Combining the signals
+from the two channels gives a powerful way to discriminate nuclear recoils from
+electron recoils. This is possible because the ionisation yield of a nuclear recoil is
+lower than in the case of electron recoil. CDMS published in 2010 the results of
+a total exposure of 121.3 kg-days [34]. The expected background in the nuclear
+recoil acceptance region was of 0.9±0.2 events, while two events were seen, a result
+clearly compatible with a ﬂuctuation of the background. In a dedicated paper [35],
+CDMS does not see any hint of annual modulation although their energy threshold
+
+Dark Matter Searches
+7
+is higher (5 keV) than CoGeNT. A new generation detector, SuperCDMS, with
+100 kg mass and improved detector layout [36], is being planned at SNOLAB in
+Canada [37].
+3.3
+Phonons and light: CRESST at Gran Sasso
+CRESST [38], located at the Gran Sasso Laboratory [39] is another cryogenic ex-
+periment using about 10 kg of target in the form of calcium tungstate (CaWO4)
+cylindrical crystals with a mass of 300 g each. Each crystal is equipped with two
+readout channels, made with Transition Edge Sensors [40]. The bottom sensor acts
+as a phonon detector, while the top one, thanks to a layer of silicon light absorber,
+detects scintillation photons. The scintillation yield of heavier particles tends to be
+lower, and this allows to single out nuclear recoils from the electron background.
+A particularly worrisome source of background is represented by surface decays of
+210Po: if the resulting alpha particle escapes the crystal, only the 206Pb may be
+detected, perfectly mimicking a genuine nuclear recoil. CRESST published [38] the
+result of the analysis of 730 kg days. They saw 67 events in their acceptance region,
+with an expected background of about 44 events. If interpreted as a true signal,
+it would mean a WIMP of a mass around 20-50 GeV (see Fig. 4). Improvements
+of the detector setup are under way, speciﬁcally addressing some of the sources of
+background, such as the 210Po mentioned above.
+3.4
+Charge and light: double phase TPCs
+Time projection chambers with noble liquids such as Ar and Xe are powerful and
+easily scalable detectors. The principle is shown in Fig. 5. The detector’s core
+system is a cryostat containing the noble liquid with a layer of gas at its top. Both
+phases are exploited by this technique, as explained below. An interaction in the
+liquid produces direct scintillation photons (S1) and ionization electrons. An elec-
+tric ﬁeld is applied across the volume with appropriate potentials on a series of
+electrodes, drifting ionization electrons away from the interaction zone. Electrons
+which reach the liquid-gas interface are extracted into the gas, where another scin-
+tillation signal (S2), proportional to the ionisation charge, is produced. Both the
+S1 and the S2 scintillation signals are detected by photomultiplier tubes. The ratio
+S2/S1 produced by a WIMP (or neutron) interaction is diﬀerent from that pro-
+duced by an electromagnetic interaction, allowing a rejection of the majority of the
+gamma and beta particle background. This detection principle has been adopted
+both with liquid xenon (LXe) and liquid argon (LAr). There are important diﬀer-
+ences between the two liquids that make them complementary targets. Argon has
+two main advantages: to be cheap, and to allow for a powerful pulse shape discrimi-
+nation between nuclear and electron recoils [41]. On the other hand, the presence of
+the cosmogenic isotope 39Ar [42] forces either to purify it or looking for ’depleted’
+Ar deep in mines [43] both options making it less aﬀordable. Furthermore, the
+scintillating wavelength in LAr is about 128 nm, making it necessary to have some
+system to shift the light towards the sensitivity of ordinary PMTs. Xenon is much
+more expensive (more than 500 USD/kg), but there are no intrinsically radioactive
+isotopes, although small contaminations of 85Kr should be removed by distillation
+
+8
+F. Arneodo
+Figure 5. (Left) Working principle of the XENON two-phase liquid-gas time projection chamber
+(TPC). See text for details. (Right) Sketch of the waveforms of two types of events. The diﬀerent
+ratio of the charge (S2) and the light (S1) signal allows for the discrimination between nuclear re-
+coils from WIMPs and neutrons and electronic recoils from gamma- and beta-background. Figure
+taken from [48].
+to allow reaching the highest sensitivities. The scintillating wavelength is around
+175 nm; its high atomic number and natural blend of even and odd spin isotopes
+make it a suitable target for both SI and SD interactions.
+There are several projects making use of this technique, like ArDM [44] at Can-
+franc, LUX [45] at Sanford [46], DarkSide [47] at Gran Sasso. I will spend a few
+lines illustrating the XENON program, currently considered the most advanced
+LXe experiment. The ﬁrst XENON detector, called XENON10, has been operated
+at the Gran Sasso Laboratory (LNGS) from 2006 - 2007 [48], achieving some of the
+best limits on WIMP dark matter. Successively, a new TPC with a factor of 10
+more mass and a factor of 100 less electromagnetic background was designed to ﬁt
+inside the improved passive shield of XENON10. The present detector, XENON100
+(Fig. 6), is characterised by a careful selection of all detector materials regarding
+intrinsic radioactivity [49], a xenon target with lower 85Kr contamination, a novel
+detector design leaving only low radioactive components close to the target, and
+by an improved passive shield. Furthermore, XENON100 features an active LXe
+veto. The energy response of LXe at low recoil energy has been measured with a
+dedicated setup [50]. XENON100 has set the most stringent limit for a very large
+range of WIMP masses [52,53] and is currently the highest sensitivity LXe TPC in
+operation. The current limit has a minimum of 2 × 10−45 cm2 at 55 GeV and 90%
+conﬁdence level (see Fig. 4 [53]).
+While the XENON100 detector is still running, the next generation detector,
+XENON1T, with a ﬁducial mass of about 1t and a total mass of 2.5t, has been
+designed. XENON1T will be installed in the Hall B of the Gran Sasso Laboratory,
+starting in 2013.
+
+Dark Matter Searches
+9
+Figure 6. The XENON100 dark matter detector: the inner TPC contains 62 kg of liquid xenon
+as target and is surrounded on all sides by an active liquid xenon veto of 99 kg.
+3.5
+Alternative detectors
+I would like to ﬁnish this short review mentioning some very promising detectors.
+The ﬁrst is COUPP [54]. It is a bubble chamber ﬁlled with 3.5 l of CF3I. It has
+a very powerful background rejection, because the temperature and pressure of
+the chamber can be tuned so to avoid any bubble nucleation by electron recoils.
+Furthermore, alpha decays and nuclear recoil can be discriminated thanks to the
+diﬀerence of the emitted sound [55].
+Their results are very competitive for SD
+interactions. A bigger detector is planned for the Soudan laboratory.
+PICASSO at SNOLAB makes use of a variant of the bubble chamber techniques,
+by immersing superheated droplets of C4F10 in a gel [56]. Nuclear recoils or alpha
+decays will cause a droplet to explode with an acoustic signal [57]. The technique,
+as COUPP, is particularly eﬀective for SD interactions and low mass WIMPs.
+4
+Conclusions
+In this short and necessarily incomplete review I have tried to give a feeling of the
+present status of Dark Matter searches. It is a highly challenging ﬁeld, encom-
+
+10
+F. Arneodo
+passing very diﬀerent experimental techniques. Some experiments do have hints of
+positive signal but up to now the overall picture looks inconsistent, unless some ad
+hoc theoretical explanations are invoked to accommodate all results. Given the dif-
+ﬁculty of detecting extremely rare and low energy interactions, it is very important
+that experiments check carefully their systematics, backgrounds, and energy scales.
+Given the strong eﬀorts that are put by many excellent groups, a discovery in the
+next few years may be likely.
+5
+Acknowledgements
+I wish to thank Prof. Dusan Bruncko and all the organising committee for having
+me at this Conference. I also thank Dr. Livia Ludhova, convener of my session, for
+a careful review of the manuscript.
+References
+1. F. Zwicky, Helv. Phys. Acta 6, 110, (1933), reprinted in Gen Relativ Gravit
+41 (1), 203-206 (2009).
+2. F. Zwicky, ApJ 86, 217, (1937).
+3. V. Rubin et al., ApJ 238, 471-487, (1980).
+4. http://lambda.gsfc.nasa.gov/product/map/current/map bibliography.cfm
+5. A. Liddle. An Introduction to Modern Cosmology (2nd ed.). London: Wiley
+(2003).
+6. S.M. Faber and D.N.C. Lin, ApJ 266, L17-L20, (1983).
+7. Ackermann et al. Phys. Rev. Lett. 107 (24), 241-302 (2011).
+8. C. Weniger, arXiv:1204.2797.
+9. http://www.mpi-
+hd.mpg.de/hfm/HESS/pages/press/2012/HESS II ﬁrst light/
+10. O. Adriani et al., Nature 458 (7238), 607-609 (2009).
+11. M. Ackermann et al., Phys. Rev. Lett., 108, 011103 (2009).
+12. M. Cirelli, arXiv:1202.1454.
+13. R. Abbasi et al., Phys. Rev. D 85 (4), 042002 (2012).
+14. F. Halzen and D. Hooper, arXiv:0910.4513.
+15. IceCube Coll., arXiv:1212.4097.
+16. A. Fowlie et al., arXiv:1206.0264v3.
+17. M. Aglietta et al., Phys. Rev. D, 58 (9) 092005 (1998).
+18. E. Aprile et al., Phys. Rev. D, 84 (5), 052003.
+19. E. Pantic’s talk, Physics in Collision, Vancouver, 2011.
+20. R. Bernabei et al., Eur. Phys. J. C 56, 333-355 (2008).
+21. R. Bernabei et al., Nucl. Instr. Meth. A 592, 297-315 (2008).
+22. D. Spergel, Phys. Rev. D 37, 13531355 (1988).
+23. R. Maruyama’s talk, TAUP 2011, Munchen.
+24. S. Cebri´an et al., Astrop. Phys. 37, 60-69 (2012).
+25. http://dmrc.snu.ac.kr/
+26. http://www.hep.umn.edu/soudan/brochure.html
+27. http://www.lsc-canfranc.es/en/
+
+Dark Matter Searches
+11
+28. Phys. Rev. Lett. 108, 181301 (2012).
+29. C.E. Aalseth et al., Phys. Rev. Lett., 106, 13 (2011).
+30. C.E. Aalseth et al., arXiv:1208.5737.
+31. R.M. Bonicalzi et al.,arXiv:1210.6282.
+32. J.M. Carmona et al., Astrop. Phys. 21, 523533 (2004)
+33. J. Cooley’ s talk, KIPAC, 17 Dec. 2009,
+http://cdms.berkeley.edu/cooley 091217 SLAC.pdf
+34. Z. Ahmed et al. Science 327, p. 1619, arXiv:0912.3592 (2010).
+35. Z. Ahmed et al., arXiv:1203.1309.
+36. H. Chagani,
+http://kicp-workshops.uchicago.edu/IDM2012/depot/talk-chagani-
+hassan.pdf.
+37. http://www.snolab.ca
+38. G. Angloher et al. arXiv:1109.0702.
+39. http://www.lngs.infn.it
+40. B. Cabrera et al., Appl. Phys. Lett., 73, 6, 735-737 (1998).
+41. M. Boulay and A. Hime, Astrop. Phys. 25 179-182 (2006).
+42. P. Benetti et al., Nucl. Inst. Meth., 574, 1, 21, 83 (2007).
+43. C. Galbiati et al., J.Phys. Conf. Ser. 120:042015 (2008).
+44. L. Kaufmann and A. Rubbia, Nucl. Phys. B Proc. Suppl. 173, 141-143
+(2007).
+45. D.S. Akerib et al.
+Nucl.
+Instr.
+Meth.
+A, in press, available online at
+http://www.sciencedirect.com/science/article/pii/S0168900212014829
+46. http://www.sanfordlab.org
+47. D. Akimov et al., arXiv:1204.6218.
+48. E. Aprile et al., XENON10 Collaboration, Astropart. Phys. 34 679 (2011).
+49. E. Aprile et al., XENON100 Collaboration, Astropart. Phys. 35 43 (2011).
+50. Phys. Rev. C 84, 045805 (2011).
+51. E. Aprile et al., XENON100 Collaboration, Phys. Rev. D 83 082001 (2011).
+52. E. Aprile et al., XENON100 Collaboration, Phys. Rev. Lett. 107 131302
+(2011).
+53. E. Aprile et al., Phys. Rev. Lett. 109 181301(2012).
+54. E. Behnke et al., Phys. Rev. Lett. 106, 021303 (2011).
+55. F. Aubin et al., New J. Phys. 10, 103017 (2008).
+56. S.Archambault et al., Phys. Lett. B, 711, 3, 153 (2012).
+57. http://www.picassoexperiment.ca/experiment.php

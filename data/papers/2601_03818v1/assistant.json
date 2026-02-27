@@ -1,0 +1,15 @@
+{
+  "paper_title": "Modelling spacecraft-emitted electrons measured by SWA-EAS experiment on board Solar Orbiter mission",
+  "one_line": "ABSTRACT Aims. Thermal electron measurements in space plasmas typically suffer at low energies from spacecraft emissions of photo- and secondary electrons and f",
+  "problem": "ABSTRACT Aims. Thermal electron measurements in space plasmas typically suffer at low energies from spacecraft emissions of photo- and secondary electrons and from charging of the spacecraft body. We aim to examine these effects by use of numerical simulations in the context of electron measurements acquired by the Electron Analyser System (SWA-EAS) on board the Solar Orbiter mission. Methods. We ",
+  "method": "Not clearly stated",
+  "key_results": "ABSTRACT Aims. Thermal electron measurements in space plasmas typically suffer at low energies from spacecraft emissions of photo- and secondary electrons and from charging of the spacecraft body. We aim to examine these effects by use of numerical simulations in the context of electron measurements acquired by the Electron Analyser System (SWA-EAS) on board the Solar Orbiter mission. Methods. We employed the Spacecraft Plasma Interaction Software to model the interaction of the Solar Orbiter sp",
+  "limitations": "Not clearly stated",
+  "missing_info": [
+    "Limitations are not stated clearly"
+  ],
+  "reliability_score": 72,
+  "kid_explanation": "ABSTRACT Aims. Thermal electron measurements in space plasmas typically suffer at low energies from spacecraft emissions of photo- and secondary electrons and from charging of the spacecraft body. We aim to examine these effects by use of numerical simulations in the context of electron measurements acquired by the Electron Analyser System SWA-EAS on board the Solar Orbiter mission. Methods. We employed the Spacecraft Plasma Interaction Software to model the interaction of the Solar Orbiter spacecraft with solar wind plasma. In the model, we implemented a virtual detector to simulate the measured electron energy spectra as observed in situ by the SWA-EAS experiment. For comparison with the real SWA-EAS data, numerical simulations were set according to the measured plasma conditions at 0.3 AU. From the simulation results, we derived the electron energy spectra as detected by the virtual SWA-EAS experiment for",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

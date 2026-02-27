@@ -1,0 +1,1801 @@
+Astronomy & Astrophysics manuscript no. stverak_etal_modellingSCelectrons
+©ESO 2026
+January 8, 2026
+Modelling spacecraft-emitted electrons measured by SWA-EAS
+experiment on board Solar Orbiter mission
+Š. Štverák1, 2 , D. Herˇcík1 , P. Hellinger1, 2 , M. Popd’akunik1, 3 , G. R. Lewis4 , G. Nicolaou4 , C. J. Owen4 ,
+Yu. V. Khotyaintsev5 , and M. Maksimovic6
+1 Institute of Atmospheric Physics of the Czech Academy of Sciences, Boˇcní II 1a/1401, 14100 Prague, Czechia
+e-mail: stverak@ufa.cas.cz
+2 Astronomical Institute of the Czech Academy of Sciences, Boˇcní II 1a/1401, 14100 Prague, Czechia
+3 Czech Technical University in Prague, Prague, Czechia
+4 Department of Space and Climate Physics, Mullard Space Science Laboratory, University College London, Dorking, Sur-
+rey RH5 6NT, UK
+5 Swedish Institute of Space Physics (IRF), Uppsala 75121, Sweden
+6 LIRA, Observatoire de Paris, Université PSL, CNRS, Sorbonne Université, Université de Paris, 5 Place Jules Janssen,
+92195 Meudon, France
+Submitted to A&A in Jan-2026
+ABSTRACT
+Aims. Thermal electron measurements in space plasmas typically suffer at low energies from spacecraft emissions of photo- and
+secondary electrons and from charging of the spacecraft body. We aim to examine these effects by use of numerical simulations in the
+context of electron measurements acquired by the Electron Analyser System (SWA-EAS) on board the Solar Orbiter mission.
+Methods. We employed the Spacecraft Plasma Interaction Software to model the interaction of the Solar Orbiter spacecraft with solar
+wind plasma. In the model, we implemented a virtual detector to simulate the measured electron energy spectra as observed in situ by
+the SWA-EAS experiment. For comparison with the real SWA-EAS data, numerical simulations were set according to the measured
+plasma conditions at 0.3 AU. From the simulation results, we derived the electron energy spectra as detected by the virtual SWA-EAS
+experiment for different electron populations and compared these with both the initial plasma conditions and the corresponding real
+SWA-EAS data samples.
+Results. We found qualitative agreement between the simulated and real data observed in situ by the SWA-EAS detector. Contrary
+to other space missions, the contamination by cold electrons emitted from the spacecraft is seen well above the spacecraft potential
+energy threshold. A detailed analysis of the simulated electron energy spectra demonstrates that contamination above the threshold is
+a result of cold electron fluxes emitted from distant spacecraft surfaces. The relative position of the break in the simulated spectrum
+with respect to the spacecraft potential slightly deviates from that in the real observations. This may indicate that the real potential
+of the SWA-EAS detector with respect to ambient plasma differs from the spacecraft potential value measured on board. The overall
+contamination is shown to be composed of emissions from a number of different sources and their relative contribution varies with
+the ambient plasma conditions.
+Key words. Solar wind – Instrumentation: detectors – Methods: numerical
+1. Introduction
+Any in situ space instrument for ambient plasma, or, in particu-
+lar, electron measurements, has to deal with cold electrons emit-
+ted from the surface of the spacecraft structure or the surface
+of the detector itself (e.g. Hutchinson 2002). These emissions
+are caused either by the absorption of photons, producing the
+so-called photoelectron emissions, or by impacting (energetic)
+ambient plasma particles, producing secondary electron emis-
+sions. The spacecraft-emitted electrons significantly alter the lo-
+cal plasma properties around the spacecraft and also contribute
+to the charging of the spacecraft body. The changes in the local
+plasma environment and the spacecraft charging in turn disturb
+the ambient plasma diagnostics. These effects then have to be
+carefully addressed when the unperturbed plasma properties are
+derived from the raw electron measurements.
+Following the classical theory of Langmuir & Blodgett
+(1924) and Mott-Smith & Langmuir (1926), any spacecraft im-
+mersed in a plasma environment absorbs fluxes of ambient elec-
+trons and ions, while fluxes of photoelectrons and secondary
+electrons are emitted from its surface simultaneously. The cur-
+rents associated with these collected and emitted charged fluxes
+cause electrical charging of the spacecraft structure with respect
+to the ambient plasma background. An equilibrium is reached at
+a specific potential of the spacecraft (ΦSC), called the floating
+spacecraft potential, at which all the charged fluxes are balanced
+and the total electrical net current to the surface is zero. The fi-
+nal spacecraft potential is thus affected by the ambient plasma
+properties, solar radiation, and also by specific design aspects of
+the spacecraft itself (Grard 1973; Berry Garrett 1981; Whipple
+1981; Pedersen 1995; Scudder et al. 2000). The value of the po-
+tential is inversely proportional to the ambient plasma density
+and temperature (e.g. Salem et al. 2001), and is observed to be
+mostly positive in the solar wind plasma environment.
+Precise knowledge of the spacecraft potential is crucial for
+any space plasma experiment in order to correctly interpret raw
+measurements, in particular, to remove the contamination of the
+Article number, page 1 of 15
+arXiv:2601.03818v1  [astro-ph.IM]  7 Jan 2026
+
+A&A proofs: manuscript no. stverak_etal_modellingSCelectrons
+100
+101
+102
+103
+10−3
+10−1
+101
+103
+105
+107
+PSD [km−6s3]
+CORE
+Density 19.80 cm−3
+Temperature 19.46 eV
+HALO
+Density 0.80 cm−3
+Temperature 72.93 eV
+EAS Sample A – 2022-10-11 02:05:02.39
+RPW S/C potential
+EAS data
+Fit total
+Fit core
+Fit halo
+100
+101
+102
+103
+Energy [eV ]
+109
+1010
+1011
+1012
+1013
+DEF [eV −1s−1m−2sr−1eV ]
+100
+101
+102
+103
+10−3
+10−1
+101
+103
+105
+107
+CORE
+Density 6.83 cm−3
+Temperature 17.99 eV
+HALO
+Density 0.14 cm−3
+Temperature 77.42 eV
+EAS Sample B – 2022-10-14 07:57:12.90
+100
+101
+102
+103
+Energy [eV ]
+109
+1010
+1011
+1012
+1013
+Fig. 1. Electron phase space densities (upper panels) and differential energy flux (lower panels) as measured by SWA-EAS are shown (black
+crosses) as a function of the energy for the selected samples A (left) and B (right). Measured data are over-plotted by a fit with a simple model
+(gray line) composed from a sum of two Maxwellian distributions for the core (red) and halo (green) ambient electron populations. Displayed
+fitted plasma parameters are corrected to the spacecraft potential energy measured by RPW (black dashed vertical line).
+SAMPLE A
+SAMPLE B
+Time
+2022-10-11 02:05:02.4
+2022-10-14 07:57:12.9
+Heliospheric distance
+0.2953 AU
+0.2948 AU
+Electron core/halo density (EAS - model fit)
+19.80 / 0.80 cm−3
+6.83 / 0.14 cm−3
+Electron core/halo temperature (EAS - model fit)
+19.46 / 72.93 eV
+17.99 / 77.42 eV
+Electron density (RPW)
+30.20 cm−3
+4.26 cm−3
+Spacecraft potential (RPW)
+2.33 V
+8.06 V
+Proton bulk speed (vx,vy,vz) in SRF (PAS)
+(-558.1, 31.7, -51.8) km/s
+(-592.1, 74.4, -29.4) km/s
+Proton density (PAS)
+66.85 cm−3
+28.45 cm−3
+Magnetic field strength (MAG)
+46 nT
+42 nT
+Table 1. Basic plasma parameters from Solar Orbiter measurements for selected samples A and B. The proton bulk speed is given in the Spacecraft
+Reference Frame (SRF).
+measurements induced by the spacecraft electrons and to correct
+the energies of ambient electron fluxes. In the simplified scalar
+approach, the spacecraft potential is assumed to affect only the
+kinetic energy of the detected particles. All measured energies
+are then corrected by subtracting the potential energy of the
+spacecraft eΦSC (e.g. Génot & Schwartz 2004; Lavraud & Lar-
+son 2016). Assuming also changes in the direction of the individ-
+ual particle trajectories around the positively charged spacecraft
+body, improved models and methods have to be applied when
+deriving the unperturbed ambient plasma properties (e.g. Scime
+et al. 1994; Bouhram et al. 2002; Hamelin et al. 2002; Pulupa
+et al. 2014), particularly in the case of any directional quantities
+such as the bulk velocity, heat flux, or any anisotropies.
+For a positive spacecraft potential, ambient electron fluxes
+are attracted and accelerated towards the charged spacecraft sur-
+faces. Therefore, all ambient electrons are measured by a detec-
+tor above an energy of eΦSC. On the other hand, electrons emit-
+ted by the spacecraft at energies below eΦSC are trapped by the
+spacecraft potential and return to the surface. Electrons emitted
+at energies above the potential threshold eΦSC can escape from
+the surface. Therefore, in principle, any detector should mea-
+sure the spacecraft electron fluxes at energies eΦSC or below.
+An energy break in the measured energy spectrum of the de-
+tected electrons is then expected to exist at eΦSC, separating the
+(cold) spacecraft-emitted electron population below eΦSC from
+the (hotter) ambient electron population above eΦSC. In fact,
+such a break is often observed in the measured electron spec-
+tra and can in turn be used as a possible proxy estimate of the
+spacecraft potential itself (Phillips et al. 1993; Lewis et al. 2008;
+Lavraud & Larson 2016; Wilson et al. 2023). However, most
+modern plasma missions are capable of directly measuring the
+spacecraft potential with electric probes or antennas (Pedersen
+Article number, page 2 of 15
+
+Š. Štverák
+et al.: Modelling electron emissions from Solar Orbiter spacecraft
+1995; Scudder et al. 2000; Pedersen et al. 2008; Lindqvist et al.
+2016).
+On the Solar Orbiter mission (Müller et al. 2020; Zouganelis
+et al. 2020), the spacecraft potential is provided by a set of DC
+voltage measurements from three electric antennas attached to
+the main spacecraft body (Khotyaintsev et al. 2021). Measure-
+ments of ambient electron fluxes are acquired by two top-hat
+electrostatic analysers with aperture deflectors mounted at the
+tip of a payload boom deployed behind the spacecraft body with
+respect to the incoming stream of solar wind plasma (Owen et al.
+2020). The contamination of ambient electron measurements on
+board the Solar Orbiter by the cold electrons emitted from the
+spacecraft under the effect of the induced spacecraft potential
+was recently investigated by Štverák et al. 2025. They observed
+a break in the electron energy spectra between the spacecraft and
+ambient electron populations but its location was found to be
+largely uncorrelated with the measured spacecraft potential val-
+ues, and significant fluxes of spacecraft-emitted electrons were
+detected even above the spacecraft potential threshold. Štverák
+et al. 2025 proposed an explanation for this discrepancy, based
+on the detection of spacecraft electrons emitted by surfaces with
+the same potential, but far from the detector itself. The observed
+location of the break in the electron energy spectrum was found
+to be consistent with this scenario, implying a theoretical depen-
+dency of the break location on the ambient electron temperature.
+However, current in situ plasma measurements, where any elec-
+trons are not directly separable by their origin, do not allow us
+to fully confirm this effect.
+In this paper, our objective is to support and further inves-
+tigate the conclusions of Štverák et al. (2025) using numeri-
+cal modelling and simulations of solar wind plasma interactions
+with the Solar Orbiter spacecraft. We have followed, and further
+extended, the previous work of Guillemant et al. (2012); Guille-
+mant (2014); Guillemant et al. (2017) to provide virtual mea-
+surements of different individual electron populations according
+to the realistic configuration of the Solar Orbiter spacecraft. In
+particular, we performed two case studies corresponding to real
+Solar Orbiter measurements, as described in Sect. 2. The nu-
+merical model and the simulation results of the two case studies
+are presented in Sect. 3 and Sect. 4, respectively. The simulation
+results are discussed in the context of the real Solar Orbiter ob-
+servations in Sect. 5, and the main findings are summarised in
+Sect. 6.
+2. Measurements
+All data used in our study are available via the public So-
+lar Orbiter archive1 (SOAR) provided by the European Space
+Agency (ESA). Electron measurements on board the Solar Or-
+biter spacecraft are provided by the Electron Analyser System
+(EAS), which is part of the Solar Wind Analyser (SWA) suite
+of plasma instruments (Owen et al. 2020). The SWA-EAS in-
+strument is designed to measure full 3D electron velocity dis-
+tribution functions (VDFs) using two top-hat electrostatic anal-
+ysers, EAS1 and EAS2, mounted on the main spacecraft boom,
+which extends anti-sunward into the shadow behind the space-
+craft body. The combined field of view of the two detectors cov-
+ers almost the full 4π sr, although a small part of the sky is ob-
+structed by the mechanical structures of the spacecraft and the
+instrument itself (see Figure 3 in Owen et al. (2020)). The mea-
+sured energy ranges from < 1 eV up to 5 keV in 64 logarithmi-
+1 ESA Solar Orbiter Archive is available at http://soar.esac.
+esa.int
+cally spaced steps, with an energy bandwidth of ∆E/E ≈13%.
+In the present work, for the initial setup and subsequent com-
+parison with numerical simulations, we used the Level 2 data
+product of phase space densities (PSD) and differential energy
+flux (DEF) measured in Normal Mode 3D (NM3D), see Owen
+et al. (2020).
+For our study, we selected two data samples (sample A ac-
+quired on 2022-10-11 at 2:05 UTC, and sample B acquired on
+2022-10-14 at 7:57 UTC) representative for SWA-EAS mea-
+surements taken during the second perihelion of Solar Orbiter
+at about 0.3 AU from the Sun. The SWA-EAS 3D distribution
+function samples were further processed, following Štverák et al.
+(2025), into reduced 1D energy spectra averaged over all instru-
+ment azimuths and elevations according to (B.7). The two se-
+lected samples, converted into the 1D energy distribution, are
+plotted in Fig. 1. The upper panels show the energy distribution
+of phase space density while the lower panels plot the energy
+distribution of the differential energy flux. The latter quantity
+allows easier visual separation of the different electron popula-
+tions, namely the spacecraft emitted electrons at lowest energy
+range (below 10 eV in our case), core electrons in the thermal en-
+ergy range (up to about 100 eV), and halo electrons at suprather-
+mal energies (above 100 eV). The two SWA-EAS samples were
+selected to represent two different cases in which the spacecraft
+potential (vertical dashed line in Fig. 1) is either well below
+(sample A) or close to (sample B) the break in the spectrum be-
+tween the spacecraft-emitted and core solar wind electron popu-
+lations.
+The spacecraft potential is measured on board the Solar Or-
+biter by the Radio and Plasma Waves (RPW) experiment (Mak-
+simovic et al. 2020). The RPW instrument is primarily designed
+to measure the local magnetic and electric fields and their fluctu-
+ations as electromagnetic wave spectra by the use of a three-axis
+search coil magnetometer and a set of three electric monopole
+antennas. The spacecraft potential is estimated by measuring the
+DC voltages on the three antennas with respect to the spacecraft
+body (Khotyaintsev et al. 2021; Steinvall et al. 2021; Maksi-
+movic et al. 2021). Spacecraft potential values are available as
+the RPW Level 3 BIAS SCPOT data products. The RPW Level 3
+data further provide the electron density as the BIAS DEN data
+product derived from the measured spacecraft potential and its
+cross-calibration to the measured plasma frequency.
+The electron density and other electron moments from SWA-
+EAS measurements are not (yet) publicly available in SOAR. For
+comparison with RPW measurements, we estimate the electron
+density and temperature by fitting the measured phase space den-
+sity spectra in the thermal energy range (20-70 eV) for the core
+and in the suprathermal energy range (200-600 eV) for the halo
+electron population. The estimated electron densities were cor-
+rected for the effect of the spacecraft potential as measured by
+RPW by use of the Boltzmann factor exp (−eΦ/kT). The fitting
+model uses two isotropic non-drifting Maxwellian distributions
+defined by (A.9) as shown in Fig. 1 by red and green dotted lines
+for the core and halo electron population, respectively.
+The electron (or solar wind) bulk speed is difficult to be de-
+rived from the SWA-EAS measurements. We used the proton
+bulk speed from the on-ground moments of the ion 3D VDFs
+acquired by the Proton and Alpha Sensor (PAS), which is an-
+other part of the SWA experiment, as reported in Owen et al.
+(2020). The on-ground SWA-PAS proton moments are available
+in SOAR as Level 2 GRND MOM data products. For a complete
+description of the plasma background environment, including
+the relevant characteristic spatial and temporal electron scales,
+we used measurements of the magnetic field acquired by the So-
+Article number, page 3 of 15
+
+A&A proofs: manuscript no. stverak_etal_modellingSCelectrons
+Fig. 2. The computational mesh used in the simulation model. The left panel shows the whole computational volume (view from top) comprised
+in an ellipsoid with 30 m and 25 m long semi-axes along the main X and Y axes (and 20 m semi-axes along Z). The right panel shows the surface
+mesh model of the Solar Orbiter with solar panels rotated at an angle of 79◦to Sun normal, reflecting the actual geometry configuration at 0.3 AU.
+The SWA-EAS detector is modelled as a single sphere at the tip of the payload boom.
+lar Orbiter magnetometer (MAG, see Horbury et al. (2020)). All
+measured data used in the present study are given in the Space-
+craft Reference Frame2 (SRF). All relevant plasma parameters
+from the in situ Solar Orbiter instruments for the two selected
+SWA-EAS samples are summarized in Tab. 1. The difference in
+derived plasma densities (electron and proton) across the differ-
+ent experiments likely points to an incomplete cross-calibration
+of the available data products in SOAR. For both samples A
+and B, we find the electron density from SWA-EAS and RPW
+observations to be smaller compared to the proton density de-
+rived from SWA-PAS measurements. The RPW densities, inter-
+nally cross-calibrated to the plasma frequency, were used as a
+reference value in our study.
+3. Numerical model
+In order to model the interaction of the Solar Orbiter spacecraft
+with the ambient solar wind plasma, and thus to identify and dis-
+tinguish possible sources of the spacecraft emitted electrons, we
+used the Spacecraft Plasma Interaction Software (SPIS, version
+6.2.4.),see (Hess et al. 2024; Sarrailh et al. 2015). SPIS is a free
+open source software tool for matter-plasma interaction mod-
+elling which can use either hybrid or full particle-in-cell (PIC)
+approach to describe the behaviour of the plasma environment.
+In particular, the software enables modelling the spacecraft ge-
+ometry, defining the spacecraft surface parameters, setting the
+ambient plasma properties, and applying number of parameters
+for the interaction between the plasma and the spacecraft itself.
+Our model is based on the real, but simplified, Solar Orbiter
+geometry, adapted to represent the main structural components:
+spacecraft body, Sun shield, solar panels, high-gain antenna with
+its boom, main payload boom with protective SWA-EAS baf-
+fle, and SWA-EAS sensor itself. The model and its setup are
+adopted, according to the geometry and material selection, from
+Guillemant et al. (2017) by adding additional modifications to
+better reflect the real spacecraft parameters and materials. The
+geometric surface mesh of the model and of the simulation vol-
+2 ESA Solar Orbiter SPICE kernels are available at https://
+spiftp.esac.esa.int/data/SPICE/SOLAR-ORBITER/
+group
+material
+node
+spacecraft
+Black Kapton
+0
+Sun shield
+Black Kapton
+1
+solar array front
+solar cell
+3,4
+solar array back
+Black Kapton
+3,4
+boom
+Black Kapton
+0
+eas sensor
+steel
+0
+eas baffle
+Black Kapton
+0
+HGA
+electrodag black paint
+2
+HGA boom
+electrodag black paint
+2
+Table 2. The Solar Orbiter geometry groups used for the simulation,
+their material properties, and reference to the individual electrical nodes
+within the simulation.
+ume boundary is shown in Figure 2. The SWA-EAS sensor it-
+self is represented as a simple spherical surface, with a diameter
+of 12 cm, used as a support for individual virtual SPIS particle
+detectors used to monitor all relevant plasma populations. The
+sphere is placed at the end of the spacecraft boom behind the
+baffle (see the position in the right panel of Fig. 2), reflecting the
+real position of the SWA-EAS sensors. The model therefore dif-
+fers from the real geometry of the SWA-EAS instrument, with
+its two separated cylindrical structures of the top-hat analysers
+EAS 1 and 2 mounted on the SWA-EAS electronic box (cf. Fig. 4
+in Owen et al. (2020)), but is still well representative in terms of
+the real position of the sensor with respect to the spacecraft.
+The total computational (plasma) volume is a rotational el-
+lipsoid with semi-axes of 30 m, 25 m, and 20 m along the X, Y,
+and Z direction, respectively. The orientation of the X and Y axes
+is reversed compared to SRF. The spacecraft itself is moved by
+9 m in the -X direction (see Fig. 2) to well resolve the plasma
+wake along +X axis inside the computational volume. SPIS al-
+lows for a variable mesh resolution. In our case, the mesh resolu-
+tion at the external boundary is reduced considerably compared
+to the resolution close to the spacecraft to save computational
+resources. Still, the spacecraft is meshed with a grid size small
+enough to correctly resolve the Debye length and particle trajec-
+tories close to the plasma detector. For the spacecraft body, the
+Article number, page 4 of 15
+
+Š. Štverák
+et al.: Modelling electron emissions from Solar Orbiter spacecraft
+RUN A
+RUN B
+Heliospheric distance
+0.295 AU
+Electron/proton density
+30 cm−3
+4.3 cm−3
+Electron/proton temperature
+19.5 eV
+18 eV
+SW bulk speed (vx,vy,vz)
+(558, -31.7, -51.8) km/s
+(592, -74.4, -29.4) km/s
+Photoelectron temperature
+3 eV
+Secondary electron temperature
+2 eV
+Average macroparticles per cell
+200
+Simulation time
+1.5 s
+Computational box dimensions (ellipsoid)
+60x50x40 m3
+Spacecraft capacitance
+1 µF
+Debye length (λD)
+6.0 m
+15.2 m
+Electron gyroradius (rc,e)
+229 m
+251 m
+Electron plasma frequency (fp,e)
+49.2 kHz
+18.6 kHz
+Table 3. Initial parameters for simulation runs A and B and the relevant characteristic electron plasma scales. Ambient plasma conditions are
+derived from the in situ Solar Orbiter measurements.
+resolution varies between 8 and 15 cm and at the SWA-EAS sen-
+sor the grid size is set to 4 cm. At the external boundary of the
+computational volume, the grid size is set to 1 m and is further
+reduced to 0.5 m towards the spacecraft body. In the whole com-
+putation domain the grid resolution thus decreases with distance
+from the spacecraft, to keep reasonable simulation times, but still
+capable of resolving expected local potential field or density gra-
+dients.
+The geometry of the spacecraft is divided into several struc-
+tural groups with dedicated surface material properties and cor-
+responding electrical nodes, as given in Tab. 2. Most of the
+spacecraft surface area is set to behave as a black kapton foil, and
+a conductive graphite antistatic black paint is used for the high-
+gain antenna. The SWA-EAS sensor is modelled as a steel sur-
+face. The electric circuit, representing the individual structural
+groups of the spacecraft, has a star configuration with node 0
+(spacecraft) as a central node and all other surrounding nodes
+connected with resistance of 1 MΩ. The spacecraft capacitance
+is set to 1 µF.
+The initial ambient plasma conditions were set according to
+the selected SWA-EAS sample A and sample B for the simula-
+tion run A and run B, respectively. In particular, we set the am-
+bient plasma density according to the electron density measured
+by RPW, ambient plasma temperature was set to the core elec-
+tron temperature from fits of SWA-EAS data samples, and for
+plasma bulk speed we used the proton measurements performed
+by SWA-PAS. The effective temperature of the photo and sec-
+ondary electron emissions was set to 3 and 2 eV, respectively, ac-
+cording to Guillemant et al. (2017). The general overview of the
+initial input parameters for both simulations is given in Tab. 3, cf.
+the original values as measured by Solar Orbiter given in Tab. 1.
+Table 3 further shows the relevant characteristic plasma scales
+for the initial background plasma environment.
+The size of the computational volume, being limited by
+available computational resources, was set to respect the De-
+bye length (λD) derived for initial ambient plasma conditions.
+The minimum distance from any surface of the spacecraft to the
+boundary of the simulation box is thus always at least ≳λD.
+The physical simulation time of 1.5 s was set to be significantly
+greater than both the inverse of the electron plasma frequency
+and the plasma transition time through the simulation box given
+by the solar wind bulk speed. We further neglected the magnetic
+field in our model (B is set to 0) as the electron gyroradius of
+the thermal ambient plasma (≳200 km/s) is much greater than
+the size of the spacecraft and even than the size of the simulation
+box. The magnetic field can also be neglected in terms of v × B
+where in typical solar wind plasma the related motional electric
+field is on the order of a few mV/m and thus rather small com-
+pared to the typical electric field induced by the charged space-
+craft.
+The individual plasma populations simulated in the model
+were ambient ions/protons (AI), ambient electrons (AE), photo-
+electrons (PE), secondary electrons from electron impact (SE),
+and secondary electrons from ion impact (SI). Both the am-
+bient proton and electron populations were modelled as drift-
+ing isotropic Maxwellian distributions using the full PIC ap-
+proach. We therefore considered the thermal part of the solar
+wind plasma only while any suprathermal tails (halo) or beams
+with relative drifts (strahl) were neglected. SPIS is implemented
+as an electrostatic plasma code and thus computes the elec-
+tric field (or potential) by solving the Poisson equation. For the
+spacecraft surfaces, the boundary condition is set by default to
+Dirichlet type so that the potential is constant over the surface
+of the individual nodes of the spacecraft structure. For the outer
+surface boundary of the simulation domain, we also used the
+Dirichlet condition with the boundary value of the potential set
+to zero to reflect the ambient plasma conditions.
+The SWA-EAS instrument was implemented as a virtual
+SPIS plasma detector defined to cover the entire spherical sur-
+face of its structural support. The sensor was activated to regis-
+ter the incoming particle fluxes of all individual electron species
+separately with a full 4π field of view. An ideal model response
+of such detector is evaluated in Appendix B. The so called par-
+ticle list data products, produced by the individual SPIS virtual
+SWA-EAS detectors, were consequently used to derive the elec-
+tron energy distribution function for all electron populations as
+given by (B.9). The SPIS particle list, representing a statisti-
+cal sample of detected electrons, includes both the initial (emis-
+sion) and final (detection) particle positions and velocities and
+thus provides the possibility to derive not only the total particle
+energy distributions, but also partial distributions for individual
+particle fluxes from different source locations of their emission.
+We produced particle lists for all electron plasma species at a
+cadency of 20 Hz and used the last 10 samples of the simula-
+tion run time summed and averaged for the later analysis of the
+simulated electron distribution functions.
+Article number, page 5 of 15
+
+A&A proofs: manuscript no. stverak_etal_modellingSCelectrons
+−20
+−10
+0
+10
+20
+X [m]
+−15
+−10
+−5
+0
+5
+10
+15
+Y [m]
+−1.0
+−0.5
+0.0
+0.0
+1.0
+1.0
+3.0
+3.0
+3.0
+5.0
+5.0
+5.0
+−2 0
+2
+4
+6
+8 10
+Potential [V]
+−20
+−10
+0
+10
+20
+X [m]
+−15
+−10
+−5
+0
+5
+10
+15
+Z [m]
+RUN A
+−1.0
+−0.5
+0.0
+1.0
+1.0
+3.0
+3.0
+5.0
+5.0
+−20
+0
+20
+Dist. from EAS [m]
+0
+2
+4
+6
+8
+10
+Potential [V]
+X
+Y
+Z
+BC potential
+S/C potential
+−20
+−10
+0
+10
+20
+X [m]
+−15
+−10
+−5
+0
+5
+10
+15
+Y [m]
+0.0
+0.0
+2.0
+2.0
+5.0
+5.0
+8.0
+8.0
+8.0
+12.0
+12.0
+0 3 6 9 12 15 18
+Potential [V]
+−20
+−10
+0
+10
+20
+X [m]
+−15
+−10
+−5
+0
+5
+10
+15
+Z [m]
+RUN B
+0.0
+2.0
+2.0
+5.0
+5.0
+8.0
+8.0
+12.0
+−20
+0
+20
+Dist. from EAS [m]
+0
+5
+10
+15
+Potential [V]
+X
+Y
+Z
+BC potential
+S/C potential
+Fig. 3. Final structure of the potential around the spacecraft body is shown for simulation run A (top row) and run B (bottom row) at time t=1.5 s.
+The left and middle column show the 2D cuts in the XY and XZ planes, respectively. The right column shows potential profiles along X (blue), Y
+(green), and Z (orange) axis as a function of the distance from the virtual SWA-EAS detector. The dashed line in the right panel displays the final
+surface spacecraft potential and the dotted line line shows the background (zero) plasma potential for reference.
+4. Results
+We performed the SPIS simulations according to two different
+initial background plasma conditions and using a simplified ge-
+ometrical model of the Solar Orbiter spacecraft as described in
+sections 2 and 3, respectively. The two simulation studies corre-
+spond to the case of high plasma density and thus low spacecraft
+potential (run A) and to the opposite case with rather low plasma
+density and high spacecraft potential (run B). In both simula-
+tions, the spacecraft charging process reached steady state well
+after a simulation time of approximately 0.3 s. For the rest of
+the simulation the surface potentials were almost constant with
+a relative standard deviation below 1%. For results presented in
+this section we used the final state of the simulations at the time
+of 1.5 s to plot the potential and plasma properties around the
+spacecraft body, and individual electron distribution functions
+averaged over a time interval of ⟨1.0, 1.5⟩s.
+The resulting mean equilibrium surface potentials on indi-
+vidual electric nodes are listed in Tab. 4. For node 0, that is,
+the main spacecraft body with the payload boom and includ-
+ing the virtual SWA-EAS detector, the equilibrium potential is
+reached at 2.31 V and 7.37 V for run A and run B, respectively,
+cf. the spacecraft potential values of 2.33 V and 8.06 V measured
+by RPW for sample A and sample B, respectively, as given in
+Tab. 1. Significantly higher potentials are reached on the other
+sun-lit surfaces of the remaining nodes, isolated in our model
+from the spacecraft ground with a resistance of 1 MΩ. The com-
+plex spatial structure of the potential around the spacecraft body
+is shown in Fig. 3 by plotting the potential maps as 2D slices
+in the XY and XZ planes and 1D potential profiles along lines
+parallel to all three main axes X, Y, and Z centred at the posi-
+tion of the SWA-EAS detector. The perturbation of the ambient
+plasma potential induced by the positively charged surfaces of
+node ID
+Description
+RUN A
+RUN B
+0
+SC
+2.31 V
+7.37 V
+1
+Sun shield
+9.91 V
+16.12 V
+2
+HGA
+12.06 V
+17.95 V
+3
+Solar Arrays
+7.47 V
+14.0 V
+Table 4. Final surface potential values for each electrical node of the
+spacecraft model for both simulation runs A and B averaged over the
+time interval ⟨1.0, 1.5⟩s.
+the spacecraft is observed even in a distance of about 5 m for
+run A and further away for run B, being consistent with the lo-
+cal plasma Debye length (cf. Tab. 3). In the case of run A, a
+negative potential sheath is created around the spacecraft body,
+with minimum values in the wake behind the spacecraft, while
+the potential remains positive within the simulation domain in
+the case of run B. The negative potential sheath in run A re-
+sults in a non-monotonic potential profile from the detector to
+the boundary, mainly along the +X axis, as indicated in the up-
+per left panel of Fig. 3. In run B, the potential drops monotoni-
+cally from the positive surface values to the zero potential given
+by the boundary condition for the ambient plasma environment.
+The non-monotonic potential profile from the detector along the
+-X axis is due to the crossing of the spacecraft body and the front
+heat shield.
+The results of both simulations in terms of the local den-
+sities of electrons and ions around the spacecraft are presented
+in Fig. 4. The plots show slices in the XY plane (z=0) and XZ
+plane (y=0) for all individual plasma species. Panels 1a-4a show
+the density of the ambient electron population. A drop in the
+ambient electron density is observed near the positively charged
+Article number, page 6 of 15
+
+Š. Štverák
+et al.: Modelling electron emissions from Solar Orbiter spacecraft
+AE
+1a
+RUN A-XY
+2a
+RUN A-XZ
+3a
+RUN B-XY
+4a
+RUN B-XZ
+PE
+1b
+2b
+3b
+4b
+SE
+1c
+2c
+3c
+4c
+AE+PE+SE+SI
+1d
+2d
+3d
+4d
+AI
+1e
+2e
+3e
+4e
+−0.1
+0.0
+0.1
+log10 [n/n0]
+−2
+0
+2
+log10 [n/n0]
+−2
+−1
+0
+1
+log10 [n/n0]
+0
+1
+log10 [n/n0]
+−0.1
+0.0
+0.1
+log10 [n/n0]
+Fig. 4. The electron an ion densities at the final simulation time t=1.5 s are show for run A (columns 1 and 2) and run B (columns 3 and 4) as 2D
+slices in the XY and XZ plane: row 1a-4a for ambient electrons (AE), row 1b-4b for photoelectrons (PE), row 1c-4c for secondary electrons from
+electron impacts (SE), row 1d-4d total electron density (AE+PE+SE+SI), and row 1e-4e for ambient ion density (AI). All densities are normalized
+to the initial ambient plasma density n0 and plotted in logarithmic scale showing relative increase in densities in red and decrease in densities in
+blue colours.
+spacecraft surfaces, where the electron density is dominated by
+photo and secondary electrons; see panels 1b-4b for photo and
+1c-4c for secondary emissions, respectively. The local density
+of photoelectrons near the spacecraft surface is about 100 times
+higher than the background plasma density in run B. The concen-
+trations of secondary electrons are about an order of magnitude
+lower compared to photoemissions. However, the concentration
+of secondary electrons near the location of the SWA-EAS detec-
+tor is similar to (run B) or even significantly higher (run A) than
+the local concentration of photoelectrons. In general, the cold
+Article number, page 7 of 15
+
+A&A proofs: manuscript no. stverak_etal_modellingSCelectrons
+electrons emitted from the spacecraft surfaces significantly dis-
+tort the ambient plasma around the spacecraft body up to a dis-
+tance of about 5 m. The total electron density (AE+PE+SE+SI)
+is plotted in panels 1d-4d showing a structure consistent with the
+potential profiles, cf. Fig. 3. In panels 1e-4e we plot the ambient
+ion densities. A distinct ion wake is created behind the space-
+craft structures along the +X axis by the solar wind flow, which
+is known to be supersonic compared to the ion thermal velocities.
+Secondary electrons due to ion impacts are produced on surfaces
+facing the ram direction to the solar wind flow, and their spa-
+tial distribution is very similar to photoelectrons, however, their
+contribution to the total electron content around the spacecraft is
+negligible (≲1%, not shown in Fig. 4).
+The complex structure of the potential (and thus also electric)
+field created around the spacecraft naturally affects the trajecto-
+ries of both ambient and spacecraft-emitted electrons with sig-
+nificant deviations, particularly caused to particles with kinetic
+energies comparable to or below the spacecraft potential energy.
+The right panel of Fig. 5 shows a sample trajectory of a single
+photoelectron emitted on the front side of the solar panel that
+travels in the spacecraft potential field and finally hits the posi-
+tion of SWA-EAS detector. The left panel shows a plot of the
+change in the kinetic energy of the particle as a function of time
+along its trajectory. The electron loses and gains kinetic energy
+along the path, based on the potential of the nearby spacecraft
+structures. Moving away from the positively charged solar panel
+into the ambient background plasma, the electron is first decel-
+erated and reaches an almost zero potential at a time ≈16 µs,
+with a minor partial acceleration around 8 µs near the tip of the
+panel. Subsequently, the electron is attracted and accelerated by
+the potential of the spacecraft body and later by the potential of
+the high-gain antenna, reaching the maximum kinetic energy at
+≈27 µs. Finally, it moves away from the spacecraft into the wake
+but is reflected by the negative potential well (cf. Fig. 3) and ac-
+celerated towards the SWA-EAS detector. The net change in the
+particle’s kinetic energy is negative in accordance with the dif-
+ference between the surface potential of the solar panels and the
+potential of the SWA-EAS (spacecraft) surface, cf. Tab. 4.
+The general effect of the spacecraft surface potentials and of
+the emitted spacecraft electrons on the SWA-EAS measurements
+was analysed using 1D integrated energy distribution functions,
+time-averaged over simulation times ⟨1.0, 1.5⟩s. The 1D energy
+distribution functions obtained by the virtual SWA-EAS SPIS
+detector from both simulation runs are shown in Figure 6, in the
+same form as the real data samples (cf. Figure 1). The simu-
+lated distributions (black dots) are directly compared with the
+corresponding real measurements (grey crosses) from the SWA-
+EAS data samples. The measured SWA-EAS values are mul-
+tiplied by a correction factor given by the ratio of the initial
+ambient plasma density, set in the simulation according to the
+RPW measurements, and the electron density derived from the
+real SWA-EAS measurements (cf. Tab. 1 and Tab. 3) to match
+the expected theoretical response from the simulation for ambi-
+ent electrons (black dotted line) given by (B.8). The plots fur-
+ther show a comparison of the spacecraft potential measured by
+RPW (grey dashed vertical line) to the spacecraft surface poten-
+tial resulting from the simulation (black dashed vertical line).
+The same fitting procedure and correction to the spacecraft po-
+tential as for the measured SWA-EAS samples is performed, but
+with a single Maxwellian distribution (red dotted line), to the
+simulated electron energy spectra in the thermal electron energy
+range (20-70 eV). The values of electron density and temperature
+derived from the fit to the virtual SWA-EAS measurements are
+found to be comparable to the initial unperturbed plasma condi-
+tions, cf. Tab. 3. The theoretical Maxwellian profile of ambient
+electrons is significantly disturbed at low energies (≲10 eV) for
+both simulation runs, qualitatively similar to the real SWA-EAS
+measurements.
+We analysed the distortion of the simulated distributions
+measured by the virtual SWA-EAS in more detail using the abil-
+ity of the SPIS detector to separate individual electron popula-
+tions, which is not possible for the real SWA-EAS data samples.
+In Figure 7, the total simulated electron energy spectrum (black)
+is now decomposed into individual contributions from ambi-
+ent (green), photo (blue), and secondary (red) electron fluxes.
+The contribution from the ambient electrons qualitatively cor-
+responds, but is lower by about 15% to the theoretical model
+response (B.8). An increased deficit with respect to the model is
+observed at energies directly above the spacecraft potential en-
+ergy. The distortion of the total distribution from the Maxwellian
+model for the ambient plasma at low energies is clearly due to
+the contribution of spacecraft emitted electrons, which populate
+not only the energies below but also above the energy threshold
+represented by the spacecraft potential. For simulation run A,
+the distortion is dominated by the secondary electron fluxes,
+while the photoelectron fluxes become comparable (and domi-
+nant around the spacecraft potential) for the case of run B. For
+both simulation runs, the peak values of the differential energy
+flux of spacecraft emitted electrons are found around the space-
+craft potential energy, which is, however, not the case for the real
+SWA-EAS samples. The location of the peak values in real mea-
+surements is only about 1 eV below eΦSC for sample B but not
+for sample A the real SWA-EAS measurements show the peak
+values of the differential energy flux around 5-6 V (see the grey
+shaded area in the lower left panel of Fig. 7) instead of 2-3 V as
+observed in the simulated distribution from run A.
+With the SPIS simulations we are not only capable of distin-
+guishing individual electron populations but, for the spacecraft
+emitted electrons, we are able to even separate different elec-
+tron fluxes on the SWA-EAS detector based on their source lo-
+cations across the surface of all spacecraft platform structures.
+This analysis is presented in Fig. 8 for secondary (left) and pho-
+toelectron populations (right) for both simulation runs. Here we
+divide the main spacecraft structures, namely the main space-
+craft body (green), heat shield (purple), solar panels (orange),
+high-gain antenna (pink), boom (brown), protective baffle (red),
+and the SWA-EAS sensor itself (blue) to show their contribu-
+tions to the total fluxes of detected spacecraft emitted electrons.
+The total distribution of both secondary and photoelectrons is not
+represented by a single (e.g., Maxwellian) distribution function,
+but its profile results from a number of different partial distri-
+bution functions with various properties changing according to
+their source locations.
+At lowest energies the measured spacecraft emitted electrons
+are dominated by secondary emissions from the SWA-EAS de-
+tector itself, see the blue curve in the left panels of Fig. 8. With
+increasing energy, the highest fluxes of secondary electrons are
+received from the SWA-EAS baffle, the payload boom, and the
+main spacecraft body. While secondary electrons emitted from
+distant spacecraft surfaces are observed up to rather higher en-
+ergies, secondary electrons emitted from the SWA-EAS surface
+are reflected and thus measured either by the spacecraft poten-
+tial (dashed line) or alternatively by the potential barrier (dotted
+line) created by the negative potential well in the spacecraft wake
+(see Fig. 3). The right panels in Fig. 8 show the same analysis
+for photoelectron emissions. In this case the source locations for
+the spacecraft electron emissions are clearly restricted to sun-lit
+surfaces only. The highest fluxes of photoelectrons on the SWA-
+Article number, page 8 of 15
+
+Š. Štverák
+et al.: Modelling electron emissions from Solar Orbiter spacecraft
+Fig. 5. Example of photoelectron trajectory emitted from the solar panel and impacting the surface of the SWA-EAS detector. Change in the
+electron kinetic energy (blue) and potential (red) along the trajectory is shown in the left panel as a function of the time of flight. The sample
+trajectory is taken from the simulation run A.
+100
+101
+102
+100
+102
+104
+106
+108
+PSD [km−6s3]
+FIT
+Density 24.79 cm−3
+Temperature 19.90 eV
+SPIS RUN A
+Sim data
+Sim model
+Sim ﬁt
+Sim S/C potential
+RPW S/C potential
+EAS ×
+
+n0
+nEAS = 1.52
+
+100
+101
+102
+Energy [eV]
+1010
+1011
+1012
+DEF [eV −1s−1m−2sr−1eV ]
+100
+101
+102
+100
+102
+104
+106
+108
+FIT
+Density 3.61 cm−3
+Temperature 18.21 eV
+SPIS RUN B
+Sim data
+Sim model
+Sim ﬁt
+Sim S/C potential
+RPW S/C potential
+EAS ×
+
+n0
+nEAS = 0.63
+
+100
+101
+102
+Energy [eV]
+1010
+1011
+1012
+DEF [eV −1s−1m−2sr−1eV ]
+Fig. 6. Phase space densities (upper panels) and differential energy flux (lower panels) are compared between the simulation results (black dots)
+and real SWA-EAS measurements (grey crosses) for both run A (left) and run B (right). The measured SWA-EAS data are scaled by the ratio
+of the initial plasma density (n0) and the core electron density from SWA-EAS (nEAS ). Model response of the detector to drifting Maxwellian
+distribution is shown for simulated ambient plasma conditions (black dotted line) and simulated data are fitted by a Maxwellian model (red dotted
+line). Electron parameters derived from the fit are corrected to the simulated spacecraft potential (black dashed line) and the spacecraft potential
+as measured by RPW is shown for comparison (grey dashed line).
+EAS detector are received from solar panels, with a significant
+contribution from the heat shield and from the high-gain antenna.
+The weak contribution from the main spacecraft body is received
+as a result of small openings in the heat shield, also implemented
+in our geometrical model of the Solar Orbiter spacecraft. Unlike
+the secondary electrons, photoelectrons at the SWA-EAS detec-
+tor are concentrated mostly at energies close to the spacecraft
+potential.
+5. Discussion
+In the current study we used two SWA-EAS samples we selected
+to investigate two specific cases, where (i) the spacecraft poten-
+tial measured by RPW is relatively small and well below the
+break in the SWA-EAS electron energy spectrum observed be-
+tween ambient and spacecraft-emitted electron fluxes, and (ii) a
+case of relatively high spacecraft potential where the break lo-
+cation and the spacecraft potential energy are better correlated,
+cf. sample A and sample B in Fig. 1, respectively. The distribu-
+tion of plasma density in the vicinity of the spacecraft, result-
+Article number, page 9 of 15
+
+A&A proofs: manuscript no. stverak_etal_modellingSCelectrons
+100
+101
+102
+100
+102
+104
+106
+108
+PSD [km−6s3]
+SPIS RUN A
+EAS data (norm.)
+Sim data
+Sim model
+Sim ambient e−
+Sim photo e−
+Sim secondary e−
+100
+101
+102
+Energy [eV]
+1010
+1011
+1012
+DEF [eV −1s−1m−2sr−1eV ]
+True EAS potential?
+100
+101
+102
+100
+102
+104
+106
+108
+SPIS RUN B
+EAS data (norm.)
+Sim data
+Sim model
+Sim ambient e−
+Sim photo e−
+Sim secondary e−
+100
+101
+102
+Energy [eV]
+1010
+1011
+1012
+DEF [eV −1s−1m−2sr−1eV ]
+Fig. 7. Phase space densities (upper panels) and differential energy flux (lower panels) are shown decomposed into individual contributions
+of the ambient solar wind (green), secondary (red), and photoelectrons (blue) in comparison to total simulation (black dots) and real SWA-
+EAS measurements (grey crosses) for both RUN A (left) and B (right). Simulated data are over-plotted by the model (dotted line) for ambient
+background Maxwellian plasma. Simulated spacecraft potential (black dashed line) and the spacecraft potential as measured by RPW is shown for
+comparison (grey dashed vertical line). Grey-shaded area shows the possible location of the real effective potential of the SWA-EAS detector.
+ing from the two corresponding simulations run A and run B,
+is similar for both cases (see Fig. 4). In accordance to the main
+charging processes acting on the spacecraft surface, the charge
+neutrality is broken near the spacecraft by enhanced concentra-
+tions of spacecraft-emitted photo and secondary electrons (see
+panels in rows b, c, and d), and a distinct ion wake is formed be-
+hind the spacecraft structure as a result of the relative drift speed
+of the spacecraft in the solar wind plasma rest frame (panels in
+row e). The concentration of secondary electrons is found to be
+proportional to the ambient plasma density (with the ambient
+electron temperature being similar in both simulations) so when
+their densities are plotted normalised to n0 the results of run A
+(panels 1-2c) are almost identical to run B (panels 3-4c). On the
+other hand, photo-emission rates are by nature independent of
+the local plasma properties, so that the concentrations of photo-
+electrons are found stronger relative to n0 in case of run B with
+lower initial plasma density (cf. panels 1-2b and 3-4b). Similar
+properties of these two spacecraft emitted electron populations
+are also confirmed by virtual SWA-EAS measurements as shown
+in Figs. 7 and 8. Although the photoemission rates typically sig-
+nificantly dominate the secondary emissions, at lower energies,
+the location of the SWA-EAS detector is mostly dominated by
+secondary electrons as the detector is mounted in the shadow be-
+hind the spacecraft structure, rather far from any sun-lit surfaces
+emitting high fluxes of photoelectrons.
+The geometrical and electrical model of the spacecraft is
+simplified and not very detailed with respect to the real config-
+uration of the Solar Orbiter. However, the simulated potential of
+the spacecraft surface is found to be surprisingly in good agree-
+ment with the values provided by the RPW measurements. The
+difference between the measured and simulated potential is less
+than 10% in case of run B, and the potentials are almost in agree-
+ment in the case of run A. The spacecraft potential is positive in
+both cases. Note that at the boundary of the simulation domain,
+with dimensions higher than those of the local Debye length, the
+potential is set to zero to represent the unperturbed plasma con-
+ditions. As shown already by Guernsey & Fu (1970), two steady
+state potential distributions can exist in a similar situation for a
+positively charged photo-emitting plane: the first with a mono-
+tonically decreasing potential from the positive value at the sur-
+face to zero, and the second with a decreasing potential from
+the surface until a negative minimum and then with an increase
+to zero. Thiébault et al. (2004) show by 3D (PIC) simulations
+that a non-monotonic potential with negative potential minimum
+can exist all around a positively charged spacecraft with Debye
+length of the order of the central body radius or more. The nega-
+tive potential barrier may still surround the entire spacecraft even
+in the case of an asymmetric illumination pattern with induced
+photoemission on only one side of the central body. In case of
+our model, a monotonic profile is found in case of run B for the
+higher spacecraft surface potential, while non-monotonic pro-
+files are found in run A with rather low value of the spacecraft
+potential (cf. Fig. 3), in agreement with Guillemant et al. (2013).
+The performance of the virtual electron detector in our model
+with respect to the real SWA-EAS instrument was first presented
+in Fig. 6. The plasma parameters, derived from the simulated
+SWA-EAS measurements by fitting a simple Maxwellian model,
+show acceptable agreement with the initial plasma conditions,
+with a slightly underestimated electron density and an overesti-
+mated electron temperature. This may possibly be due to the par-
+tial blockage of the ambient electron fluxes caused by the space-
+craft structure. Clearly, the measured distribution function of am-
+Article number, page 10 of 15
+
+Š. Štverák
+et al.: Modelling electron emissions from Solar Orbiter spacecraft
+Fig. 8. Individual contributions to electron energy distribution function (EDF) as measured by virtual SWA-EAS in the simulation run A (top row)
+and run B (middle row) are shown as a function of the energy for different source surface locations of the secondary emissions (left panels) and
+photo-emission (right panels): SWA-EAS (blue), spacecraft body (green), solar panels (orange), heat shield (purple), boom (brown), SWA-EAS
+baffle (red), and HG antenna (pink). The simulated spacecraft potential is plotted with the vertical black dashed line for reference. In the top row
+(run A) the dotted line represents the additional potential barrier created in the spacecraft wake. The geometry of the source locations projected to
+the XZ and YX plane is plotted in the bottom panels.
+bient electrons in the simulation is found to be slightly below
+the model corresponding to the background plasma conditions.
+The deficit in the virtual SWA-EAS measurements of the am-
+bient electrons with respect to the model background increases
+towards lower energies. This observation can be attributed to the
+fact that, for electrons with lower energies, the positively charged
+spacecraft body will have a bigger effective cross-section in
+comparison to its geometrical dimensions. This naturally leads
+to the decrease in the total measured electron density, but can re-
+sult into an increase in the measured electron temperature as the
+deficit of measured electron fluxes decreases for higher electron
+energies. The higher temperature provided by the Maxwellian fit
+of the virtual SWA-EAS measurements may also be attributed to
+the properties of the model response of the detector, according
+to the effect of the solar wind bulk speed as discussed in Ap-
+pendix B. The relative error in the underestimated density from
+the virtual measurements is above 15%, whereas in our geomet-
+rical model the spacecraft structure blocks about 10% of the full
+Article number, page 11 of 15
+
+A&A proofs: manuscript no. stverak_etal_modellingSCelectrons
+sky. The electron temperature is overestimated by not more than
+2%. Note that the electron energy in the spacecraft frame due to
+the solar wind bulk speed of roughly 600 km/s is about 0.7 eV.
+Both the simulated and (real) measured 1D electron energy
+distributions show similar patterns in their profiles, but with two
+main differences. First, we model the ambient electrons as a sin-
+gle Maxwellian population only. The supra-thermal (halo) tails
+observed in the real SWA-EAS measurements are therefore not
+reproduced in the simulations by the virtual detector. The sec-
+ond and more important difference is observed in the position of
+the break in the electron energy spectrum, that is the point where
+the spacecraft-emitted electron fluxes start to dominate the am-
+bient electrons, with respect to the spacecraft potential energy.
+In both simulation and real in situ measurements, the break is
+clearly observed above the spacecraft potential threshold, as re-
+ported in case of actual SWA-EAS observations by Štverák et al.
+(2025). However, the first peak of the differential energy flux,
+caused by the spacecraft-emitted electrons, is found in both sim-
+ulation runs at the spacecraft potential energy, while this is not
+the case for the real SWA-EAS and RPW measurements. This
+raises an important question of whether the real potential on the
+SWA-EAS detector is identical to the potential on the spacecraft
+body as provided by RPW (see the grey-shaded area in the lower
+left panel of Fig. 7 for illustration). It should be noted that in
+the simulation model, the SWA-EAS detector is part of the main
+spacecraft node (see Tab. 4) and therefore always has the same
+potential. This may not be the case for the real Solar Orbiter
+spacecraft and the SWA-EAS detector. An imperfect grounding
+between individual spacecraft structures may indeed lead to sig-
+nificant differences in the final surface potentials, as shown also
+in our simulation results for the different electrical nodes (see
+Tab. 4).
+The importance of geometry and the spatial structure of the
+potential field is further illustrated by the simulation results in
+Fig. 7. The photoelectron distribution is narrower in energy and
+has a peak close to the spacecraft potential, while the distribu-
+tion of secondary electrons from electron impacts is rather broad
+and spans from ∼0 to 20 eV. The reason for this is in the differ-
+ent source locations of photo- and secondary electron emissions.
+The photoelectron fluxes are emitted from the heat shield and
+solar panels far from the SWA-EAS detector and are also di-
+rected away from the sensor. Therefore, only relatively fast par-
+ticles can escape the source location and impact the detector’s
+aperture afterward. Hence, only a rather narrow band of parti-
+cle energies with convenient trajectories can reach the detector.
+The secondary electron population is conversely more spread in
+energy, due to the fact that their source locations are all over the
+spacecraft: far from the detector as well as very close as the tip of
+the payload boom or the near baffle shielding the SWA-EAS de-
+tector. This effect is demonstrated in Fig. 8 where the photo- and
+secondary electron distributions are plotted separately for indi-
+vidual source locations of the emissions. The overall intensity of
+each source depends on its area and proximity to the SWA-EAS
+detector. The location of the peak intensity in the energy spec-
+trum of the differential energy flux clearly increases towards the
+spacecraft potential energy with increasing distance of the source
+to the SWA-EAS sensor.
+In general, the simulation results are consistent with and con-
+firm the scenario proposed in Štverák et al. (2025). For electron
+fluxes measured by the SWA-EAS detector, the spacecraft po-
+tential energy represents an effective threshold only for the sec-
+ondary electrons emitted from the SWA-EAS surface itself and
+for the ambient electrons (see Fig. 8 and 7, respectively). For
+any spacecraft electrons emitted from other surfaces, real trajec-
+tories may still exist with impacting electron energy at the SWA-
+EAS detector well above the threshold. These particles are first
+decelerated when leaving the emitting surface and accelerated
+again towards the SWA-EAS detector by the positive potentials
+of the spacecraft surfaces. Additional potential barriers may ex-
+ist due to reported non-monotonic potential profiles. In the case
+of simulation run A, such barrier is observed to be created in
+the wake behind the spacecraft and can effectively reflect escap-
+ing spacecraft-emitted electrons back to the SWA-EAS detector,
+as also demonstrated for a sample trajectory in Fig. 5. In case
+of electrons emitted from the SWA-EAS detector, this potential
+barrier consequently modifies the effective threshold energy, see
+the dotted line in the upper left panel of Fig. 8.
+6. Conclusions
+The objective of the presented study was to further extend and
+confirm previous investigations of Štverák et al. (2025). We pro-
+vided additional analysis, by means of numerical simulations, of
+the break in the energy distribution function between the cold
+spacecraft-emitted electrons and the solar wind thermal elec-
+trons in relation to the spacecraft potential, as observed in mea-
+surements acquired by the SWA-EAS and RPW instruments on
+board the Solar Orbiter spacecraft. The initial study of Štverák
+et al. (2025) reported, based on real in situ measurements, that
+the spacecraft potential is, against theoretical assumptions, not
+directly correlated with the observed energy break that separates
+the ambient and spacecraft-emitted electron fluxes and that the
+measurements of ambient thermal electron distributions are still
+significantly distorted well above the theoretical threshold in-
+duced by the spacecraft potential energy. They explained such
+a discrepancy in the observed energy break by the geometrical
+configuration of the Solar Orbiter and the SWA-EAS detector
+itself; however, only by indirect observational proofs.
+We have developed and implemented a representative nu-
+merical model of the Solar Orbiter spacecraft and its interac-
+tion with the streaming solar wind plasma using the Spacecraft
+Plasma Interaction Software. In the model, we used a simple
+spherical electron detector, placed at the position of the real
+SWA-EAS sensors, to provide virtual measurements of 1D in-
+tegrated energy distribution functions for each of the individual
+electron populations. With our model, we performed two simu-
+lation studies with initial plasma conditions set according to real
+SWA-EAS observations by the Solar Orbiter at about 0.3 AU
+for the case of relatively low and high spacecraft potentials and
+investigated in detail the properties of the energy break in the
+virtual SWA-EAS measurements.
+Our simulations, in general, have shown a complex struc-
+ture of the potential field and plasma density around the space-
+craft, similar to those presented in previous simulation studies
+(cf. Guillemant et al. 2012; Guillemant 2014; Guillemant et al.
+2017). For the selected initial plasma conditions, the spacecraft
+surface is found to have a positive charge with respect to the
+background plasma, in agreement with the measurements per-
+formed by the RPW experiment. The plasma charge neutrality
+is broken near the spacecraft because of increased concentra-
+tions of the spacecraft-emitted electrons, significantly exceeding
+the background plasma density. The complex potential field in
+turn leads to significant deviations in trajectories of both ambi-
+ent and spacecraft-emitted (namely low energy) electrons in the
+vicinity of the spacecraft. Furthermore, in case of relatively high
+ambient plasma densities and thus low spacecraft potential, non-
+monotonic potential profiles were confirmed to exist between
+Article number, page 12 of 15
+
+Š. Štverák
+et al.: Modelling electron emissions from Solar Orbiter spacecraft
+the detector and the ambient plasma environment, creating addi-
+tional potential barriers for the electron trajectories. All of these
+conditions consequently strongly affect the electron fluxes, as
+observed by the SWA-EAS detector.
+We found a fair qualitative agreement between the simu-
+lated virtual measurements and real data observed in situ by
+SWA-EAS detector. Simulation results, similar to real SWA-
+EAS measurements, show that contamination by cold electrons
+emitted from the spacecraft is still observed above the space-
+craft potential energy threshold. Detailed analysis of individual
+simulated electron energy spectra for different electron popula-
+tions further shows that this contamination above the threshold
+is caused by cold electron fluxes emitted from distant spacecraft
+surfaces, as suggested by Štverák et al. (2025). The total flux of
+the spacecraft-emitted electrons as observed by the SWA-EAS
+detector is then shown to not behave as a single population, for
+example, Maxwellian, but as a combination of multiple contribu-
+tions from different source locations of the emissions with dif-
+ferent profiles, still significant for the total electron content in
+the energy spectrum up to about 15 eV. The spacecraft potential
+threshold, possibly altered by additional potential barriers in the
+wake behind the spacecraft, still creates an effective cut-off for
+measured fluxes of secondary electrons emitted from the SWA-
+EAS detector itself, but not for emissions from other remaining
+surfaces of the whole spacecraft structure. The observed break in
+the electron energy spectrum between the spacecraft and ambient
+electron populations is moved in this way above the spacecraft
+potential energy. Consequently, the break itself cannot serve as a
+reliable estimate of the spacecraft potential for the case of SWA-
+EAS measurements on board the Solar Orbiter spacecraft.
+The relative position of the break in the spectrum with re-
+spect to the spacecraft potential differs slightly between the sim-
+ulations and the observations. The difference was found to be
+more significant for the case of a higher background plasma den-
+sity. This disagreement between the simulations and the observa-
+tions indicates that the potential of the SWA-EAS detector may
+possibly differ from the potential of the main spacecraft plat-
+form. The possible potential difference between the SWA-EAS
+detector and the spacecraft, not directly confirmed by the present
+analysis, thus questions the direct use of RPW measurements of
+the spacecraft potential for on ground SWA-EAS data process-
+ing, which can lead to important consequences in the derivation
+of the unperturbed ambient electron properties from the mea-
+sured electron velocity distribution functions.
+Future follow-up studies shall therefore focus on any pos-
+sibilities of alternative spacecraft, or rather real SWA-EAS po-
+tential determination. One of the possible procedures involves
+a detailed directional analysis of measured 3D velocity distri-
+butions and an investigation of the energy break as a function of
+the azimuth and elevation directions. Specific directions not con-
+taminated by cold spacecraft electrons from the distant space-
+craft surfaces, may show an energy break in the spectra that
+may reveal the real potential of the instrument with respect to
+the background plasma. The numerical model developed within
+this study can also serve to better understand the errors in esti-
+mating the unperturbed plasma properties from the distorted real
+SWA-EAS observations. Further improvements in the model are
+of interest, for example, in implementation of the background
+magnetic field or in increasing the level of detail of the spacecraft
+geometry and surface material properties. The model can also be
+extended to include the electrical antennas for direct comparison
+of spacecraft potential measurements performed by the RPW ex-
+periment.
+Acknowledgements. Solar Orbiter is a space mission operated by ESA. Solar
+Wind Analyser (SWA) and Radio and Plasma Waves (RPW) data are derived
+from scientific sensors which have been designed and created, and are operated
+by the UCL/MSSL (UK) and LIRA (France) under broad international collab-
+oration. All real in-situ data acquired by Solar Orbiter and used for this study
+are publicly available at the Solar Orbiter Achive (SOAR). The numerical model
+of the Solar Orbiter used for simulations in this study was developed thanks to
+the free Space Plasma Interaction Software (SPIS), developed by ONERA and
+ARTENUM under the support of ESA. This research is primarily supported by
+the Czech Science Foundation (GAˇCR) under project No. 23-07334S. The work
+carried out at UCL/MSSL is supported by UKSA/UKRI grants ST/W001004/1,
+UKRI919, and UKRI1204. The authors also acknowledge the close and intense
+collaboration with the SWA-EAS and RPW instrument teams, particularly in
+discussions related to technical aspects, calibration, and data products.
+References
+Berry Garrett, H. 1981, Reviews of Geophysics and Space Physics, 19, 577
+Bouhram, M., Dubouloz, N., Hamelin, M., et al. 2002, Annales Geophysicae,
+20, 365
+Génot, V. & Schwartz, S. J. 2004, Annales Geophysicae, 22, 2073
+Grard, R. J. L. 1973, J. Geophys. Res., 78, 2885
+Guernsey, R. L. & Fu, J. H. M. 1970, J. Geophys. Res., 75, 3193
+Guillemant, S. 2014, Theses, Université Paul Sabatier - Toulouse III
+Guillemant, S., Génot, V., Matéo-Vélez, J.-C., Ergun, R., & Louarn, P. 2012,
+Annales Geophysicae, 30, 1075
+Guillemant, S., Génot, V., Vélez, J.-C. M., et al. 2013, IEEE Transactions on
+Plasma Science, 41, 3338
+Guillemant, S., Maksimovic, M., Hilgers, A., et al. 2017, IEEE Transactions on
+Plasma Science, 45, 2578
+Hamelin, M., Bouhram, M., Dubouloz, N., et al. 2002, Annales Geophysicae,
+20, 377
+Hess, S., Sarrailh, P., Matéo-Vélez, J.-C., et al. 2024, Spacecraft-Plasma Inter-
+action Software V6: User manual and Detailed Design Document, 2nd edn.,
+ONERA and Artenum, july 2024
+Horbury, T. S., O’Brien, H., Carrasco Blazquez, I., et al. 2020, A&A, 642, A9
+Hutchinson, I. H. 2002, Principles of Plasma Diagnostics, 2nd edn. (Cambridge
+University Press)
+Khotyaintsev, Y. V., Graham, D. B., Vaivads, A., et al. 2021, A&A, 656, A19
+Langmuir, I. & Blodgett, K. B. 1924, Phys. Rev., 24, 49
+Lavraud, B. & Larson, D. E. 2016, J. Geophys. Res., 121, 8462
+Lewis, G. R., André, N., Arridge, C. S., et al. 2008, Planet. Space Sci., 56, 901
+Lindqvist, P. A., Olsson, G., Torbert, R. B., et al. 2016, Space Sci. Rev., 199, 137
+Maksimovic, M., Bale, S. D., Chust, T., et al. 2020, A&A, 642, A12
+Maksimovic, M., Souˇcek, J., Chust, T., et al. 2021, A&A, 656, A41
+Mott-Smith, H. M. & Langmuir, I. 1926, Phys. Rev., 28, 727
+Müller, D., St. Cyr, O. C., Zouganelis, I., et al. 2020, A&A, 642, A1
+Owen, C. J., Bruno, R., Livi, S., et al. 2020, A&A, 642, A16
+Pedersen, A. 1995, Annales Geophysicae, 13, 118
+Pedersen, A., Lybekk, B., André, M., et al. 2008, J. Geophys. Res., 113
+Phillips, J., Bame, S., Gosling, J., et al. 1993, Advances in Space Research, 13,
+47
+Pulupa, M. P., Bale, S. D., Salem, C., & Horaites, K. 2014, J. Geophys. Res.,
+119, 647
+Salem, C., Bosqued, J.-M., Larson, D. E., et al. 2001, J. Geophys. Res., 106,
+21701
+Sarrailh, P., Matéo-Vélez, J.-C., Hess, S. L. G., et al. 2015, IEEE Transactions
+on Plasma Science, 43, 2789
+Scime, E. E., Phillips, J. L., & Bame, S. J. 1994, J. Geophys. Res., 99, 14769
+Scudder, J. D., Cao, X., & Mozer, F. S. 2000, J. Geophys. Res., 105, 21281
+Steinvall, K., Khotyaintsev, Y. V., Cozzani, G., et al. 2021, A&A, 656, A9
+Thiébault, B., Hilgers, A., Sasot, E., et al. 2004, Journal of Geophysical Research
+(Space Physics), 109, A12207
+Štverák, Š., Herˇcík, D., Nicolaou, G., et al. 2025, A&A, 693, A185
+Whipple, E. C. 1981, Reports on Progress in Physics, 44, 1197
+Wilson, L. B., Salem, C. S., & Bonnell, J. W. 2023, The Astrophysical Journal
+Supplement Series, 269, 52
+Zouganelis, I., De Groof, A., Walsh, A. P., et al. 2020, A&A, 642, A3
+Article number, page 13 of 15
+
+A&A proofs: manuscript no. stverak_etal_modellingSCelectrons
+Appendix A: VDF formulary
+Assume a general velocity distribution function f = f(v). For
+the calculation of any moment of the distribution, it is often con-
+venient to use a transformation from the Cartesian to the spheri-
+cal coordinate system (v) →(v, θ, ϕ), so that
+f(v)d3v = f(v, θ, ϕ)v2 sin θ dvdθdϕ,
+(A.1)
+or by substituting the energy E = 1
+2mv2, with mv dv = dE,
+f(v)d3v = f(E, θ, ϕ)
+r
+2E
+m3 sin θ dEdθdϕ,
+(A.2)
+Let us define fv(v) as
+fv(v) =
+"
+Ω
+f(v, θ, ϕ)v2 sin θ dθdϕ,
+(A.3)
+or, similarly, fE(E)
+fE(E) =
+"
+Ω
+f(E, θ, ϕ)
+r
+2E
+m3 sin θ dθdϕ
+(A.4)
+Assuming f(v, θ, ϕ) = f(v), we can write
+fv(v)
+=
+4πv2 f(v)
+(A.5)
+fE(E)
+=
+4π
+r
+2E
+m3 f(E),
+(A.6)
+so that fE(E) = fv(v)/(mv). From f(v) we can further define the
+differential number flux JN
+dJN = v f(v)d3v
+= v3 f(v, θ, ϕ) sin θ dvdθdϕ
+= 2E
+m2 f(E, θ, ϕ) sin θ dEdθdϕ,
+(A.7)
+and differential energy flux JE as
+dJE = EdJN = 2E2
+m2 f(E, θ, ϕ) sin θ dEdθdϕ,
+(A.8)
+Now let us assume electrons in space in the plasma rest frame
+(PRF) with density n at thermal equilibrium with temperature T
+so the velocity distribution function will take the Maxwellian
+form
+fPRF(v) = n
+ me
+2πkT
+3/2
+exp
+
+−me
+2kT v2
+(A.9)
+The distribution function as seen by a spacecraft in its reference
+frame (SRF), moving with a velocity u relative to PRF, will now
+take, according to the Liouville’s theorem,
+fS RF(v, θ, ϕ) = n
+ me
+2πkT
+3/2
+exp
+
+−me
+2kT (v2 + u2 −2vu cos θ)
+
+,
+(A.10)
+knowing that v2
+PRF = |vS RF −u|2 = v2
+S RF + u2 −2vS RFu cos θ,
+where we have assumed u to be parallel to the z axis.
+In case the spacecraft is charged to a positive potential Φ, the
+energy of an electron as seen by a particle detector will increase
+by eΦ, so that
+v2
+S RF,Φ = v2
+S RF + 2eΦ
+me
+.
+(A.11)
+Now, substituting (A.11) into (A.10), we get the distribution as
+seen by the detector to become
+fS RF,Φ(v, θ, ϕ) = n
+ me
+2πkT
+3/2
+exp
+ eΦ
+kT
+!
+·
+· exp
+
+−me
+2kT (v2 + u2 −2u cos θ
+p
+v2 −2eΦ/me)
+
+,
+(A.12)
+and all electrons that arrive at the detector will have a velocity
+v ≥√2eΦ/me.
+Finally, substituting (A.9)-(A.12) into (A.3) leads to
+fv,PRF(v)
+=
+4πv2n
+ me
+2πkT
+3/2
+exp
+
+−me
+2kT v2
+(A.13)
+fv,S RF(v)
+=
+fv,PRF(v) exp
+ 
+−meu2
+2kT
+!
+Θ
+uvme
+kT
+
+(A.14)
+fv,S RF,Φ(v)
+=
+fv,PRF(v) exp
+ 
+−meu2
+2kT
+!
+exp
+ eΦ
+kT
+!
+·
+(A.15)
+·Θ
+
+ume
+p
+v2 −2eΦ/me
+kT
+,
+where
+Θ(x) = sinh(x)
+x
+.
+(A.16)
+Appendix B: Spherical detector
+In general, the number of counts detected by any particle detec-
+tor within a given time interval dt and in the velocity range d3v
+can be simply written as
+dC = A(v)dJNdt = vf(v)A(v)dtd3v
+(B.1)
+where f(v) is the velocity distribution function and A(v) is the
+effective surface area of the detector. The total number of parti-
+cles collected by a spherical detector from any direction in the
+velocity range dv will then be, according to (A.3), equal to
+dC = vfv(v)A(v)dtdv
+(B.2)
+For a positively charged spherical probe with radius rp and po-
+tential Φ, the effective cross-section A(v) can be derived from the
+conservation of kinetic energy (v2
+p = v2 + 2eΦ/me) and angular
+momentum (rv = rpvp), so that
+A(v) = πr2
+p
+ 
+1 + 2eΦ
+mv2
+!
+= Ap
+ 
+1 + 2eΦ
+mv2
+!
+.
+(B.3)
+Assume that the distribution is constant within dv, that is, f =
+fp = const., eq. (B.2) can then be rewritten as
+dC = 4πv3 f Ap
+ 
+1 + 2eΦ
+mv2
+!
+dtdv
+= 4πv3
+p fpApdvpdt
+= vp fvpApdvpdt,
+(B.4)
+directly giving the backward conversion from measured counts
+to the distribution function of velocity as
+fvp(vp) = 4πv2
+p f(vp) =
+dC
+vpApdtdvp
+(B.5)
+Article number, page 14 of 15
+
+Š. Štverák
+et al.: Modelling electron emissions from Solar Orbiter spacecraft
+or similarly for the distribution of energy
+fEp(Ep) =
+dC
+√2E/meApdtdEp
+(B.6)
+For the presentation and analysis of both real in situ SWA-
+EAS samples and simulated measurements from the virtual SPIS
+detectors we use reduced 1D spectra fFOV(Ei) averaged over all
+instrument’s azimuths ϕj and elevations θk of the full detector’s
+FOV (see Štverák et al. (2025))
+fFOV(Ei) =
+Pnϕ
+j=1
+Pnθ
+k=1 ∆Ωj,k f(Ei, ϕj, θk)
+Pnϕ
+j=1
+Pnθ
+k=1 ∆Ωj,k
+,
+(B.7)
+where ∆Ωj,k is the surface on a unit sphere corresponding to the
+solid angle of the angular bin for the given azimuth and elevation
+(ϕ j, θk). By use of eq. (A.4) and (A.15) we can thus write the
+model response of a spherical detector to a drifting Maxwellian
+as
+fFOV(E) = n
+ me
+2πkT
+3/2
+exp
+ 
+−E
+kT −meu2
+2kT + eΦ
+kT
+!
+·
+· Θ
+ u √2me(E −eΦ)
+kT
+!
+.
+(B.8)
+From eq. (B.8) we can deduce that the electrostatic potential of
+the detector results in a shift in energy of the measured distribu-
+tion function by eΦ, while the negative slope of the measured
+distribution (d ln( fFOV)/dE) gradually reduces from the limit
+value −1/(kT) towards (−1/(kT))(1−u2me/3) at E = eΦ, mean-
+ing the mean kinetic energy (and thus temperature) of electrons
+at the detector is effectively increased in the SRF by meu2/2.
+In order to validate the performance of the spherical detec-
+tor used in our model and to illustrate the effect of the drifting
+plasma and spacecraft potential on the averaged 1D distribution
+fFOV(E), we have run a set of SPIS simulations. The simulation
+setup consists just of the (charged) spherical detector without
+any S/C body, immersed in a (drifting) Maxwellian plasma. The
+output from a particle detector in SPIS includes so-called particle
+list files, which represent statistical samples of particles detected
+on its surface. Each particle in the list has information on the
+velocity vi (or energy Ei) of the particle at the surface and the
+spatial density ni represented by this particle in the simulation.
+For a given energy bin ∆E the corresponding value of the energy
+distribution function can be simply derived as
+fE(∆E) =
+P
+Ei∈∆E ni
+|∆E|
+,
+(B.9)
+or similarly for the distribution of particle velocities
+fv(∆v) =
+X
+vi∈∆v
+ni/|∆v|.
+(B.10)
+Note that from (B.6) P
+Ei∈∆E ni is equivalent to dC/(vAdt). The
+simulated response of the detector for a set of different initial
+conditions is shown, compared to the theoretical model given by
+eq. (B.8), in fig. B.1.
+5
+10
+15
+20
+25
+30
+E [eV]
+10−20
+10−18
+10−16
+10−14
+10−12
+VDF [m−6s3]
+SPIS vs MODEL (n = 106 m−3, T = 1 eV )
+u = 0, ΦSC = 0
+u = 500 km/s, ΦSC = 0
+u = 0, ΦSC = 5 V
+u = 500 km/s, ΦSC = 5 V
+model fF OV (E)
+Fig. B.1. Sample results from a set of simulation runs using SPIS
+model of a (charged) spherical electron detector immersed in a (drift-
+ing) Maxwellian plasma background in comparison to the theoretical
+response function given by (B.8).
+Article number, page 15 of 15

@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "http://arxiv.org/abs/2601.22464v1",
+  "title": "Constructing a gravitational wave analysis pipeline for extremely large mass ratio inspirals",
+  "summary": "Extremely large mass-ratio inspirals (XMRIs), consisting of a brown dwarf orbiting a supermassive black hole, emit long-lived and nearly monochromatic gravitational waves in the millihertz band and constitute a promising probe of strong-field gravity and black-hole properties. However, dedicated data-analysis pipelines for XMRI signals have not yet been established. In this work, we develop, for the first time, a hierarchical semi-coherent search pipeline for XMRIs tailored to space-based gravitational-wave detectors, with a particular focus on the TianQin mission. The pipeline combines a semi-coherent multi-harmonic $\\mathcal{F}$-statistic with particle swarm optimization, and incorporates a novel eccentricity estimation method based on the relative power distribution among harmonics. We validate the performance of the pipeline using simulated TianQin data for a Galactic center XMRI composed of a brown dwarf and Sgr A*. For a three-month observation, the pipeline successfully recovers the signal and achieves high-precision parameter estimation, including fractional uncertainties of $<10^{-6}$ in the orbital frequency, $\\lesssim10^{-3}$ in the eccentricity, $\\lesssim2\\times10^{-3}$ in the black-hole mass, and $\\lesssim10^{-3}$ in the black-hole spin. Our framework establishes a practical foundation for future XMRI searches with space-based detectors and highlights the potential of XMRIs as precision probes of stellar dynamics and strong-field gravity in the vicinity of supermassive black holes.",
+  "authors": [
+    "Tian-Xiao Wang",
+    "Yan Wang",
+    "Alejandro Torres-Orjuela",
+    "Yi-Ren Lin",
+    "Hui-Min Fan",
+    "Verónica Vázquez-Aceves",
+    "Yi-Ming Hu"
+  ],
+  "published": "2026-01-30T02:22:22Z",
+  "updated": "2026-01-30T02:22:22Z",
+  "categories": [
+    "astro-ph.HE",
+    "astro-ph.IM",
+    "gr-qc"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2601.22464v1"
+}

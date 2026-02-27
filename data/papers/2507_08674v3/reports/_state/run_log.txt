@@ -1,0 +1,10 @@
+[2026-02-07 14:30:46] start mode=preview
+[2026-02-07 14:30:46] summary start
+[2026-02-07 14:31:04] summary chapter ok: Assistant summary (expanded) sec=18.0
+[2026-02-07 14:31:17] summary chapter ok: Problem explained sec=13.2
+[2026-02-07 14:31:35] summary chapter ok: Method explained sec=17.9
+[2026-02-07 14:31:48] summary chapter ok: Key results explained sec=12.8
+[2026-02-07 14:31:59] summary chapter ok: Limitations and missing info sec=11.2
+[2026-02-07 14:32:10] summary chapter ok: What the paper claims vs what is unclear sec=11.3
+[2026-02-07 14:32:10] summary done
+[2026-02-07 14:32:10] done summary

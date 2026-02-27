@@ -1,0 +1,1696 @@
+arXiv:2506.18771v1  [cond-mat.soft]  23 Jun 2025
+To Flow or Not To Flow?
+The granular Bond number to predict clogging in low gravity
+Oliver Gaida1,*, Olfa D’Angelo2,3,4,, and Jonathan E. Kollmer4,5,1
+1Universit¨at Duisburg-Essen, Physics Department, Duisburg , Germany
+2Institut Sup´erieur de l’A´eronautique et de l’Espace (ISAE-SUPAERO), Universit´e de Toulouse, Toulouse, France
+3Institute for Multiscale Simulation, Universit¨at Erlangen-N¨urnberg, Erlangen, Germany
+4Institute for Frontier Materials on Earth and in Space, German Aerospace Center (DLR), Linder H¨ohe, 51170 Cologne, Germany
+5Institut f¨ur Theoretische Physik, University of Cologne, Z¨ulpicher Straße 77, 50937 Cologne, Germany
+*oliver.gries@uni-due.de
+olfa.dangelo@fau.de
+In granular hopper flow, is the clogging probability influenced by gravity? Clogging, the spontaneous arrest of granular
+flow through a constriction, is a fundamental and widespread phenomenon in granular processing. Accurately predicting
+clogging risk is essential for space-related activities. Yet, conflicting results leave us without a reliable way to extrapolate
+terrestrial data to low gravity. We introduce an in-bulk definition of the dimensionless granular Bond number, B, to scale
+clogging probability from Earth gravity to low gravity. By testing multiple lunar regolith simulants in Earth and Moon
+gravitational accelerations, using an active drop tower, we reveal that low gravity significantly increases clogging risk,
+challenging previous findings. We observe a gravity-induced shift in the critical orifice below which clogging occurs by up
+to one order of magnitude. Scaling data with the Bond number unifies scattered results into a state diagram predicting
+clogging across materials and gravitational accelerations. Our findings provide a practical tool for anticipating granular
+clogging in reduced gravity, informing future space missions.
+Keywords: Clogging, Hopper flow, Hourglass, Regolith simulant, Moon, Low gravity, In situ resource utilisation (ISRU)
+INTRODUCTION
+The flow of material through an orifice is a fundamental
+of granular processing. When it interrupts spontaneously,
+it is said to clog1. Clogging happens if mesoscopic arch-
+like structures form within the packing, driving the entire
+system to a halt. It can be mundane (salt stubbornly
+remaining in the saltshaker), as much as it can be critical
+(industrial failures). In the context of space exploration,
+predicting clogging in reduced gravity is especially im-
+portant for handling regolith – the loose, unconsolidated
+granular material covering the surfaces of many space
+bodies – whether for material extraction, transport, or
+flow in and out of processing pipelines2–5.
+Early studies on granular clogging aimed to identify a
+critical orifice size above which clogging never occurs1,6–8.
+In their seminal work, Beverloo et al.6 derive a semi-
+empirical prediction of the flow rate, Q; while not directly
+addressing clogging, it implies that clogging occurs when
+kd →D, where d is the particle diameter, D the orifice
+size, and k is a coefficient related to the specifics (gen-
+erally on the order of 1)9–11. Numerous studies confirm
+that clogs typically form when the orifice size is only
+a few particle diameters, with variation depending on
+material and geometry12–17. The dimensionless orifice-to-
+particle size ratio, D/d, is hence the dominant geometric
+control on clogging15.
+More recent research has shifted toward understanding
+clogging as a stochastic process, focusing on the depen-
+dence of the clogging probability, Pc, on different param-
+eters: particle shape18–21 and properties12,22,23, hopper
+geometry12,24, interstitial fluid25, external loading26,27...
+In general, particles and hopper geometries that promote
+stable arch formation increase clogging likelihood12,21,23,
+whereas fluidization reduces clogging probability25–27.
+We focus on the effect of gravitational acceleration on
+the clogging probability during hopper outflow. (Reduc-
+ing) gravity influences several factors relevant to clogging:
+frictional forces (lowered via lower shear along hopper
+walls)28, reduced confinement29 and packing density near
+the orifice30–32, and cohesion, which may dominate when
+particles’ weight is reduced4,30,32.
+Yet, pioneer work by Dorbolo et al.33 reported that
+gravity has no significant effect on clogging behavior,
+based on hypergravity experiments and mimicking re-
+duced gravity using a 2D analogue. This was confirmed
+by Arévalo et al.34, who used 2D particle-based simula-
+tions across a wide gravity range (10−3gE to 10gE, where
+gE is Earth gravitational acceleration): they observed
+only a weak dependence of clogging on gravity, even
+in microgravity. Experiments and simulations varying
+gravity – both in low gravity (g < gE)35,36 and hyper-
+gravity (g > gE)37–39 – have been conducted to verify
+Beverloo’s prediction that the discharge flow rate scales
+as Q ∝√g6. Although these studies were not primarily
+focused on clogging, they also do not report any change
+in the clogging probability, Pc, with gravity.
+On the contrary, parabolic flight experiments by Reiss
+et al.40 report an increased clogging probability under
+lunar gravity conditions, using regolith simulants. Simi-
+larly, experiments by Ozaki et al.41, conducted in a small
+centrifuge aboard the international space station (ISS),
+point in the same direction: although not focusing on
+1
+
+active drop tower (GTB)
+GTB capsule
+vacuum chamber
+g
+w = m g
+quasi-2D hourglass
+α = 60°
+orifice diameter D
+α = 120°
+regolith simulant
+outflow calibration
+Figure 1. Experimental setup. A quasi-2D hourglass, placed in a vacuum chamber, is installed in the capsule of the active
+drop tower GraviTower Bremen Pro (GTB) (Center of Applied Space Technology and Microgravity (ZARM), Bremen, Germany).
+A camera records the hourglass discharge through the chamber window; a typical image recorded is shown in the center panel,
+featuring regolith simulant JSC-1A and an orifice diameter D = 10 mm. The quasi-2D hourglass is equipped with two hopper
+angles, α = 60° (upper chamber here) and α = 120° (lower chamber).
+clogging, more cohesive materials had to be excluded
+from the flow rate analysis – notably lunar regolith sim-
+ulant FJS-1 – due to frequent clogging events41.
+Finally, a third line of evidence suggests that low
+gravity might actually reduce clogging probability. Two
+critical factors influencing Pc are the particles packing
+density25,42 and confinement pressure28,43,44: reducing
+pressure27,43 or density42 near the outlet (for example
+by a well-placed obstacle28,42,45), leads to reducing Pc .
+In low gravity, experiments using hourglass-type hoppers
+have shown that granular materials pack less densely near
+the outlet31,41, and the reduction in particle weight leads
+to lower confinement pressure. These factors together
+suggest that a decrease in gravity may result in a lower
+clogging probability.
+Such contradictory results reveal a fundamental gap in
+our understanding of how reduced gravity affects granu-
+lar flows2–4,32,46. This knowledge gap has contributed to
+operational challenges and, in some cases, failures during
+past space exploration missions47–56. To avoid repeat-
+ing mistakes of the past, it is essential to understand
+how experimental results obtained under Earth gravity
+can be scaled to low gravity environments57–60. This
+understanding is critical for designing technologies and
+missions targeting any regolith-covered space body.
+We conduct a hopper discharge experiments under
+Earth and Moon gravity conditions, using the Gravi-
+Tower Bremen Pro (GTB) at the ZARM drop tower in
+Bremen, Germany61 (see Fig. 1). The setup consists of a
+quasi-2D hourglass, placed in vacuum to ensure a homo-
+geneous flow and avoid “ticking hourglass” instabilities62.
+To explore the influence of hopper geometry, we select
+two hopper angles, 60◦and 120◦, positioned well below
+and above the known transition angle12,63, αc = 75◦. We
+use different lunar regolith simulants: crushed basalt,
+JSC-1A and LHS-2E (cf. Methods).
+To characterize
+these materials, we propose an in-bulk definition of the
+granular Bond number, which enables to compare widely
+different and heterogeneous materials across various grav-
+itational accelerations. Our results reveal a significant
+shift in clogging probability under reduced gravity, with
+the minimum clogging-free orifice diameter increasing by
+up to an order of magnitude. As our results show that
+scaling predictions based only on gravity fail to capture
+the full complexity of granular flows. We instead propose
+to use the granular Bond number, which incorporates
+both gravitational effects and intrinsic material proper-
+ties, hence reconciling previous contradictory results and
+providing a unified framework to characterize granular
+flow in any gravitational environment.
+RESULTS
+The granular Bond number
+The main dimensionless number identifying gravity’s
+effect on granular flow is the granular Bond number,
+B, defined as ratio of flow-inhibiting (cohesive) to flow-
+inducing forces,
+B = Fcohesive
+Fgravity
+.
+(1)
+It defines how flowable or cohesive a granular material is,
+by quantifying the relevance of interparticle attractive
+forces. Inspired by the study of fluids (where B is the
+ratio of flow-inducing gravity versus surface tension64),
+the granular version of B suffers from the difficulty to
+quantify cohesive forces in granular media, notably in
+highly heterogeneous materials.
+One possible approximation is to equate B with the
+ratio of theoretical van der Waals (vdW) forces between
+neighboring particles to a particle’s weight under Earth
+gravity65–67. Then, if the vdW forces are limited by
+the particles asperities, B ∝g/d3 (cf. Fig. 2 inset)65,67.
+However, for highly heterogeneous granular materials,
+with a broad particle size distribution and highly non-
+spherical shapes, akin to our regolith simulants, such
+2/15
+
+glass
+basalt
+JSC-1A
+LHS-2E
+0
+2
+4
+6
+0.16
+0.24
+0.29
+0.89
+0.99
+1.45
+1.73
+5.39
+granular Bond number B(g)
+Earth gravity
+Moon gravity
+0
+50
+100 150 200
+0
+5
+10
+d50 /µm
+B(g)
+Earth
+Moon
+Figure 2. Granular Bond numbers versus gravity (Earth
+and Moon) for multiple granular materials. The values for
+B are based on Eq. 2; details on σc are given in the Methods
+section. In the inset, B is plotted versus the median diameter
+(d50) for the granular materials tested; the theoretical estimates
+(lines) are fits for B ∝1/d3.
+theoretical characterization might diverge significantly
+from reality.
+We propose a new approach to rescaling Earth-
+measured data for predicting granular behavior in space,
+based on in-bulk characterization of cohesive interpar-
+ticle forces in granular materials, Fc, measured using
+the pressure drop during fluidization measurement66–70.
+(The reader is referred to the Methods section for a de-
+tailed description of the measurement procedure of B.)
+To fluidize a granular bed, the drag force exerted by the
+fluidization air flow must balance the particles’ weight
+per area, mg/A (m being the sample’s mass, A the bed’s
+section area). Once the pressure drop across the powder
+bed ∆P ≥mg/A, the bed becomes fluidized.
+When measuring ∆P between fluidization and de-
+fluidization (∆Pup and ∆Pdown, respectively), the hys-
+teresis corresponds to the supplementary pressure needed
+for the air flow to break the cohesive bons between par-
+ticles. This hysteresis has been called a granular ten-
+sile strength69, σt, as it provides a quantification of
+the intrinsic global cohesion within the granular sample,
+Fc ∼(∆Pup −∆Pdown) = σt. Therefore, we define the
+granular Bond number as
+B =
+σt
+δ(mg/A),
+(2)
+where δ is the portion of the powder bed that is
+fluidized67. Resulting B(g) are given in Figure 2 for our
+three lunar regolith simulants. The same measurement
+is also conducted on spherical glass beads for the sake
+of comparison (borosilicate glass particles of diameter
+70-110 µm from Cospheric).
+In Figure 2, the effect of the shift from Earth to Moon
+gravity on the predominance of cohesive forces in granular
+materials is obvious: when gravity is reduced, cohesive
+forces become predominant, and B strongly increases.
+Quantitatively, for all granular materials tested, we ob-
+serve that B increases by one order of magnitude when
+shifting from Earth gravitational acceleration, gE, to
+that on the Moon, gL. On-ground as on the Moon, par-
+ticle diameter has a strong impact on cohesion force,
+with B diverging at d →0 (Fig. 2 inset).
+Note that
+B = O(10) ≫1 happens at d ≈20 µm in gE, while it is
+already reached at d ≈40 µm in gL: the predominance
+of cohesive forces in low gravity results in a shift of cohe-
+sive behavior to larger diameters, i.e., the same material
+appearing more cohesive.
+Flowing and clogging
+Clogging is a critical factor in granular hopper flow. It
+results from local jamming of the granular material above
+the hopper orifice15. In part due to its high relevance
+for industrial applications, extensive work has been done
+to predict clogging in hoppers; important parameters
+include the orifice-to-particle size ratio, D/d, and of the
+granular packing fraction, φ19,41,71.
+To investigate the effect of gravity on clogging, we con-
+duct experiments on our three lunar regolith simulants
+(crushed basalt, JSC-1A, LHS-2E) for hourglasses of ori-
+fice diameter D from 1 mm to 20 mm. Let us use the
+case of D = 10 mm to illustrate the different behaviors
+observed.
+In Figure 3, we see frames taken at the final instant
+of an experiment.
+All hopper have a diameter D =
+10 mm and angle α = 60◦; the top row is for experiments
+conducted in Earth gravity, gE, and the bottom row
+in Moon gravity, gL. The simulants display strikingly
+distinct behaviors: while basalt flows consistently in both
+Earth and lunar gravity, JSC-1A flows in gE but clogs
+in lunar gravity, and LHS-2E clogs even under Earth
+gravity conditions.
+Systematic measurements across different orifice sizes,
+shown in Figure 4, confirm that reduced gravity increases
+clogging risk, with clogging already occurring at smaller
+orifice diameter in lunar gravity than on Earth. The
+critical orifice size at which clogging appears actually
+increases by approximately one order of magnitude be-
+tween gE and gL. Between the extremes of free flow
+and clogging, a transition region is observed, where the
+behavior varies with each iteration. Granular clogging
+being a statistical process, the clogging probability, Pc,
+decreases smoothly with increasing orifice width.
+For a single experiment, results can be plotted as the
+clogging probability against orifice-to-particle size ratio,
+D/d. The median diameter (d50) is used as representative
+of the particle diameter d. The transition is modeled with
+a normal cumulative distribution function, expressed in
+3/15
+
+basalt, Earth gravity
+A
+JSC-1A, Earth gravity
+B
+LHS-2E, Earth gravity
+C
+JSC-1A, lunar gravity
+E
+basalt, lunar gravity
+D
+LHS-2E, lunar gravity
+F
+Figure 3.
+Last instant of hopper flow experiment for different lunar regolith simulants, under Earth and Moon
+gravitational accelerations. Pictures are taken after 2.3 s in Earth gravity (A, B, C) and after 2.3 s, at the end of the lunar gravity
+phase (D, E, F), for the material indicated below each picture. Note that in D, the basalt is still flowing at the end of the lunar
+gravity period. The hopper geometry is the same in all frames: orifice width of 10 mm, hopper angle α = 60◦.
+terms of the error function as
+yµ,σ(x) = 1
+2
+
+1 −erf
+x −µ
+σ
+√
+2
+
+.
+(3)
+We plot the clogging probabilities for three different
+cases in Figure 5: JSC-1A for hopper angles α = 60◦
+and α = 120◦, and LHS-2E, α = 120◦. We present the
+Pc(D/d50) graphs only for these selected cases, because
+for LHS-2E in the 60° hopper, the limited orifice sizes
+tested does not provide sufficient precision within the
+relevant diameter range. The basalt samples were tested
+exclusively with a 10 mm orifice, preventing an analysis
+of orifice diameter dependence.
+For all three cases, lunar gravity entails a shift of the
+transition region (represented by a black arrow in Fig. 5):
+in gL, clogging happens at larger D/d50, i.e., clogging
+already happens at larger orifice.
+Comparing Figures 5A and 5B, we observe that the
+shift in clogging behavior varies very little with hopper
+geometry. However, the low-gravity-induced shift for
+LHS-2E (Fig. 5C) – a material with higher cohesion, see
+Fig. 2 – is smaller than that of JSC-1A at equivalent
+hopper angle (Fig. 5B).
+This can be attributed to the intrinsic cohesion of
+LHS-2E already being significant under Earth gravity. In
+contrast, JSC-1A appears to reach the point where cohe-
+sion becomes dominant (typically around B ≈1) within
+the tested gravity range, i.e., between gE and gL. This
+behavior suggests the presence of a material-dependent
+critical gravity threshold, beyond which granular proper-
+ties, such as packing fraction and flow stability, undergo
+significant changes.
+4/15
+
+material
+gravity
+orifice size (mm)
+1
+2
+4
+6
+8
+10
+20
+LHS-2E
+Earth
+1
+1
+1
+0
+Moon
+1
+1
+1
+0
+JSC-1A
+Earth
+1
+0
+0
+0
+Moon
+1
+0.67
+basalt
+Earth
+0
+Moon
+0
+60° hopper angle
+material
+gravity
+orifice size (mm)
+1
+2
+4
+6
+8
+10
+20
+LHS-2E
+Earth
+1
+1
+0.80
+0
+Moon
+1
+1
+1
+0
+JSC-1A
+Earth
+1
+0.75
+0
+0
+Moon
+1
+0.33
+basalt
+Earth
+0
+Moon
+0
+120° hopper angle
+1
+always clogs
+(Pc = 1)
+expected
+to clog
+Pc
+at least once
+(0 < Pc < 1)
+expected
+to flow
+0
+free flowing
+(Pc = 0)
+Figure 4. Hopper clogging probability, Pc: free flowing (Pc = 0); clogged in at least one repetition (0 < Pc < 1); or clogged at
+each repetition (Pc = 1). Clogging statistics for all three materials studied (regolith simulants LHS-2E, JSC-1A and basalt beads),
+for varying orifice sizes D ∈[1, 2, 4, 6, 8, 10, 20] mm, at funnel angles 60° (left) and 120° (right), and for Earth and Moon effective
+gravitational acceleration. Cells left white are untested; cells with lighter hue are untested but extrapolated from neighboring
+cases.
+0
+100
+200
+300
+0
+0.2
+0.4
+0.6
+0.8
+1
+low gravity
+induced shift
+A
+orifice-to-particle size ratio D/d50
+clogging probability Pc
+JSC-1A (60° hopper angle)
+Earth
+Moon
+0
+100
+200
+300
+B
+orifice-to-particle size ratio D/d50
+JSC-1A (120° hopper angle)
+Earth
+Moon
+0
+100
+200
+300
+400
+orifice-to-particle size ratio D/d50
+C
+LHS-2E (120° hopper angle)
+Earth
+Moon
+Figure 5. Cumulative clogging probability as a function of orifice-to-particle size ratio. The clogging probabilities are
+plotted for results in Earth and Moon effective gravitational acceleration, for regolith simulants (A,B) JSC-1A and (C) LHS-2E,
+and hopper angles of (A) 60° and (B,C) 120°. Note the change in x-axis scale in (C). Black arrows represent the shift in clogging
+probability solely due to a change in effective g. The corresponding fit parameters and materials’ particle size distributions are
+provided in the Methods section (Tab. 3). Shaded areas indicate tolerance bands, which accept relative average deviations of
+2/3 per data point; details in the Methods section.
+Clogging state diagram
+Clogging is inherently probabilistic. It can be modeled us-
+ing statistical distributions, and clogging state diagrams
+have been proposed to map Pc as a function of orifice
+size, hopper angle, and tilt72–74. A critical factor across
+many of these studies is the local particle density and
+pressure in the outlet region, which determines whether
+stable clogging arches can form42,43.
+Increasing the pressure on the granular bed tends
+to increase Pc75, partly due to enhanced interparticle
+friction28; one might instinctively reason that low grav-
+ity, by reducing particles’ weight, reduces confinement
+pressure, hence Pc. However, we have seen that reducing
+gravity increases Pc. We now rationalize this observation
+by including interparticle cohesion in our analysis.
+In low gravity, cohesive interparticle forces, which
+might otherwise be insignificant compared to particles’
+weight, become predominant. This regime shift is cap-
+tured by the granular Bond number, as defined above
+by measuring in-bulk granular cohesion. In other words,
+there exists a Bond number threshold that separates two
+regimes: one where interparticle cohesive forces domi-
+nate, and another one, where gravity dominates.
+This behavior is qualitatively visible in Figure 6: for
+the same material and geometry, clusters of particles
+form during free fall in low gravity, whereas the flow
+5/15
+
+Moon gravity
+Earth gravity
+Figure 6. Illustration of qualitatively different flow in Earth
+vs. Moon gravity.
+The same material (LHS-2E) and setup
+(hourglass with 20 mm orifice and hopper angle 60°) are used
+in Earth (left) and Moon (right).
+remains more homogeneous under Earth gravity.
+With this interpretation, Figure 5 can be understood as
+showing the effect of the Bond number rather than gravity
+alone. Accordingly, we plot the clogging behavior as a
+function of orifice-to-particle size ratio and Bond number
+in Figure 7. To enable a more meaningful comparison
+between materials, the d50 is used for scaling; we discuss
+this rationale and its implications below.
+A general
+trend emerges from this representation, as all tested
+materials, in both Earth and Moon gravity, collapse onto
+a consistent behavior.
+As shown in Figure 5, the clogging probability for a
+given material and gravitational acceleration (i.e., a given
+B) can be modeled by a cumulative distribution function
+(Eq. 3). Lowering gravity, which effectively increases B,
+shifts the probability to larger size ratios. Thus, the
+parameter µ, which describes the probability drop, can
+be modeled as B-dependent.
+To model µ(B), we propose the function µ(B) = a ·
+log10(B) + b. This form is chosen because it increases
+monotonically, reflecting the transition from clogged to
+free-flowing states (see e.g. Fig. 5), and its slope decreases
+with B, as suggested by the data. Moreover, the function
+remains unbounded, avoiding unphysical constraints at
+large B, where clogging may still occur due to cluster
+formation despite high size ratios.
+Including µ(B) in Eq. 3 leads to Equation 4, which
+describes the phase limits in our clogging state diagrams
+(Figs. 7 and 8):
+Pc(B) = 1
+2
+
+1 −erf
+x −(a · log10(B) + b))
+σ ·
+√
+2
+
+. (4)
+The fit parameters (a, b, and sigma) used are given in
+Tab. 3.
+A key challenge in predicting granular flow-behavior
+lies in selecting an appropriate characteristic length scale.
+For monodisperse samples, the particle diameter pro-
+0
+100
+200
+300
+400
+0
+2
+4
+6 A
+oriﬁce-to-particle size ratio D/d50
+granular Bond number B
+60° hopper angle
+0
+0.2
+0.4
+0.6
+0.8
+1
+Pc
+0
+100
+200
+300
+400
+0
+2
+4
+6 B
+basalt
+JSC-1A
+LHS-2E
+Earth / Moon
+/
+oriﬁce-to-particle size ratio D/d50
+granular Bond number B
+120° hopper angle
+0
+0.2
+0.4
+0.6
+0.8
+1
+Pc
+Figure 7.
+Clogging state diagram.
+Phase limits (col-
+ored background) are given by Eq. 4 (fit parameters for both
+datasets are given in Tab. 1).
+vides an obvious choice; but for polydisperse materials,
+the choice becomes less evident. In particular, clogging
+behavior may be influenced disproportionately by either
+very large particles, which can block the orifice geometri-
+cally, or very small particles, where cohesion dominates,
+forming clusters that increase the effective particle size
+and increase the probability to form stable arches.
+While we use the median particle size, d50, to normal-
+ize D, this may not be the most representative scale.
+To address this, we replot the state diagram in Fig. 8,
+but include horizontal error bars reflecting the particle
+diameter distribution, from d10 to d90. This approach
+Table 1. Fit parameters for clogging diagram phase limits.
+Numerical values of fit parameters for Eq. 4 (a, b and σ), as
+plotted in Figs. 7 and 8.
+hopper angle
+a
+b
+σ
+60°
+241.5
+173.7
+41.8
+120°
+230.6
+185.0
+19.3
+6/15
+
+reveals how polydispersity blurs the boundaries between
+flow regimes, offering a more nuanced picture.
+Although working with real-life granular materials
+complicates modeling efforts compared to idealized sys-
+tems (typically, monodisperse spherical glass beads), ac-
+counting for such complexity is essential to developing
+scaling laws relevant to practical applications. Our re-
+sults show that, despite these complexities, the proposed
+Bond number framework remains robust across materi-
+als with diverse physical properties. This highlights the
+need to consider not only geometric factors but also the
+evolving mechanical stability of the granular assembly
+under varying gravity conditions.
+A
+100
+101
+102
+103
+0
+2
+4
+6
+oriﬁce-to-particle size ratio D/d
+granular Bond number B
+60° hopper angle
+0
+0.2
+0.4
+0.6
+0.8
+1
+Pc
+B
+100
+101
+102
+103
+0
+2
+4
+6
+oriﬁce-to-particle size ratio D/d
+granular Bond number B
+120° hopper angle
+0
+0.2
+0.4
+0.6
+0.8
+1
+Pc
+Figure 8. Clogging state diagram including range of poly-
+dispersity in granular systems. Each data point shows
+D/d50 (including all materials and gravity conditions); horizon-
+tal error bars indicate the range of particle size distribution,
+from D/d90 (lower bound) to D/d10 (upper bound).
+In summary, our results point to a clear physical mech-
+anism underlying the observed behavior. As previously
+demonstrated by D’Angelo et al.30,32, the packing frac-
+tion associated with the jamming transition decreases
+when shifting from Earth gravity to reduced gravity.
+Therefore, during granular hopper discharge, although
+reduced gravity leads to lower particle packing near the
+orifice – as previously reported by Reiss and Walter and
+Ozaki et al.31,41 – this does not necessarily correspond
+to a decreased clogging probability. Instead, the gran-
+ular packing is already mechanically stable at reduced
+packing density, allowing clogging to occur even under
+looser configurations.
+DISCUSSION
+By testing multiple lunar regolith simulants under Earth
+and Moon gravitational accelerations, using an active
+drop tower, we demonstrate that reduced gravity signifi-
+cantly increases the clogging risk, challenging previous
+findings33,34. Across all materials and hopper geometries
+tested, we find a consistent shift toward higher clog-
+ging probability in low gravity. Specifically, we observe
+a gravity-induced shift in the critical outlet size below
+which clogging occurs, by up to one order of magnitude.
+Importantly, the extent of the gravity-induced shift
+depends on the intrinsic material properties. We find
+that this shift is governed by cohesion, σc (measured
+via pressure overshoot during fluidization, see Methods),
+More precisely, it is the relative balance between material
+cohesion and particles’ weight under gravity that controls
+its behavior. This points directly to the Bond number, as
+defined earlier, as the relevant dimensionless parameter
+for scaling results between Earth and low gravity.
+We hypothesize that a material-dependent critical grav-
+ity threshold governs the transition in granular behavior,
+beyond which properties such as packing fraction and flow
+stability change significantly. Typically, LHS-2E exhibits
+substantial intrinsic cohesion already at Earth gravity,
+whereas JSC-1A appears to enter a cohesion-dominated
+regime within the tested gravity range, highlighting the
+interplay between gravity and material-specific cohesive
+forces.
+Previous studies reporting no significant effect of grav-
+ity on clogging probability33,34 can be reconciled with
+experiments reporting contradictory findings31,40,41, in-
+cluding the ones presented here, in light of our cur-
+rent understanding of the role of interparticle cohesive
+forces. When studying the behavior of granular media,
+the straightforward interpolation of results from high
+to low gravity fails (where high and low correspond to
+above and below gE, respectively). It fails because at
+sufficiently low gravity, the balance of forces within the
+granular particles shifts: cohesive interparticle forces be-
+come predominant over particles’ weight, leading to a
+transition in the macroscopic flow behavior. In low grav-
+ity, particles have been observed to adhere more strongly
+to each other, form clusters76, exhibit reduced packing
+efficiency30, and show increased resistance to flow32. As
+it is well established that cohesive particles have a higher
+tendency to clog during hopper discharge22, it follows
+that the same material, behaving more cohesively under
+low gravity, also exhibit an increased clogging probabil-
+ity. This effect has been clearly observed in low-gravity
+experiments involving cohesive granular materials31,40,41,
+particularly those containing fine particles where cohe-
+7/15
+
+sion dominates over gravity. In contrast, experiments
+and simulations where interparticle cohesion is absent34
+or minimal33 understandably report no such increase in
+clogging.
+Our results show that the transition to cohesion-
+dominated behavior depends not only on gravity but
+also on material properties and particle size distribution.
+This has important implications for granular flow pre-
+diction in space applications, but also offers a model
+system for understanding highly cohesive materials, here
+on Earth. Such materials being used in numerous in-
+dustries – e.g., pharmaceuticals, food, manufacturing,
+construction, advancing our understanding of highly co-
+hesive granular materials promises large ecological and
+economic benefits.
+METHODS
+Partial gravity platform
+Lunar gravity is generated with the GraviTower Bremen
+Pro (GTB) at the Center of Applied Space Technology
+and Microgravity (ZARM) (Bremen, Germany). The
+GTB is an active drop tower, meaning that the capsule
+is not dropped but continuously accelerated61,77,78. This
+controlled acceleration makes it possible to simulate par-
+tial gravity. The acceleration profile over one flight is
+shown in Figure 9. The full acceleration profile for a
+single flight is shown in Figure 9. The flight begins with
+an upward acceleration phase, during which the experi-
+mental capsule (Fig. 1A) reaches a peak acceleration of
+approximately 3gE. This is followed by a stable phase
+of reduced gravity, during which the capsule experiences
+an acceleration equivalent to lunar gravity for approx-
+imately 2.3 s. The flight concludes with a deceleration
+phase, which mirrors the launch acceleration.
+In this experimental campaign using the GTB, the
+average effective gravitational acceleration, g, achieved
+during individual flights varied between 0.186gE and
+0.207gE. The typical standard deviation for a single
+flight is 0.06gE. As shown in the Moon gravity closeup
+in Figure 9B, a dominant oscillation is observed at a
+frequency of 9.5 ± 0.5 Hz. This oscillation is the main
+contributor to the standard deviation.
+While vibrations can enhance the flow of granular
+materials26, the increased clogging probability and sig-
+nificant outflow rate reduction remain clearly observed
+in our data. Therefore, the oscillatory component of g
+is not considered critical for the interpretation of our
+results; it may suggest that the issues discussed here are
+even more pronounced under ideal, vibration-free lunar
+gravity conditions.
+Experimental setup
+The hourglasses used in this experiment are machined
+from aluminum, with glass windows are glued to the
+front and back.
+Internal pressure is regulated inside
+Moon gravity
+−1
+0
+1
+2
+3
+0
+1
+2
+3
+gL/gE
+A
+time t /s
+normalized acceleration g/gE /m s−1
+0
+0.5
+1
+1.5
+2
+2.5
+0
+0.1
+0.2
+0.3
+0.4
+gL/gE
+B
+time t /s
+normalized acceleration g/gE /m s−1
+Figure 9.
+Effective acceleration during a typical GTB
+Moon gravity test. (A) Effective acceleration, g, during a full
+GTB cycle, normalized by Earth gravity, gE. The phase in
+lunar gravity, gL, (orange shaded background) is framed by
+an acceleration and a deceleration phase. (B) Closeup of g
+during the lunar gravity phase (orange shaded background);
+true lunar gravity (gL/gE = 0.165, normalized by Earth gravity)
+is given for reference.
+the hourglasses via a borehole covered by a wire mesh
+(mesh 120, 125 µm spacing) to prevent particle loss. Each
+hourglass measures 20 cm in length, 18 cm in width, and
+1 cm in thickness. Many versions of the hourglass with
+orifice sizes, D, in the range from 1 mm to 20 mm have
+been produced. The two compartments of the hourglass
+have hopper angles of 60° and 120° (see Fig. 1), so both
+can be tested with the same hourglass.
+The hourglass is placed inside a vacuum chamber with
+a window.
+A camera records the hourglass through
+the vacuum chamber window at 1000 fps, as shown in
+Figure 10. The experiment is conducted at least three
+times with every set of parameters (material, orifice size,
+hopper angle, gravity).
+Due to spacial limitations, the vacuum pump is not
+connected during GTB flights. The experiment is subse-
+quently conducted at a typical pressure of 5.4 ± 0.1 mbar.
+The pressure is nearly constant throughout each experi-
+8/15
+
+ment, with a leakage rate of 3 · 10−4 mbar s−1.
+A
+GTB
+GTB capsule
+vacuum chamber
+containing hourglass
+B
+chamber window
+camera
+C
+LED panel (behind)
+rotation mechanism
+hourglass
+Figure 10.
+Experimental setup integrated in the GTB.
+(A) Capsule with the experimental setup, placed in the GTB.
+(B) Vacuum chamber with the camera and external support
+systems. (C) View of the hourglass taken from the vacuum
+chamber window (position of the camera).
+Materials
+Two regolith simulants have been tested and compared to
+a sample of crushed basalt (particle size distribution rang-
+ing from 10 µm to 300 µm). The simulants are LHS-2E79
+(commercially available simulant proposed by space re-
+source technologies) and JSC-1A80 (provided by Johnson
+Space Center, Texas).
+The batches of materials used in our analysis were
+specifically characterized. Cumulative particle size dis-
+tribution for the three materials, as well as the median
+diameters, are given in Fig. 11.
+Granular Bond number
+The granular Bond number, B, as defined in Eq. 2, quan-
+tifies the ratio of interparticle (intrinsic) cohesive forces
+versus particles’ weight (extrinsic). It provides a thresh-
+old to distinguish the dominant forces in the granular
+media: if B ≫1, interparticle cohesion dominates; if
+B ≪1, particles’ weight dominates.
+Measuring or calculating cohesive forces in granular
+media can prove difficult, as theoretical predictions re-
+quire simplifying assumptions regarding particle morphol-
+ogy, size distribution, surface properties, among others.
+While the “pull-off force” between individual particles
+can be measured, for example using atomic force mi-
+croscopy (AFM)82, such methods only probe specific
+particle pairs and may not be representative of the entire
+granular sample. This limitation is particularly relevant
+for natural granular materials, such as sand, which are
+typically heterogeneous in both size and composition.
+For such materials, an in-bulk measurement approach is
+more appropriate, as it captures the collective effect of
+interparticle forces and provides an effective value of the
+cohesive force representative of the entire packing.
+One approach to quantifying the effective in-bulk co-
+hesion within a granular sample is through the pressure
+drop measurement across a fluidized bed. By gradually
+increasing (or decreasing) the airflow through the gran-
+ular sample, while recording the pressure drop across
+the bed, one can determine the onset of fluidization (or
+defluidization). At the onset of fluidization, the upward
+drag force exerted by the air balances the weight of the
+granular bed. A characteristic pressure overshoot is typ-
+ically observed just before the material becomes fully
+fluidized or suspended. This overshoot reflects the addi-
+tional force required to overcome interparticle cohesion
+and initiate the transition from a static to a fluidized
+state. The magnitude of this overshoot – recorded as the
+difference between the increasing pressure (Pup) and the
+decreasing pressure (Pdown) – has been referred to as the
+granular tensile strength69 and can serve as an effective
+proxy for the in-bulk cohesive force, Fcohesive, in various
+granular systems.
+Recently, the overshoot in pressure drop measurements
+have been employed to approximate an experimental
+granular Bond number, providing an in-bulk and re-
+peatable method for characterizing cohesion in granular
+media66,67,70. While this approach offers a practical al-
+ternative to particle-scale force measurements, it remains
+based on several assumptions. In particular, most formu-
+lations rely on idealized particle morphologies (typically
+assuming spherical particles) to estimate the coordina-
+tion number and other microstructural parameters.
+Our samples are highly polydisperse and composed
+of non-spherical grains (see Fig.,11), making traditional
+assumptions inappropriate. To avoid introducing such
+assumptions, we propose a definition of the granular Bond
+9/15
+
+0
+200
+400
+600
+0
+20
+40
+60
+80
+100
+d50
+crushed basalt
+A
+particle diameter d /µm
+cumulative distribution
+(in volume-%)
+0
+200
+400
+600
+d50
+JSC-1A
+B
+particle diameter d /µm
+0
+200
+400
+600
+d50
+LHS-2E
+C
+particle diameter d /µm
+Figure 11. Cumulative particle size distributions of regolith simulants. (a) Crushed basalt (d50 = 183 µm); (b) JSC-1A
+(d50 = 57.3 µm); (c) LHS-2E (d50 = 54.5 µm). Microscopies of the materials are given in inset; scale bars all represent 500 µm.
+Data and microscopies reproduced with permission from Ref. [81].
+number, B, based solely on experimentally accessible
+quantities extracted from pressure drop measurements.
+This formulation, particularly inspired by the approach
+of Affleck et al.67, enables direct comparison between
+materials, irrespective of morphology, size distribution,
+and so on.
+We define the effective cohesive stress in the sam-
+ple as the pressure hysteresis observed during fluidiza-
+tion: Fcohesive ∼(Pup −Pdown) = σt.
+This cohesive
+stress is normalized by the effective weight per unit area
+of the fluidized portion of the sample, yielding: Eq. 2:
+B = σt/δ(mg/A). Here, m is the total sample mass,
+g the gravitational acceleration, A the cross-sectional
+area of the bed, and δ the fraction of the sample mass
+that becomes fluidized. The latter is estimated from
+the steady-state pressure drop during fluidization, ∆pSS,
+such that δ = ∆pSS/(mg/A).
+This formulation of B provides a bulk, assumption-
+free metric for cohesion that is directly grounded in
+experimentally observed behavior.
+Pressure drop measurements are conducted on an An-
+ton Paar Modular Compact Rheometer MCR-102, fitted
+with a camera that records the volume occupied by the
+sample to access its global packing density, φ (full de-
+scription of setup is available elsewhere83). A typical
+pressure hysteresis loop is exhibited in Fig. 12. As all
+materials tested are cohesive and polydisperse, we add
+a slow rotation of a four-blades stirrer (or paddle) at
+rotation rate of 5 min−1 to aid homogeneous fluidization
+and make the measurements more reproducible. Note
+that it likely also slightly decreases recorded cohesion;
+therefore it is applied to all samples tested, to allow a
+meaningful comparison.
+From the measured hysteresis loops, we calculate B
+for each sample as a function of gravity (Fig. 2). For
+reference, we also include the values of B obtained for
+a reference sample of borosilicate glass beads (spherical
+particles with diameters in the range 70 µm to 110 µm
+from Cospheric). The corresponding Bond numbers at
+Earth gravity (g = gE) are summarized in Table 2. The
+0
+1
+2
+3
+·10−2
+0
+200
+400
+600
+glass beads
+A
+u /m s−1
+∆p /Pa
+0
+2
+4
+6
+8
+·10−2
+crushed basalt
+B
+u /m s−1
+0
+2
+4
+6
+8
+·10−2
+0
+200
+400
+600
+JSC-1A
+C
+u /m s−1
+∆p /Pa
+0
+2
+4
+6
+8
+·10−2
+LHS-2E
+D
+u /m s−1
+∆Pup
+∆Pdown
+∆PSS = δ(mg/A)
+Figure 12. Pressure drop measurements. The pressure
+drop across the granular bed, ∆p, is measured using an Anton
+Paar MCR-102, with a slow paddle rotation (5 min−1) to ensure
+homogeneous fluidization across all materials.
+average particle diameter d used for normalization is the
+median diameter, d50, also reported in Table 2.
+It is important to note that the zero-air-flow point
+(∆p = 0) is critical in this analysis, as it anchors the
+effective weight-based normalization (δ) and therefore
+defines the baseline for evaluating the cohesive contribu-
+tion.
+Clogging probability analysis
+Every recorded video is investigated for clogging. An
+iteration is counted as clogged, if the material stops
+falling into the bottom compartment and if the orifice is
+blocked by material in the upper chamber. The number
+of clogged iterations were counted and divided by the full
+number of iterations. The resulting number is interpreted
+as clogging probability, Pc. Every hourglass was recorded
+10/15
+
+Table 2. Parameters for granular materials studied. For
+each material, we give the median diameter, d50, the cohesion
+σt as measured by pressure drop measurement, and granular
+Bond numbers for Earth and Moon gravity, B(gE) and B(gL),
+respectively.
+material
+d50 /µm
+σt /Pa
+B(gE)
+B(gL)
+glass beads
+90
+103
+0.16472
+0.99443
+crushed basalt
+183
+113
+0.23995
+1.4486
+JSC-1A
+57.3
+107
+0.28606
+1.7269
+LHS-2E
+54.5
+280
+0.89228
+5.3866
+at least three times in each gravity, Moon and Earth.
+The clogging probability is plotted against the orifice-
+to-particle size ratio in Fig. 5. For better visualization of
+the difference between lunar gravity und earth gravity,
+a normal error function is fitted by a least-square-fit to
+the data points. The tolerance bands accept a maximum
+summed deviation of data and fit of N · 2
+3, where N is
+the number of data points. Obviously, this fit is rather
+qualitative, because of its translation invariance, due to
+the spaces between the measured orifice sizes. The fit
+parameters are shown in the table below.
+Table 3. Fit parameters for clogging probability analysis.
+used in Fig. 5 based on Eq. 3 hopper corresponds to the hop-
+per angle use din the experiments analyzed.
+Earth
+Moon
+material (hopper)
+µE
+σE
+µL
+σL
+JSC-1A (60°)
+26.2
+2.3
+186.9
+28.1
+JSC-1A (120°)
+41
+9.1
+167.4
+15.2
+LHS-2E (120°)
+202.5
+22.5
+275.4
+23.1
+REFERENCES
+[1]
+I. Zuriguel and A. Garcimartín. “Statistical Me-
+chanics of Clogging”. In: Encyclopedia of Com-
+plexity and Systems Science. Ed. by Robert A.
+Meyers. Berlin, Heidelberg: Springer Berlin Heidel-
+berg, 2020, pp. 1–32. isbn: 978-3-642-27737-5. doi:
+10.1007/978-3-642-27737-5_746-1.
+[2]
+R. A. Wilkinson et al. “Granular materials and
+the risks they pose for success on the Moon
+and Mars”. In: AIP Conference Proceedings 746.1
+(2005), pp. 1216–1223. doi: 10.1063/1.1867248.
+[3]
+P. Chaikin, N. Clark, and S. Nagel. “Grand Chal-
+lenges in Soft Matter and Opportunities for Mi-
+crogravity Research”. In: Proceedings of a NASA
+Glenn Research Center virtual meeting at 2020
+American Physical Society (APS) March Meet-
+ing. NASA/CP-20205010493. Virtual Event, 2020.
+url: https://ntrs.nasa.gov/api/citations/
+20205010493 / downloads / CP - 20205010493 %
+20Final.pdf.
+[4]
+P. Sánchez et al. “Effects of reduced gravity on
+the granular fluid-solid transition: under-explored
+forces can dominate soft matter behaviors”. In:
+Preprint (2023). doi: 10 . 48550 / arXiv . 2307 .
+03673.
+[5]
+Jessica Flahaut et al. “Scientific perspectives on
+lunar exploration in Europe”. In: npj Microgravity
+9.1 (2023), p. 50. doi: 10.1038/s41526- 023-
+00298-9.
+[6]
+W.A. Beverloo, H.A. Leniger, and J. van de Velde.
+“The flow of granular solids through orifices”. In:
+Chemical Engineering Science 15.3 (1961), pp. 260–
+269. doi: 10.1016/0009-2509(61)85030-6.
+[7]
+A. W. Jenike. “Steady Gravity Flow of Frictional-
+Cohesive Solids in Converging Channels”. In: Jour-
+nal of Applied Mechanics 31.1 (1964), pp. 5–11.
+doi: 10.1115/1.3629571.
+[8]
+D.M. Walker. “An approximate theory for pressures
+and arching in hoppers”. In: Chemical Engineering
+Science 21.11 (1966), pp. 975–997. doi: 10.1016/
+0009-2509(66)85095-9.
+[9]
+Graham J Weir. “The intrinsic cohesion of granular
+materials”. In: Powder Technology 104.1 (1999),
+pp. 29–36. doi: 10.1016/S0032-5910(98)00220-
+4.
+[10]
+César A. Calderón et al. “Correlations between
+flow rate parameters and the shape of the grains
+in a silo discharge”. In: Powder Technology 320
+(2017), pp. 43–50. issn: 0032-5910. doi: 10.1016/
+j.powtec.2017.07.004.
+[11]
+J. R. Darias, Marcos A. Madrid, and Luis A. Pug-
+naloni. “Differential equation for the flow rate of
+discharging silos based on energy balance”. In: Phys.
+Rev. E 101 (5 2020), p. 052905. doi: 10.1103/
+PhysRevE.101.052905.
+[12]
+Kiwing To, Pik-Yin Lai, and H. K. Pak. “Jamming
+of Granular Flow in a Two-Dimensional Hopper”.
+In: Phys. Rev. Lett. 86 (1 2001), pp. 71–74. doi:
+10.1103/PhysRevLett.86.71.
+[13]
+Kiwing
+To.
+“Jamming
+transition
+in
+two-
+dimensional
+hoppers
+and
+silos”.
+In:
+Phys.
+Rev. E 71 (6 2005), p. 060301. doi: 10.1103/
+PhysRevE.71.060301.
+[14]
+Iker Zuriguel et al. “Jamming during the discharge
+of grains from a silo described as a percolating
+transition”. In: Phys. Rev. E 68 (3 2003), p. 030301.
+doi: 10.1103/PhysRevE.68.030301.
+11/15
+
+[15]
+Iker Zuriguel et al. “Jamming during the discharge
+of granular matter from a silo”. In: Phys. Rev. E
+71 (5 2005), p. 051303. doi: 10.1103/PhysRevE.
+71.051303.
+[16]
+J. Tang and R. P. Behringer. “How granular ma-
+terials jam in a hopper”. In: Chaos: An Interdisci-
+plinary Journal of Nonlinear Science 21.4 (2011),
+p. 041107. doi: 10.1063/1.3669495.
+[17]
+Lou Kondic. “Simulations of two dimensional hop-
+per flow”. In: Granular Matter 16.2 (2014), pp. 235–
+242. doi: 10.1007/s10035-013-0462-4.
+[18]
+Bo Fan et al. “Effect of Particle Shape on the
+Flow of an Hourglass”. In: Phys. Rev. Lett. 133
+(5 2024), p. 058201. doi: 10.1103/PhysRevLett.
+133.058201.
+[19]
+Ahmed Hafez et al. “The effect of particle shape
+on discharge and clogging”. In: Scientific Reports
+11.1 (2021), p. 3309. doi: 10.1038/s41598-021-
+82744-w.
+[20]
+Zemin Qiu et al. “Particle shape and clogging in
+fluid-driven flow: A coupled CFD-DEM study”. In:
+Powder Technology 437 (2024), p. 119566. doi:
+10.1016/j.powtec.2024.119566.
+[21]
+Ezequiel Goldberg, C Manuel Carlevaro, and Luis
+A Pugnaloni. “Clogging in two-dimensions: effect
+of particle shape”. In: Journal of Statistical Me-
+chanics: Theory and Experiment 2018.11 (2018),
+p. 113201. doi: 10.1088/1742-5468/aae84b.
+[22]
+Toshihiko Umekage et al. “Numerical simulation
+for blockage of cohesive particles in a hopper using
+the distinct element method and its correlation
+with experimental results of real cohesive granu-
+lar materials”. In: Advanced Powder Technology
+9.4 (1998), pp. 331–344. doi: 10.1016/S0921-
+8831(08)60564-6.
+[23]
+Ali Ahmadi and Ehsan Seyedi Hosseininia. “An
+experimental investigation on stable arch formation
+in cohesionless granular materials using developed
+trapdoor test”. In: Powder Technology 330 (2018),
+pp. 137–146. doi: 10.1016/j.powtec.2018.02.
+011.
+[24]
+C. C. Thomas and D. J. Durian. “Fraction of Clog-
+ging Configurations Sampled by Granular Hopper
+Flow”. In: Phys. Rev. Lett. 114 (17 2015), p. 178001.
+doi: 10.1103/PhysRevLett.114.178001.
+[25]
+Juha Koivisto and Douglas J. Durian. “The sands
+of time run faster near the end”. In: Nature Com-
+munications 8.1 (2017), p. 15551. doi: 10.1038/
+ncomms15551.
+[26]
+A. Janda et al. “Unjamming a granular hopper
+by vibration”. In: Europhysics Letters 87.2 (2009),
+p. 24002. doi: 10.1209/0295-5075/87/24002.
+[27]
+Celia Lozano et al. “Breaking Arches with Vibra-
+tions: The Role of Defects”. In: Phys. Rev. Lett. 109
+(6 2012), p. 068001. doi: 10.1103/PhysRevLett.
+109.068001.
+[28]
+Celia Lozano et al. “Flow and clogging in a silo
+with an obstacle above the orifice”. In: Phys. Rev.
+E 86 (3 2012), p. 031306. doi: 10.1103/PhysRevE.
+86.031306.
+[29]
+Riccardo Artoni et al. “Self-diffusion in inhomoge-
+neous granular shearing flows”. In: Phys. Rev. E
+106 (3 2022), p. L032901. doi: 10.1103/PhysRevE.
+106.L032901.
+[30]
+O. D’Angelo et al. “Granular piston-probing in mi-
+crogravity: powder compression, from densification
+to jamming”. In: npj Microgravity 8 (2022), p. 48.
+doi: 10.1038/s41526-022-00235-2.
+[31]
+P. Reiss and U. Walter. “Compaction of Lunar
+Regolith Simulants under Reduced Gravity”. In:
+Proceedings of the European Planetary Science
+Congress 2013. Vol. 8. London, United Kingdom,
+2013, EPSC2013–431. url: http : / / meetings .
+copernicus.org/epsc2013.
+[32]
+“Granular Jamming and Rheology in Microgravity”.
+In: (2025). [preprint].
+[33]
+S. Dorbolo et al. “Influence of the gravity on the dis-
+charge of a silo”. In: Granular Matter 15.3 (2013),
+pp. 263–273. doi: 10.1007/s10035-013-0403-2.
+[34]
+Roberto Arévalo et al. “Role of driving force on
+the clogging of inert particles in a bottleneck”. In:
+Phys. Rev. E 89 (4 2014), p. 042205. doi: 10.1103/
+PhysRevE.89.042205.
+[35]
+A. Brucks et al. “Effect of Reduced-Gravity Con-
+ditions on the Flowability of Granular Media”. In:
+Earth & Space 2008. 2008, pp. 1–8. doi: 10.1061/
+40988(323)9.
+[36]
+P. G. Hofmeister, J. Blum, and D. Heißelmann.
+“The Flow Of Granular Matter Under Reduced-
+Gravity Conditions”. In: AIP Conference Proceed-
+ings 1145 (2009), pp. 71–74.
+[37]
+T. Le Pennec et al. “Effect of gravity on mass
+flow rate in an hour glass”. In: Powder Technology
+85.3 (1995), pp. 279–281. doi: 10.1016/0032-
+5910(96)80151-3.
+[38]
+J.C. Mathews and Wei Wu. “Model tests of silo
+discharge in a geotechnical centrifuge”. In: Powder
+Technology 293 (2016), pp. 3–14. doi: 10.1016/j.
+powtec.2015.11.025.
+[39]
+Yun-Chi Chung and Jin Yeam Ooi. “A study of
+influence of gravity on bulk behaviour of particulate
+solid”. In: Particuology 6.6 (2008). Simulation and
+Modeling of Particulate Systems, pp. 467–474. doi:
+10.1016/j.partic.2008.07.017.
+12/15
+
+[40]
+P. Reiss et al. “Flowability of lunar regolith simu-
+lants under reduced gravity and vacuum in hopper-
+based conveying devices”. In: Journal of Terrame-
+chanics 55 (2014), pp. 61–72. doi: 10.1016/j.
+jterra.2014.04.005.
+[41]
+S. Ozaki et al. “Granular flow experiment using
+artificial gravity generator at International Space
+Station”. In: npj Microgravity 9.1 (2023), p. 61. doi:
+10.1038/s41526-023-00308-w.
+[42]
+K. Endo, K. Anki Reddy, and H. Katsuragi.
+“Obstacle-shape effect in a two-dimensional gran-
+ular silo flow field”. In: Phys. Rev. Fluids 2 (9
+2017), p. 094302. doi: 10.1103/PhysRevFluids.
+2.094302.
+[43]
+Iker Zuriguel et al. “Silo Clogging Reduction by the
+Presence of an Obstacle”. In: Phys. Rev. Lett. 107
+(27 2011), p. 278001. doi: 10.1103/PhysRevLett.
+107.278001.
+[44]
+Rodolfo Omar Uñac, Ana María Vidales, and Luis
+A Pugnaloni. “The effect of the packing fraction
+on the jamming of granular flow through small
+apertures”. In: Journal of Statistical Mechanics:
+Theory and Experiment 2012.04 (2012), P04008.
+doi: 10.1088/1742-5468/2012/04/P04008.
+[45]
+Anna Belle Harada, Emma Thackray, and Kerstin
+N. Nordstrom. “Silo flow and clogging in the pres-
+ence of an obstacle”. In: Phys. Rev. Fluids 7 (5
+2022), p. 054301. doi: 10.1103/PhysRevFluids.
+7.054301.
+[46]
+B. Dotson et al. “Cohesion and shear strength of
+compacted lunar and Martian regolith simulants”.
+In: Icarus 411 (2024), p. 115943. doi: 10.1016/j.
+icarus.2024.115943.
+[47]
+Ryan N. Clegg et al. “Effects of rocket exhaust
+on lunar soil reflectance properties”. In: Icarus
+227 (2014), pp. 176–194. issn: 0019-1035. doi:
+10.1016/j.icarus.2013.09.013.
+[48]
+Leonard D. Jaffe. “Blowing of Lunar Soil by Apollo
+12: Surveyor 3 Evidence”. In: Science 171.3973
+(1971), pp. 798–799. doi: 10.1126/science.171.
+3973.798.
+[49]
+John Lane et al. “Further Analysis on the Mys-
+tery of the Surveyor III Dust Deposits”. In: Earth
+and Space 2012, pp. 135–144. doi: 10 . 1061 /
+9780784412190.016.
+[50]
+National Aeronautics and Space Administration
+(NASA). Apollo 15 Mission Report. Technical Re-
+port Doc. ID 19720021182. 1971. url: https://
+ntrs.nasa.gov/apicitations/19720021182/
+downloads/19720021182.pdf.
+[51]
+John Matson. “Unfree Spirit: NASA’s Mars
+Rover Appears Stuck for Good”. In: Scien-
+tific American 302.4 (2010). doi: 10 . 1038 /
+scientificamerican0410-16a.
+[52]
+J. L. Callas. Mars Exploration Rover Spirit
+End of Mission Report. Technical Report JPL
+D-92756. 2015. url: https : / / ntrs . nasa .
+gov/api/citations/20160001767/downloads/
+20160001767.pdf.
+[53]
+Richard A. Kerr. “Mars rover trapped in sand, but
+what can end a mission?” In: Science 324.5930
+(2009), pp. 998–998. doi: 10 . 1126 / science .
+324998.
+[54]
+Sharon Kedar et al. “Analysis of Regolith Proper-
+ties Using Seismic Signals Generated by InSight’s
+HP3 Penetrator”. In: Space Science Reviews 211
+(2017), pp. 315–337. doi: 10.1007/s11214-017-
+0391-3.
+[55]
+T. Wippermann et al. “Penetration and perfor-
+mance testing of the HP3 Mole for the InSight
+Mars mission”. In: Planetary and Space Science
+181 (2020), p. 104780. doi: 10.1016/j.pss.2019.
+104780.
+[56]
+T. Spohn et al. “The InSight-HP3 mole on Mars:
+Lessons learned from attempts to penetrate to
+depth in the Martian soil”. In: Advances in Space
+Research 69.8 (2022), pp. 3140–3163. doi: 10 .
+1016/j.asr.2022.02.009.
+[57]
+Mingjing Jiang, Banglu Xi, and Huayang Lei. “In-
+vestigation of gravity effect on penetration resis-
+tance in Tongji-1 lunar regolith simulant by cen-
+trifuge tests”. In: Advances in Space Research 62.5
+(2018), pp. 945–956. doi: 10.1016/j.asr.2018.
+06.002.
+[58]
+M. Jiang et al. “Investigation of the effect of differ-
+ent gravity conditions on penetration mechanisms
+by the Distinct Element Method”. In: Engineer-
+ing Computations 32.7 (2015), pp. 2067–2099. doi:
+10.1108/EC-07-2014-0153.
+[59]
+C. S. Chang and P.-Y. Hicher. “Model for Granular
+Materials with Surface Energy Forces”. In: Jour-
+nal of Aerospace Engineering 22.1 (2009), pp. 43–
+52. doi: 10.1061/(ASCE)0893-1321(2009)22:
+1(43).
+[60]
+Olfa D’Angelo et al. “Granular Flows in Low Grav-
+ity”. In: (2025). [preprint].
+[61]
+A Gierse et al. “A Fast and Self-Acting Release-
+Caging-Mechanism for Actively Driven Drop Tower
+Systems”. In: Microgravity Science and Technology
+29 (2017), pp. 403–414. doi: 10.1007/s12217-
+017-9560-y.
+13/15
+
+[62]
+X-l. Wu et al. “Why hour glasses tick”. In: Phys.
+Rev. Lett. 71 (9 1993), pp. 1363–1366. doi: 10.
+1103/PhysRevLett.71.1363.
+[63]
+Diego López-Rodríguez et al. “Effect of hopper
+angle on granular clogging”. In: Phys. Rev. E 99
+(3 2019), p. 032901. doi: 10.1103/PhysRevE.99.
+032901.
+[64]
+Olfa D’Angelo et al. “Spreading of droplets under
+various gravitational accelerations”. In: Review of
+Scientific Instruments 93.11 (2022), p. 115103. doi:
+10.1063/5.0105624.
+[65]
+S.K. Gupta et al. “Prediction of minimum fluidiza-
+tion velocity for fine tailings materials”. In: Pow-
+der Technology 196.3 (2009), pp. 263–271. doi:
+10.1016/j.powtec.2009.08.003.
+[66]
+Wan-Yi Hsu, An-Ni Huang, and Hsiu-Po Kuo.
+“Analysis of interparticle forces and particle-wall
+interactions by powder bed pressure drops at incipi-
+ent fluidization”. In: Powder Technology 325 (2018),
+pp. 64–68. doi: 10.1016/j.powtec.2017.11.023.
+[67]
+S. Affleck et al. “Novel protocol for quantifying
+powder cohesivity through fluidisation tests”. In:
+Powder Technology 415 (2023), p. 118147. doi:
+10.1016/j.powtec.2022.118147.
+[68]
+Eladio Jaraiz, Shoichi Kimura, and Octave Leven-
+spiel. “Vibrating beds of fine particles: Estimation
+of interparticle forces from expansion and pressure
+drop experiments”. In: Powder Technology 72.1
+(1992), pp. 23–30. doi: 10.1016/S0032-5910(92)
+85017-P.
+[69]
+José Manuel Valverde et al. “The tensile strength
+of cohesive powders and its relationship to consol-
+idation, free volume and cohesivity”. In: Powder
+Technology 97.3 (1998), pp. 237–245. doi: 10.1016/
+S0032-5910(98)00025-4.
+[70]
+Iman Soleimani et al. “In-situ quantification of
+the magnitude of interparticle forces and its tem-
+perature variation in a gas-solid fluidized bed”.
+In: Chemical Engineering Science 232 (2021),
+p. 116349. doi: 10.1016/j.ces.2020.116349.
+[71]
+Iker Zuriguel et al. “Clogging transition of many-
+particle systems flowing through bottlenecks”. In:
+Scientific Reports 4.1 (2014), p. 7324. doi: 10.
+1038/srep07324.
+[72]
+Hannah G. Sheldon and Douglas J. Durian. “Gran-
+ular discharge and clogging for tilted hoppers”. In:
+Granular Matter 12.6 (2010), pp. 579–585. doi:
+10.1007/s10035-010-0198-3.
+[73]
+C. C. Thomas and D. J. Durian. “Geometry de-
+pendence of the clogging transition in tilted hop-
+pers”. In: Phys. Rev. E 87 (5 2013), p. 052201. doi:
+10.1103/PhysRevE.87.052201.
+[74]
+D. Gella et al. “Linking bottleneck clogging with
+flow kinematics in granular materials: The role
+of silo width”. In: Phys. Rev. Fluids 2 (8 2017),
+p. 084304. doi: 10 . 1103 / PhysRevFluids . 2 .
+084304.
+[75]
+Muhammad Hammad Khalid and Yixian Zhou.
+“Study of Clogging Phenomenon for a Conical Hop-
+per: The Influence of Particle Bed Height and Hop-
+per Angle”. In: Science and Technology of Nuclear
+Installations 1 (2021), p. 9993614. doi: 10.1155/
+2021/9993614.
+[76]
+Stanley G. Love, Donald R. Petit, and Scott R.
+Messenger. “Particle aggregation in microgravity:
+Informal experiments on the International Space
+Station”. In: Meteoritics & Planetary Science 49
+(2014), pp. 732 –739. doi: 10.1111/maps.12286.
+[77]
+Thorben Könemann et al. “Concept for a next-
+generation drop tower system”. In: Advances in
+Space Research 55.6 (2015), pp. 1728–1733. doi:
+10.1016/j.asr.2014.12.028.
+[78]
+Andreas Gierse et al. “The GraviTower Bremen
+Pro – Experiences with a Next-Generation Drop
+Tower System”. In: 73rd International Astronau-
+tical Congress (IAC). International Astronautical
+Federation (IAF). Paris, France, 2022, pp. 1–5.
+[79]
+Space Resaource Technology. (LHS-2E) Engineer-
+ing Grade Lunar Highlands Simulant. url: https:
+/ / spaceresourcetech . com / collections /
+lunar-simulants/products/lunar-highland-
+lhs-2e-simulant.
+[80]
+NASA: Astromaterials Research & Exploration
+Science. SIMULANT : JSC-1/1A. url: https://
+ares.jsc.nasa.gov/projects/simulants/jsc-
+1-1a.html.
+[81]
+J Löbach. Characterisierung von Regolithanalog-
+materialien zur Verwendung in Mikrogravitation-
+sexperimenten. Bachelor Thesis at Univerität
+Duisburg-Essen. 2024.
+[82]
+Marie-Josée Colbert, Michel Grandbois, and Nico-
+las Abatzoglou. “Identification of inter-particular
+forces by atomic force microscopy and how they
+relate to powder rheological properties measured in
+shearing tests”. In: Powder Technology 284 (2015),
+pp. 396–402. doi: 10.1016/j.powtec.2015.06.
+059.
+[83]
+Olfa D’Angelo, Matthias Sperl, and W. Till Kranz.
+“Rheological Regimes in Agitated Granular Me-
+dia under Shear”. In: Phys. Rev. Lett. 134 (14
+2025), p. 148202. doi: 10 . 1103 / PhysRevLett .
+134.148202.
+14/15
+
+[84]
+Oliver Gaida, Olfa D’Angelo, and Jonathan
+Kollmer. “To Flow or Not To Flow? The gran-
+ular Bond number to predict clogging in low grav-
+ity”. In: Dataset on Zenodo (2025). [Dataset]. doi:
+10.5281/zenodo.15577225.
+ACKNOWLEDGEMENTS
+We thank Jan Lobäch for analyzing the simulants as
+shown in Figure 11.
+This work was supported by the German Aerospace
+Center (DLR) Space Administration with funds pro-
+vided by the German Federal Ministry for Economic
+Affairs and Climate Action (BMWK) under grant num-
+bers 50WM2342A and 50WM2342B. O. D’A. acknowl-
+edges financial support from the French National Centre
+for Space Studies (CNES) under the CNES fellowship
+24-357.
+DATA AVAILABILITY
+The original data, in the form of the videos recorded,
+will be made publicly available starting December 2027
+on the Zenodo repository 15577225, see Ref. [84].
+AUTHOR CONTRIBUTIONS STATEMENT
+O.G.: Investigation (lead); Data curation; Formal anal-
+ysis; Visualization; Writing – original draft O.D’A.:
+Conceptualization (supporting); Funding acquisition; In-
+vestigation; Formal analysis; Visualization; Writing –
+original draft. J.K.: Conceptualization (lead); Funding
+acquisition; Resources; Supervision; Project administra-
+tion; Writing – review & editing.
+COMPETING INTERESTS STATEMENT
+The authors declare no competing interest.
+15/15

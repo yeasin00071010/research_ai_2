@@ -1,0 +1,22 @@
+{
+  "rank": 4,
+  "score": 0.4330368936061859,
+  "paper_id": "2109_05517v2",
+  "title": "A Study of Dense Suspensions Climbing Against Gravity",
+  "published": "2021-09-12T13:44:04Z",
+  "pdf_url": "https://arxiv.org/pdf/2109.05517v2",
+  "arxiv_id": "http://arxiv.org/abs/2109.05517v2",
+  "authors": [
+    "Xingjian Hou",
+    "Joseph D. Peterson"
+  ],
+  "categories": [
+    "cond-mat.soft",
+    "physics.flu-dyn"
+  ],
+  "summary": "Dense suspensions have previously been shown to produce a range of anomalous and gravity-defying behaviors when subjected to strong vibrations in the direction of gravity. These behaviors have previously been interpreted via analogies to inverted pendulums and ratchets, language that implies an emergent solid-like structure within the fluid. It is therefore tempting to link these flow instabilities to shear jamming (SJ), but this is too restrictive since the instabilities can also be observed in systems that shear thicken but do not shear jam. As an alternative perspective, we re-frame earlier ideas about \"racheting\" as a \"negative viscosity\" effect, in which the cycle-averaged motion of a vibrated fluid is oriented opposite to the direction implied by the cycle-averaged stresses. Using ideas from the Wyart and Cates modeling framework, we show that such a \"negative viscosity\" can be achieved in shear flows driven by oscillating stress with both square and sinusoidal wave forms. We extend this same modeling approach to study falling films in a vibrating gravitational field, where we similarly find it is possible to attain an overall flow opposite to the direction of gravity. Preliminary experimental findings are also provided in support of the modeling work.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

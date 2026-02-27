@@ -1,0 +1,43 @@
+project_name: research_ai
+domain: propulsion
+
+sources_enabled:
+  arxiv: true
+  openalex: false
+  semantic_scholar: false
+
+arxiv:
+categories: []
+max_papers: 8
+year_min: 2010
+year_max: 2026
+strict_source_policy: false
+
+
+strict_source_policy: true
+request_timeout_sec: 45
+user_agent: "research-ai-v0"
+
+storage:
+  data_dir: data
+  papers_dir: data/papers
+  parsed_dir: data/parsed
+  claims_dir: data/claims
+  graphs_dir: data/graphs
+  runs_dir: data/runs
+assistant:
+  auto_extract_top_n: 3
+  summary_target_words: 2600
+  kid_mode_target_words: 20000
+  expert_mode_target_words: 16000
+
+
+llm:
+  enabled: true
+  provider: ollama
+  base_url: "http://127.0.0.1:11434"
+  model: "mistral:latest"
+  timeout_sec: 300
+  max_retries: 2
+  num_ctx: 4096
+  num_predict: 1200

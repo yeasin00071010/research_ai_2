@@ -1,0 +1,13 @@
+{
+  "paper_title": "Dark Matter in the Coming Decade: Complementary Paths to Discovery and Beyond",
+  "one_line": "A report summarizing four complementary methods for dark matter discovery, highlighting each approach's strengths and weaknesses.",
+  "problem": "Unknown identity of dark matter, its prevalence being five times that of normal matter in the universe.",
+  "method": "Not stated",
+  "key_results": "No specific results are provided. The paper discusses the diversity of possible dark matter candidates and emphasizes the need for a balanced program drawing from all four approaches: direct detection, indirect detection, collider experiments, and astrophysical probes.",
+  "limitations": "Not stated",
+  "missing_info": [
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 74,
+  "kid_explanation": "This paper discusses the mystery of dark matter, a substance that makes up most of the universe but we don't know what it is. Researchers are using four types of methods to find out: direct detection, indirect detection, collider experiments, and astrophysical probes. Each method has its own strengths and weaknesses. The paper suggests that because there could be many kinds of dark matter, we need to use all four methods to have a better chance of finding out what dark matter really is."
+}

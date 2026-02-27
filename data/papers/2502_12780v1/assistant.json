@@ -1,0 +1,16 @@
+{
+  "paper_title": "Electron-induced chemistry and sputtering of volatile species from amorphous and crystalline water ice",
+  "one_line": "Electron irradiation of water-rich ices plays a significant role in initiating the chemical and physical processes on the surface of airless icy bodies in radia",
+  "problem": "Electron irradiation of water-rich ices plays a significant role in initiating the chemical and physical processes on the surface of airless icy bodies in radiation environments such as Europa and Enceladus, as well as on the Moon, comets, and asteroids interacting with the solar wind. The sputtering process by electrons and ions leads to chemical modification and outgassing of their icy surfaces ",
+  "method": "Not clearly stated",
+  "key_results": "Electron irradiation of water-rich ices plays a significant role in initiating the chemical and physical processes on the surface of airless icy bodies in radiation environments such as Europa and Enceladus, as well as on the Moon, comets, and asteroids interacting with the solar wind. The sputtering process by electrons and ions leads to chemical modification and outgassing of their icy surfaces and the subsequent formation of a tenuous atmosphere. Though electron-sputtering yields are known to",
+  "limitations": "Not clearly stated",
+  "missing_info": [
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 62,
+  "kid_explanation": "Electron irradiation of water-rich ices plays a significant role in initiating the chemical and physical processes on the surface of airless icy bodies in radiation environments such as Europa and Enceladus, as well as on the Moon, comets, and asteroids interacting with the solar wind. The sputtering process by electrons and ions leads to chemical modification and outgassing of their icy surfaces and the subsequent formation of a tenuous atmosphere. Though electron-sputtering yields are known to be lower compared to ion-sputtering yields, one needs to also account for their differential fluxes. In our experiments, the electron-induced sputtering yields of all the gaseous species H2, O, OH, H2O, and O2 are investigated for electron energies lower than 2 keV in terms of partial pressure vs. time of irradiation. The effective averaged change in partial pressure of the desorbed species is converted",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

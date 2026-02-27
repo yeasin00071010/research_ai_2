@@ -1,0 +1,27 @@
+{
+  "rank": 10,
+  "score": 0.40556564927101135,
+  "paper_id": "2307_10998v1",
+  "title": "Froude number scaling unifies impact trajectories into granular media across gravitational conditions",
+  "published": "2023-07-20T16:27:39Z",
+  "pdf_url": "https://arxiv.org/pdf/2307.10998v1",
+  "arxiv_id": "http://arxiv.org/abs/2307.10998v1",
+  "authors": [
+    "Peter M. Miklavcic",
+    "Ethan Tokar",
+    "Esteban Wright",
+    "Paul Sanchez",
+    "Rachel Glade",
+    "Alice Quillen",
+    "Hesam Askari"
+  ],
+  "categories": [
+    "cond-mat.soft",
+    "physics.app-ph"
+  ],
+  "summary": "The interactions of solid objects with granular media is countered by a resistance force that stems from frictional forces between the grains and the media's resistance to inertia imposed by the intruder. Earlier theories of granular intrusion have suggested an additive contribution of these two families of forces and had tremendous success in predicting resistive forces on arbitrary shaped objects. However, it remains unclear how these forces are influenced by gravitational conditions. We examine the role of gravity on surface impact behavior into cohesionless granular media using hundreds of soft-sphere discrete element simulations, we demonstrate that the outcome of impacts remain qualitatively similar under varying gravitational conditions if initial velocities are scaled with the Froude number, suggesting an underlying law. Using theoretical arguments, we provide reasoning for the observed universality and show that there is a hidden dependency in resistive forces into granular media on Froude number. Following the theoretical framework, we show that Froude number scaling precisely collapses impact trajectories across gravitational conditions, setting the foundation for explorations in granular behavior beyond Earth.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

@@ -1,0 +1,638 @@
+arXiv:2505.12475v1  [physics.acc-ph]  18 May 2025
+Multi-Dimensional Phase Space Manipulation for Attosecond Electron Bunch
+Compression
+Yuxin Cheng
+Shanghai Institute of Applied Physics, Chinese Academy of Sciences, Shanghai 201800,
+China University of Chinese Academy of Sciences, Beijing 100049,China
+Qiang Gu and Chao Feng∗
+Shanghai Advanced Research Institute, Chinese Academy of Sciences, Shanghai 201210, China
+Attosecond electron beams are essential for investigating ultrafast structural and electronic dy-
+namics in matter with atomic-scale resolution. We propose a novel method that enables robust
+attosecond-level electron bunch compression. This method employs THz-driven linear energy chirp-
+ing and multidimensional phase-space manipulation, effectively compressing the electron bunch and
+suppressing its arrival timing jitter. Implemented in an MeV ultrafast electron diffraction beam-
+line, this method compresses a 3 MeV, 0.1 pC electron beam from an initial duration of 50 fs to
+810 as while retaining 6 fC of charge, with 850 as arrival-time jitter. This approach enables unprece-
+dented timing resolution in ultrafast sciences and offers significant potential for other accelerator
+applications involving attosecond-scale electron beams.
+I.
+INTRODUCTION
+Electron beam-based ultrafast techniques, particu-
+larly ultrafast electron diffraction (UED), has become
+a vital tool for investigating atomic-scale structural dy-
+namics with femtosecond temporal and ˚angstr¨om spa-
+tial resolution [1–7]. The temporal resolution of UED is
+fundamentally constrained by the duration and shot-to-
+shot arrival-time jitter of the electron bunch [8]. Early
+implementations of UED relied on photocathode-driven
+electron guns operating at tens to hundreds of kiloelec-
+tronvolts [8–10].
+These nonrelativistic beams experi-
+enced severe pulse broadening due to space charge force
+and temporal dispersion during DC acceleration, impos-
+ing a hard limit on achievable time resolution [9, 11].
+In recent years, extensive efforts have been devoted
+to pushing the temporal boundary of UED. Photocath-
+ode radiofrequency (RF) guns at MeV energies took ad-
+vantage of relativistic mitigation of space-charge forces,
+enabling generation of much shorter pulses [2, 12]. Con-
+ventional RF compression approaches that imprint an
+energy chirp via cavity phase modulation and use veloc-
+ity bunching in drift sections can yield sub-20 fs pulses
+but introduce tens of femtoseconds of arrival-time jit-
+ter due to RF phase noise [13, 14]. Laser-driven THz
+bunchers eliminate phase jitter through intrinsic laser-
+THz synchronization, yet residual RF amplitude insta-
+bilities and downstream beamline dispersion convert en-
+ergy fluctuations into 70 fs of timing jitter [15, 16].
+Double-bend achromat compressors address RF am-
+plitude sensitivity by engineering isochronous trans-
+port, remarkably reducing timing jitter to a few fem-
+toseconds [17]. Nevertheless, state-of-the-art compres-
+∗fengc@sari.ac.cn
+sion methods still cannot reach the attosecond regime,
+because higher-order nonlinearities in the longitudinal
+phase space induce pulse broadening, and aggressive
+collimation to suppress space charge tails drastically
+reduces usable beam charge.
+These challenges high-
+light that two-dimensional electron beam manipulation
+in the longitudinal phase space can hardly simultane-
+ously achieve sub-femtosecond durations, suppress tim-
+ing jitter, and preserve high bunch charge, underscoring
+the urgent need for a new compression paradigm.
+Here, we introduce a multi-dimensional phase-space
+manipulation approach that achieves attosecond-level
+compression of MeV electron beams while preserv-
+ing beam quality. By combining pulse-front-tilt laser-
+induced transverse-to-longitudinal coupling at the pho-
+tocathode, THz-driven linear energy chirping immune
+to RF jitter, and a specially designed beamline that
+transforms transverse emittance into longitudinal com-
+pression, this method simultaneously compresses the
+electron bunch to attosecond durations, decouples ar-
+rival time fluctuations from RF amplitude noise, and
+preserves bunch charge.
+II.
+METHODS
+The schematic layout of the proposed method is illus-
+trated in Fig. 1. Here we adopt the Angular Dispersion-
+Induced Microbunching (ADM) scheme [18] to perform
+the required transverse-to-longitudinal emittance parti-
+tioning. The ADM configuration comprises three stages:
+first, a magnetic dipole imparts angular dispersion to
+the electron beam; second, a modulator introduces a
+controlled energy chirp; and third, a dogleg compressor
+applies both transverse and longitudinal dispersion to
+compress the beam. The ADM was initially developed
+to generate periodic microbunchings in a long electron
+
+2
+FIG. 1: Schematic of the multi-dimensional phase-space manipulation beamline. A pulse-front-tilt UV laser
+illuminates the photocathode to generate the electron beam. The beam is then accelerated in the RF gun, with its
+transverse size controlled by a solenoid lens, before entering the ADM beamline, where transverse divergence is
+converted into longitudinal density compression. Skewed quadrupole doublets (Q1, Q2) subsequently restore
+symmetric transverse emittances. The multi-dimensional phase space evolution of the electron beam from the
+cathode to the sample are illustrated in (a-e).
+bunch through precise control of transverse-longitudinal
+phase space correlations. The final duration for an in-
+dividual microbunch is set by the initial angular diver-
+gence of the electron beam, much shorter than what is
+attainable with energy modulation alone.
+When the electron beam passes through the first
+dipole of ADM, the intrinsic transverse-longitudinal
+coupling stretches the bunch by several tens of fem-
+toseconds. While this elongation is negligible for longer
+pulses, it induces nonlinear distortions during subse-
+quent THz-driven energy modulation of ultrashort fem-
+tosecond bunches, ultimately degrading the compression
+quality.
+To mitigate this effect, we employ a pulse-
+front–tilted laser to illuminate the photocathode (Fig.
+1), generating the required correlation at emission. Such
+pulse-front tilt can be realized either by oblique laser
+incidence or by guiding the beam through a double-
+grating assembly that imparts transverse dispersion.
+The sequence begins with the tilted-pulse illumina-
+tion shown in the upper panels of Fig. 1a. The pulse-
+front tilt creates a one-to-one mapping between the elec-
+trons’ longitudinal positions and their transverse coor-
+dinates. After passing through the photocathod RF gun
+and a dirft section with longitudinal dispersions of Rgun
+56
+and Rdrift1
+56
+, respectively, the beam was sent into the
+ADM section.
+After passing through the first dipole
+with bending angle of b, the x-z-coupling induced by
+the drive laser has been counteracted (Fig. 1b, upper
+panels), thereby suppressing nonlinear distortions in the
+following THz modulation. In the longitudinal phase-
+space view (lower panels of Fig. 1a), the beam initially
+acquires a positive energy chirp, meaning the head car-
+ries higher energy than the tail, due to space-charge
+forces in the gun.
+As the bunch drifts with negative
+longitudinal dispersion, the faster head moves ahead,
+lengthening the pulse (Fig. 1b, lower panels). The THz
+modulator then over-compensates this chirp, reversing
+it to a negative value h = ∆γ/γ0·ks, where ks is the fre-
+quency of the THz-induced modulation (Fig. 1c, lower
+panels). The subsequent dogleg with Longitudinal dis-
+persion ξD and transverse dispersion η converts this en-
+ergy modulation and transverse emittance into longitu-
+dinal compression (Fig. 1d and 1e, lower panels). After
+that, the electron beam passages through another drift
+section with longitudinal dispersions of Rdrift2
+56
+before the
+sample. By tuning the dispersive properties of the first
+dipole, dogleg, and final drift section, the contribution
+of the initial energy spread to the final bunch duration
+can completely vanished and an ultrashort bunch can be
+achieved. In the transverse plane, the combined disper-
+sions of the dipole and dogleg produce an asymmetric
+beam profile after the ADM section due to emittance
+anisotropy (Fig. 1d, upper panels). To restore a round
+beam, we introduce a skewed quadrupole doublet down-
+stream of the ADM line.
+This element redistributes
+the transverse phase space and transforms the flattened
+profile into a symmetric, round beam (Fig. 1e, upper
+panels) [19].
+
+3
+The total longitudinal dispersion Rtotal
+56
+from the cath-
+ode to the sample should be engineered to satisfy the
+isochronicity condition:
+Rtotal
+56
+= Rgun
+56 + Rdrift1
+56
++ RADM
+56
++ Rdrift2
+56
+= 0,
+(1)
+where RADM
+56
+represents the longitudinal dispersion of
+the ADM section. The isochronicity condition ensures
+that arrival time jitter remains decoupled from RF am-
+plitude fluctuations. And the final longitudinal position
+of the electron is
+zfinal = b(1 + hξD)x
+|
+{z
+}
+Bending-induced
+displacement
++
+ηx′
+|{z}
+Compression
+term
++ (1 + hξD)z
+|
+{z
+}
+Chirped
+drift
++ (RADM
+56
++ Rdrift2
+56
+−ηb)δ,
+|
+{z
+}
+Isochronicity
+correction
+(2)
+where x and x′ is the horizontal position and divergence,
+respectively, z is the initial longitudinal position, and
+δ = ∆γ/γ0 is the relative energy deviation. Under the
+optimized condition of ADM, all the terms in the paren-
+theses of the above equation can be zero, and we get
+zfinal = ηx′,
+(3)
+indicating that the final duration and timing jitter of
+the electron beam are mainly determined by the angular
+divergence, which can be very small and stable after the
+collimator1 upstream of the ADM section.
+III.
+SIMULATIONS
+To demonstrate the performance of the proposed
+method, three-denominational simulations with GPT
+(General Particle Tracer) [20] has been perfromed based
+on the design criteria defined in Eqs. (1) and (3). The
+simulation parameters are summarized in Table I. Ini-
+tial electron beam conditions included a kinetic energy
+of 3 MeV, 0.1 pC charge, and 50 fs pulse duration.
+A UV laser pulse with a controlled pulse-front tilt ir-
+radiates the photocathode surface, establishing the pre-
+engineered correlation between the longitudinal position
+z and transverse coordinate x of emitted electrons. This
+pre-engineered z-x coupling arises from the tilted laser
+wavefront interacting with the cathode geometry, effec-
+tively achieving transverse-longitudinal coupling for the
+electron bunch, as shown in Fig. 2a.
+Following the electron beam is accelerated in a 2.4-
+cell S-band RF gun operating at 2856 MHz with a
+peak accelerating gradient of 63 MV/m.
+Unlike con-
+ventional 1.6-cell RF guns [17], this extended cavity
+design suppresses higher-order longitudinal dispersion
+TABLE I: Simulation Parameters
+Parameter
+Value
+Unit
+Beam Initial Conditions
+Kinetic energy
+3.18
+MeV
+Charge
+0.1
+pC
+Initial bunch length
+50
+fs
+normalized emittance
+1 × 10−2 mm·mrad
+Energy spread
+0.1
+%
+ADM Parameters
+B-dipole bending angle
+0.26
+rad
+B-dipole radius
+10
+cm
+Dogleg bending angle
+0.2
+rad
+Dogleg radius
+5.46
+cm
+Drift length
+5
+cm
+THz modulation depth
+0.12
+%
+THz wavelength
+1000
+µm
+(a)
+(b)
+(c)
+(d)
+(e)
+(f)
+FIG. 2: Multi-dimensional phase-space manipulation
+in the beamline: (a) Initial z-x phase space correlation
+established via pulse-front-tilt laser illumination at the
+photocathode. (b) z-x phase space post-dipole
+bending. (c) z-δ correlation post-dipole bending. (d)
+THz-driven chirp polarity reversal (δ ∝−z) through
+energy modulation. (e) Longitudinal density
+modulation after the dogleg. (f) Transverse phase
+space post-dogleg.
+
+4
+terms (Rgun
+56 ) that typically distort the linear energy
+chirp in compact cavities. By leveraging space-charge-
+driven beam expansion during initial propagation, the
+gun deterministically imprints a linear energy chirp
+while maintaining centroid energy stability. Crucially,
+the extended cavity geometry enables precise control
+and analytical abstraction of the longitudinal disper-
+sion Rgun
+56
+through this uniquely designed 2.4-cell con-
+figuration, which effectively suppresses higher-order ef-
+fects and isolates a stable Rgun
+56
+value. Traditional RF
+guns, constrained by truncated cavity structures, suffer
+from dominant higher-order dispersive terms and fail to
+produce a stable Rgun
+56 . The ability to isolate and engi-
+neer Rgun
+56
+provides a foundational degree of freedom for
+enforcing the isochronicity condition Rtotal
+56
+= 0 (Eq. 1),
+ensuring a robust temporal compression independent of
+RF amplitude noise.
+The accelerated beam then enters the first bending
+dipole of ADM, a critical component that introduces
+transverse angular dispersion. In conventional systems,
+such a dipole would couple transverse divergence (x′) to
+the longitudinal displacement (z), stretching the bunch
+and generating nonlinear phase space distortions. This
+occurs because electrons with different energies follow
+distinct trajectories through the dipole, translating en-
+ergy spread into transverse positional spread.
+How-
+ever, as shown in Fig. 2a, the pre-established z-x cor-
+relation from oblique laser illumination provides a ge-
+ometric counterbalance to this coupling.
+The dipole
+redistributes electrons horizontally according to their
+energy deviations (x′ ∝δ), but the initial z-x map-
+ping ensures that longitudinal position remains linearly
+correlated with transverse coordinate, as depicted in
+Fig. 2b. This pre-compensation mechanism suppresses
+the dipole’s natural tendency to elongate the bunch and
+preserves phase space linearity, enabling uniform energy
+modulation in subsequent stage.
+Following dipole-induced phase space conditioning,
+the electron beam enters the THz cavity and acquires
+energy modulation at the zero-crossing of the 0.3 THz
+field.
+As depicted in Fig. 2c, the electron beam ini-
+tially carries a positive energy chirp (h = +15 keV/ps).
+The THz interaction then imparts a spatially uniform
+energy shift δ = −hTHzz with hTHz = −43 keV/ps,
+thereby flipping the chirp to h = −28 keV/ps, as illus-
+trated in Fig. 2d. Next, the dogleg compressor performs
+the transverse-to-longitudinal emittance partitioning re-
+quired for temporal compression, as shown in Fig. 2e
+and f. After the final drift, the THz-imposed chirp is
+fully converted into bunch shortening, yielding an 810 as
+(rms) pulse at the sample plane while retaining 6 fC
+of charge post-collimation. This sequence realizes the
+phase-space transformation of Eq.
+(3), in which the
+transverse dispersion maps divergence x′ into longitudi-
+nal displacement zfinal = ηx′, as shown in Fig. 3a. The
+bunch duration has been compressed to 810 as (rms) at
+the sample plane, with the charge maintained at 6 fC
+after collimation. Within the FWHM window, 76.4% of
+the electrons were retained, demonstrating an efficient
+signal-to-noise ratio.
+To demonstrate the stability and reproducibility of
+the proposed method, we simulated 100 consecutive
+electron bunches for arrival time jitter analysis.
+Fol-
+lowing experimentally achievable parameter specifica-
+tions, the simulations incorporated the following jitter
+sources: 0.05% root-mean-square (rms) RF amplitude
+fluctuations, 0.2 ps rms phase jitter, 3% charge fluctua-
+tions, and 0.01% rms magnetic field strength variations.
+Figure 3b quantifies the shot-to-shot temporal stabil-
+ity, revealing 850 as rms arrival time jitter across 100
+consecutive shots.
+(a)
+(b)
+FIG. 3: Final compression results with the
+multi-dimensional phase-space manipulation method:
+(a) Longitudinal phase space distribution and and (b)
+arrival time jitter distribution.
+This multi-dimensional phase-space manipulation de-
+parts fundamentally from conventional R56-based com-
+pression. Instead of relying solely on longitudinal dis-
+persion (R56) to convert energy spread into temporal
+compression, the ADM scheme exploits transverse angu-
+lar dispersion (η) as its primary driver. By redistribut-
+ing beam parameters across transverse and longitudinal
+dimensions, it deliberately trades transverse emittance
+for far tighter longitudinal compression. Under identi-
+cal beam and THz-modulation conditions, simulations
+have been perfomed and the results show that a tradi-
+tional R56 compressor achieves only 9.2 fs (rms) bunch
+duration.
+Finally,
+following
+the
+above
+temporal
+compres-
+sion, the electron beam develops transverse emittance
+anisotropy due to the asymmetric phase-space parti-
+tioning in the ADM section. The horizontal and ver-
+tical phase-space distributions decouple, yielding a flat
+beam profile with increased horizontal divergence. To
+restore transverse symmetry, a skewed quadrupole dou-
+blets (Q1, Q2) are placed downstream of the dogleg
+to introduce controlled coupling between the horizon-
+tal and vertical planes. By redistributing horizontal di-
+vergence into the vertical plane, they equalize the rms
+beam sizes in both dimensions [21]. Simulations con-
+
+5
+firm that this active emittance control transforms the
+flattened profile into a round beam with horizontal and
+vertical rms sizes of approximately 90 µm at the sample.
+To better illustrate the compression capability of the
+ADM scheme, we performed a comparative study with
+the DBA scheme under identical electron bunch pa-
+rameters.
+DBA compression scheme achieves tempo-
+ral focusing by counterbalancing space-charge-induced
+energy chirp with longitudinal dispersion [17]. Figure
+4(a) illustrates the longitudinal phase space evolution
+through the DBA system. Numerical simulations using
+parameters from Table I demonstrate that a 50 fs ini-
+tial beam can be compressed to 14 fs (rms) (Fig. 4a),
+with the charge maintained at 17 fC after compression,
+retaining 77.8% of electrons within the central tempo-
+ral window. The residual timing jitter is about 880 as
+(rms) across 100 consecutive shots (Fig. 4b).
+(a)
+(b)
+FIG. 4: DBA compression results: (a) Longitudinal
+phase space distribution and and (b) arrival time jitter
+distribution.
+The
+DBA’s
+performance
+degradation
+at
+higher
+charges stems from space-charge-driven phase space ro-
+tation. As shown in Fig. 4(a), space charge forces con-
+tinuously accelerate head electrons and decelerate tail
+electrons, inducing clockwise rotation in longitudinal
+phase space.
+This rotation counteracts the designed
+R56-based compression, reducing effective chirp linear-
+ity.
+SUMMARY
+In summary, a novel multi-dimensional phase-space
+manipulation approach has been proposed to realize
+robust attosecond-scale compression of MeV electron
+beams while suppressing timing jitter.
+By combin-
+ing pulse-front-tilted laser excitation at the photocath-
+ode for transverse-to-longitudinal mapping, THz-driven
+linear energy chirping immune to RF jitter, and a
+transverse-longitudinal emittance partitioning beamline
+that converts transverse emittance into longitudinal
+compression, a 3 MeV electron beam is compressed from
+50 fs to 810 as (rms) with 850 as arrival-time jitter, re-
+taining 6 fC of the charge. This represents an order-of-
+magnitude improvement in both pulse duration and tim-
+ing stability over state-of-the-art two-dimensional ma-
+nipulation schemes. This multi-dimensional paradigm
+opens the door to attosecond-resolved investigations of
+atomic and electronic dynamics in ultrafast science,
+and has broad applicability to other accelerator-based
+sources requiring ultrashort electron beams.
+ACKNOWLEDGMENTS
+The authors would like to thank Y. Kang, Y. Liu
+and J. Xiong for helpful discussions.
+This work was
+supported by the National Natural Science Foundation
+of China (Grant No.12435011), Project for Young Sci-
+entists in Basic Research of Chinese Academy of Sci-
+ences (YSBR-115), and Shanghai Municipal Science and
+Technology Major Project.
+[1] X. Wang, D. Xiang, T. Kim, and H. Ihee, “Potential of
+femtosecond electron diffraction using near-relativistic
+electrons from a photocathode rf electron gun,” Journal
+of the Korean Physical Society, vol. 48, 01 2006.
+[2] F. Fu, S. Liu, P. Zhu, D. Xiang, J. Zhang, and J. Cao,
+“High quality single shot ultrafast mev electron diffrac-
+tion from a photocathode radio-frequency gun,” Review
+of Scientific Instruments, vol. 85, p. 083701, 08 2014.
+[3] S. P. Weathersby, G. Brown, M. Centurion, T. F. Chase,
+R. Coffee, J. Corbett, J. P. Eichner, J. C. Frisch,
+A. R. Fry, M. G¨uhr, N. Hartmann, C. Hast, R. Het-
+tel, R. K. Jobe, E. N. Jongewaard, J. R. Lewandowski,
+R. K. Li, A. M. Lindenberg, I. Makasyuk, J. E. May,
+D. McCormick, M. N. Nguyen, A. H. Reid, X. Shen,
+K. Sokolowski-Tinten, T. Vecchione, S. L. Vetter, J. Wu,
+J. Yang, H. A. D¨urr, and X. J. Wang, “Mega-electron-
+volt ultrafast electron diffraction at SLAC national ac-
+celerator laboratory,” vol. 86, no. 7, p. 073702.
+[4] L. Palatinus, P. Br˘Aˇzda, P. Boullay, O. Perez, M. Kle-
+mentov˘Aˇ, S. Petit,
+V. Eigner,
+M. Zaarour,
+and
+S. Mintova, “Hydrogen positions in single nanocrys-
+tals revealed by electron diffraction,” Science, vol. 355,
+no. 6321, pp. 166–169, 2017.
+[5] S. P. Weathersby, G. Brown, M. Centurion, T. F. Chase,
+R. Coffee, J. Corbett, J. P. Eichner, J. C. Frisch,
+A. R. Fry, M. G¨uhr, N. Hartmann, C. Hast, R. Het-
+tel, R. K. Jobe, E. N. Jongewaard, J. R. Lewandowski,
+R. K. Li, A. M. Lindenberg, I. Makasyuk, J. E. May,
+D. McCormick, M. N. Nguyen, A. H. Reid, X. Shen,
+K. Sokolowski-Tinten, T. Vecchione, S. L. Vetter, J. Wu,
+J. Yang, H. A. D¨urr, and X. J. Wang, “Mega-electron-
+volt ultrafast electron diffraction at slac national ac-
+
+6
+celerator laboratory,” Review of Scientific Instruments,
+vol. 86, p. 073702, 07 2015.
+[6] E. M. Mannebach, R. Li, K.-A. Duerloo, C. Nyby,
+P. Zalden, T. Vecchione, F. Ernst, A. H. Reid, T. Chase,
+X. Shen, S. Weathersby, C. Hast, R. Hettel, R. Coffee,
+N. Hartmann, A. R. Fry, Y. Yu, L. Cao, T. F. Heinz,
+E. J. Reed, H. A. D¨urr, X. Wang, and A. M. Linden-
+berg, “Dynamic structural response and deformations
+of monolayer mos2 visualized by femtosecond electron
+diffraction,” Nano Letters, vol. 15, no. 10, pp. 6889–
+6895, 2015. PMID: 26322659.
+[7] J. Yang, M. Guehr, T. Vecchione, M. S. Robinson,
+R. Li, N. Hartmann, X. Shen, R. Coffee, J. Corbett,
+A. Fry, K. Gaffney, T. Gorkhover, C. Hast, K. Jobe,
+I. Makasyuk, A. Reid, J. Robinson, S. Vetter, F. Wang,
+S. Weathersby, C. Yoneda, M. Centurion, and X. Wang,
+“Diffractive imaging of a rotational wavepacket in nitro-
+gen molecules with femtosecond megaelectronvolt elec-
+tron pulses,” vol. 7, no. 1, p. 11232. Publisher: Nature
+Publishing Group.
+[8] R. Srinivasan, V. Lobastov, C. Ruan, and A. Zewail,
+“Ultrafast electron diffraction (UED): A new develop-
+ment for the 4d determination of transient molecular
+structures,” vol. 86, no. 6, pp. 1761–1799.
+[9] S. Nie, X. Wang, J. Li, R. Clinite, and J. Cao, “Fem-
+tosecond electron diffraction: direct probe of ultrafast
+structural dynamics in metal films,” vol. 72, no. 3,
+pp. 131–143.
+[10] G. Sciaini, M. Harb, S. G. Kruglik, T. Payer, C. T.
+Hebeisen, F.-J. M. z. Heringdorf, M. Yamaguchi, M. H.-
+v. Hoegen, R. Ernstorfer, and R. J. D. Miller, “Elec-
+tronic acceleration of atomic motions and disordering
+in bismuth,” vol. 458, no. 7234, pp. 56–59. Publisher:
+Nature Publishing Group.
+[11] J. C. Williamson, J. Cao, H. Ihee, H. Frey, and A. H. Ze-
+wail, “Clocking transient chemical changes by ultrafast
+electron diffraction,” vol. 386, no. 6621, pp. 159–162.
+Publisher: Nature Publishing Group.
+[12] P. Musumeci, J. T. Moody, C. M. Scoby, M. S. Gutier-
+rez, H. A. Bender, and N. S. Wilcox, “High quality sin-
+gle shot diffraction patterns using ultrashort megaelec-
+tron volt electron beams from a radio frequency pho-
+toinjector,” vol. 81, no. 1, p. 013306.
+[13] J.
+Maxson,
+D.
+Cesar,
+G.
+Calmasini,
+A.
+Ody,
+P. Musumeci, and D. Alesini, “Direct measurement of
+sub-10 fs relativistic electron beams with ultralow emit-
+tance,” Phys. Rev. Lett., vol. 118, p. 154802, Apr 2017.
+[14] L. Zhao, Z. Wang, C. Lu, R. Wang, C. Hu, P. Wang,
+J. Qi, T. Jiang, S. Liu, Z. Ma, F. Qi, P. Zhu, Y. Cheng,
+Z. Shi, Y. Shi, W. Song, X. Zhu, J. Shi, Y. Wang,
+L. Yan, L. Zhu, D. Xiang, and J. Zhang, “Tera-
+hertz streaking of few-femtosecond relativistic electron
+beams,” Phys. Rev. X, vol. 8, p. 021061, Jun 2018.
+[15] L. Zhao, H. Tang, C. Lu, T. Jiang, P. Zhu, L. Hu,
+W. Song, H. Wang, J. Qiu, C. Jing, S. Antipov, D. Xi-
+ang, and J. Zhang, “Femtosecond relativistic electron
+beam with reduced timing jitter from thz driven beam
+compression,” Phys. Rev. Lett., vol. 124, p. 054802, Feb
+2020.
+[16] E. C. Snively, M. A. K. Othman, M. Kozina, B. K.
+Ofori-Okai, S. P. Weathersby, S. Park, X. Shen, X. J.
+Wang, M. C. Hoffmann, R. K. Li, and E. A. Nanni,
+“Femtosecond compression dynamics and timing jitter
+suppression in a thz-driven electron bunch compressor,”
+Phys. Rev. Lett., vol. 124, p. 054801, Feb 2020.
+[17] F. Qi, Z. Ma, L. Zhao, Y. Cheng, W. Jiang, C. Lu,
+T. Jiang, D. Qian, Z. Wang, W. Zhang, P. Zhu, X. Zou,
+W. Wan, D. Xiang, and J. Zhang, “Breaking 50 fem-
+tosecond resolution barrier in MeV ultrafast electron
+diffraction with a double bend achromat compressor,”
+vol. 124, no. 13, p. 134803.
+[18] C. Feng and Z. Zhao, “A storage ring based free-electron
+laser for generating ultrashort coherent EUV and x-ray
+radiation,” vol. 7, no. 1, p. 4724.
+[19] D. Dowell, F. Zhou, and J. Schmerge, “Exact cancel-
+lation of emittance growth due to coupled transverse
+dynamics in solenoids and rf couplers,” vol. 21, no. 1,
+p. 010101.
+[20] S. Geer, van der and M. Loos, de, The general particle
+tracer code : design, implementation and application.
+Phd thesis 1 (research tu/e / graduation tu/e), Applied
+Physics and Science Education, 2001.
+[21] S. Kim, P. Piot, J. Power, W. Liu, E. Wisniewski,
+D. Doran,
+G. Chen,
+and C. Whiteford,
+“Round-
+to-flat
+and
+flat-to-round
+beam
+transformations
+at
+the Argonne Wakefield Accelerator Facility,” JACoW,
+vol. IPAC2023, p. WEPA037, 2023.

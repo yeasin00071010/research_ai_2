@@ -1,0 +1,25 @@
+{
+  "rank": 3,
+  "score": 0.4679742753505707,
+  "paper_id": "2504_11237v1",
+  "title": "Periodic table for highly charged ions",
+  "published": "2025-04-15T14:39:09Z",
+  "pdf_url": "https://arxiv.org/pdf/2504.11237v1",
+  "arxiv_id": "http://arxiv.org/abs/2504.11237v1",
+  "authors": [
+    "Chunhai Lyu",
+    "Christoph H. Keitel",
+    "Zoltán Harman"
+  ],
+  "categories": [
+    "physics.atom-ph",
+    "physics.optics",
+    "physics.plasm-ph",
+    "quant-ph"
+  ],
+  "summary": "Mendeleev's periodic table successfully groups atomic elements according to their chemical and spectroscopic properties. However, it becomes less sufficient in describing the electronic properties of highly charged ions (HCIs) in which many of the outermost electrons are ionized. In this work, we put forward a periodic table particularly suitable for HCIs. It is constructed purely based on the successive electron occupation of relativistic orbitals. While providing a much-simplified description of the level structure of highly charged isoelectronic ions -- essential for laboratory and astrophysical plasma spectroscopies, such a periodic table predicts a large family of highly forbidden transitions suitable for the development of next-generation optical atomic clocks. Furthermore, we also identify universal linear $Z$ scaling laws ($Z$ is the nuclear charge) in the so-called ``Coulomb splittings'' between angular momentum multiplets along isoelectronic sequences, complementing the physics of electron-electron interactions in multielectron atomic systems.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

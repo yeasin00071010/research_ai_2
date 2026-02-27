@@ -1,0 +1,16 @@
+{
+  "paper_title": "Dark Matter and MOOCs",
+  "one_line": "Exploring the potential of Massive Open Online Courses (MOOCs) to teach about Dark Matter in Galaxies.",
+  "problem": "The topic of Dark Matter is complex due to lack of a shared understanding within the scientific community.",
+  "method": "Proposing the use of MOOCs as a means to teach and progress the understanding of Dark Matter.",
+  "key_results": "No specific results are provided, instead a suggestion for opinion poll on the feasibility of combining MOOCs and Astrophysics is given.",
+  "limitations": "Not stated clearly",
+  "missing_info": [
+    "Baselines or comparisons are missing",
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 42,
+  "kid_explanation": "This paper talks about Dark Matter, a mysterious substance that makes up about a quarter of the universe. Scientists aren't sure what it is yet. They suggest using online courses called MOOCs to help teach about Dark Matter, but they don't have specific results yet. They also need more information about what they are comparing this idea to and how reliable it is."
+}

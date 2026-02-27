@@ -1,0 +1,29 @@
+{
+  "rank": 1,
+  "score": 0.45999181270599365,
+  "paper_id": "2309_06225v2",
+  "title": "GRFolres: A code for modified gravity simulations in strong gravity",
+  "published": "2023-09-12T13:42:27Z",
+  "pdf_url": "https://arxiv.org/pdf/2309.06225v2",
+  "arxiv_id": "http://arxiv.org/abs/2309.06225v2",
+  "authors": [
+    "Llibert Aresté Saló",
+    "Sam E. Brady",
+    "Katy Clough",
+    "Daniela Doneva",
+    "Tamara Evstafyeva",
+    "Pau Figueras",
+    "Tiago França",
+    "Lorenzo Rossi",
+    "Shunhui Yao"
+  ],
+  "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+  ],
+  "summary": "GRFolres is an open-source code for performing simulations in modified theories of gravity, based on the publicly available 3+1D numerical relativity code GRChombo.\n  Note: Submitted for review in the Journal of Open Source Software; Comments welcome; The code can be found at https://github.com/GRChombo/GRFolres",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

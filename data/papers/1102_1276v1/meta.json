@@ -1,0 +1,21 @@
+{
+  "rank": 9,
+  "score": 0.5313343405723572,
+  "paper_id": "1102_1276v1",
+  "title": "Ion Beam Shepherd for Asteroid Deflection",
+  "published": "2011-02-07T11:24:26Z",
+  "pdf_url": "https://arxiv.org/pdf/1102.1276v1",
+  "arxiv_id": "http://arxiv.org/abs/1102.1276v1",
+  "authors": [
+    "C. Bombardelli",
+    "J. Pelaez"
+  ],
+  "categories": [
+    "physics.space-ph"
+  ],
+  "summary": "We present a novel concept to impart a continuous thrust to an Earth threatening asteroid from a hovering spacecraft without need for physical attachment nor gravitational interaction with the asteroid. The concept involves an ion thruster placed at a distance of a few asteroid diameters directing a stream of quasi-neutral plasma against the asteroid surface resulting into a net transferred momentum. As the transmitted force is independent of the asteroid mass and size the method allows deflecting subkilometer asteroids with a spacecraft much lighter when compared to a gravity tractor spacecraft of equal deflection capability. The finding could make low-cost asteroid deflection missions possible in the coming years.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

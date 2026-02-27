@@ -1,0 +1,15 @@
+{
+  "paper_title": "Severely Constraining Dark Matter Interpretations of the 21-cm Anomaly",
+  "one_line": "A study constrains models of dark matter that could explain a stronger-than-expected absorption feature in the global 21-cm spectrum.",
+  "problem": "The paper discusses an unexpectedly large absorption feature in the global 21-cm spectrum, which could be due to scattering with dark matter.",
+  "method": "The authors apply constraints from various sources like cosmic microwave background, light element abundances, Supernova 1987A, and lab experiments.",
+  "key_results": "Most models capable of generating the observed 21-cm signal are ruled out. Remaining viable models have a small fraction (0.3-2%) of dark matter with mass ~10-80 MeV and a small electric charge (epsilon ~10^-6-10^-4). These models require additional depletion mechanisms.",
+  "limitations": "Not stated clearly",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 50,
+  "kid_explanation": "The researchers looked at different models of dark matter to explain a strange signal in the sky's radio spectrum. Most of these models don't work, but some do. These remaining models have a small part of dark matter that is like tiny, charged particles. To make sense, they need additional rules."
+}

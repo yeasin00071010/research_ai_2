@@ -1,0 +1,874 @@
+{
+  "run_id": "6165a963b2",
+  "query_text": "electron",
+  "arxiv_query": "(ti:\"electron\" OR abs:\"electron\") AND (cat:physics.plasm-ph OR cat:physics.app-ph OR cat:physics.flu-dyn OR cat:physics.acc-ph OR cat:physics.space-ph OR cat:astro-ph.IM OR cat:eess.SP OR cat:eess.SY OR cat:cs.RO OR cat:cs.AI)",
+  "created_at": "2026-02-07 13:32:54",
+  "wide_candidates": 2400,
+  "top_k": 30,
+  "auto_parse_top_n": 16,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.4821628928184509,
+      "paper_id": "2510_09889v2",
+      "title": "The Coming of Age of the Ultracold Electron Source: A Review",
+      "published": "2025-10-10T22:11:05Z",
+      "pdf_url": "https://arxiv.org/pdf/2510.09889v2",
+      "arxiv_id": "http://arxiv.org/abs/2510.09889v2",
+      "authors": [
+        "Julius Huijts",
+        "Jom Luiten"
+      ],
+      "categories": [
+        "physics.acc-ph",
+        "physics.atom-ph"
+      ],
+      "summary": "The ultracold electron source is a unique approach to the generation of high-brightness electron beams. We give an overview of its development over the past 20 years, including the underlying physical principles, technical details and recent experiments, and give a flavor of the exciting prospects that the future may hold.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2510_09889v2",
+      "parse_error": "",
+      "preview_text": "Abstract\nThe ultracold electron source is a unique approach to the generation of high-brightness electron\nbeams. We give an overview of its development over the past 20 years, including the underlying\nphysical principles, technical details and recent experiments, and give a flavor of the exciting\nprospects that the future may hold.\nI."
+    },
+    {
+      "rank": 2,
+      "score": 0.4730296730995178,
+      "paper_id": "2510_04743v1",
+      "title": "Low-energy single-electron detector with sub-micron resolution",
+      "published": "2025-10-06T12:16:43Z",
+      "pdf_url": "https://arxiv.org/pdf/2510.04743v1",
+      "arxiv_id": "http://arxiv.org/abs/2510.04743v1",
+      "authors": [
+        "Luis Alfredo Ixquiac Méndez",
+        "Martino Zanetti",
+        "Tilman Kraeft",
+        "Thomas Juffmann"
+      ],
+      "categories": [
+        "physics.ins-det",
+        "physics.app-ph",
+        "physics.optics"
+      ],
+      "summary": "Single-electron detectors are a key component of electron microscopes and advanced electron optics experiments. We present a YAG:Ce scintillator-based single-electron detector with a spatial resolution of 1 micrometer at an electron energy of 17 keV. Single-electron detection events are identified with an efficiency and purity larger than 0.8 at an electron energy of 17 keV, reaching 0.96 at 30 keV. We show that the detector enables electron diffraction studies with a sample-detector distance comparable to the mean free path of electrons at atmospheric pressure, potentially enabling atmospheric electron diffraction studies.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2510_04743v1",
+      "parse_error": "",
+      "preview_text": "Abstract\nSingle-electron detectors are a key component of electron microscopes and advanced\nelectron optics experiments. We present a YAG:Ce scintillator-based single-electron\ndetector with a spatial resolution of 0.9 µm at an electron energy of 17 keV. Single-\nelectron detection events are identified with an efficiency and purity larger than 0.8\nat an electron energy of 17 keV, reaching 0.96 at 30 keV. We show that the detector\nenables electron diffraction studies with a sample-detector distance comparable to the\nmean free path of electrons at atmospheric pressure, potentially enabling atmospheric\nelectron diffraction studies."
+    },
+    {
+      "rank": 3,
+      "score": 0.46882012486457825,
+      "paper_id": "2502_05383v3",
+      "title": "Is attention all you need to solve the correlated electron problem?",
+      "published": "2025-02-07T23:41:41Z",
+      "pdf_url": "https://arxiv.org/pdf/2502.05383v3",
+      "arxiv_id": "http://arxiv.org/abs/2502.05383v3",
+      "authors": [
+        "Max Geier",
+        "Khachatur Nazaryan",
+        "Timothy Zaklama",
+        "Liang Fu"
+      ],
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall",
+        "cs.AI"
+      ],
+      "summary": "The attention mechanism has transformed artificial intelligence research by its ability to learn relations between objects. In this work, we explore how a many-body wavefunction ansatz constructed from a large-parameter self-attention neural network can be used to solve the interacting electron problem in solids. By a systematic neural-network variational Monte Carlo study on a moiré quantum material, we demonstrate that the self-attention ansatz provides an accurate and efficient solution without human bias. Moreover, our numerical study finds that the required number of variational parameters scales roughly as $N^2$ with the number of electrons, which opens a path towards efficient large-scale simulations.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2502_05383v3",
+      "parse_error": "",
+      "preview_text": "INTRODUCTION\nSolving the many-electron Schr¨odinger equation for\nsolids is an exceedingly difficult problem due to the expo-\nnential growth of the Hilbert space dimension. Various\ntechniques based on the variational principle have long\nbeen developed to approximate the ground state of inter-\nacting electron systems using trial wavefunctions. The\nHartree-Fock method based on independent electron ap-\nproximation [1, 2] usually captures 99% of the total en-\nergy [3], but misses electron correlation effects, the driv-\ning force behind fascinating quantum phenomena such\nas high-temperature superconductivity and the fractional\nquantum Hall effect.\nRecently,\nneural network (NN) based variational\nMonte Carlo (VMC) has been developed for solving the\nmany-electron problem with high accuracy [4–12]. Com-\npared to human-designed trial wavefunctions, neural net-\nwork wavefunctions contain a large number of parame-\nters, has enormous representation power, and can be op-\ntimized efficiently. NN-VMC has been shown to be highly\naccurate in calculating the ground state energy of inter-\nacting electrons in atoms and molecules [9–11, 13, 14],\nlattice models [6, 12, 15–17], uniform electron gas [18–\n24"
+    },
+    {
+      "rank": 4,
+      "score": 0.4679742753505707,
+      "paper_id": "2504_11237v1",
+      "title": "Periodic table for highly charged ions",
+      "published": "2025-04-15T14:39:09Z",
+      "pdf_url": "https://arxiv.org/pdf/2504.11237v1",
+      "arxiv_id": "http://arxiv.org/abs/2504.11237v1",
+      "authors": [
+        "Chunhai Lyu",
+        "Christoph H. Keitel",
+        "Zoltán Harman"
+      ],
+      "categories": [
+        "physics.atom-ph",
+        "physics.optics",
+        "physics.plasm-ph",
+        "quant-ph"
+      ],
+      "summary": "Mendeleev's periodic table successfully groups atomic elements according to their chemical and spectroscopic properties. However, it becomes less sufficient in describing the electronic properties of highly charged ions (HCIs) in which many of the outermost electrons are ionized. In this work, we put forward a periodic table particularly suitable for HCIs. It is constructed purely based on the successive electron occupation of relativistic orbitals. While providing a much-simplified description of the level structure of highly charged isoelectronic ions -- essential for laboratory and astrophysical plasma spectroscopies, such a periodic table predicts a large family of highly forbidden transitions suitable for the development of next-generation optical atomic clocks. Furthermore, we also identify universal linear $Z$ scaling laws ($Z$ is the nuclear charge) in the so-called ``Coulomb splittings'' between angular momentum multiplets along isoelectronic sequences, complementing the physics of electron-electron interactions in multielectron atomic systems.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2504_11237v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 5,
+      "score": 0.4535948932170868,
+      "paper_id": "2601_03818v1",
+      "title": "Modelling spacecraft-emitted electrons measured by SWA-EAS experiment on board Solar Orbiter mission",
+      "published": "2026-01-07T11:22:20Z",
+      "pdf_url": "https://arxiv.org/pdf/2601.03818v1",
+      "arxiv_id": "http://arxiv.org/abs/2601.03818v1",
+      "authors": [
+        "Š. Štverák",
+        "D. Herčík",
+        "P. Hellinger",
+        "M. Popďakunik",
+        "G. R. Lewis",
+        "G. Nicolaou",
+        "C. J. Owen",
+        "Yu. V. Khotyaintsev",
+        "M. Maksimovic"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "physics.plasm-ph",
+        "physics.space-ph"
+      ],
+      "summary": "Thermal electron measurements in space plasmas typically suffer at low energies from spacecraft emissions of photo- and secondary electrons and from charging of the spacecraft body. We examine these effects by use of numerical simulations in the context of electron measurements acquired by the Electron Analyser System (SWA-EAS) on board the Solar Orbiter mission. We employed the Spacecraft Plasma Interaction Software to model the interaction of the Solar Orbiter spacecraft with solar wind plasma and we implemented a virtual detector to simulate the measured electron energy spectra as observed in situ by the SWA-EAS experiment. Numerical simulations were set according to the measured plasma conditions at 0.3~AU. We derived the simulated electron energy spectra as detected by the virtual SWA-EAS experiment for different electron populations and compared these with both the initial plasma conditions and the corresponding real SWA-EAS data samples. We found qualitative agreement between the simulated and real data observed in situ by the SWA-EAS detector. Contrary to other space missions, the contamination by cold electrons emitted from the spacecraft is seen well above the spacecraft potential energy threshold. A detailed analysis of the simulated electron energy spectra demonstrates that contamination above the threshold is a result of cold electron fluxes emitted from distant spacecraft surfaces. The relative position of the break in the simulated spectrum with respect to the spacecraft potential slightly deviates from that in the real observations. This may indicate that the real potential of the SWA-EAS detector with respect to ambient plasma differs from the spacecraft potential value measured on board. The overall contamination is shown to be composed of emissions from a number of different sources and their relative contribution varies with the ambient plasma conditions.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2601_03818v1",
+      "parse_error": "",
+      "preview_text": "ABSTRACT\nAims. Thermal electron measurements in space plasmas typically suffer at low energies from spacecraft emissions of photo- and\nsecondary electrons and from charging of the spacecraft body. We aim to examine these effects by use of numerical simulations in the\ncontext of electron measurements acquired by the Electron Analyser System (SWA-EAS) on board the Solar Orbiter mission.\nMethods. We employed the Spacecraft Plasma Interaction Software to model the interaction of the Solar Orbiter spacecraft with solar\nwind plasma. In the model, we implemented a virtual detector to simulate the measured electron energy spectra as observed in situ by\nthe SWA-EAS experiment. For comparison with the real SWA-EAS data, numerical simulations were set according to the measured\nplasma conditions at 0.3 AU. From the simulation results, we derived the electron energy spectra as detected by the virtual SWA-EAS\nexperiment for different electron populations and compared these with both the initial plasma conditions and the corresponding real\nSWA-EAS data samples.\nResults. We found qualitative agreement between the simulated and real data observed in situ by the SWA-EAS detector. Contrary\nto other s"
+    },
+    {
+      "rank": 6,
+      "score": 0.4415726661682129,
+      "paper_id": "2512_18355v2",
+      "title": "Discrete Electron Emission",
+      "published": "2025-12-20T12:51:32Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.18355v2",
+      "arxiv_id": "http://arxiv.org/abs/2512.18355v2",
+      "authors": [
+        "Arnar Jonsson",
+        "Kristinn Torfason",
+        "Andrei Manolescu",
+        "Agust Valfells"
+      ],
+      "categories": [
+        "physics.acc-ph",
+        "cond-mat.mes-hall"
+      ],
+      "summary": "Analysis of space-charge effects on electron emission typically makes some assumption of continuity and smoothness, whether this is continuity of charge as in the classical derivation of the Child-Langmuir current, or the mean-field approximation used in particle-in-cell simulations. However, when studying the physics of electron emission and propagation at the mesoscale it becomes necessary to consider the discrete nature of electronic charge to account for the space-charge effect of each individual point charge. In this paper we give an extensive analysis of some previous work on the distribution of electrons under space-charge limited conditions. We examine the spacing of electrons as they are emitted from a planar surface, We present simplified models for analysis of such conditions to derive scaling laws for emission and compare them to computer simulations.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2512_18355v2",
+      "parse_error": "",
+      "preview_text": "INTRODUCTION\nThe effects of space-charge on electron emission have\nbeen the subject of intense study for over a century [3–6].\nFrom considerations of one dimensional space-charge lim-\nited flow in a planar diode, the theoretical framework has\nbeen extended to include various important features, e.g.\ndifferent geometries [7–10], finite emission energy [11],\nrelativistic diodes [12], quantum effects [13, 14], inhomo-\ngeneous cathodes [15–17], collisional diodes[18, 19], and\nspace-charge influenced field emission [20–24]. The bulk\nof the analysis has been carried out under the assump-\ntion that the space-charge forms a continuum.\nSimu-\nlations have primarily been carried out using particle-\nin-cell (PIC) codes which are based on using aggregate\nmacro-particles and solution of the Poisson equation with\na mean-field approximation [25, 26]. For quantum effects,\nsolution of the Schr¨odinger equation for the appropriate\nsystem has been used\nThis work has proven to be quite useful and accu-\nrately describes space-charge effects over a wide param-\neter range. However, there is a mesoscopic regime where\none must consider the discrete nature of electrons, ef-\nfectively looking at them as inter"
+    },
+    {
+      "rank": 7,
+      "score": 0.43364542722702026,
+      "paper_id": "2512_07605v1",
+      "title": "Efficient Simulation of Electron-Positron Pair Production in Foam Targets in the low χ-Regime",
+      "published": "2025-12-08T14:55:43Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.07605v1",
+      "arxiv_id": "http://arxiv.org/abs/2512.07605v1",
+      "authors": [
+        "Oliver Mathiak",
+        "Lars Reichwein",
+        "Alexander Pukhov"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "The generation of electron-positron pairs using direct laser-accelerated electrons and a cone-shaped reflector target for the generation of strong electromagnetic fields is investigated using particle-in-cell simulations. A newly implemented sub-sampling routine for the code vlpl is presented which allows for a better description of quantum electrodynamical processes which would otherwise come at a high computational cost.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2512_07605v1",
+      "parse_error": "",
+      "preview_text": "Introduction\nWith the advent of petawatt-class laser systems, such as ELI [1], XCELS [2] and SEL/SULF\n[3], probing new frontiers of ultra-high-energy laser-plasma interactions has come into reach.\nWith such intensities, it is possible to approach the critical Sauter-Schwinger field Ecr = mc3/eℏ\ncorresponding to an intensity ∼1023 W/cm2. In these regimes, strong field quantum electri-\ncal (SF-QED) effects not only become relevant, but might even dominate the dynamics of the\nsystem. Thus, classical descriptions of the interaction of particles with the fields are no longer\nsufficient, but a quantum-mechanical description is necessary. Such SF-QED effects are com-\nmonly taken into account in particle-in-cell (PIC) codes by means of a semi-classical Monte\nCarlo scheme [4].\nAs of now, various schemes for generating abundant electron-positron pairs have been pro-\nposed. Filipovic et al. proposed a setup in which two counter-propagating laser pulses irradiate\na solid target at grazing incidence to extract a large number of electrons which can produce a\nQED cascade when colliding with the counter-propagating laser [5]. Samsonov et al. studied\nthe generation of strong fields via the Inverse "
+    },
+    {
+      "rank": 8,
+      "score": 0.43226706981658936,
+      "paper_id": "2512_08693v1",
+      "title": "Electron Emission Yield Datasets Under Electron Impact From Surfaces Characterized In Situ by XPS or AES",
+      "published": "2025-12-09T15:11:09Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.08693v1",
+      "arxiv_id": "http://arxiv.org/abs/2512.08693v1",
+      "authors": [
+        "M. Belhaj",
+        "S. dadouch"
+      ],
+      "categories": [
+        "physics.app-ph",
+        "cond-mat.mtrl-sci"
+      ],
+      "summary": "We present the measurement, characterization, and calibration procedures used to produce a series of datasets for various conductive and semiconductive materials. The data, provided, include emission yields as a function of incident electron energy together with surface composition obtained from X-Ray Photoelectron Spectroscopy or Auger Electron Spectroscopy analyses. Initial datasets cover copper and gold, with additional materials to be released on arXiv.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2512_08693v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 9,
+      "score": 0.4289972484111786,
+      "paper_id": "2503_22910v1",
+      "title": "Concept and Demonstration of a Low-cost Compact Electron Microscope Enabled by a Photothermionic Carbon Nanotube Cathode",
+      "published": "2025-03-28T23:26:14Z",
+      "pdf_url": "https://arxiv.org/pdf/2503.22910v1",
+      "arxiv_id": "http://arxiv.org/abs/2503.22910v1",
+      "authors": [
+        "Casimir Kuzyk",
+        "Alexander Dimitrakopoulos",
+        "Alireza Nojeh"
+      ],
+      "categories": [
+        "physics.app-ph",
+        "cond-mat.mes-hall",
+        "physics.ins-det",
+        "physics.optics"
+      ],
+      "summary": "The scanning electron microscope (SEM) delivers high resolution, high depth of focus and an image quality as if microscopic objects are seen by the naked eye. This makes it not only a powerful scientific instrument, but a tool inherently applicable to nearly all fields of study and curiosity involving the small scale. However, SEMs have remained complex, expensive, and beyond the reach of many. To broaden access, we demonstrate an SEM using simple, low-cost, off-the-shelf components, and hobby-level electromechanics; this has been enabled by a unique thermionic electron source based on a carbon nanotube array excited by low optical power. The instrument offers sub-micrometer resolution, a depth of focus of several hundred micrometers, and an image quality comparable to commercial SEMs; it also tolerates poor vacuum and moist specimens, making it broadly applicable. It has a flexible design that lends itself to easy customization for different use scenarios. We provide the conceptual approach and high-level design in this paper; the detailed blueprints of our specific implementation will be provided separately online. We hope that specialists and non-specialists alike will build variations that fit their own needs and interests, helping electron microscopy expand into diverse new sectors of society and industry.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2503_22910v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 10,
+      "score": 0.4265032112598419,
+      "paper_id": "2512_19431v1",
+      "title": "Optimization of the characteristics of a relativistic electron beam based on laser wake-field acceleration using a non-symmetric gas target profile",
+      "published": "2025-12-22T14:31:10Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.19431v1",
+      "arxiv_id": "http://arxiv.org/abs/2512.19431v1",
+      "authors": [
+        "D. Mancelli",
+        "G. Andrianaki",
+        "I. Tazes",
+        "C. Vlachos",
+        "I. Fitilis",
+        "I. Nikolos",
+        "M. Bakarezos",
+        "E. P. Benis",
+        "V. Dimitriou",
+        "N. A. Papadogiannis",
+        "M. Tatarakis"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "We demonstrate a high-energy, high-charge, electron source produced by the irradiation of a novel gaseous target by an ultra-intense femtosecond laser pulse. By exploiting a nonsymmetrical nozzle, we increased the total charge of the electron beam by at least an order of magnitude with respect to our previous experiments using symmetrical nozzles. In addition, the maximum energy of the accelerated electrons was enhanced by a factor of two. The electrons are accelerated via the Laser Wake-Field Acceleration mechanism. Particle-in-cell simulations indicate that electrons are injected via the ionization and the downramp injection mechanisms. Our measurements indicate that the demonstrated electron source is a considerable candidate for high dose, Very High Energy Electrons applications, such as radiotherapy.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2512_19431v1",
+      "parse_error": "",
+      "preview_text": "INTRODUCTION\nParticle acceleration is a research field that has been\ndeveloping continuously for more than a century. The\nscientific and practical interest in charged particles and\nphoton beams is wide; thus, huge investments have\npushed the limits of accelerators’ capabilities and po-\ntential. However, conventional accelerators are progress-\ning by creating larger facilities, where longer acceleration\nlength is allowed, increasing their size and consequent\ncost in values that are under criticism1.\nLaser technology has developed rapidly and, together\nwith plasma science, provides an alternative, as Laser\nPlasma Accelerators (LPA) have achieved acceleration of\nhigh-energy particle beams in millimeter to centimeter\ndistances by creating accelerating fields exceeding sev-\neral orders of magnitude larger than those created by ra-\ndiofrequency cavities. LPA are extensively studied either\nas standalone accelerators2, or in combination with a pre-\nviously accelerated beam injected in a Laser Wake-Field\nfor a second acceleration stage3. Their reduction in size\nand cost is their main advantage, while the most impor-\ntant drawback is their stability/reproducibility4. As the\naccelerator is pr"
+    },
+    {
+      "rank": 11,
+      "score": 0.41854220628738403,
+      "paper_id": "2505_17229v1",
+      "title": "Modification of the uniform electron gas polarizational stopping power due to the interaction of the projectile with new collective modes at moderate and strong coupling",
+      "published": "2025-05-22T19:11:05Z",
+      "pdf_url": "https://arxiv.org/pdf/2505.17229v1",
+      "arxiv_id": "http://arxiv.org/abs/2505.17229v1",
+      "authors": [
+        "S. A. Syzganbayeva",
+        "A. V. Filinov",
+        "Jesus Ara",
+        "A. B. Ashikbayeva",
+        "A. Askaruly",
+        "L. T. Yerimbetova",
+        "M. D. Barriga-Carrasco",
+        "Y. V. Arkhipov",
+        "I. M. Tkachenko"
+      ],
+      "categories": [
+        "physics.plasm-ph",
+        "quant-ph"
+      ],
+      "summary": "This paper presents a detailed study of the polarizational stopping power of a homogeneous electron gas in moderate and strong coupling regimes using the self-consistent version of the method of moments as the key theoretical approach capable of expressing the dynamic characteristics of the system in terms of the static ones, which are the moments. We develop a robust framework that relies on nine sum rules and other exact relationships to analyze electron-electron interactions and their impact on energy-loss processes. We derive an expression for the stopping power that takes into account both quantum statistical effects and electron correlation phenomena. Our results demonstrate significant deviations from classical stopping power predictions, especially under the strong coupling conditions when electron dynamics is highly dependent on collective behavior and a projectile interacts with the system collective modes revealed in Phys. Rev. B 107, 195143 (2023). This work not only advances the theoretical understanding of the homogeneous electron gas but also has implications for practical applications in fields such as plasma physics and materials science.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2505_17229v1",
+      "parse_error": "",
+      "preview_text": "INTRODUCTION\nThe uniform electron gas (UEG) serves as a fundamental\nmodel in many-body physics, providing important insights\ninto the behavior of electrons in systems ranging from plas-\nmas to metals. Understanding the UEG polarizational stop-\nping power, defined as the energy loss per unit length expe-\nrienced by charged particles passing through a medium that\nneglects the projectile’s feedback to the latter, is vital for ap-\nplications in nuclear and plasma physics, astrophysics, and\nmaterials science. Much of the work has been done, especially\nusing the abinitio Quantum Monte-Carlo method, on the UEG\ndynamic properties in the weak-coupling regime, but a signifi-\ncant gap remains in our understanding of this system behavior\nin moderate to strong coupling conditions, where electronic\ninteraction becomes more pronounced and collective effects\nplay a critical role. Recent achievements are reflected in [1–3]\nand references therein, to name a few.\nAlternatively, we use the non-perturbative self-consistent\nmethod of moments, taking into account nine sum rules and\nother exact relations, a powerful theoretical tool that permits\nto investigate the UEG dynamic properties in general. The\nmo"
+    },
+    {
+      "rank": 12,
+      "score": 0.4178374111652374,
+      "paper_id": "2502_12780v1",
+      "title": "Electron-induced chemistry and sputtering of volatile species from amorphous and crystalline water ice",
+      "published": "2025-02-18T11:41:34Z",
+      "pdf_url": "https://arxiv.org/pdf/2502.12780v1",
+      "arxiv_id": "http://arxiv.org/abs/2502.12780v1",
+      "authors": [
+        "Yogeshwar Nath Mishra",
+        "Sankhabrata Chandra",
+        "Murthy S. Gudipati",
+        "Bryana Henderson",
+        "Dag Hanstorp",
+        "Yuk L. Yung"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "physics.space-ph"
+      ],
+      "summary": "Electron irradiation of water-rich ices plays a significant role in initiating the chemical and physical processes on the surface of airless icy bodies in radiation environments such as Europa and Enceladus, as well as on the Moon, comets, and asteroids interacting with the solar wind. The sputtering process by electrons and ions leads to chemical modification and outgassing of their icy surfaces and the subsequent formation of a tenuous atmosphere. Though electron-sputtering yields are known to be lower compared to ion-sputtering yields, one needs to also account for their differential fluxes. In our experiments, the electron-induced sputtering yields of all the gaseous species H2, O, OH, H2O, and O2 are investigated for electron energies lower than 2 keV in terms of partial pressure vs. time of irradiation. The effective averaged change in partial pressure of the desorbed species is converted to the number of sputtered atoms or molecules per second per cm2 from the ice, and then to the sputtering yields (number of species sputtered per electron). Our data agrees well with the previously reported data for the sputtering of O2 and H2O yield for the amorphous ice. We also find that crystalline ice shows significantly lower sputtering yields when compared to amorphous ice, in agreement with the observation of similar trends in the literature. Our work indicates that sputtering yields per keV of O, OH, O2, and H2O drop with increasing electron energy from 0.5 keV to 2 keV.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2502_12780v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 13,
+      "score": 0.4175855219364166,
+      "paper_id": "2505_12475v1",
+      "title": "Multi-Dimensional Phase Space Manipulation for Attosecond Electron Bunch Compression",
+      "published": "2025-05-18T15:52:36Z",
+      "pdf_url": "https://arxiv.org/pdf/2505.12475v1",
+      "arxiv_id": "http://arxiv.org/abs/2505.12475v1",
+      "authors": [
+        "Yuxin Cheng",
+        "Chao Feng",
+        "Qiang Gu"
+      ],
+      "categories": [
+        "physics.acc-ph"
+      ],
+      "summary": "Attosecond electron beams are essential for investigating ultrafast structural and electronic dynamics in matter with atomic-scale resolution. We propose a novel method that enables robust attosecond-level electron bunch compression. This method employs THz-driven linear energy chirping and multidimensional phase-space manipulation, effectively compressing the electron bunch and suppressing its arrival timing jitter. Implemented in an MeV ultrafast electron diffraction beamline, this method compresses a 3~MeV, 0.1~pC electron beam from an initial duration of 50~fs to 810~as while retaining 6~fC of charge, with 850~as arrival-time jitter. This approach enables unprecedented timing resolution in ultrafast sciences and offers significant potential for other accelerator applications involving attosecond-scale electron beams.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2505_12475v1",
+      "parse_error": "",
+      "preview_text": "INTRODUCTION\nElectron beam-based ultrafast techniques, particu-\nlarly ultrafast electron diffraction (UED), has become\na vital tool for investigating atomic-scale structural dy-\nnamics with femtosecond temporal and ˚angstr¨om spa-\ntial resolution [1–7]. The temporal resolution of UED is\nfundamentally constrained by the duration and shot-to-\nshot arrival-time jitter of the electron bunch [8]. Early\nimplementations of UED relied on photocathode-driven\nelectron guns operating at tens to hundreds of kiloelec-\ntronvolts [8–10].\nThese nonrelativistic beams experi-\nenced severe pulse broadening due to space charge force\nand temporal dispersion during DC acceleration, impos-\ning a hard limit on achievable time resolution [9, 11].\nIn recent years, extensive efforts have been devoted\nto pushing the temporal boundary of UED. Photocath-\node radiofrequency (RF) guns at MeV energies took ad-\nvantage of relativistic mitigation of space-charge forces,\nenabling generation of much shorter pulses [2, 12]. Con-\nventional RF compression approaches that imprint an\nenergy chirp via cavity phase modulation and use veloc-\nity bunching in drift sections can yield sub-20 fs pulses\nbut introduce tens of femto"
+    },
+    {
+      "rank": 14,
+      "score": 0.4137825667858124,
+      "paper_id": "2511_14491v1",
+      "title": "Secondary electron topographical contrast formation in scanning transmission electron microscopy",
+      "published": "2025-11-18T13:33:49Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.14491v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.14491v1",
+      "authors": [
+        "Evgenii Vlasov",
+        "Wouter Heyvaert",
+        "Tom Stoops",
+        "Sandra Van Aert",
+        "Johan Verbeeck",
+        "Sara Bals"
+      ],
+      "categories": [
+        "physics.app-ph"
+      ],
+      "summary": "Secondary electron (SE) imaging offers a powerful complementary capabilities to conventional scanning transmission electron microscopy (STEM) by providing surface-sensitive, pseudo-3D topographic information. However, contrast interpretation of such images remains empirical due to complex interactions of emitted SE with the magnetic field in the objective field of TEM. Here, we propose an analytical physical model that takes into account the physics of SE emission and interaction of the emitted SEs with magnetic field. This enables more reliable image interpretation and potentially lay the foundation for novel 3D surface reconstruction algorithms.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2511_14491v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 15,
+      "score": 0.41284871101379395,
+      "paper_id": "2501_06375v1",
+      "title": "Resolving the Electron Plume within a Scanning Electron Microscope",
+      "published": "2025-01-10T22:53:31Z",
+      "pdf_url": "https://arxiv.org/pdf/2501.06375v1",
+      "arxiv_id": "http://arxiv.org/abs/2501.06375v1",
+      "authors": [
+        "Francis M. Alcorn",
+        "Christopher Perez",
+        "Eric J. Smoll",
+        "Lauren Hoang",
+        "Frederick Nitta",
+        "Andrew J. Mannix",
+        "A. Alec Talin",
+        "Craig Y. Nakakura",
+        "David W. Chandler",
+        "Suhas Kumar"
+      ],
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "physics.app-ph"
+      ],
+      "summary": "Scanning electron microscopy (SEM), a century-old technique, is today a ubiquitous method of imaging the surface of nanostructures. However, most SEM detectors simply count the number of secondary electrons from a material of interest, and thereby overlook the rich material information contained within them. Here, by simple modifications to a standard SEM tool, we resolve the momentum and energy information of secondary electrons by directly imaging the electron plume generated by the electron beam of the SEM. Leveraging these spectroscopic imaging capabilities, our technique is able to image lateral electric fields across a prototypical silicon p-n junctions and to distinguish differently doped regions, even when buried beyond depths typically accessible by SEM. Intriguingly, the sub-surface sensitivity of this technique reveals unexpectedly strong surface band bending within nominally passivated semiconductor structures, providing useful insights for complex layered component designs, in which interfacial dynamics dictate device operation. These capabilities for non-invasive, multi-modal probing of complicated electronic components are crucial in today's electronic manufacturing but is largely inaccessible even with sophisticated techniques. These results show that seemingly simple SEM can be extended to probe complex and useful material properties.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2501_06375v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 16,
+      "score": 0.4121248126029968,
+      "paper_id": "2502_10643v1",
+      "title": "Revealing an unexpectedly low electron injection threshold via reinforced shock acceleration",
+      "published": "2025-02-15T02:44:57Z",
+      "pdf_url": "https://arxiv.org/pdf/2502.10643v1",
+      "arxiv_id": "http://arxiv.org/abs/2502.10643v1",
+      "authors": [
+        "Savvas Raptis",
+        "Ahmad Lalti",
+        "Martin Lindberg",
+        "Drew L. Turner",
+        "Damiano Caprioli",
+        "James L. Burch"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.GA",
+        "astro-ph.SR",
+        "physics.plasm-ph",
+        "physics.space-ph"
+      ],
+      "summary": "Collisionless shock waves, found in supernova remnants, interstellar, stellar, and planetary environments, and laboratories, are one of nature's most powerful particle accelerators. This study combines in situ satellite measurements with recent theoretical developments to establish a reinforced shock acceleration model for relativistic electrons. Our model incorporates transient structures, wave-particle interactions, and variable stellar wind conditions, operating collectively in a multiscale set of processes. We show that the electron injection threshold is on the order of suprathermal range, obtainable through multiple different phenomena abundant in various plasma environments. Our analysis demonstrates that a typical shock can consistently accelerate electrons into very high (relativistic) energy ranges, refining our comprehension of shock acceleration while providing insight on the origin of electron cosmic rays.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2502_10643v1",
+      "parse_error": "",
+      "preview_text": "Abstract\nCollisionless shock waves, found in supernova rem-\nnants, interstellar, stellar, and planetary environments,\nand laboratories, are one of nature’s most powerful par-\nticle accelerators. This study combines in-situ satellite\nmeasurements with recent theoretical developments to\nestablish a novel reinforced shock acceleration model for\nrelativistic electrons. Our model incorporates transient\nstructures, wave-particle interactions, and variable stel-\nlar wind conditions, operating collectively in a multiscale\nset of processes.\nWe show that the electron injection\nthreshold is on the order of suprathermal range, obtain-\nable through multiple different phenomena abundant in\nvarious plasma environments. Our analysis demonstrates\nthat a typical shock can consistently accelerate electrons\ninto very high (relativistic) energy ranges, refining our\ncomprehension of shock acceleration while providing new\ninsight on the origin of electron cosmic rays."
+    },
+    {
+      "rank": 17,
+      "score": 0.41107404232025146,
+      "paper_id": "2511_20135v1",
+      "title": "A laboratory plasma experiment for X-ray astronomy using a compact electron beam ion trap (EBIT)",
+      "published": "2025-11-25T09:56:14Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.20135v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.20135v1",
+      "authors": [
+        "Yuki Amano",
+        "Leo Hirata",
+        "Moto Togawa",
+        "Hiromasa Suzuki",
+        "Hiroyuki A. Sakaue",
+        "Naoki Kimura",
+        "Nobuyuki Nakamura",
+        "Makoto Sawada",
+        "Masaki Oura",
+        "Jonas Danisch",
+        "Joschka Goes",
+        "Marc Botz",
+        "José R. Crespo López-urrutia",
+        "Hiroya Yamaguchi"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "summary": "We present the basic performance and experimental results of an electron beam ion trap (JAXA-EBIT), newly introduced to the Japanese astronomical community. Accurate atomic data are indispensable for the reliable interpretation of high-resolution X-ray spectra of astrophysical plasmas. The JAXA-EBIT generates highly charged ions under well-controlled laboratory conditions, providing experimental benchmarks for atomic data. The JAXA-EBIT shows performance comparable to the Heidelberg compact EBIT through dielectronic recombination measurements of highly charged Ar ions. Furthermore, we conducted resonant photoexcitation spectroscopy of highly charged ions using the soft X-ray beamline BL17SU at the synchrotron radiation facility SPring-8. As a result, we successfully detected resonance transitions of He-like O$^{6+}$ and Ne-like Fe$^{16+}$. These results demonstrate the capability of the JAXA-EBIT for precise measurement of atomic data and show that it serves as a powerful tool for advancing astrophysical research.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 18,
+      "score": 0.41011303663253784,
+      "paper_id": "2601_14341v1",
+      "title": "Relativistic electron dynamics in ultra-intense lasers",
+      "published": "2026-01-20T14:29:27Z",
+      "pdf_url": "https://arxiv.org/pdf/2601.14341v1",
+      "arxiv_id": "http://arxiv.org/abs/2601.14341v1",
+      "authors": [
+        "Amol R Holkundkar"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "These lectures at Winter School on Intense Laser Science (WiSILS-2024) at IIT Jodhpur, India, will focus on the Relativistic charge particle dynamics in ultra-intense laser pulses. We will be learning about the relativistic equations of motion, Radiation-Reaction, Thomson scattering, Ponderomotive scattering, and its usage as the potential diagnostic tool. A simulation code LEADS will address the relativistic electron dynamics in the intense-laser pulse.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 19,
+      "score": 0.4084622263908386,
+      "paper_id": "2505_18593v1",
+      "title": "Ionization potential depression model with the influence of neighboring ions for warm/hot and dense plasma",
+      "published": "2025-05-24T08:41:01Z",
+      "pdf_url": "https://arxiv.org/pdf/2505.18593v1",
+      "arxiv_id": "http://arxiv.org/abs/2505.18593v1",
+      "authors": [
+        "Chensheng Wu",
+        "Jiao Sun",
+        "Qinghe Song",
+        "Chunhua Zeng",
+        "Xiang Gao",
+        "Jun Yan"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "For warm or hot and dense plasma, ionization potential depression plays a crucial role in determining the ionization balance and understanding the resulting microscopic plasma properties. However, the applicability of the widely used IPD models is currently limited under WDP conditions, where the influence of neighboring ions on IPD becomes nonnegligible. Neighboring ions can directly influence the screening potential around the target ion, which then changes the ionization potential. Furthermore, similar to solid-state systems, outer atomic orbitals expand into continuous energy bands due to the existence of neighboring ions, and electrons in these continuous bands can travel from target ion into neighboring ions and become delocalized. As a result, even for their total energy E<0, electrons excited into these continuous bands can be considered ionized, and the ionization conditions differ from those in isolated situations. In our previous work with an atomic state dependent screening model, we included the influence of temporarily recombined electron distributions due to inelastic collision processes between plasma electrons and ions, and evident contributions from these electrons to the screening potential were found under WDP conditions. We now further incorporate the direct contributions of neighboring ions to both screening potentials and ionization conditions. This extended framework reveals that the contribution from neighboring ions substantially influences IPD in WDP. The developed model demonstrates good agreement with experiments for Al, Mg, and Si plasmas with a wide range of 70 to 700 eV temperatures and 1 to 3 times the solid density as well as the hollow Al ions measured in the experiment.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 20,
+      "score": 0.40573593974113464,
+      "paper_id": "2601_18311v1",
+      "title": "Photoexcitation spectroscopy of highly charged ions for application to astronomy using a compact electron beam ion trap (EBIT) at the synchrotron radiation facility SPring-8",
+      "published": "2026-01-26T09:45:53Z",
+      "pdf_url": "https://arxiv.org/pdf/2601.18311v1",
+      "arxiv_id": "http://arxiv.org/abs/2601.18311v1",
+      "authors": [
+        "Leo Hirata",
+        "Yuki Amano",
+        "Moto Togawa",
+        "Hiroyuki A. Sakaue",
+        "Nobuyuki Nakamura",
+        "Makoto Sawada",
+        "Hiromasa Suzuki",
+        "Masaki Oura",
+        "Hiroya Yamaguchi"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "summary": "In the past few decades, X-ray astronomy satellites equipped with grating spectrometers and microcalorimeters have enabled high-resolution spectroscopic observations of astrophysical objects. The need for accurate atomic data has arose as we attempt detailed analysis of the high-resolution spectra they provide. This is because current spectral models, which heavily rely on theoretical calculations, entail non-negligible uncertainties. We employ a plasma spectroscopy device called electron beam ion trap (EBIT) to experimentally obtain precise atomic data. An EBIT with a design that allows combined operation with synchrotron radiation facilities was developed based on the Heidelberg Compact EBIT and installed at ISAS/JAXA for this purpose. We conducted a spectroscopic experiment using the JAXA-EBIT at the synchrotron radiation facility SPring-8, and successfully obtained high-resolution spectra of the L$α$ resonance transition of Ne-like Fe$^{16+}$ ions, 3C, as well as the K$α$ resonance transition of He-like O$^{6+}$ ions. We also measured another Ne-like Fe$^{16+}$ L$α$ resonance transition, 3G, and constrained an upper limit of the oscillator strength ratio of 3G to 3C, using our experimental results. The experimental values obtained in this study will be applied to observational studies of astrophysical objects as a part of the plasma spectral modeling.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 21,
+      "score": 0.4042218327522278,
+      "paper_id": "2508_09086v3",
+      "title": "Direct Measurement of Electron Heating in Electron-Only Reconnection in a Laboratory Mini-Magnetosphere",
+      "published": "2025-08-12T17:07:43Z",
+      "pdf_url": "https://arxiv.org/pdf/2508.09086v3",
+      "arxiv_id": "http://arxiv.org/abs/2508.09086v3",
+      "authors": [
+        "Lucas Rovige",
+        "Filipe D. Cruz",
+        "Timothy Van Hoomissen",
+        "Robert S. Dorst",
+        "Carmen G. Constantin",
+        "Stephen Vincena",
+        "Luis O. Silva",
+        "Christoph Niemann",
+        "Derek B. Schaeffer"
+      ],
+      "categories": [
+        "physics.plasm-ph",
+        "physics.space-ph"
+      ],
+      "summary": "We report on the experimental observation of electron heating in electron-only magnetic reconnection in laser-driven laboratory mini-magnetospheres on the Large Plasma Device (LAPD) at the University of California, Los Angeles. In this experiment, a fast-flowing plasma impacts a pulsed magnetic dipole embedded within LAPD's magnetized ambient plasma, creating an ion-scale magnetosphere and driving electron-only magnetic reconnection between the background and dipole field lines. The electron velocity distribution is measured across the reconnection region using non-collective Thomson scattering, enabling determination of electron temperature and density. Significant electron heating is observed in the electron diffusion region, increasing from an initial temperature of 1.8 eV to 9.5 eV, corresponding to a 40\\% conversion of Poynting flux into electron enthalpy flux. Particle-in-cell simulations that provide insights into the heating mechanisms are also presented.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 22,
+      "score": 0.4032687842845917,
+      "paper_id": "2502_04769v1",
+      "title": "Solar flares as electron accelerators: toward a resolution of the acceleration efficiency issue",
+      "published": "2025-02-07T09:06:46Z",
+      "pdf_url": "https://arxiv.org/pdf/2502.04769v1",
+      "arxiv_id": "http://arxiv.org/abs/2502.04769v1",
+      "authors": [
+        "Anna Volpara",
+        "Paolo Massa",
+        "Michele Piana",
+        "Anna Maria Massone",
+        "A Gordon Emslie"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.HE",
+        "physics.space-ph"
+      ],
+      "summary": "A major open issue concerning the active Sun is the effectiveness with which magnetic reconnection accelerates electrons in flares. A paper published by {\\em{Nature}} in 2022 used microwave observations to conclude that the Sun is an almost ideal accelerator, energizing nearly all electrons within a coronal volume to nonthermal energies. Shortly thereafter, a paper published in {\\em{Astrophysical Journal Letters}} used hard X-ray measurements \\emph{of the same event} to reach the contradictory conclusion that less than 1\\% of the available electrons were accelerated. Here we address this controversy by using spatially resolved observations of hard X-ray emission and a spectral inversion method to determine the evolution of the electron spectrum throughout the flare. So we estimated the density of the medium where electrons accelerate and, from this, the ratio of accelerated to ambient electron densities. Results show that this ratio never exceeds a percent or so in the cases analyzed.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 23,
+      "score": 0.4018016755580902,
+      "paper_id": "2505_24299v2",
+      "title": "Ion-motion simulations of a plasma-wakefield experiment at FLASHForward",
+      "published": "2025-05-30T07:18:52Z",
+      "pdf_url": "https://arxiv.org/pdf/2505.24299v2",
+      "arxiv_id": "http://arxiv.org/abs/2505.24299v2",
+      "authors": [
+        "D. Kalvik",
+        "P. Drobniak",
+        "F. Peña",
+        "C. A. Lindstrøm",
+        "J. Beinortaite",
+        "L. Boulton",
+        "P. Caminal",
+        "J. Garland",
+        "G. Loisch",
+        "J. Björklund Svensson",
+        "M. Thévenet",
+        "S. Wesch",
+        "J. Wood",
+        "J. Osterhoff",
+        "R. D'Arcy",
+        "S. Diederichs"
+      ],
+      "categories": [
+        "physics.acc-ph",
+        "physics.plasm-ph"
+      ],
+      "summary": "In plasma-based acceleration, an ultra-relativistic particle bunch$\\unicode{x2014}$or an intense laser beam$\\unicode{x2014}$is used to expel electrons from its propagation path, forming a wake that is devoid of electrons. The ions, being significantly more massive, are often assumed to be stationary. However, both theory and simulations suggest that any sufficiently dense electron bunch can trigger ion motion, and its effect must be taken into account. We simulate beam-driven plasma wakefields to identify key features$\\unicode{x2014}$such as longitudinally dependent emittance growth$\\unicode{x2014}$that could be observed in an experiment using plasma and beam parameters from the FLASHForward facility at DESY.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 24,
+      "score": 0.40140777826309204,
+      "paper_id": "2502_07387v2",
+      "title": "Numerical Model of Thermionic- and Photo- emission Electron Heat Spreading",
+      "published": "2025-02-11T09:13:52Z",
+      "pdf_url": "https://arxiv.org/pdf/2502.07387v2",
+      "arxiv_id": "http://arxiv.org/abs/2502.07387v2",
+      "authors": [
+        "Indronil Ghosh",
+        "Timothy S. Fisher"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "Thermionic emission has been exploited to give rise to the theory of thermionic cooling also known as electron transpiration cooling, which can potentially serve as a powerful and engineerable cooling mode for hypersonic leading edges that can reach temperatures exceeding 2000 °C. However, the contribution to this cooling mode by photoexcited electrons remains relatively unexplored. Here, we present a numerical model of thermionic emission and photoemission driven cooling and heat spreading, examining the trajectories of electrons emitted based on a random energy model within a prescribed potential space. By simulating surfaces with two different temperature gradients, and imposing potential spaces derived for Cartesian, cylindrical, and spherical coordinate systems, we demonstrate that heat spreading can be significant for temperature gradients on a length scale comparable to the electron spreading distance. Additionally, by testing two different leading edge radii, we find that heat spreading affects a larger percentage of surface area for a smaller leading edge radius.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 25,
+      "score": 0.39772236347198486,
+      "paper_id": "2510_10794v1",
+      "title": "Realizing the Scientific Program with Polarized Ion Beams at EIC",
+      "published": "2025-10-12T20:24:34Z",
+      "pdf_url": "https://arxiv.org/pdf/2510.10794v1",
+      "arxiv_id": "http://arxiv.org/abs/2510.10794v1",
+      "authors": [
+        "Grigor Atoian",
+        "Nigel Buttimore",
+        "Giuseppe Ciullo",
+        "Ian Cloet",
+        "Marco Contalbrigo",
+        "Jaydeep Datta",
+        "Abhay Deshpande",
+        "Shubham Dutta",
+        "Oleg Eyser",
+        "Muhammad Farooq",
+        "Renee Fatemi",
+        "Ishara Fernando",
+        "Michael Finger",
+        "Wolfram Fischer",
+        "Dave Gaskell",
+        "Prakash Gautam",
+        "Ralf Gebel",
+        "Boxing Gou",
+        "Daoning Gu",
+        "Yoshitaka Hatta",
+        "Mohammad Hattawy",
+        "Volker Hejny",
+        "Kiel Hock",
+        "Georg Hoffstaetter",
+        "Haixin Huang",
+        "Christopher Ianzano",
+        "Jiangyong Jia",
+        "Andro Kacharava",
+        "Maggie Kerr",
+        "Wolfgang Korsch",
+        "Dario Lattuada",
+        "Andreas Lehrach",
+        "Minxiang Li",
+        "Xiaqing Li",
+        "Paolo Lenisa",
+        "Win Lin",
+        "James Maxwell",
+        "Aleksei Melnikov",
+        "Zein-Eddine Meziani",
+        "Richard G. Milner",
+        "William R. Milner",
+        "Iurii Mitrankov",
+        "Hamlet Mkrtchyan",
+        "Prajwal MohanMurthy",
+        "Christoph Montag",
+        "Sergei Nagaitsev",
+        "Charles-Joseph Naim",
+        "Alexander Nass",
+        "Dien Nguyen",
+        "Nikolai Nikolaev",
+        "Luciano Pappalardo",
+        "Chao Peng",
+        "Anna Piccoli",
+        "Andrei Poblaguev",
+        "Deepak Raparia",
+        "Frank Rathmann",
+        "Thomas Roser",
+        "Premkumar Saganti",
+        "Andrew Sandorfi",
+        "Medani Sangroula",
+        "Vincent Schoefer",
+        "Yousif Shabaan El-Feky",
+        "Rahul Shankar",
+        "Vera Shmakova",
+        "Evgeny Shulga",
+        "Jamal Slim",
+        "Dannie Steski",
+        "Bernd Surrow",
+        "Noah Wuerfel",
+        "Yaojie Zhai"
+      ],
+      "categories": [
+        "nucl-ex",
+        "nucl-th",
+        "physics.acc-ph",
+        "physics.ins-det"
+      ],
+      "summary": "Polarized ion beams at the Electron Ion Collider are essential to address some of the most important open questions at the twenty-first century frontiers of understanding of the fundamental structure of matter. Here, we summarize the science case and identify polarized $^2$H, $^3$He, $^6$Li and $^7$Li ion beams as critical technology that will enable experiments which address the most important science. Further, we discuss the required ion polarimetry and spin manipulation in EIC. The current EIC accelerator design is presented. We identify a significant R\\&D effort involving both national laboratories and universities that is required over about a decade to realize the polarized ion beams and estimate (based on previous experience) that it will require about 20 FTE over 10 years (or a total of about 200 FTE-years) of personnel, including graduate students, postdoctoral researchers, technicians and engineers. Attracting, educating and training a new generation of physicists in experimental spin techniques will be essential for successful realization. AI/ML is seen as having significant potential for both acceleration of R\\&D and amplification of discovery in optimal realization of this unique quantum technology on a cutting-edge collider. The R\\&D effort is synergistic with research in atomic physics and fusion energy science.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 26,
+      "score": 0.39709460735321045,
+      "paper_id": "2503_22053v1",
+      "title": "Electron Acceleration by the Axisymmetric TE$_{011}$ Mode in a Slowly Varying External Magnetic Field",
+      "published": "2025-03-28T00:14:16Z",
+      "pdf_url": "https://arxiv.org/pdf/2503.22053v1",
+      "arxiv_id": "http://arxiv.org/abs/2503.22053v1",
+      "authors": [
+        "Oswaldo Otero",
+        "Jesús E. López",
+        "P. Tsygankov",
+        "Carlos J. Páez-González",
+        "E. A. Orozco"
+      ],
+      "categories": [
+        "physics.acc-ph"
+      ],
+      "summary": "This study investigates the autoresonant acceleration of electrons using the GYRAC mechanism in a cylindrical cavity excited in the TE$_{011}$ microwave mode, under a slowly increasing external magnetic field. The acceleration process is driven by the interaction between electrons and the right-hand circularly polarized (RHP) component of the electric field, maintained in phase through electron cyclotron resonance (ECR). A simplified single-particle model and numerical simulations based on the relativistic Newton-Lorentz equation were employed to evaluate particle dynamics under different values of the magnetic field growth parameter $ α$.\n  The results demonstrate that efficient trapping and energy transfer can be achieved for appropriate values of $ α$, and that the spatial non-uniformity of the TE$_{011}$ mode introduces critical sensitivity to initial particle positioning. The study further identifies a ring-shaped region in which electrons are consistently captured in the GYRAC regime, and shows how the evolution of the Larmor radius, phase shift, and energy distribution depends on the electromagnetic configuration.\n  Simulations involving disk-like and ring-like electron clouds reveal the fraction of captured, escaped, and uncaptured particles, confirming that precise control of the magnetic field variation is essential to optimize the efficiency of the acceleration process. These findings provide a basis for future self-consistent plasma simulations and support the development of compact radiation sources based on GYRAC-TE$_{011}$ acceleration.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 27,
+      "score": 0.39649149775505066,
+      "paper_id": "2509_23954v1",
+      "title": "Challenges and opportunities in orbitronics",
+      "published": "2025-09-28T16:20:49Z",
+      "pdf_url": "https://arxiv.org/pdf/2509.23954v1",
+      "arxiv_id": "http://arxiv.org/abs/2509.23954v1",
+      "authors": [
+        "Shunsuke Fukami",
+        "Kyung-Jin Lee",
+        "Mathias Kläui"
+      ],
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci",
+        "physics.app-ph"
+      ],
+      "summary": "The spin of the electron has been a key enabler to realize spintronics devices that harness the spin degree of freedom beyond conventional charge-based electronics. In addition to spin, electrons have another degree of freedom associated with the angular momentum: orbital angular momentum. While spintronics has evolved fast and spintronics concepts are now used in magnetic sensors and nonvolatile memories, exploiting orbital angular momentum has just started to be studied. Phenomena mediated by orbital angular momentum have led to a new branch of spintronics called orbitronics. This Perspective discusses how orbitronics can constitute the next step in the evolution of spintronics by reviewing the current understandings and experimental results of orbital effects and summarizing the open questions. Prospects and challenges for devices in particular in non-volatile memory are discussed as an applications perspective.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 28,
+      "score": 0.39641982316970825,
+      "paper_id": "2504_06383v1",
+      "title": "Excitation of whistler-mode waves by an electron temperature anisotropy in a laboratory plasma",
+      "published": "2025-04-08T19:07:32Z",
+      "pdf_url": "https://arxiv.org/pdf/2504.06383v1",
+      "arxiv_id": "http://arxiv.org/abs/2504.06383v1",
+      "authors": [
+        "Donglai Ma",
+        "Xin An",
+        "Jia Han",
+        "Shreekrishna Tripathi",
+        "Jacob Bortnik",
+        "Anton V. Artemyev",
+        "Vassilis Angelopoulos",
+        "Walter Gekelman",
+        "Patrick Pribyl"
+      ],
+      "categories": [
+        "physics.space-ph",
+        "physics.plasm-ph"
+      ],
+      "summary": "Naturally-occurring whistler-mode waves in near-Earth space play a crucial role in accelerating electrons to relativistic energies and scattering them in pitch angle, driving their precipitation into Earth's atmosphere. Here, we report on the results of a controlled laboratory experiment focusing on the excitation of whistler waves via temperature anisotropy instabilities--the same mechanism responsible for their generation in space. In our experiments, anisotropic energetic electrons, produced by perpendicularly propagating microwaves at the equator of a magnetic mirror, provide the free energy for whistler excitation. The observed whistler waves exhibit a distinct periodic excitation pattern, analogous to naturally occurring whistler emissions in space. Particle-in-cell simulations reveal that this periodicity arises from a self-regulating process: whistler-induced pitch-angle scattering rapidly relaxes the electron anisotropy, which subsequently rebuilds due to continuous energy injection and further excites wave. Our results have direct implications for understanding the process and characteristics of whistler emissions in near-Earth space.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 29,
+      "score": 0.39553380012512207,
+      "paper_id": "2602_03990v1",
+      "title": "Effects of the May 2024 Solar Storm on the Earth's Radiation Belts Observed by CALET on the International Space Station",
+      "published": "2026-02-03T20:25:07Z",
+      "pdf_url": "https://arxiv.org/pdf/2602.03990v1",
+      "arxiv_id": "http://arxiv.org/abs/2602.03990v1",
+      "authors": [
+        "Anthony Ficklin",
+        "Alessandro Bruno",
+        "Lauren Blum",
+        "Nicholas Cannady",
+        "T. G. Guzik",
+        "Ryuho Kataoka",
+        "Kazuoki Munakata",
+        "Yosui Akaike",
+        "Shoji Torii"
+      ],
+      "categories": [
+        "physics.space-ph"
+      ],
+      "summary": "In May 2024, extraordinary solar activity triggered a powerful solar storm, impacting Earth and producing the extreme geomagnetic storm of May 10-11, the most intense since 2003. This had significant effects on the magnetosphere, leading to the creation of a new long-lasting component of relativistic electrons and to flux changes in the South-Atlantic Anomaly. Here we present radiation-belt observations made by the Calorimetric Electron Telescope (CALET) on the International Space Station. Specifically, we took advantage of the count rates from three layers of the CALET charge detector and imaging calorimeter. We show that the new electron storage ring extended to energies in the multi-MeV range and down to L=2.2, well below the nominal slot-region barrier of L=2.8, and persisted for several months, depending on energy. The evolution of the new radiation-belt configuration over time was characterized by estimating the decay rates as a function of energy and L.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 30,
+      "score": 0.39271920919418335,
+      "paper_id": "2503_09557v3",
+      "title": "Collider-quality electron bunches from an all-optical plasma photoinjector",
+      "published": "2025-03-12T17:21:57Z",
+      "pdf_url": "https://arxiv.org/pdf/2503.09557v3",
+      "arxiv_id": "http://arxiv.org/abs/2503.09557v3",
+      "authors": [
+        "Arohi Jain",
+        "Jiayang Yan",
+        "Jacob R. Pierce",
+        "Tanner T. Simpson",
+        "Mikhail Polyanskiy",
+        "William Li",
+        "Marcus Babzien",
+        "Mark Palmer",
+        "Michael Downer",
+        "Roman Samulyak",
+        "Chan Joshi",
+        "Warren B. Mori",
+        "John P. Palastro",
+        "Navid Vafaei-Najafabadi"
+      ],
+      "categories": [
+        "physics.acc-ph",
+        "physics.plasm-ph"
+      ],
+      "summary": "We present a novel approach for generating collider-quality electron bunches using a plasma photoinjector. The approach leverages recently developed techniques for the spatiotemporal control of laser pulses to produce a moving ionization front in a nonlinear plasma wave. The moving ionization front generates an electron bunch with a current profile that balances the longitudinal electric field of an electron beam-driven plasma wave, creating a uniform accelerating field across the bunch. Particle-in-cell (PIC) simulations of the ionization stage show the formation of an electron bunch with 220 pC charge and low emittance ($ε_x = 171$ nm-rad, $ε_y = 76$ nm-rad). Quasistatic PIC simulations of the acceleration stage show that the bunch is efficiently accelerated to 20 GeV over 2 meters with a final energy spread of less than 1\\% and emittances of $ε_x = 177$ nm-rad and $ε_y = 82$ nm-rad. This high-quality electron bunch meets the requirements outlined by the Snowmass process for intermediate-energy colliders and compares favorably to the beam quality of proposed and existing accelerator facilities. The results establish the feasibility of plasma photoinjectors for future collider applications making a significant step towards the realization of high-luminosity, compact accelerators for particle physics research.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    }
+  ]
+}

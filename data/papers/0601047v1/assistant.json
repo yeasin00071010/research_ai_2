@@ -1,0 +1,16 @@
+{
+  "paper_title": "Formation flying for a Fresnel lens observatory mission",
+  "one_line": "Studies on using formation flying missions with Fresnel lenses for high-resolution gamma-ray astronomy.",
+  "problem": "The challenge lies in maintaining precise station-keeping of two spacecraft over large distances for Fresnel lens-based gamma-ray astronomy.",
+  "method": "Detailed studies were conducted at NASA Goddard Space Flight Center, focusing on spacecraft, orbital dynamics, and mission profiles.",
+  "key_results": "The missions are challenging but feasible with current or near-term technology. Recent advances in ion thruster propulsion technology have been incorporated into the findings.",
+  "limitations": "Limitations are not stated clearly.",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 50,
+  "kid_explanation": "This paper discusses a unique space mission concept using Fresnel lenses for high-resolution gamma-ray astronomy. The mission requires precise station-keeping of two spacecraft over large distances. Studies were conducted at NASA Goddard Space Flight Center to assess feasibility, and recent advances in ion thruster propulsion technology have been incorporated into the findings. However, some details like uncertainty, statistical evidence, and code reproducibility are missing.",
+  "status": "llm"
+}

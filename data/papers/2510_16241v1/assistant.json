@@ -1,0 +1,19 @@
+{
+  "paper_title": "The Sun's magnetic midlife crisis",
+  "one_line": "Astronomers study other stars to reveal an unexpected phenomenon in the Sun's magnetic activity during its mid-life.",
+  "problem": "Understanding the Sun's magnetic activity and its evolution over time, which cannot be fully grasped by studying the Sun alone.",
+  "method": "Not stated",
+  "key_results": "Observations of other stars reveal an unexpected increase in the Sun's magnetic activity during its mid-life.",
+  "limitations": "Limitations are not stated clearly",
+  "missing_info": [
+    "Method section is unclear or missing",
+    "Data or experimental setup details are missing",
+    "Baselines or comparisons are missing",
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 20,
+  "kid_explanation": "Astronomers look at many stars to learn about the Sun's magnetic activity. They found something surprising when they studied older and younger stars too. This discovery was not possible by just looking at our Sun.",
+  "status": "llm"
+}

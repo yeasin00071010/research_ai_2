@@ -1,0 +1,23 @@
+{
+  "rank": 12,
+  "score": 0.49210214614868164,
+  "paper_id": "2412_04214v1",
+  "title": "New Methods for Computer Tomography Based Ion Thruster Diagnostics and Simulation",
+  "published": "2024-12-05T14:47:40Z",
+  "pdf_url": "https://arxiv.org/pdf/2412.04214v1",
+  "arxiv_id": "http://arxiv.org/abs/2412.04214v1",
+  "authors": [
+    "Jörn Krenzer",
+    "Felix Reichenbach",
+    "Jochen Schein"
+  ],
+  "categories": [
+    "physics.med-ph",
+    "physics.plasm-ph"
+  ],
+  "summary": "Non-destructive X-ray imaging of thruster parts and assemblies down to the scale of several micrometers is a key technology for electric propulsion research and engineering. It allows for thorough product assurance, rapid state acquisition and implementation of more detailed simulation models to understand the physics of device wear and erosion.\n  Being able to inspect parts as 3D density maps allows insight into inner structures hidden from observation. Generating these density maps and also constructing three dimensional mesh objects for further processing depends on the achievable quality of the reconstruction, which is the inverse of Radon's transformation connecting a stack of projections taken from different angles to the original object's structure. Reconstruction is currently flawed by strong mathematical artifacts induced by the many aligned parts and stark density contrasts commonly found in electric propulsion thrusters.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

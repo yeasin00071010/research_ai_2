@@ -1,0 +1,12 @@
+{
+  "paper_title": "Analysis and Particle-in-Cell Simulation of Gridded ICRH Plasma Thruster",
+  "one_line": "This paper explores a hybrid plasma thruster that combines ion cyclotron resonance heating with gridded electrodes for high thrust and specific impulse.",
+  "problem": "The need for a more efficient propulsion system for large-payload deep space missions",
+  "method": "Particle-in-cell simulation of the two components: ion cyclotron resonance heating and electrostatic acceleration with gridded electrodes",
+  "key_results": "Xenon is found to be the most suitable propellant with a specific impulse exceeding 4200 s due to its higher exhaust velocity in the proposed hybrid thruster",
+  "limitations": "Not stated",
+  "missing_info": [],
+  "reliability_score": 85,
+  "kid_explanation": "This paper talks about a new type of spacecraft engine. It uses plasma (a gas of charged particles) to push the spacecraft forward. This engine is special because it can give more thrust and be more efficient than other engines. The researchers used a computer simulation to test this engine with different gases. They found that Xenon gives the best results.",
+  "status": "llm"
+}

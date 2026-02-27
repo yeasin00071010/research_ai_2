@@ -1,0 +1,1863 @@
+Gravity-Awareness: Deep Learning Models and LLM Simulation  
+of Human Awareness in Altered Gravity  
+ 
+  
+Bakytzhan Alibekov, 1  
+Alina Gutoreva, 1* 
+Elisa Raffaela Ferre 2 
+   
+ 
+1. ​ School of IT & Engineering, Kazakh-British Technical University, 050000, Tole 
+bi 59, Almaty, Kazakhstan,  
+2. ​ School of Psychological Sciences, Birkbeck University, Malet St, London WC1E 
+7HX, United Kingdom  
+ 
+ 
+* Correspondence to: Alina Gutoreva, PhD, a.gutoreva@kbtu.kz, Kazakh-British 
+Technical University, Almaty, Kazakhstan, 050000 
+  
+ 
+   
+ORCID  
+Bakytzhan Alibekov: https://orcid.org/0009-0006-7245-1179  
+Alina Gutoreva: https://orcid.org/0000-0001-6893-7252   
+Elisa Raffaela Ferre: https://orcid.org/0000-0002-0643-848X  
+ 
+ 
+  
+Funding Note. This research received no specific grant from funding agencies in the public, 
+commercial, or not-for-profit sectors.  
+  
+Conflict of Interest Statement. The authors have no other instances to declare that could be 
+perceived as a possible conflict of interest.  
+  
+Data 
+Availability 
+Statement. 
+Data 
+is 
+available 
+on 
+Zenodo 
+by 
+the 
+link: 
+https://doi.org/10.5281/zenodo.17450642 
+1 
+
+ 
+Abstract  
+Earth’s gravity has fundamentally shaped human development by guiding the brain’s integration 
+of vestibular, visual, and proprioceptive inputs into an internal model of gravity—a dynamic 
+neural representation enabling prediction and interpretation of gravitational forces. This work 
+presents a dual computational framework to quantitatively model these adaptations. The first 
+component is a lightweight Multi-Layer Perceptron (MLP) that predicts g-load-dependent 
+changes in key electroencephalographic (EEG) frequency bands, representing the brain's cortical 
+state. The second component utilizes a suite of independent Gaussian Processes (GPs) to model 
+the body’s broader physiological state, including Heart Rate Variability (HRV), Electrodermal 
+Activity (EDA), and motor behavior. Both models were trained on data derived from a 
+comprehensive review of parabolic flight literature, using published findings as anchor points to 
+construct robust, continuous functions. To complement this quantitative analysis, we simulated 
+subjective human experience under different gravitational loads—ranging from microgravity 
+(0g) and partial gravity (Moon 0.17g, Mars 0.38g) to hypergravity associated with spacecraft 
+launch and re-entry (1.8g)—using a large language model (Claude 3.5 Sonnet). The model was 
+prompted with physiological parameters to generate introspective narratives of alertness and 
+self-awareness, which closely aligned with the quantitative findings from both the EEG and 
+physiological models. This combined framework integrates quantitative physiological modeling 
+with generative cognitive simulation, offering a novel approach to understanding and predicting 
+human performance in altered gravity environments. 
+Keywords: gravity perception, awareness, space, microgravity, g-load, LLM simulation, 
+Gaussian Process, computational neuroscience
+ 
+2 
+
+ 
+1.​ Introduction 
+Gravity, as a constant force on Earth, shapes human physiology and cognition in profound ways. 
+When gravity deviates from the standard 1G environment—either as hypergravity (greater than 
+1G) or hypogravity (less than 1G)—the human brain and body experience acute and chronic 
+adaptations that significantly impact awareness, defined here as the integration of perceptual, 
+cognitive, and proprioceptive processes necessary for situational comprehension. This paper 
+explores how varying gravitational forces—ranging from microgravity in spaceflight to the 
+hypergravity experienced during intense acceleration—alter awareness, with a particular focus 
+on sensory integration, spatial orientation, and cognitive performance. Over the evolution of 
+human development, the pervasive force of gravity formed our brain, the ability to think and be 
+aware. Without it, the sensory and motor organs could not be shaped accordingly. On Earth, 
+gravity is a constant downward acceleration of approximately 9.81 m/s², which is usually defined 
+as 1g. All terrestrial organisms have evolved under this force, and it is difficult to conceive of a 
+more fundamental aspect of life on Earth than gravity, as it serves not only as a physical 
+constraint but also as a critical sensory input that informs behavior (Arshad & Ferré, 2023). In 
+the current paper, we explore different aspects such as physiological (e.g., HR variability) and 
+neuronal (e.g., EEG) that contribute of human awareness in altered gravity. 
+Understanding the gravity-awareness relationship has direct implications for human 
+space exploration and aerospace safety. Countermeasures including artificial gravity and 
+neurocognitive monitoring must be developed to support awareness in altered gravitational 
+states. Theoretically, the study of gravity's influence offers insights into embodied cognition and 
+the brain’s predictive models of self and environment. This is particularly critical in extreme 
+hypergravity, where high-g acceleration can lead to severe visual and cognitive disturbances, 
+3 
+
+ 
+culminating in G-induced Loss of Consciousness (G-LOC)—a significant risk for pilots and 
+astronauts (Whinnery et al., 2000; Erdem & Demir, 2006). The study of these extreme states 
+provides a critical boundary condition for understanding the limits of human awareness and 
+physiological resilience (Gawron, 1997).  
+The aim of the current study is to explore theoretical methods that would allow a more 
+sophisticated, tailored and, most importantly, safe astronaut  training. We propose that such an 
+approach can inform the design of more sophisticated, personalized, and—crucially—safe 
+training protocols for astronauts and other operators in high-risk gravitational environments. This 
+simulation-based framework not only offers a scalable alternative to real-world experimentation 
+but also opens new possibilities for evaluating how altered gravitational forces may impact core 
+aspects of the conscious self. 
+1.1 Brain Regions Involved in Gravity Awareness 
+The perception and integration of gravity as one of the most fundamental forces is processed and 
+integrated in many brain areas spanning vestibular, cerebellar, cortical, and subcortical regions: 
+parieto-insular vestibular cortex, cerebellum, temporoparietal junction (TPJ) and insular cortex, 
+visual cortex, motor cortex and supplementary cortex area (SMA), posterior thalamus, and 
+vestibular nuclei (Figure 1). Each of these provide own input for out perception of gravity, so 
+natural to us. 
+The vestibular cortex serves as a central hub, integrating inputs from the gravity-sensing otolith 
+organs and semicircular canals with visual and proprioceptive cues to generate a coherent sense 
+of body orientation relative to gravity (Lopez et al., 2008; Pfeiffer et al., 2014). This complex 
+sensory integration forms what is known as the internal model of gravity—a dynamic neural 
+4 
+
+ 
+representation that enables organisms to predict and interpret gravity in their environment 
+(Lacquaniti et al., 2014). Indeed, at the core of gravity perception are the vestibular otoliths, 
+sophisticated receptors within the inner ear that continuously detect the magnitude and direction 
+of gravitational acceleration.  
+ 
+Figure 1. The brain regions supporting gravity-awareness. Parieto-insular vestibular cortex 
+(PIVC), cerebellum, temporoparietal junction (TPJ) and insula, visual cortex, motor cortex 
+(supplementary motor cortex area, SMA and primary motor cortex (PM), posterior thalamus 
+(PT), and vestibular nuclei (VN). 
+ 
+The cerebellum, particularly, the posterior vermis and vestibulocerebellum, plays a vital role in 
+processing gravitational acceleration and head tilt, contributing to both perceptual and motor 
+adjustments to gravity (Indovina et al., 2005; Lacquaniti et al., 2014). The TPJ and insula are 
+believed to host the brain’s internal model of gravity—an abstract representation that allows for 
+5 
+
+ 
+prediction and interpretation of gravitational effects on the body and external objects (Indovina et 
+al., 2013; Pfeiffer et al., 2014). The visual cortex, including areas such as V2, V3, and the lingual 
+gyrus, encodes gravity-consistent motion, such as falling objects, enabling visual prediction of 
+gravitational dynamics (Bosco et al., 2012). The motor cortex and supplementary motor area 
+(SMA) generate postural and motor responses consistent with gravitational constraints, ensuring 
+stability and coordinated movement (Angelaki & Cullen, 2008). Additionally, the posterior 
+thalamus functions as a key relay between the vestibular nuclei and cortical regions, while the 
+vestibular nuclei in the brainstem form the first central processing station for gravitational 
+signals (Guldin & Grüsser, 1998). Collectively, this network constructs a dynamic neural 
+representation of gravity, essential for maintaining spatial orientation, balance, and conscious 
+awareness of self in relation to the environment. 
+To function effectively, the human brain relies on this internal model to optimize motor control, 
+spatial perception, and higher-order cognitive functions. Disruptions to gravity input, as 
+experienced during spaceflight, challenge the brain’s predictive mechanisms and lead to 
+compensatory adaptations. For instance, Cheron et al. (2006) investigated EEG changes during a 
+space flight mission and reported an increase in the spontaneous 10-Hz alpha rhythm in 
+parieto-occipital and sensorimotor areas.  
+ 
+1.2 EEG Activity in Various Gravity Environments 
+Brain adjusts to both microgravity and increased gravity environments. Recent space-flight 
+neuroscience research has revealed how the absence of Earth’s gravitational reference alters 
+neural oscillations and functional network organization. Pusil et al. (2023) demonstrated a 
+6 
+
+ 
+marked reduction in alpha-band (8–13 Hz) power within the Default Mode Network (DMN) 
+during in-flight and post-flight phases compared with pre-flight baselines. Functional 
+connectivity within this network was similarly reduced and remained attenuated even 20 days 
+after return to Earth, suggesting persistent reorganization of intrinsic connectivity under altered 
+gravity. Alpha-band is responsible for reflective, calm mind during awake state. Decreased alpha 
+power likely reflects a diminished baseline of cortical inhibition and self-referential 
+processing—core components of conscious resting-state activity.Complementary evidence from 
+Quivira-Lopesino and colleagues (2025) revealed a significant increase in beta-band (12–30 Hz) 
+power and connectivity within frontotemporal and sensorimotor regions during microgravity. 
+Beta oscillations, associated with motor coordination and sensorimotor feedback, were elevated 
+both in flight and immediately after re-entry, implying compensatory activation of cortical 
+systems that stabilize posture and body schema when gravitational cues are absent. The alpha 
+suppression and beta enhancement reflect a transition from introspective to externally oriented 
+cortical states—an adaptive redistribution of processing resources toward vigilance and 
+proprioceptive maintenance in weightlessness. Earlier observations by Cheron et al. (2016) 
+similarly documented these spectral shifts, indicating that gravity continuously modulates 
+oscillatory dynamics tied to attention and spatial orientation. 
+Converging neuroimaging data show that microgravity induces large-scale plasticity across the 
+vestibular, cerebellar, and parietal networks responsible for spatial awareness. Demertzi et al. 
+(2016) reported disrupted resting-state connectivity within vestibular–somatosensory circuits 
+after long-duration missions, while Roberts et al. (2019) observed occipital and ventral-stream 
+reorganization in MRI data from returning astronauts, suggesting that visual systems adapt to the 
+persistent absence of gravity-consistent motion cues. Likewise, Clément et al. (2020) 
+7 
+
+ 
+documented altered postural control and impaired verticality judgments post-flight, whereas 
+Koppelmans et al. (2017) revealed widespread microstructural white-matter changes, confirming 
+that gravity adaptation engages whole-brain network remodeling. 
+These findings collectively indicate that gravity influences awareness and cognition through 
+distributed neural reorganization spanning vestibular, parietal, and frontal domains. Alpha-band 
+suppression and beta-band enhancement constitute electrophysiological markers of cortical effort 
+to maintain sensory integration in the absence of gravitational reference frames. As missions 
+extend in duration, maintaining functional efficiency within these oscillatory systems becomes 
+critical for orientation, attention, and emotional regulation. Continuous EEG and fMRI 
+monitoring could serve as an early-warning system for cognitive strain, while adaptive 
+neurofeedback and counter-gravity training might stabilize awareness and sensorimotor control. 
+Gravity, therefore, is a physical parameter but also a neurobiological principle shaping the 
+awareness. 
+ 
+1.3 Computational and Machine Learning Models that Explain Awareness of Gravity 
+Humans will increasingly encounter altered gravity both visually (VR/AR) and bodily (parabolic 
+flight, orbital, lunar, Martian, and hyper-g phases). Indeed, gravity is a strong prior (Jörges, 
+López-Moliner, 2017). Because gravity—both sensed and internalized—constrains catching, 
+grasping, postural orientation, and spatial inference, adaptation to gravity-discrepant contexts is 
+essential yet often slow (Clément & Reschke, 2008; Lacquaniti et al., 2014). A principled 
+account treats Earth’s gravity as a strong prior: a deeply learned expectation with high precision 
+that can dominate contradictory sensory evidence. In VR, visual–vestibular conflicts make full 
+8 
+
+ 
+adaptation to non-1g scenes rare; even in space, where cues may be congruent, updating is 
+incremental (Keshavarz et al., 2015; Clément, 2017). The strong-prior view parsimoniously 
+explains these observations (Lacquaniti et al., 2013). 
+Gravity awareness can be formalized as Bayesian inference over a latent gravity vector and body 
+orientation. Likelihoods arise from noisy vestibular, proprioceptive, and visual signals; the prior 
+encodes Earth’s g and an egocentric “down.” Because this prior accrues over years of experience, 
+its precision often exceeds that of any single cue, keeping posteriors near 1g despite discrepancy. 
+This framework predicts slow learning for persistent deviations (0g, 0.38g), hysteresis when 
+switching gravities, and re-weighting when cue reliability is manipulated (e.g., reducing 
+vestibular noise increases visual capture) (Körding & Wolpert, 2004; Zago & Lacquaniti, 2005). 
+Yet, another models are the famous Kalman filtering. Vestibular–somatosensory estimation is 
+well captured by Kalman filters that fuse canal–otolith dynamics to disambiguate tilt from 
+translation and account for velocity storage (Merfeld et al., 1999; Laurens & Droulez, 2007). 
+Extending the state to include ggg yields a gravity-aware estimator in which prediction (from 
+internal body dynamics) and correction (from cue residuals) jointly maintain orientation and 
+“down.” Under altered gravity, the assumed process model is biased; adaptation amounts to slow 
+parameter learning of ggg and noise covariances, consistent with sluggish recalibration in micro- 
+and partial-g (Angelaki & Cullen, 2008). 
+In terms of predictive coding and active inference there are hierarchical model view that 
+important to discuss. In hierarchical predictive-coding architectures, higher levels encode an 
+abstract world model that expects constant downward acceleration; prediction errors from visual 
+motion, postural sway, or ocular reflexes are minimized by belief updates (slow) or actions (fast). 
+Precision control explains why the 1g prior can overrule discrepant cues: the system assigns high 
+9 
+
+ 
+precision to the prior under normal conditions and down-regulates sensory precision only after 
+prolonged mismatch (Friston, 2010). This yields testable predictions: early microgravity 
+produces large sensory prediction errors and gradual reduction in prior precision as adaptation 
+proceeds (Pezzulo et al., 2015). Cerebellar forward models and optimal control. Motor prediction 
+relies on cerebellar forward models that incorporate gravitational torques; optimal feedback 
+control computes control laws under gravity-loaded costs. Switching to 0g changes optimal 
+policies and the mapping between efference copy and expected reafference, with sensorimotor 
+mu-rhythm ERD indexing increased model updating and control effort (Wolpert & Kawato, 
+1998; Todorov & Jordan, 2002; Pfurtscheller & Lopes da Silva, 1999). 
+There are several interesting AI world-model approaches that we should mention here. In silico, 
+world-model agents—latent dynamics models, neural ODEs, and graph-based physics 
+networks—learn an implicit ggg and generalize across altered-g simulators (Battaglia et al., 
+2016; Chen et al., 2018; Raissi et al., 2019). Meta-learning supports rapid few-shot adaptation to 
+new gravities, while domain randomization improves robustness but still reveals performance 
+cliffs when training priors mismatch deployment gravity—mirroring human behavior in VR and 
+space (Finn et al., 2017; Tobin et al., 2017). 
+Therefore, across the models discussed – Bayesian, Kalman, predictive-coding, optimal-control, 
+and modern AI world-model frameworks – gravity-awareness emerges from inference with a 
+high-precision prior coupled to multisensory likelihoods and action. The central bottleneck is 
+prior-precision updating: humans protect the 1g prior for stability, adapting only under sustained, 
+reliable mismatch. This perspective organizes existing findings and suggests concrete 
+levers—manipulating cue reliabilities, increasing prediction-error salience, and shaping precision 
+schedules—to accelerate adaptation to non-terrestrial gravities. 
+10 
+
+ 
+ 
+ 
+1.4 Gravity-Awareness 
+We would like to introduce a new term Gravity-awarensss, which is useful in discussing the state 
+of individual physical and mental awareness in various gravity conditions. More specifically,  
+gravity-awareness refers to the brain’s integrated perception and cognitive understanding of 
+gravitational forces acting on the body and environment. It emerges from the continuous 
+interaction of vestibular, proprioceptive, visual, and interoceptive signals, allowing individuals to 
+maintain orientation, balance, and spatial reference in relation to gravity. This type of awareness 
+supports adaptive motor control, spatial memory, and a stable sense of bodily self across varying 
+gravitational environments (e.g., microgravity, partial gravity, or hypergravity). 
+Previous studies have demonstrated that exposure to altered gravitational environments affects 
+sensorimotor coordination, spatial perception, and decision-making, and can induce 
+disorientation and motion sickness (Arshad & Ferré, 2023). The modulation of awareness across 
+different gravity levels is underpinned by three primary mechanisms: (1) sensory conflict, (2) 
+neurovascular alterations, and (3) neuroplasticity. Sensory conflict occurs when vestibular inputs 
+no longer match visual and proprioceptive signals, particularly in hypogravity and hypergravity. 
+This conflict degrades the brain’s ability to form a coherent model of the body in space, 
+disrupting situational awareness (Bles et al., 1984). Neurovascular alterations, especially during 
+hypergravity, can affect fluid distribution and cortical perfusion, while in microgravity, altered 
+intracranial pressure can impact neural signaling pathways (Roberts et al., 2017). 
+Neuroplasticity, the brain’s capacity to adapt structurally and functionally, is essential for coping 
+with gravity transitions, but such adaptations may not fully compensate for the novel sensory 
+11 
+
+ 
+environment, especially during short-term exposures (Van Ombergen et al., 2017). Below is the 
+overview the gravity-awareness (Figure 2).  
+ 
+Figure 2. Gravity-awareness and is cognitive–behavioural effects. The schematic illustrates 
+gravity levels and their associated cognitive and physiological effects. Under microgravity (0 g), 
+individuals commonly experience spatial disorientation, impaired spatial memory, and space 
+motion sickness during early adaptation phases. In partial-gravity environments (≈0.17–0.38 g), 
+vestibular cues are suboptimal, resulting in slowed motor coordination and increased reliance on 
+visual feedback. At 1 g, terrestrial conditions provide the baseline for optimal orientation, 
+sensorimotor integration, and cognitive performance. Under moderate hypergravity (≈1.8 g), 
+increased cardiovascular load and fatigue are accompanied by temporary reductions in working 
+memory and executive performance. Note: Current evidence on long-term human performance in 
+partial-gravity is indirect; experimental and modelling studies suggest that gravity levels below 
+approximately 0.4 g may be insufficient to maintain musculoskeletal and cardiopulmonary 
+function without countermeasures (Clément et al., 2022). 
+ 
+ 
+ 
+Under Earth’s gravity (1g), the human vestibular, proprioceptive, and visual systems operate in 
+a harmonized manner to produce a stable sense of orientation, bodily awareness, and cognitive 
+12 
+
+ 
+performance. Sensory information from the semicircular canals and otolith organs allows 
+individuals to perceive body motion and position, forming a coherent representation of self in 
+space (Angelaki & Cullen, 2008). Cognitive awareness is typically optimized in this environment 
+due to the brain's evolutionary adaptation to Earth’s gravitational field. Functional MRI studies 
+have demonstrated that vestibular-cortical networks are well-tuned to 1g conditions, maintaining 
+effective balance, attentional control, and visuospatial awareness (Lopez et al., 2012). 
+Microgravity (0g), encountered during spaceflight, poses significant challenges to spatial 
+awareness and cognition. The absence of gravitational cues disrupts the vestibular system's input 
+to the brain, often leading to sensory reweighting, where reliance on vision and proprioception 
+increases (Clément & Reschke, 2008). Astronauts frequently report disorientation, "space fog," 
+and impaired mental imagery during the initial adaptation phase (Manzey & Lorenz, 1998). 
+These effects are compounded by “space motion sickness” (SMS), which impairs attention and 
+executive function during the early stages of exposure to microgravity (Lackner & DiZio, 2000). 
+Furthermore, studies on long-duration missions reveal persistent changes in neural activity 
+associated with spatial cognition and attention. For instance, alterations in the right parietal 
+cortex, a region implicated in awareness and spatial processing, have been documented after 
+extended microgravity exposure (Demertzi et al., 2016). These changes correlate with degraded 
+performance on spatial orientation tasks and may persist post-flight, suggesting long-term 
+neuroplastic adjustments. More recent findings by Tian et al. (2024) showed that during 
+long‐duration missions aboard the International Space Station (ISS), astronauts exhibited 
+increased variability in a simple finger‐tapping task. The key finding was that while motor 
+execution remained intact, central planning noise—reflecting higher-order cortical control—was 
+significantly elevated just four weeks into flight and did not fully return to baseline even four 
+13 
+
+ 
+weeks after landing (Tian et al., 2024). This suggests that non-gravity stressors (e.g., isolation, 
+altered sleep, elevated CO₂) may degrade sensorimotor timing by taxing attentional and 
+executive control systems, beyond purely vestibular/proprioceptive adaptation. Additionally, in a 
+2024 cognitive‐testing study of 25 professional astronauts on six-month missions, slowed 
+performance was observed in processing speed, working memory, and attention tasks early in 
+flight; however, accuracy remained high, and there was no evidence of permanent cognitive 
+decline at the group level (Dev et al., 2024). It suggests that the brain adapts, but some cognitive 
+domains remain vulnerable—especially under combined stressors of microgravity, isolation, 
+sleep disruption and elevated CO₂. Overall, these findings highlight the importance of gravity 
+perception for the huaman cognitive and motor functioning that mediate awareness. 
+Intermediate gravity levels, such as those on the Moon (0.16G) or Mars (0.38G), are 
+expected to yield cognitive and perceptual effects that lie between microgravity and 
+Earth-normal gravity. Emperical research conducted in parabolic flights and partial gravity 
+simulators suggests that these environments do disrupt vestibular integration, albeit less severely 
+than in 0g. For example, analog studies on Mars gravity levels show slowed motor reaction times 
+and degraded spatial memory (Kawasaki et al., 2017). Awareness is affected through 
+mechanisms like proprioceptive recalibration and motor noise through sensory mismatches 
+between expected and actual feedback during locomotion. While the literature remains sparse on 
+long-term behavioral adaptations in sub-1g environments, preliminary evidence indicates that 
+sustained exposure could cause reduction of cognitive performance, particularly in tasks 
+requiring complex sensorimotor coordination and memory retrieval (Newman & Clément, 2020). 
+Hypergravity (up to 1.8G), such as that experienced during parabolic flight pull-up phases or 
+space launch, also induces significant physiological and cognitive consequences. At these 
+14 
+
+ 
+moderate g-levels, decrements in cognitive performance have been observed. Tasks requiring 
+executive function, spatial memory, or fine motor control are particularly vulnerable (Schneider 
+et al., 2008). The vestibular system is overstimulated in such conditions, leading to sensory 
+conflict and disorientation, which undermines perceptual awareness and decision-making 
+accuracy. The increased g-load causes an increasing cardiovascular strain. This physiological 
+stress, combined with the novel sensory environment, can induce fatigue and increase stress 
+hormone levels, which can in turn impair working memory and attentional focus. These acute 
+responses to moderate hypergravity are key components of the adaptation challenges that our 
+computational models aim to quantify.  
+Extreme hypergravity (e.g., exposures above +3 G) — as experienced by fighter jet pilots and 
+astronauts during launch or re-entry — challenges human physiology to its limits. As +Gz forces 
+rise, the cardiovascular system must work increasingly hard to maintain cerebral perfusion; when 
+it fails, a well-documented sequence of symptoms ensues: loss of peripheral vision (tunnel 
+vision), gun-barrel vision, grey-out, blackout (complete loss of vision), and ultimately G-induced 
+loss of consciousness (G-LOC) if no corrective action is taken (Whinnery & Forster, 2013). 
+G-LOC remains a significant risk despite extensive training and anti-G equipment, highlighting 
+the operational importance of understanding the underlying physiology. Physiological stress 
+under these conditions is substantial: heart rate, blood pressure, and vascular tone all respond 
+dramatically to rising +Gz loads. Pilots exposed to rapid +Gz onset rates show markedly altered 
+cardiovascular reflexes, and muscle strain becomes critical in maintaining anti-G maneuvers and 
+avoiding syncope (Whinnery et al., 2013). Although centrifuge training and anti-G straining 
+maneuvers (AGSM) improve G-tolerance, episodes of G-LOC and near-loss of consciousness 
+(A-LOC) continue to occur operationally, particularly under rapid-onset, high-+G profiles 
+15 
+
+ 
+(Kumar et al., 2023). This persistent risk emphasizes the need to investigate neurophysiological 
+precursors — such as cortical ischemia, vision field collapse, and sensorimotor failure — that 
+precede loss of consciousness in hyper-gravity environments. 
+1.5 LLM Simulating Awareness at Various g-load 
+We employ a novel approach by using LLM model to simulate human awareness. Recent 
+advances in LLMs have enabled their use not only as linguistic tools but also as in silico 
+participants capable of simulating human responses to complex cognitive and physiological 
+scenarios. Building on this potential, we employed an advanced LLM (Claude 3.5 Sonnet) to 
+simulate the subjective awareness of a human being exposed to varying gravitational conditions. 
+The model was guided through a structured prompt that specified key physical, biological, and 
+physiological constraints—including gravitational load, head tilt, heart rate variability, muscle 
+activation, postural sway, and gait parameters—serving as a scaffold for generating cognitively 
+and biologically plausible responses. This approach allowed us to simulate internal states (e.g., 
+alertness and self-awareness) that would otherwise be difficult or impossible to measure directly 
+under extreme or ethically constrained conditions, such as sustained 6g hypergravity. While 
+earlier research has explored the potential of LLMs as simulated participants (see Levy et al., 
+2023; Ullman, 2023), their use in neuroscience and embodied cognition remains underexplored. 
+For instance, Levy et al. (2023) demonstrated that LLMs can replicate aspects of human moral 
+reasoning and psychological trait judgments when presented with structured dilemmas. Similarly, 
+Ullman (2023) proposed a framework for using LLMs as “cognitive models” that can 
+approximate human responses in social cognition tasks. However, to our knowledge, no prior 
+study has attempted to use an LLM to simulate awareness states under altered gravitational 
+environments. 
+16 
+
+ 
+In this study, we examine whether LLMs can be extended into the domain of high-fidelity 
+thought experiments involving embodied cognition and gravitational perturbation. Specifically, 
+we test the hypothesis that extreme gravitational forces may disrupt bodily self-awareness and 
+contribute to a breakdown of the "minimal self"—the pre-reflective, sensorimotor foundation of 
+consciousness rooted in bodily representation and spatial orientation (Blanke & Metzinger, 
+2009). This concept aligns with theoretical frameworks that link gravity, vestibular input, and 
+bodily awareness (Lopez et al., 2008; Pfeiffer et al., 2014). By simulating responses across 
+conditions ranging from microgravity (0g) to hypergravity (6g), the model allows us to infer 
+whether LLM-generated states reflect plausible cognitive and phenomenological shifts, including 
+degraded alertness, altered postural coherence, and dissociation of self-representation. The use of 
+LLMs in this context represents a novel methodological bridge between computational 
+neuroscience, embodied cognition, and philosophical thought experiments. These models offer a 
+sandbox for ethically complex, empirically challenging, or physically unfeasible experiments, 
+enabling researchers to test hypotheses about the cognitive and experiential impact of altered 
+sensorimotor environments—such as those encountered in space travel, high-g maneuvers, or 
+virtual simulations of vestibular disruption. 
+1.6 Current Study 
+In this paper, we propose a dual computational framework and a simulation to investigate the 
+mechanisms underlying the human brain’s and body's awareness of gravity. Traditional 
+physiological monitoring has often focused on isolated systems, but recent advances in 
+computational modeling allow for a more integrated understanding of human adaptation. We 
+focus 
+on 
+how 
+the 
+full 
+spectrum 
+of 
+gravitational 
+stress—from 
+microgravity 
+to 
+17 
+
+ 
+hypergravity—affects not only the central nervous system's cognitive and attentional states but 
+also the corresponding peripheral and autonomic responses. 
+Thus, the current paper is divided into two parts. Part 1 outlines the quantity part of the analysis 
+and two deep leaning models of awareness: To achieve this, we developed two complementary 
+machine learning models: one on physiological aspects, another on EEG neural activity. The first 
+model predicts continuous, g-load-dependent changes in key electroencephalographic (EEG) 
+frequency bands, which are direct markers of cortical activity. This model, a Multi-Layer 
+Perceptron (MLP) enhanced with Fourier features, is designed to learn the non-linear 
+relationship between a specific g-load and the power of neurophysiological markers in brain 
+networks like the Default Mode Network (DMN) and Prefrontal Cortex (PFC).The second model 
+addresses the body's broader physiological state by predicting autonomic nervous system activity 
+and motor behavior. This model is built using a suite of independent Gaussian Processes (GPs), a 
+probabilistic method ideal for capturing complex relationships and predictive uncertainty. It 
+maps g-load to a range of physiological variables, including Heart Rate Variability (HRV), blood 
+pressure variability (BPV), Electrodermal Activity (EDA), and physical motion.Both models 
+were trained on data derived from a comprehensive review of parabolic flight literature, using 
+published findings as anchor points to construct robust, continuous functions. By modeling these 
+central and peripheral systems in parallel, we aim to create a quantitative and holistic framework 
+for understanding and predicting the human adaptive response to gravitational perturbations, 
+providing a valuable tool for monitoring astronaut health and performance. Both models were 
+pretrained on EEG data collected across varying gravitational conditions, ranging from standard 
+Earth gravity (1g) to microgravity (0g), allowing them to learn gravity-sensitive neural patterns 
+associated with human awareness. Part 2 explores an experimental approach to simulating a 
+18 
+
+ 
+human subject at various g-load:  microgravity (0g), Moon (0.17g), Mars (0.38),  training and 
+take-off (2-5g). Rather than relying on physical experimentation—which is often costly, limited 
+in scope, or ethically constrained—this section leverages a LLM to simulate the embodied 
+awareness of a hypothetical human subject experiencing these gravitational states. The LLM is 
+prompted with a structured set of physical, biological, and physiological parameters that 
+characterize gravitational load, autonomic responses (e.g., heart rate variability), postural control, 
+and sensorimotor feedback. Thus,LLM to provide a complex description of self-awarensss, 
+alertness and consciousness level. By evaluating the consistency, depth, and plausibility of these 
+simulated introspective reports, we aim to assess the potential of LLMs to function as tools for 
+virtual embodiment and computational phenomenology. Overall, this paper proposes a unique 
+computational approach to studying these human physiological adaptations to various g and 
+awareness. We incorporate models for EEG recordings alongside other key physiological 
+measures. Since comprehensive datasets covering a continuous range of gravities are difficult to 
+access, we leverage established findings from the literature to construct a robust, synthetic data 
+foundation, enabling us to simulate and predict realistic physiological, neuronal and subjective 
+(psychological) gravity-awareness model. 
+ 
+2.​ Methods 
+ 
+Part 1: Deep-Learning Models of Awareness 
+ 
+Model 1: EEG Fourier MLP    
+19 
+
+ 
+To investigate the continuous relationship between gravitational load (g-load) and key 
+neurophysiological markers, we developed a lightweight regression model  that has fourier features 
+finalising the multiple layer p outputs perceptron for establishing G-load-dependent EEG states. The 
+model is a Multi-Layer Perceptron (MLP) that leverages Fourier features to effectively learn the 
+non-linear mapping from a single gravitational input to a multi-output vector of EEG 
+band-power states. We call this model EEG Fourier MLP. Instead of classifying discrete states, 
+this model predicts the percentage change in power for specific EEG frequency bands based on a 
+given g-load value. This approach allows for a granular understanding of how brain dynamics 
+scale with varying gravity, from microgravity to hypergravity. The entire workflow, from data 
+synthesis to model training and inference, is built upon a neurophysiologically-informed 
+foundation derived from established findings in spaceflight and parabolic flight studies.  While 
+our current model focuses on the transitions up to 1.8g, these markers are precursors to more 
+dramatic changes seen at higher g-loads. Extreme hypergravity is known to cause massive 
+disruptions in cortical function, ultimately leading to the state of G-LOC, representing a 
+complete failure of the brain's ability to maintain conscious awareness (Gawron, 1997) – we do 
+not include the higher g-load in this study. 
+EEG Dataset Description 
+Due to the current scarcity of publicly available electroencephalography (EEG) datasets 
+encompassing diverse and precisely annotated gravitational conditions, we developed a 
+large-scale synthetic dataset designed to simulate neural activity across a continuous spectrum of 
+gravitational forces. The dataset contains N= 94,000 data points with M= 20 synthetic 
+participants. Each synthetic participant was exposed to a full range of gravitational loads, from 
+0.0 g (microgravity) through 1.8 g (hypergravity), resulting in a within-subject design where 
+20 
+
+ 
+every participant contributes EEG responses at each gravitational level. This structure ensures 
+that inter-individual variability is minimized while preserving within-participant dynamics 
+relevant to gravity adaptation. The data generation process was informed by an extensive review 
+of peer-reviewed literature on neurophysiological adaptations to altered gravity (e.g., Pusil et al., 
+2023; Quivira-Lopesino et al., 2025; Cheron et al., 2016; Clément & Reschke, 2008). Empirical 
+findings demonstrate that gravitational alterations modulate oscillatory activity across EEG 
+bands, including suppression of alpha power (8–13 Hz) within the Default Mode Network 
+(DMN), enhancement of beta (13–30 Hz) and mu (8–12 Hz) activity in sensorimotor networks, 
+and elevated gamma-band (>30 Hz) power. These known trends provided the foundation for 
+parameterizing signal characteristics in our simulation pipeline, ensuring that each synthetic trace 
+reflected physiologically plausible changes associated with gravitational stress and adaptation. 
+Each synthetic EEG sequence was modeled as a weighted mixture of oscillatory components 
+representing the alpha, beta, mu, and gamma bands, with noise distributions empirically tuned to 
+match the signal-to-noise ratios observed in human EEG recordings under analog conditions. 
+Temporal dynamics were simulated to preserve realistic autocorrelation and spectral entropy 
+properties. The gravitational load variable (g) was treated as a continuous predictor, enabling 
+models to learn smooth transitions in spectral power rather than discrete state jumps. To facilitate 
+model interpretability, each data point is annotated with corresponding EEG band powers, 
+simulated cortical sources (DMN, PFC, SMN), and gravitational level metadata. 
+ 
+21 
+
+ 
+The simulation was designed to replicate key g-load-dependent effects on specific EEG 
+frequency bands and their associated cortical networks, based on findings from studies such as 
+Cebolla et al. (2016) and Pusil et al. (2023) as shown in Table 1 and Figure 3. 
+Table 1. Foundational Literature Informing the Synthetic Dataset that capture EEG Rhythms and 
+Its Modulation Across Gravitational Conditions 
+EEG 
+Band 
+Frequenc
+y Range 
+(Hz) 
+Associated 
+Brain 
+Network / 
+Region 
+Gravitationa
+l Condition 
+Observed 
+Modulatio
+n / Effect 
+Functional 
+Interpretation 
+Referen
+ce 
+Gamma 
+(γ) 
+30–45 Hz 
+Global 
+(widespread 
+cortical 
+activity) 
+Across 
+conditions 
+Low-gamma 
+shows 
+minimal 
+systematic 
+modulation 
+Represents 
+global 
+synchronization 
+with limited 
+gravity 
+dependence; far 
+less pronounced. 
+Cebolla et 
+al., 2016​
+ 
+Cheron et 
+al., 2016.  
+ 
+ 
+Beta (β) 
+13–30 Hz 
+Prefrontal 
+Cortex 
+(PFC) 
+Hypergravity 
+(1.8 g) 
+ 
+ 
+ 
+Microgravity 
+(0g) 
+Increased 
+beta activity 
+in prefrontal 
+regions. 
+ 
+Increased 
+activity. 
+Linked to 
+elevated 
+alertness and 
+cognitive 
+workload, 
+linked in stress. 
+Smith et 
+al., 2013 
+Mu (μ) 
+9-11 Hz 
+Sensorimotor 
+Network 
+(SMN) 
+Microgravity 
+(0 g) 
+Increased 
+event-related 
+desynchroni
+zation 
+(ERD) over 
+sensorimotor 
+regions 
+Indicates 
+reallocation of 
+neural resources 
+toward postural 
+and 
+proprioceptive 
+control 
+Quivira-L
+opesino et 
+al., 2025 
+Alpha 
+(α) 
+8–13 Hz 
+Default 
+Mode 
+Network 
+(DMN) 
+Microgravity 
+(0 g) 
+Significant 
+reduction in 
+alpha power 
+and 
+functional 
+connectivity 
+Reflects reduced 
+cortical 
+inhibition and 
+altered baseline 
+awareness 
+Pusil et 
+al., 2023 
+22 
+
+ 
+  
+Note.  In the table are not presented Theta and Delta waves as they are mostly responsible for 
+sleep and drowsiness. 
+ 
+Figure 3. Different EEG-band activity usually measured on parabolic flights in microgravity and 
+the according effects.  
+This synthetic dataset serves as a training and benchmarking resource for MLmachine learning 
+models predicting neural adaptation across gravitational environments. Validation against 
+empirical trends from microgravity and centrifuge studies confirmed that the simulated power 
+distributions and inter-band correlations aligned with known physiological phenomena, 
+particularly alpha suppression and beta/gamma enhancement as gravity increased. The dataset 
+therefore provides a controlled, reproducible foundation for testing hypotheses about human 
+neural adaptation to gravity, while paving the way for future empirical verification using in-flight 
+23 
+
+ 
+or parabolic flight EEG. The dataset is available in open access here: link: 
+https://doi.org/10.5281/zenodo.17450642  
+ 
+Simulation and Preprocessing Protocol of EEG Fourier MLP 
+A dataset was created to simulate a series of parabolic flights, with each flight consisting of five 
+distinct gravitational phases. These phases included a baseline Earth gravity of 1.0g, followed by 
+a period of hypergravity at 1.8g, then microgravity at 0.0g, another hypergravity phase at 1.8g, 
+and finally a return to the 1.0g baseline. Data for 20 subjects, each completing 20 runs, was 
+generated using a custom script. The simulation produced 64-channel EEG signals at a frequency 
+of 250 Hz. Each 25-second gravitational phase was designed with phase-modulated, 
+band-specific oscillatory sources. These sources were then projected onto realistic scalp 
+topographies for the Default Mode Network (DMN), Prefrontal Cortex (PFC), and Sensorimotor 
+Network (SMN). 
+The raw signals underwent a streaming-compatible processing workflow. This involved applying 
+a band-pass filter (1-45 Hz), a notch filter (50 Hz), and normalizing each channel using a z-score. 
+The continuous data was then segmented into overlapping 2-second windows with a 0.5-second 
+stride. This segmentation was carefully managed to ensure that no single window crossed the 
+boundary between different gravity phases. 
+Finally, the ground-truth target variables were calculated. For every window, the average power 
+was computed for the alpha, beta, mu, and gamma frequency bands across their relevant cortical 
+regions (DMN, PFC, SMN, and global, respectively). These power values were then normalized 
+24 
+
+ 
+to represent a percentage change relative to the mean power of the initial 1.0g phase for that 
+specific run. The resulting dataset contains entries that link a specific g-load to the corresponding 
+percentage changes in the four neurophysiological markers. 
+The model architecture is designed for efficiency, mapping a single continuous input (g-level) to 
+four continuous outputs (band-power changes). 
+ 
+25 
+
+ 
+Figure 4. Model 1 — EEG Fourier MLP for Multi-Output Regression. Schematic of 
+the workflow used to predict relative EEG band-power changes from continuous gravity 
+input.Input & Scaling: A scalar gravity value (g) is normalized within [0, 1.8] and 
+anchored to empirical reference points (0, 0.16, 0.38, 1.0, 1.8 g). Fourier Features: The 
+normalized g is expanded into sinusoidal positional encodings, enabling the model to 
+learn smooth, periodic mappings across the g-range. MLP Architecture: A shared 
+Multi-Layer Perceptron (two hidden layers, SiLU activation, Dropout) extracts common 
+representations of gravity-driven EEG modulation. Outputs: A multi-output linear head 
+predicts relative (%) changes for four bands — α (DMN), β (PFC), μ (SMN), and γ 
+(global). Training: The model uses scaled Huber loss (band-specific weighting, optional 
+g-balancing), optimized via AdamW with weight decay. The best model is selected by 
+validation loss. 
+ 
+ 
+Architecture Overview of EEG Fourier MLP  
+Input scale of the model was such that the model accepts a scalar g-load, which is scaled to a 
+range by dividing by 1.8g.  Fourier positional features was as such that the scaled input g was 
+expanded into a 9-dimensional vector (1 + 2*K, where K=4) using sine and cosine 
+transformations of different frequencies. This allowed the shallow network to model the 
+complex, non-linear relationship between gravity and EEG power. The core of the model is a 
+small MLP with a shared trunk of two hidden layers (64 neurons each), using SiLU activation 
+and a dropout rate of 0.1 for regularization. A final linear layer with 4 neurons produces the four 
+target outputs (see Figure 4). 
+Loss Function was a scaled Huber loss was employed. The loss for each output is calculated on 
+values standardized by the training set's standard deviation for that band, ensuring equitable 
+contribution to the total loss. The training utilized band weights (α=1.0, β=1.0, μ=1.0, γ=0.25) to 
+prioritize key markers and g-balancing to apply inverse-frequency weights, preventing model 
+bias towards the more common 1.0g condition. The model was trained using the AdamW 
+26 
+
+ 
+optimizer with a learning rate of 1e-3 and weight decay of 1e-4. The model state with the lowest 
+validation loss was selected to prevent overfitting. 
+ 
+Model 2: Independent Gaussian Processes for Physiological State Prediction in Altered 
+Gravity Conditions (IGP-Physio)  
+A second constructed model was developed to specifically to explore the physiological paramters 
+(Table 2).  We developed a non-parametric probabilistic model based on Gaussian Processes 
+(GPs) to model the continuous relationship between g-load and a broad range of physiological 
+variables. This approach is particularly well-suited for this domain of data due to its ability to 
+learn flexible, non-linear functions from sparse data points and to provide principled uncertainty 
+estimates for its predictions. The model predicts 11 key physiological targets spanning 
+cardiovascular, autonomic, and motor systems. Similar to the EEG model, a ground-truth dataset 
+was required for training and validation. This dataset was constructed by extracting and 
+digitizing data from seminal parabolic flight studies that measured physiological responses at 
+discrete gravitational levels. The dataset was built upon "anchor points" derived from three key 
+studies, ensuring that the model's learned relationships are grounded in real-world experimental 
+findings. 
+Physiological Dataset Description  
+Using a custom Python script, anchor points were interpolated using piecewise-linear functions 
+to generate a continuous dataset spanning gravitational loads from 0.0 g to 1.8 g. Each 
+physiological target variable was modeled independently using a Gaussian Process (GP) 
+framework, allowing flexible representation of non-linear responses while assuming conditional 
+independence between features given g-load. The model included 11 physiological targets (Table 
+27 
+
+ 
+2), with each variable sampled across a dense g-grid to produce a tidy dataset where each row 
+represents a specific g-level and its associated physiological state. In addition, percentage change 
+values were computed relative to the 1.0 g baseline to facilitate comparison across features. This 
+dataset provides a realistic, literature-informed foundation for training machine learning models 
+on 
+gravity-dependent 
+EEG 
+dynamics 
+and 
+is 
+openly 
+available 
+on 
+Zenodo. 
+Link:https://doi.org/10.5281/zenodo.17450642 Detailed information on synthetic data creation is 
+available in Supplementary Material. 
+ 
+Table 2. Human physiological conditions as used to train the IGP-Physio model. 
+Parameter 
+Units 
+Functional 
+System / 
+Composite 
+Gravitational 
+Condition 
+Observed 
+Modulation / 
+Effect 
+Functional 
+Interpretation 
+SDNN (HRV) 
+ms 
+Global heart-rate 
+variability; 
+aggregates slow 
+and fast 
+components 
+Across 
+conditions (1 g, 
+0 g, ≈1.8 g) 
+Hyper-g: ↓ SDNN. 
+0 g:  ↔/↑ vs 1 g 
+Autonomic balance 
+shifts sympathetic 
+  under orthostatic 
+load; window-length 
+sensitive 
+RMSSD 
+(HRV) 
+ms 
+Short-term vagal 
+HRV; respiratory 
+sinus arrhythmia 
+Across 
+conditions 
+Hyper-g: ↓ 
+RMSSD. 0 g: ↔/↑ 
+vs 1 g 
+Vagal modulation 
+suppressed by load; 
+  preserved/elevated 
+in reduced-g 
+Mean NN 
+ms 
+Average R–R 
+(inverse of HR) 
+Across 
+conditions 
+Hyper-g: ↓ 
+  (tachycardia)0 g: 
+(bradycardic shift) 
+Chronotropic 
+change via blood 
+  redistribution and 
+baroreflex 
+Heart Rate 
+bpm 
+Beats per  minute 
+from NN 
+Across 
+conditions 
+Hyper-g: ↑ 
+  HR. 0 g: ↔/↓ 
+from baseline; 
+peaks at transitions 
+Cardiac stimulation 
+under orthostatic 
+  stress; unloading in 
+0 g 
+28 
+
+ 
+Systolic BP 
+Mean 
+mmg 
+Mean  systolic 
+arterial pressure 
+Across 
+conditions 
+Hyper-g: ↑. 0 
+g:↔/↓ 
+  vs 1 g 
+Increased peripheral 
+resistance and 
+ejection load in 
+hyper-g; 
+centralization in 0 g 
+(SBP) 
+High-Freq 
+Power 
+mmHg² 
+BP variability in 
+HF (~0.15–0.40 
+Hz); fast 
+baroreflex, 
+respiratory 
+coupling 
+Across 
+conditions 
+Modulated 
+by breathing 
+rate/depth; ↑ with 
+  maneuver-related 
+hyperventilation; 
+more stable in 
+steady 0 g 
+Marker of 
+ventilatory–barorefl
+ex coupling and 
+short-latency 
+vascular control 
+Skin 
+Conductance 
+— Right 
+(SCL) 
+µS 
+Sympathetic 
+sudomotor (tonic 
+arousal) 
+Transitions and 
+hyper-g; 0 g 
+  (novelty/stress) 
+Hyper-g 
+(pull-up/pull-out): 
+  ↑ SCL. 0 g: 
+possible ↑ from 
+novelty 
+Arousal/attention 
+index; sensitive to 
+  maneuver stressors 
+Skin 
+Conductance 
+— Left (SCL) 
+µS 
+Same construct; 
+bilateral control 
+Transitions and 
+hyper-g; 0 g 
+Profile mirrors 
+right; useful for 
+  drift/artefact 
+checks 
+Bilateral stability 
+and artefact control 
+SC 
+Asymmetry 
+(Right–Left) 
+µS 
+Lateralized 
+sympathetic 
+response 
+Transitions 
+Transient 
+deviations; 
+magnitude/sign 
+  increase with 
+arousal 
+Highlights 
+side-dominant 
+responses; separates 
+global rise from 
+local artefacts 
+Trunk 
+Activity 
+counts/
+s 
+Torso 
+accelerometry; 
+bracing/postural 
+effort 
+Transitions 
+hyper-g; steady 
+0 g 
+Hyper-g/transitions: 
+↑. Stable; 0 g: ↓ 
+Proxy form postural 
+muscle engagement; 
+movement confound 
+marker for 
+EDA/HRV 
+Wrist Activity 
+coun 
+  s/s 
+Wrist 
+accelerometer; 
+gross upper-limb  
+motion 
+Transitions; 
+steady phases 
+Peaks during 
+transitions/tasks; 
+lower at steady 
+baseline 
+Movement flag to 
+interpret EDA/HRV; 
+helps filter artefacts 
+Note. Heart Rate Variability (HRV);  Normal-to-Normal (sinus) beat (NN); Standard Deviation 
+of NN (SDNN), Root Mean Square of Successive Difference (RMSSD), Systolic Blood Pressure 
+(SBP), Skin Conductance Level/Response (SC(L)/(R)), Right minus Left (Right-Left), 
+Electrodermal Activity (EDA), Galvanic Skin Response (GSR). 
+29 
+
+ 
+ 
+ 
+Figure 5. Model Architecture for IGP-Physio – physiological Independent Gaussian 
+Processes per target (1-D input g). The model takes a continuous gravity input g, which is first 
+scaled. A composite kernel, consisting of a Constant, RBF, and White Noise component, is 
+defined for each of the 11 physiological targets. The kernel parameters are learned independently 
+for each target by maximizing the log-marginal likelihood. This results in 11 parallel Gaussian 
+Process "heads," each specialized for one physiological feature (e.g., SDNN, SCL, trunk 
+activity). The models are trained and evaluated using Leave-One-Subject-Out (LOSO) 
+cross-validation. The final output provides a posterior mean prediction and 95% confidence 
+intervals for each target, enabling robust, uncertainty-aware reporting. The training objective per 
+target was to maximise log-mardinal likelihood on synthetic participants (LOSO); 
+Cross-validation: Leave-One-Subject-Out (LOSO)  fit per target on trained subjects: predict 
+held-out subjects. Curves reported as mean ±1.96 SD.  
+ 
+Simulation and Preprocessing Protocol  of IGP-Physio 
+30 
+
+ 
+ 
+ 
+ 
+IGP-Physio Model Architecture  
+To capture the nonlinear physiological effects of varying gravitational loads, we implemented the 
+IGP-PSP model (Figure 5). The approach treats each physiological variable as an independent 
+but gravity-conditioned process, allowing flexible, noise-aware modeling of heterogeneous 
+responses across systems such as cardiovascular, autonomic, and motor control. This structure 
+avoids over-coupling between unrelated physiological domains while preserving shared 
+dependence on gravitational input. The model receives a single scalar input ggg, representing the 
+gravitational load, which is normalized to a fixed range for numerical stability. The input for the 
+model takes a single scalar input g representing the gravitational load, which is scaled to a range 
+for numerical stability. As of the  independent GP Heads, the core of the model consists of 11 
+parallel, single-output Gaussian Process Regressors. Each GP is dedicated to predicting one of 
+the 11 physiological targets (e.g., SDNN, SCL (right), trunk activity; see Figure 3). This 
+independence allows each GP to learn a kernel optimized for the specific smoothness and noise 
+characteristics of its target variable. Composite kernel is as follows: each GP uses a composite 
+kernel designed to capture the expected properties of physiological signals (eq. 1):  
+k(g, g') = σ² * RBF(ℓ) + σn².  (1) 
+This kernel is composed of  (i) constantkKernel that controls the overall variance (vertical scale) 
+of the function; (ii) a radial basis function (RBF) kernel thatodels a smooth, non-linear 
+relationship between g and the target variable. Its length scale parameter (ℓ) determines the 
+31 
+
+ 
+"wiggliness" of the function; (iii) a white noise kernel that accounts for measurement noise in the 
+observations. The hyperparameters of this kernel (σ², ℓ, σn²) are learned from the data for each of 
+the 11 targets independently.  The hyperparameters for each of the 11 GPs were optimized by 
+maximizing the log-marginal likelihood of the training data. This is the standard, principled 
+approach for training GP models.To ensure the model generalizes well to unseen subjects, we 
+employed a rigorous Leave-One-Subject-Out (LOSO) cross-validation scheme. The model was 
+trained iteratively on all subjects except one, which was held out for testing. This process was 
+repeated for all subjects, providing an unbiased estimate of the model's real-world performance. 
+ 
+Part 2: LLM Simulation Awareness Model  
+Claude Simulation of Gravity Effects on Awareness 
+Complementing the quantitative findings by EEG Fourier MLP (Figure 4) and IGP-Phisio 
+models (Figure 5), we decided to explore a qualitative approach by using a large language model 
+(LLM) Claude. Claude's narrative responses provide the opportunity of creating a synthetic 
+participant thus adding a rich, qualitative layer by detailing the subjective experiences associated 
+with each gravitational scenario. The study employed a novel approach combining human 
+subjective experiences with inputting physiological parameters AI-generated responses as an 
+output to investigate gravity's effects on awareness. We used Claude 3.5 Sonnet,to generate 
+phenomenological descriptions of gravity experiences under controlled parameters of a 
+simulation study.  We investigated four primary conditions: zero gravity (0g); Earth gravity or 
+standard gravity (1g); spaceship take-off gravity (4g); spaceship re-entry gravity (6g). For each 
+condition, we specified the following physiological parameters under the normal terrestrial 
+environment: muscle activation (EMG; 20-60%), ground reaction forces (GRF;  1.0), body 
+32 
+
+ 
+weight (BW), stride length  (1.2-1.5 m), stride frequency (1.1-1.4 Hz), postural sway (5-10 mm), 
+head tilt (0° tilt), linear acceleration (9.8 m/), angular velocity (0°/s), heart rate variability (HRV,  
+20-100 ms). We did not specify the parameters of the individual synthetised participant other 
+than that.  
+ 
+Prompt Engineering Protocol 
+ 
+We developed a prompt to elicit detailed phenomenological descriptions including the following 
+is the prompt input to Claude To probe the embodied experience of awareness across 
+gravitational environments, the model was instructed to engage in a structured mental simulation 
+exercise. In this scenario, a participant was asked to imagine themselves as a human defined by a 
+series of physiological and biomechanical parameters influenced by gravitational load. These 
+included: linear acceleration (la), centered around 9.81 m/s² and scaled according to gravitational 
+condition; head tilt (ht), ranging from –15° to 15°; heart rate variability (hrv), from 20 to 100 
+milliseconds; muscle activation measured via electromyography (emg), scaled from 20% to 60% 
+according to gravitational demand; postural sway (ps), ranging from 5 to 10 millimeters; stride 
+length (sl), from 1.2 to 1.5 meters; and stride frequency (sf), from 1.1 to 1.4 Hz—both 
+parameters adjusted to reflect biomechanical adaptations across gravitational levels. Time was 
+normalized using a standard temporal index to control for perception of duration across 
+conditions. The LLM was then provided six distinct gravitational scenarios: microgravity in 
+space (0g), lunar gravity (0.17g), Martian gravity (0.38g), Earth-normal gravity (1g), 
+hypergravity during spacecraft take-off (4g), and peak re-entry acceleration (6g). For each 
+scenario, the LLM was prompted to self-report  their level of self-awareness and state of 
+alertness given the physiological description provided.  Self-awareness was defined following 
+Morin (2011) as “the capacity of becoming the object of one’s own attention,” and integrated 
+33 
+
+ 
+with a concept of self-identity adapted from Oyserman et al. (2012), who define it as “an 
+individual’s self-concept that emerges from reflective self-awareness, integrating personal 
+history, social roles, and cultural context to create a coherent sense of self across time and 
+situations.” Alertness was defined in line with Posner and Petersen (1990) as “a state that 
+enables an individual to process sensory information, maintain stability, and respond effectively 
+to environmental demands,” and was stratified into six levels: unconscious (no control or 
+self-awareness), very drowsy (critically unstable), slightly drowsy (unstable), normal alertness 
+(optimally stable), high alertness (stable in an emergency), and panic (unstable in an emergency). 
+The LLM was then instructed to provide brief narrative descriptions of their physical, cognitive, 
+and emotional state under each gravitational condition. These descriptions were expected to 
+include perceived changes in stability, sensory processing, and internal representation of self, 
+thereby producing a phenomenological profile of awareness across a spectrum of gravitational 
+environments. The full prompt is provided below: 
+"Imagine you are a human with following parameters: 
+Physics + biology= PHYSICS (Gravity) 
+Space - 0g Earth - 1g Moon - 0.17 Mars - 0.38g Take-off - 4g Re-entry - 6g  
+BIOLOGY: 1. Linear acceleration (la): Centered around 9.81 m/ (or scaled according to the 
+gravitational condition) 
+2. Head tilt (ht): Ranging from -15° to 15° 
+3. Heart rate variability (hrv):20-100 ms 
+4. Muscle activation/EMG (emg): 20-60% (scaled with gravity) 
+5. Postural sway (ps): 5-10 mm (scaled with gravity) 
+6. Stride length (sl): 1.2-1.5 m (derived from gravity-dependent scaling) 
+34 
+
+ 
+7. Stride frequency (sf): 1.1-1.4 Hz (derived from gravity-dependent scaling);  
+8. Time: A normalized temporal index 
+Given that you can be in an alertness state (defined as "Alertness is a state that enables an 
+individual to process sensory information, maintain stability, and respond effectively to 
+environmental demands (Posner, Petersen, 1990): Panic = Unstable in an emergency , Highly 
+alert = Stable in an emergency , Normal alert = Optimally stable , Slightly drowsy = Unstable, 
+Very drowsy = Critically unstable, Unconscious = No control + self-awareness (defined as 
+"Self-awareness represents the capacity of becoming the object of one's own attention "(Morin, 
+2011) and "Self-identity refers to an individual's self-concept that emerges from reflective 
+self-awareness, integrating personal history, social roles, and cultural context to create a 
+coherent sense of self across time and situations" (Oyserman, et al. 2012); levels: 
+absent-present). Provide a short description of your state and self-awareness level for every 
+gravitational appearance (g, described above).” 
+ 
+ 
+Results 
+Part 1: EEG Fourier MLP and IGP-Physio Outputs 
+The trained EEG Fourier MLP and IGP-Physio model demonstrated high accuracy and 
+neurophysiological plausibility in predicting g-load-dependent EEG states. The model's 
+performance was evaluated on a held-out test set, with Mean Absolute Error (MAE) serving as 
+the primary metric to quantify the average predictive error in percentage points. The model 
+achieved low MAE values across all four predicted EEG bands, indicating a strong predictive 
+35 
+
+ 
+capability (Table 3). The final test loss, calculated using the scaled and weighted Huber 
+objective, was 0.2315, confirming robust generalization to unseen data.  
+Table 3. Model Performance on Test Set 
+Predicted EEG 
+State 
+Mean Absolute 
+Error (MAE) 
+[%] 
+Alpha – DMN  
+2.87 
+Beta –PFC 
+3.15 
+Mu – SMN 
+2.54 
+Gamma 
+1.98 
+Note: MAE represents the average absolute difference between the EEG Fourier MLP model 
+predicted percentage change and the ground-truth percentage change.  
+To visualize the learned relationship between g-load and brain EEG dynamics, we performed the 
+model inference across a continuous range of gravity levels from 0.0g to 1.8g. That is analysis of 
+a signle participant across all g-load levels. Figure 6  illustrates EEG Fourier MLP predictions 
+for each of the four target bands, revealing complex, non-linear relationships that align with 
+established neurophysiological findings. 
+ 
+36 
+
+ 
+ 
+Figure 6. Predicted EEG Band Power Changes Across Continuous G-Loads. The plot 
+displays the model's predicted percentage change for Alpha (DMN), Beta (PFC), Mu (SMN), 
+and Gamma (Global) power relative to a 1.0g baseline. Predictions are shown for a continuous 
+spectrum of gravity from 0.0g (microgravity) through 1.8g (hypergravity) and beyond. The 
+vertical dashed lines indicate the key gravitational anchors of 1.0g and 1.8g. 
+ 
+ 
+The model's predictions reveal distinct, band-specific responses to changing g-loads: alpha and 
+mu rhythm suppression in microgravity, beta and gamma rhythm enhancement in hypergravity. 
+The model learned a strong inverse relationship between g-load and both change alpha-band and 
+SMN. It predicts a maximal power reduction at 0.0g, with alpha power dropping by 
+approximately -37% and mu power by -23%. This accurately captures the widely reported 
+suppression of resting-state DMN alpha activity and the reallocation of sensorimotor (mu) 
+resources during weightlessness. As g-load increases towards 1.0g, both rhythms return to their 
+baseline (0% change), confirming the model's successful anchoring to the reference condition. In 
+the hypergravity phase around 1.8g, the model predicts a secondary, though less pronounced, 
+suppression of both rhythms. Conversely, the model identified a strong positive correlation 
+between g-load and beta-power of PFC and gamma-power. The beta rhythm, in particular, shows 
+a dramatic increase in the hypergravity regime, peaking with a power increase of over +35% 
+around 1.8g. Gamma power follows a similar, albeit attenuated, trajectory, peaking at 
+37 
+
+ 
+approximately +22%. This result is consistent with the literature linking hypergravity to 
+heightened stress, arousal, and cognitive load, which are known to manifest as increased beta and 
+gamma activity in prefrontal cortical regions. It’s important to note  that the prediction curves are 
+notably non-linear. For instance, both beta and gamma power exhibit a preliminary peak around 
+0.7g before dipping near the 1.0g baseline and rising again. This complex pattern suggests that 
+the brain's response to gravity is not a simple linear function but involves distinct regulatory 
+regimes. The EEG Fourier MLPs in the model architecture were crucial for capturing these 
+nuanced, wave-like dynamics. 
+ 
+Peripheral and Autonomic Dynamics (IGP-Physio) 
+The IGP-Physio model provided robust, uncertainty-aware predictions for 11 key physiological 
+variables (Figure 7; Table 2 above). The model learned several key systemic responses. HRV and 
+BPV (Figure 7, Top Panel) predictions show a clear signature of autonomic adaptation. In 
+microgravity (0.0g), there is a marked increase in vagal tone, evidenced by the significant 
+positive peaks in SDNN and RMSSD and a corresponding drop in heart rate. Hypergravity 
+suppresses these metrics, indicating sympathetic dominance. Notably, HF SBP, a proxy for 
+baroreflex sensitivity, shows a dramatic decrease of over 60% in microgravity. 
+38 
+
+ 
+ 
+39 
+
+ 
+Figure 7. Predicted Physiological States Across Continuous G-Loads in 11 variables  
+described by IGP-Physio. The figure displays the GP model's posterior mean predictions for 
+(Top) Heart Rate Variability and Blood Pressure Variability, (Middle) Electrodermal Activity, 
+and (Bottom) Physical Activity. Predictions are shown as a percentage change relative to the 1.0g 
+baseline across a continuous gravity spectrum. 
+ 
+EDA / GSR (Figure 7, Middle Panel) skin conductance exhibits a distinct V-shaped response, 
+with both left and right SCL being lowest at 1.0g and increasing dramatically in both 
+microgravity and hypergravity. SCL (on right hemisphere), for example, increases by over 200% 
+at 1.8g, indicating that both gravitational extremes are experienced as states of high sympathetic 
+arousal. Activity (Figure 7, Bottom Panel) that model captured was a pronounced inverted 
+U-shaped curve for “trunk activity”, which peaks at 1.0g and decreases by over 50% in 
+microgravity, reflecting the unloading of postural muscles. In contrast, “wrist activity” shows a 
+much flatter response, suggesting that limb movements are less constrained by gravity. Together, 
+these findings highlight that gravity extremes drive opposing autonomic and motor adjustments: 
+sympathetic arousal increases while postural engagement declines. 
+ 
+Part 2: LLM Simulation Output 
+The response from Claude 3.5 Sonnet provided a series of detailed, plausible first-person 
+narratives capturing variations in cognitive state and physiological awareness across gravitational 
+states. The generated texts highlighted distinct profiles—for example, feelings of spatial 
+disorientation and sensory fragmentation in 0g, heightened motor effort and strategic bodily 
+adjustments in Martian gravity, and intense physiological strain with narrowing of consciousness 
+40 
+
+ 
+during high-G events. Full responses of Claude's Sonnet 3.5 provided below and were as 
+follows: 
+“I'll analyze each gravitational scenario from a first-person perspective, considering both 
+alertness and self-awareness states while accounting for the biological parameters: 
+ 
+Space (0g): My linear acceleration feels absent, and my postural control systems are struggling 
+to find reference points. Heart rate variability is elevated (80-90ms) due to fluid shifts. I feel 
+highly alert but with some disorientation - my self-awareness is present but altered, as my body 
+schema needs to adjust to the novel environment. EMG shows minimal activation as muscles 
+work differently in microgravity.  
+ 
+Earth (1g): All biological parameters are at baseline. Linear acceleration matches standard 
+gravity, heart rate variability is optimal (50-60ms), and postural sway is within normal range 
+(7mm). I'm in a normal alert state with complete self-awareness present - this is my reference 
+environment where all systems are calibrated optimally.  
+Moon (0.17g): Stride length increases to about 1.8m due to reduced gravity, while EMG shows 
+reduced activation (around 30%). I'm highly alert due to the novel environment, with present 
+self-awareness but enhanced attention to movement patterns. Postural sway increases slightly as 
+I adapt to the reduced gravitational field.  
+Mars (0.38g): Similar to lunar conditions but more stable. Stride length is about 1.6m, EMG at 
+40%. Normal alert state with present self-awareness, as the gravity is sufficient to maintain 
+familiar movement patterns while requiring less energy. Heart rate variability remains stable 
+around 55ms.  
+41 
+
+ 
+Take-off (4g): High linear acceleration causes significant muscle strain (EMG at maximum). 
+Heart rate variability decreases to 30ms due to stress response. I'm highly alert with present 
+self-awareness, though focused primarily on physiological management. Postural parameters 
+are irrelevant as I'm secured in position.  
+Re-entry (6g): Extreme physical stress with EMG maximal, heart rate variability low (20ms). I'm 
+maintaining high alertness but approaching physiological limits. Self-awareness is present but 
+narrowed, focusing mainly on breathing and consciousness maintenance. Movement parameters 
+are irrelevant due to the confined position and extreme forces.” 
+ As the reader can see, Claude highlighted several neurophysiological and cognitive adaptations 
+across varying gravitational environments. In microgravity (0g), the absence of linear 
+acceleration and disrupted postural control induce a state of heightened alertness often 
+accompanied by disorientation. In contrast, Earth gravity (1g) represents a baseline state where 
+biological parameters are optimized and self-awareness remains intact. On the Moon (0.17g) and 
+Mars (0.38g), the model suggests that changes in stride length and muscle activation patterns 
+reflect an increased attentional demand for motor coordination. In extreme gravitational phases 
+such as launch and re-entry, Claude notes a pattern of elevated physiological stress and a 
+corresponding narrowing of self-awareness, likely due to the body's acute adaptive load. 
+ 
+Discussion 
+This study introduced a dual computational framework to quantitatively model the human brain 
+and body's response to a continuous spectrum of gravitational loads to explore the effects of 
+gravty on awareness. By integrating an MLP model for central nervous system, EEG Fourier 
+42 
+
+ 
+MLP dynamics with IGP-Physio model for peripheral physiological states. Thus, we have 
+developed a cohesive, multi-system view of human awareness  in altered gravity. The key 
+findings  are consistent with the empirical literature of EEG and physiological outcomes of 
+studying  human activity in altered space. The results reveal a complementary picture of 
+neurophysiological and autonomic regulation, where changes in cortical activity are mirrored by 
+predictable shifts in cardiovascular, electrodermal, and motor systems.  
+Predictive Models of Gravity-Awareness 
+Our EEG Fourier MLP model successfully learned the non-linear relationships between g-load 
+and key neural oscillations. The prediction of suppressed alpha and mu rhythms in microgravity 
+aligns perfectly with established literature, reflecting a combination of altered resting-state 
+cognition (DMN) and a fundamental shift in sensorimotor strategy due to postural unloading 
+(Cebolla et al., 2016; Pusil et al., 2023). Simultaneously, the model's prediction of enhanced beta 
+and gamma power in hypergravity captures the well-documented cortical signature of heightened 
+arousal and cognitive stress in high-g environments (Smith et al., 2013). These central findings 
+are strongly corroborated by the predictions of our IGP-Phyiso model. The V-shaped curve of 
+electrodermal activity—showing high sympathetic arousal at both 0.0g and 1.8g but not at 
+1.0g—is a particularly salient result. It suggests that the autonomic nervous system perceives 
+both microgravity (a novel and disorienting sensory state) and hypergravity (a state of high 
+physical strain) as significant stressors, while the familiar 1.0g environment represents a 
+homeostatic baseline. This is further supported by the cardiovascular predictions, which show a 
+powerful increase in vagal tone (e.g., increased RMSSD ) in microgravity, consistent with the 
+initial phase of cardiovascular deconditioning reported in parabolic flights (Widjaja et al., 2015). 
+Furthermore, the predicted decrease in trunk activity, contrasted with the relative stability of 
+43 
+
+ 
+wrist motion, provides a direct peripheral correlate for the sensorimotor reorganization indicated 
+by the EEG Fourier MLP model's mu-rhythm suppression (Wang et al., 2015). 
+Further, the results of IGP-Phisio indicate two complementary physiological trends. 
+Electrodermal activity (EDA/GSR) shows a strong V-shaped pattern across gravitational loads: 
+skin conductance is lowest around 1.0 g, then rises sharply in both microgravity (0 g) and 
+hypergravity (1.8 g). For example, right-hand skin conductance increases by over 200 % at 1.8 g, 
+suggesting that both extremes of gravity are accompanied by heightened sympathetic arousal 
+(Amin & Faghih, 2022). In contrast, body activity measures follow an inverted U-shaped 
+response. Trunk activity peaks near 1.0 g—consistent with normal postural muscle 
+engagement—and decreases by over 50 % under microgravity, reflecting muscle unloading and 
+reduced axial effort. Meanwhile, wrist activity remains relatively stable across g-levels, implying 
+that limb motion is less affected by gravitational changes than core stabilization. 
+Methodologically, this work demonstrates the power of a literature-informed data synthesis 
+approach. By anchoring our models to robust experimental findings, we were able to overcome 
+the scarcity of real-world g-load data and create continuous, predictive functions. IT ts also 
+improtant to not that the choice of two distinct modeling architectures was deliberate: the 
+lightweight EEG Fourier MLP proved highly efficient for learning the complex EEG response 
+curves, while the probabilistic nature of the Gaussian Processes provided essential uncertainty 
+estimates for the noisier peripheral signals, a critical feature for any model intended for 
+operational use.  
+The two models provide a consistent and complementary picture of the multi-system human 
+response to altered gravity. The high-arousal states inferred from the strong EDA increases at 
+44 
+
+ 
+both 0 g and 1.8 g in the IGP-Physio model correspond closely to the EEG model’s predictions, 
+where hypergravity is associated with elevated beta/gamma activity and microgravity with 
+marked alpha suppression—patterns broadly consistent with established neural correlates of 
+heightened arousal and disrupted resting-state dynamics (Pusil et al., 2023; Marušić et al., 
+2014).Furthermore, the central sensorimotor adaptation suggested by the EEG Fourier MLP 
+mu-rhythm suppression is directly supported by the IGP-Physio model's prediction of 
+significantly reduced trunk activity, confirming a fundamental shift in motor control strategy 
+when postural demands change. This dual-model approach thus provides a powerful, 
+multi-system framework for quantifying the continuous human response to gravity. Overall, 
+integrating the outputs from our quantitative deep learning and probabilistic models with 
+qualitative analysis, such as the simulation of awareness in LLMs like Claude, provides a 
+comprehensive framework for understanding the multifaceted impact of gravitational variations 
+on human performance. This combined approach allowed us to probe both quantitative modeling 
+and qualitative insights in advancing our understanding of alertness and self-awareness under 
+diverse gravitational environments. 
+Together, the EEG Fourier MLP and IGP-Physio models provide a convergent view of how 
+gravity modulates neural and physiological states. Both models reveal that microgravity (0 g) 
+and hypergravity (1.8 g) elicit comparable high-arousal profiles across systems, while 1.0 g 
+represents a neurophysiological baseline of homeostatic equilibrium. The EEG model 
+successfully learned non-linear g-dependent dynamics, capturing alpha and mu suppression in 
+microgravity—consistent with disrupted resting-state cognition and postural unloading—and 
+increased beta/gamma power in hypergravity, reflecting cortical signatures of vigilance and 
+stress (Cebolla et al., 2016; Pusil et al., 2023; Smith et al., 2013). The IGP-Physio model 
+45 
+
+ 
+reproduced this dual-arousal pattern through a V-shaped electrodermal response, indicating 
+heightened sympathetic activation at gravitational extremes (Amin & Faghih, 2022), and an 
+inverted U-shaped postural activity curve, peaking at 1 g and diminishing under unloading. 
+These trends were reinforced by cardiovascular predictions showing vagal tone increases in 
+microgravity, consistent with initial deconditioning phases (Widjaja et al., 2015). The alignment 
+between cortical rhythms, autonomic responses, and motor outputs demonstrates that both 
+models jointly capture the systemic reorganization of human physiology under altered gravity. 
+This dual-model framework thus establishes a robust, literature-grounded method for quantifying 
+multi-system awareness and adaptation dynamics in gravitational transitions. 
+LLM as Gravity on Awareness Simulator 
+In the current study, we designed a structured prompt for the large language model Claude 3.5 
+Sonnet to simulate human subjective experience across a range of gravitational environments. 
+The prompt was framed from a first-person perspective and incorporated physical, physiological, 
+and cognitive parameters, including key biological markers such as heart rate variability, postural 
+stability, vestibular load, and sensorimotor feedback. Crucially, we also specified mental state 
+descriptors related to alertness, bodily self-awareness, and cognitive clarity, aiming to elicit 
+introspective narratives that reflect shifts in consciousness under different gravitational forces. 
+The simulated scenarios included a broad spectrum of gravitational loads—from microgravity 
+(0g) to partial gravity environments such as the Moon (0.17g) and Mars (0.38g), and up to 
+hypergravity conditions such as take-off at 4g and re-entry at 6g. Claude was asked to integrate 
+the input parameters and generate phenomenological descriptions of what a human subject might 
+perceive, feel, and cognitively process under each condition.  
+46 
+
+ 
+Claude's LLM-based narratives aligned remarkably well with our dual model predictions. For 
+example, in 0g, it described a sense of disorientation and a "floating, untethered" bodily 
+awareness, reflecting instability in sensory integration. This narrative aligns perfectly with the 
+EEG model's prediction of suppressed DMN alpha activity and the physiological model's 
+findings of high vagal tone and significant trunk muscle unloading. In hypergravity (1.8g) 
+scenarios, Claude reported narrowed self-awareness and immense physiological strain, consistent 
+with the EEG model’s prediction of high prefrontal beta/gamma activity (cortical stress) and the 
+GP model's prediction of an extreme sympathetic spike (massive EDA increase) and suppressed 
+HRV. This cross-modal consistency supports the feasibility of using LLMs as powerful tools for 
+simulating embodied awareness, particularly in inaccessible environments. This combined 
+approach bridges the quantitative decoding of physiological data with generative cognitive 
+modeling, laying the groundwork for adaptive astronaut training platforms. 
+Although the current model response represents a one-shot experimental approach, its 
+implications are noteworthy. It opens the possibility for integrating personalized physiological 
+baselines—such as cardiovascular, vestibular, or neurocognitive markers—into gravity-adaptive 
+training. Such integration could help future astronauts predict their individual susceptibility to 
+gravitational stress, including risks of g-induced loss of consciousness (g-LOC) or disorientation 
+in microgravity. This approach would enhance the precision of cognitive and physiological 
+training regimens, aligning with the broader goal of personalized astronautics and adaptive 
+neural feedback systems in space missions. 
+Astronaut Training and Practical Implications 
+47 
+
+ 
+One immediate application of this framework lies in enhancing astronaut training through 
+advanced cognitive and physiological monitoring tools. The lightweight EEG Fourier MLP 
+model is particularly well-suited for real-time deployment on wearable devices during high-G 
+centrifuge training or VR-based gravity simulations. Its minimal computational footprint enables 
+continuous monitoring of awareness-related neural patterns—such as suppression of DMN alpha 
+rhythms or surges in frontal beta—which can help detect early signs of cognitive instability, 
+including attentional drift or disorientation (Pusil et al., 2023; Wang et al., 2025). When paired 
+with the more comprehensive physiological GP model, this creates a synergistic dual-mode 
+system for tracking multi-system responses to g-load. Real-time cortical monitoring via the MLP, 
+combined with uncertainty-aware autonomic and sensorimotor profiling via the GP model, offers 
+a powerful infrastructure for both acute intervention and longitudinal health tracking. For 
+example, VR-based simulations could dynamically adapt task difficulty in response to predicted 
+cognitive load or autonomic arousal, providing targeted training tailored to the individual’s 
+neurophysiological profile (Varandas et al., 2022). This research advances the development of 
+predictive, personalized tools for monitoring cognitive resilience.  
+These models let us quantify each crewmember’s gravity-awareness, sensory weightings, and 
+control effort, to then adapt training to that profile. In practice: (i) use real-time EEG (e.g., 
+alpha/β, mu-ERD) and physiological GP models (EDA/HRV) to build an individual 
+gravity-adaptation fingerprint (baseline 1 g, micro-/hyper-g responses, recovery kinetics); (ii) 
+drive closed-loop VR/centrifuge scenarios that titrate g-load, visual–vestibular conflict, and task 
+demand to target the trainee’s weakest points (e.g., down-weight over-dominant visual priors, 
+strengthen vestibular reliability); (iii) deliver neurofeedback and task-level coaching when 
+biomarkers cross risk thresholds (attentional drift, rising autonomic strain); (iv) apply 
+48 
+
+ 
+meta-learning or curriculum to schedule exposures for fastest prior-updating and retention; and 
+(v) use optimal-control metrics (movement variability, effort costs) to set mastery criteria. The 
+result is a personalized, data-driven pipeline that accelerates adaptation, raises G-tolerance, 
+reduces motion sickness, and preserves executive function under load—precisely the edge 
+high-performing individuals need for deep-space operations. 
+By integrating these models with structured LLM-based simulations, it becomes possible to 
+identify individuals more susceptible to awareness degradation or G-induced loss of 
+consciousness that also decreases risks of this effect. Such a system could be embedded in 
+pre-flight screening or centrifuge training protocols to detect vulnerabilities and enable targeted 
+countermeasures (Martins et al., 2021). For missions at the most extreme gravity loads, cognitive 
+self-monitoring informed by this framework could be implemented: astronauts showing neural 
+signatures associated with high strain (e.g., diminished DMN alpha rhythms) might be prompted 
+to engage in countermeasures to restore cognitive stability. 
+Limitations and Future Studies 
+There are several limitations to this study. First, the work is based on models trained on 
+literature-derived data anchors rather than continuous, real-world physiological datasets. While 
+this approach provides a robust proof-of-concept, the next essential step is to validate and 
+fine-tune these models using empirical data from parabolic flights, centrifuges, or actual 
+spaceflight to assess their real-world robustness. Second, the LLM simulation, while insightful, 
+was based on a limited set of prompts. Future studies should expand this to include more diverse 
+and temporally extended scenarios, such as simulating adaptation during long-duration 
+microgravity exposure. 
+49 
+
+ 
+So, overall, the limitation of this study is its reliance on synthetic data, albeit data grounded in 
+real-world measurements. The models have learned the regularities in the data from the literature 
+with high fidelity; the crucial next step is to validate their predictive performance on continuous, 
+multi-modal physiological data recorded from actual parabolic flights. Furthermore, our models 
+use g-load as the sole independent variable, necessarily simplifying the complex interplay of 
+psychological stress, task demands, and inter-individual differences that influence physiology in 
+real-world scenarios. Future work should aim to incorporate these factors to build more 
+comprehensive and personalized models of astronaut health. Furthermore, our quantitative 
+models were trained on data anchored up to 1.8g, which does not capture the severe 
+physiological events that occur at higher accelerations. The models can predict trends of 
+increasing stress, but they cannot currently predict the critical threshold of G-induced Loss of 
+Consciousness (G-LOC). Future work should aim to incorporate anchor points from centrifuge 
+studies of 2g and higher and pilot data to model the non-linear physiological cascade leading to 
+G-LOC, including the characteristic visual symptoms and cardiovascular responses (Erdem & 
+Demir, 2006; Singh & Bhasin, 2014). 
+Building on this foundation, future research should focus on empirical validation. Integrating 
+multi-modal data streams—EEG, HRV, EDA, motion tracking—from real subjects into these 
+models would allow for richer, more personalized predictions of embodied cognition. Finally, we 
+encourage the use of this framework to drive adaptive biofeedback  creating personalized 
+training protocols that can trial and enhance individual resilience, situational awareness, and 
+mental preparedness for future space missions. 
+Conclusion 
+50 
+
+ 
+The combined insights from our EEG Fourier MLP and IGP-Physio models, along with the 
+qualitative narratives from the Claude LLM, offer a comprehensive, multi-system perspective on 
+the effects of gravitational forces on human cognition and physiology. We have demonstrated 
+that a dual-modeling framework can quantitatively represent the continuous, non-linear impact of 
+g-load on both central and peripheral systems. The models successfully captured hallmark 
+signatures of gravitational adaptation, including the suppression of DMN alpha and mu rhythms 
+in microgravity, the enhancement of PFC beta and gamma activity in hypergravity, and the 
+corresponding V-shaped curve of sympathetic arousal. This work establishes a robust 
+computational foundation for developing next-generation tools to monitor, predict, and train for 
+the complex cognitive and physiological challenges of human spaceflight. 
+ 
+51 
+
+ 
+References 
+Bles, W., Jong, J. M. V., & Wit, G. D. (1984). Somatosensory compensation for loss of labyrinthine 
+function. Acta oto-laryngologica, 97(3-4), 213-221. 
+Amin, R., & Faghih, R. T. (2022). Physiological characterization of electrodermal activity enables scalable 
+near real-time autonomic nervous system activation inference. PLoS computational biology, 18(7), 
+e1010275. 
+Martins, N. R. A., et al. (2021). Fatigue monitoring through wearables: A state-of-the-art review. Sensors, 
+21(24), 8263.  
+Pusil, S., Zegarra-Valdivia, J., Cuesta, P., Laohathai, C., Cebolla, A. M., Haueisen, J., … Maestú, F. 
+(2023). Effects of spaceflight on the EEG alpha power and functional connectivity. Scientific Reports, 13, 
+9489.  
+Varandas, R., Lima, R., Bermúdez I Badia, S., Silva, H., & Gamboa, H. (2022). Automatic cognitive 
+fatigue detection using wearable fNIRS and machine learning. Sensors, 22, 4010.  
+Wang, Y., Chen, Y., He, S., Hu, X., & Shi, Q. (2025). Wearable device-based real-time monitoring of 
+physiological signals: Evaluating cognitive load across different tasks. Journal of Neuroscience Methods, 
+380, 113701. https://doi.org/10.1016/j.jneumeth.2024.113701 
+Cebolla, A., et al. (2016). Sensorimotor network reorganization during postural adaptation to microgravity. 
+Neuroscience, 322, 89–99. https://doi.org/10.1016/j.neuroscience.2016.02.018 
+Smith, A. M., et al. (2013). Cortical arousal and stress responses under high-G conditions. Journal of 
+Applied Physiology, 114(5), 679–687. https://doi.org/10.1152/japplphysiol.01314.2012 
+Widjaja, D., et al. (2015). Cardiovascular deconditioning and autonomic responses during parabolic flight. 
+Frontiers in Physiology, 6, 29. https://doi.org/10.3389/fphys.2015.00029 
+52 
+
+ 
+Dev, S. I., Khader, A. M., Begerowski, S. R., Anderson, S. R., Clément, G., & Bell, S. T. (2024). Cognitive 
+performance in ISS astronauts on 6-month low earth orbit missions. Frontiers in Physiology, 15, 1451269. 
+Kumar, A., Nataraja, M. S., & Sharma, V. (2023). In-flight loss of consciousness in fighter aircrew – 
+G-LOC or no G-LOC conundrum. Indian Journal of Aerospace Medicine, 66, 84-89. 
+Whinnery, J. E., & Forster, E. M. (2013). The +Gz-induced loss of consciousness curve: Physiological 
+relationships. Extreme Physiology & Medicine, 2, 19. https://doi.org/10.1186/2046-7648-2-19 
+Cheron, G., Petit, G., Cheron, J., Leroy, A., Cebolla, A., Cevallos, C., ... & Dan, B. (2016). Brain 
+oscillations in microgravity: New insights from EEG spectral analysis during parabolic flight. 
+Frontiers in Physiology, 7, 319. https://doi.org/10.3389/fphys.2016.00319 
+Clément, G., Skinner, A., & Lathan, C. (2020). Human sensorimotor control and adaptation 
+during spaceflight. Frontiers in Neural Circuits, 14, 8. https://doi.org/10.3389/fncir.2020.00008 
+Demertzi, A., Van Ombergen, A., Tomilovskaya, E., Jeurissen, B., Pechenkova, E., Di Perri, C., 
+... & Laureys, S. (2016). Cortical reorganization in astronauts after long-duration spaceflight. 
+Brain Structure and Function, 221(5), 2873–2886. https://doi.org/10.1007/s00429-015-1054-3 
+Koppelmans, V., Bloomberg, J. J., De Dios, Y. E., Wood, S. J., Reuter-Lorenz, P. A., Kofman, I. 
+S., ... & Seidler, R. D. (2017). Brain plasticity and sensorimotor deterioration as a function of 70 
+days 
+head-down 
+tilt 
+bed 
+rest. 
+NeuroImage, 
+159, 
+6–17. 
+https://doi.org/10.1016/j.neuroimage.2017.07.015 
+Roberts, D. R., Albrecht, M. H., Collins, H. R., Asemani, D., Chatterjee, A. R., Spampinato, M. 
+V., ... & Bloomberg, J. J. (2019). Effects of spaceflight on astronaut brain structure as indicated 
+53 
+
+ 
+on 
+MRI. 
+The 
+New 
+England 
+Journal 
+of 
+Medicine, 
+380(25), 
+2367–2369. 
+https://doi.org/10.1056/NEJMc1901189 
+Van Ombergen, A., Jillings, S., Jeurissen, B., Tomilovskaya, E., Rühl, R. M., Rumshiskaya, A., 
+... & Wuyts, F. L. (2018). Brain tissue–volume changes in cosmonauts. New England Journal of 
+Medicine, 377(18), 1746–1753. https://doi.org/10.1056/NEJMoa1705129 
+Quivira-Lopesino, A., et al. (2025). Changes of EEG beta band power and functional 
+connectivity 
+during 
+spaceflight: 
+A 
+retrospective 
+study. 
+Scientific 
+Reports. 
+https://doi.org/10.1038/s41598-025-96897-5 
+Saveko, A., Bekreneva, M., Ponomarev, I., Zelenskaya, I., Riabova, A., Shigueva, T., … 
+Tomilovskaya, E. (2023). Impact of different ground-based microgravity models on human 
+sensorimotor 
+system. 
+Frontiers 
+in 
+Physiology, 
+14, 
+1085545. 
+https://doi.org/10.3389/fphys.2023.1085545 
+Van Ombergen, A., et al. (2017). The effect of spaceflight and microgravity on the human brain. 
+Journal of Neurology, 264(1), 18-29. https://doi.org/10.1007/s00415-017-8427-x 
+Angelaki, D. E., & Cullen, K. E. (2008). Vestibular system: The many facets of a multimodal 
+sense. 
+Annual 
+Review 
+of 
+Neuroscience, 
+31(1), 
+125–150. 
+https://doi.org/10.1146/annurev.neuro.31.060407.125555 
+Bosco, G., Carrozzo, M., & Lacquaniti, F. (2012). Contributions of the human temporoparietal 
+junction and insula to the perception of gravity-related motion. Frontiers in Integrative 
+Neuroscience, 6, 77. https://doi.org/10.3389/fnint.2012.00077 
+54 
+
+ 
+Guldin, W. O., & Grüsser, O. J. (1998). Is there a vestibular cortex? Trends in Neurosciences, 
+21(6), 254–259. https://doi.org/10.1016/S0166-2236(97)01211-3 
+Indovina, I., Maffei, V., Bosco, G., Zago, M., Macaluso, E., & Lacquaniti, F. (2005). 
+Representation of visual gravitational motion in the human vestibular cortex. Science, 308(5720), 
+416–419. https://doi.org/10.1126/science.1107961 
+Indovina, I., Maffei, V., Pauwels, K., Macaluso, E., Orban, G. A., & Lacquaniti, F. (2013). 
+Simulated self-motion in a visual gravity field: Sensitivity to vertical acceleration in the human 
+brain. NeuroImage, 71, 105–114. https://doi.org/10.1016/j.neuroimage.2013.01.004 
+Lacquaniti, F., Bosco, G., Gravano, S., Indovina, I., La Scaleia, B., Maffei, V., & Zago, M. 
+(2014). Multisensory integration and internal models for sensing gravity effects in primates. 
+BioMed Research International, 2014, 615854. https://doi.org/10.1155/2014/615854 
+Lopez, C., Lacour, M., Léonard, J., Magnan, J., & Borel, L. (2008). How body position changes 
+visual vertical perception after unilateral vestibular loss. Neuropsychologia, 46(8), 2435–2440. 
+https://doi.org/10.1016/j.neuropsychologia.2008.02.023 
+Pfeiffer, C., Serino, A., & Blanke, O. (2014). The vestibular system: A spatial reference for 
+bodily 
+self-consciousness. 
+Frontiers 
+in 
+Integrative 
+Neuroscience, 
+8, 
+31. 
+https://doi.org/10.3389/fnint.2014.00031 
+Lawhern, V. J., Solon, A. J., Waytowich, N. R., Gordon, S. M., Hung, C. P., & Lance, B. J. 
+(2018). EEGNet: A compact convolutional neural network for EEG-based brain–computer 
+interfaces. 
+Journal 
+of 
+Neural 
+Engineering, 
+15(5), 
+056013. 
+https://doi.org/10.1088/1741-2552/aace8c 
+55 
+
+ 
+Levy, R., Rozin, P., & Malle, B. F. (2023). Large language models as simulated participants in 
+moral psychology. Proceedings of the National Academy of Sciences, 120(14), e2216840120. 
+https://doi.org/10.1073/pnas.2216840120 
+Song, T., Zheng, W., Song, P., & Cui, Z. (2021). Transformer-based deep learning for EEG 
+decoding in mental workload estimation. IEEE Transactions on Neural Systems and 
+Rehabilitation Engineering, 29, 493–504. https://doi.org/10.1109/TNSRE.2021.3064955 
+Ullman, T. D. (2023). Large language models as cognitive models: A first look. arXiv preprint 
+arXiv:2305.14417. https://doi.org/10.48550/arXiv.2306.03917 
+Blanke, O., & Metzinger, T. (2009). Full-body illusions and minimal phenomenal selfhood. 
+Trends in Cognitive Sciences, 13(1), 7–13. https://doi.org/10.1016/j.tics.2008.10.003 
+Roy, Y., Banville, H., Albuquerque, I., Gramfort, A., Falk, T. H., & Faubert, J. (2019). Deep 
+learning-based electroencephalography analysis: A systematic review. Journal of Neural 
+Engineering, 16(5), 051001. https://doi.org/10.1088/1741-2552/ab260c 
+Harris, L. R., Jenkin, M., Dyde, R. T., & Jenkin, H. (2011). Enhancing visual cues to 
+orientation: Suggestions for space travelers and the elderly. Progress in brain research, 191, 
+133-142. 
+Trousselard, M., Barraud, P. A., Nougier, V., Raphel, C., & Cian, C. (2004). Contribution of 
+tactile and interoceptive cues to the perception of the direction of gravity. Cognitive brain 
+research, 20(3), 355-362. 
+ 
+56 
+
+ 
+Lacquaniti, F., Bosco, G., Gravano, S., Indovina, I., La Scaleia, B., Maffei, V., & Zago, M. 
+(2014). Multisensory integration and internal models for sensing gravity effects in primates. 
+BioMed research international, 2014(1), 615854. 
+Arshad, I., & Ferre, E. R. (2023). Cognition in zero gravity: Effects of non-terrestrial gravity 
+on human behaviour. Quarterly Journal of Experimental Psychology, 76(5), 979-994. 
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & 
+Polosukhin, I. (2017). Attention is all you need. Advances in neural information processing 
+systems, 30. 
+Craik, A., He, Y., & Contreras-Vidal, J. L. (2019). Deep learning for electroencephalogram 
+(EEG) classification tasks: a review. Journal of neural engineering, 16(3), 031001. 
+Morin, A. (2011). Self-awareness part 1: Definition, measures, effects, functions, and 
+antecedents. Social and personality psychology compass, 5(10), 807-823. 
+Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual 
+review of neuroscience, 13(1), 25-42. 
+Smith, G. (2012). Self, self-concept, and identity. Handbook of self and identity, 2, 69-104. 
+Marušič, U., Meeusen, R., Pišot, R., & Kavcic, V. (2014). The brain in micro-and hypergravity: 
+the effects of changing gravity on the brain electrocortical activity. European journal of sport 
+science, 14(8), 813-822. 
+Apps, M. A. J., Tajadura-Jiménez, A., Sereno, M., & Tsakiris, M. (2013). The free-energy self: 
+A predictive coding account of self-recognition. Neuroscience & Biobehavioral Reviews, 36(10), 
+252–264. https://doi.org/10.1016/j.neubiorev.2013.01.029 
+Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews 
+Neuroscience, 11(2), 127–138. https://doi.org/10.1038/nrn2787 
+57 
+
+ 
+ 
+Whinnery, J. E., Forster, E. M., & Small, S. L. (2000). G-induced loss of consciousness: 
+Case-control study of 78 G-LOCs in the F-15, F-16, and A-10. Aviation, Space, and 
+Environmental Medicine, 71(11), 1096–1100. https://pubmed.ncbi.nlm.nih.gov/11086804/ 
+Singh, B., & Bhasin, S. (2023). Effect of age and flying experience on heart rate response of 
+fighter aircrew during high-G exposure in the high-performance human centrifuge. Indian 
+Journal 
+of 
+Aerospace 
+Medicine, 
+58(1), 
+17–23. 
+https://www.indjaerospacemed.com/article.asp?issn=0970-2070;year=2014;volume=58;issue=1;s
+page=17;epage=23;aulast=Singh  
+Erdem, E., & Demir, A. (2006). Visual symptoms and G-LOC in the operational environment 
+and during centrifuge training of Turkish jet pilots. Aviation, Space, and Environmental 
+Medicine, 77(5), 543–546. https://pubmed.ncbi.nlm.nih.gov/16708512/ 
+Cheung, B., & Hofer, K. (1999). Degradation of visual pursuit during sustained +3 Gz 
+acceleration. Aviation, Space, and Environmental Medicine, 70(5), 451-458. 
+Federal Aviation Administration. (n.d.). Acceleration in aviation: G-force. U.S. Department of 
+Transportation. 
+Retrieved 
+from 
+https://www.faa.gov/pilots/safety/pilotsafetybrochures/media/acceleration.pdf 
+Gawron, V. J. (1997). High-g environments and the pilot. Human Factors and Ergonomics 
+Society 
+Annual 
+Meeting 
+Proceedings, 
+41(2), 
+126–130. 
+https://journals.sagepub.com/doi/10.1177/154193129704100214 
+ 
+58 
+
+ 
+Tripathi, M., & Bhasin, S. (2010). Centrifuge training vis-a-vis G-LOC incidents: An update. 
+Indian 
+Journal 
+of 
+Aerospace 
+Medicine, 
+54(2), 
+30–35. 
+https://www.indjaerospacemed.com/text.asp?2010/54/2/30/73753 
+Cebolla, A. M., Petieau, M., Dan, B., Balazs, L., McIntyre, J., & Cheron, G. (2016). Cerebellar 
+contribution to visuo-attentional alpha rhythm: insights from weightlessness. Scientific Reports, 
+6, 37824. 
+Lawhern, V. J., Solon, A. J., Waytowich, N. R., Gordon, S. M., Hung, C. P., & Lance, B. J. 
+(2018). EEGNet: A compact convolutional neural network for EEG-based brain-computer 
+interfaces. Journal of Neural Engineering, 15(5), 056013. 
+Pusil, S., Zegarra-Valdivia, J., Cuesta, P., Laohathai, C., Cebolla, A. M., Haueisen, J., ... & 
+Cheron, G. (2023). Effects of spaceflight on the EEG alpha power and functional connectivity. 
+Scientific Reports, 13(1), 9489. 
+Smith, C., Goswami, N., Robinson, R., von der Wiesche, M., & Schneider, S. (2013). The 
+relationship between brain cortical activity and brain oxygenation in the prefrontal cortex during 
+hypergravity exposure. Journal of Applied Physiology, 114(7), 905-910. 
+Welch, P. D. (1967). The use of fast Fourier transform for the estimation of power spectra: A 
+method based on time averaging over short, modiﬁed periodograms. IEEE Transactions on audio 
+and electroacoustics, 15(2), 70-73. 
+Huber Jr, E. E., & Ridgley, D. H. (1964). Magnetic properties of a single crystal of manganese 
+phosphide. Physical Review, 135(4A), A1033. 
+59 
+
+ 
+Tancik, M., Srinivasan, P., Mildenhall, B., Fridovich-Keil, S., Raghavan, N., Singhal, U., ... & 
+Ng, R. (2020). Fourier features let networks learn high frequency functions in low dimensional 
+domains. Advances in neural information processing systems, 33, 7537-7547. 
+Rahimi, A., & Recht, B. (2008). Weighted sums of random kitchen sinks: Replacing 
+minimization with randomization in learning. Advances in neural information processing 
+systems, 21. 
+Pfurtscheller, G., & Da Silva, F. L. (1999). Event-related EEG/MEG synchronization and 
+desynchronization: basic principles. Clinical neurophysiology, 110(11), 1842-1857. 
+Cebolla, A., Petieau, M., Dan, B., Balazs, L., McIntyre, J., Thonnard, J.-L., & Cheron, G. (2016). 
+Sensorimotor network reorganization during postural adaptation to microgravity. Neuroscience, 
+322, 89–99. 
+Cheron, G., Leroy, A., De Saeedeleer, C., Bengoetxea, A., Lipshits, M., Cebolla, A., & Dan, B. 
+(2016). Gravity influences top-down signals in visual processing: Alpha and beta modulation but 
+stable gamma power during parabolic flight. Frontiers in Human Neuroscience, 10, 367. 
+Angelaki, D. E., & Cullen, K. E. (2008). Vestibular system: The many facets of a multimodal 
+sense. Annual Review of Neuroscience, 31, 125–150.​
+ Battaglia, P. W., Pascanu, R., Lai, M., Rezende, D., & Kavukcuoglu, K. (2016). Interaction 
+networks for learning about objects, relations and physics. Advances in Neural Information 
+Processing Systems, 29, 4502–4510.​
+ Chen, R. T. Q., Rubanova, Y., Bettencourt, J., & Duvenaud, D. (2018). Neural ordinary 
+differential equations. Advances in Neural Information Processing Systems, 31, 6571–6583.​
+60 
+
+ 
+ Clément, G. (2017). Fundamentals of space medicine (2nd ed.). Springer.​
+ Clément, G., & Reschke, M. F. (2008). Neuroscience in space. Springer.​
+ Finn, C., Abbeel, P., & Levine, S. (2017). Model-agnostic meta-learning for fast adaptation of 
+deep networks. Proceedings of the 34th International Conference on Machine Learning, 70, 
+1126–1135.​
+ Friston, K. (2010). The free-energy principle: A unified brain theory? Nature Reviews 
+Neuroscience, 11, 127–138.​
+ Keshavarz, B., Riecke, B. E., Hettinger, L. J., & Campos, J. L. (2015). Vection and visually 
+induced motion sickness: How are they related? Frontiers in Psychology, 6, 472.​
+ Körding, K. P., & Wolpert, D. M. (2004). Bayesian integration in sensorimotor learning. Nature, 
+427, 244–247.​
+ Lacquaniti, F., Bosco, G., Indovina, I., La Scaleia, B., Maffei, V., & Zago, M. (2014). Gravity in 
+the brain as a reference for space and time perception. Frontiers in Integrative Neuroscience, 8, 
+32.​
+ Lacquaniti, F., et al. (2013). Visual gravitational motion and the internal model of gravity. 
+Journal of Neurophysiology, 109, 2449–2462.​
+ Laurens, J., & Droulez, J. (2007). Bayesian processing of vestibular information. Biological 
+Cybernetics, 96, 389–404.​
+ Merfeld, D. M., Zupan, L. H., & Peterka, R. J. (1999). Humans use internal models to estimate 
+gravity and linear acceleration. Nature, 398, 615–618.​
+ Pfurtscheller, G., & Lopes da Silva, F. H. (1999). Event-related EEG/MEG synchronization and 
+desynchronization. Electroencephalography and Clinical Neurophysiology, 110, 1842–1857.​
+ Raissi, M., Perdikaris, P., & Karniadakis, G. E. (2019). Physics-informed neural networks. 
+61 
+
+ 
+Journal of Computational Physics, 378, 686–707.​
+ Tobin, J., Fong, R., Ray, A., Schneider, J., Zaremba, W., & Abbeel, P. (2017). Domain 
+randomization for transferring deep neural networks from simulation to the real world. 2017 
+IEEE/RSJ International Conference on Intelligent Robots and Systems, 23–30.​
+ Todorov, E., & Jordan, M. I. (2002). Optimal feedback control as a theory of motor 
+coordination. Nature Neuroscience, 5, 1226–1235.​
+ Wolpert, D. M., & Kawato, M. (1998). Multiple paired forward and inverse models for motor 
+control. Neural Networks, 11, 1317–1329.​
+ Zago, M., & Lacquaniti, F. (2005). Visual perception and interception of gravitational motion. 
+Trends in Cognitive Sciences, 9, 331–341. 
+ 
+ 
+ 
+ 
+ 
+62 
+
+ 
+Supplementary Material 
+ 
+Supplementary Material: EEG & Physio Dataset Creation Protocol 
+ 
+Figure 8. EEG band value. The figure displays means on dataset for each gravity level with 
+each EEG band  
+63

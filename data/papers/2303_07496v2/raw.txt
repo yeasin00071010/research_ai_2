@@ -1,0 +1,1520 @@
+Three-Dimensional Kinetic Simulation of an Ion Thruster
+Plume with Carbon Backsputtering in a Vacuum Chamber
+Keita Nishii∗and Deborah A. Levin†
+Abstract
+Gridded ion thrusters are tested in ground vacuum chambers to verify their performance
+when deployed in space. However, the presence of high background pressure and conductive
+walls in the chamber leads to facility eﬀects that increase uncertainty in the performance of the
+thruster in space. To address this issue, this study utilizes a fully kinetic simulation to investigate
+the facility eﬀects on the thruster plume.
+The in-chamber condition shows a downstream
+neutral particle density 100 times larger than the in-space case due to ion neutralization at the
+wall and limited vacuum pump capability, resulting in a signiﬁcant diﬀerence in the density
+and distribution of charge-exchange ions. The ﬂux, energy, and angle of charge-exchange ions
+incident on the chamber wall are found to be altered by the electron sheath, which can only be
+simulated by the fully kinetic approach, as opposed to the conventionally used quasi-neutral
+Boltzmann approach. We also examine the eﬀect of backsputtering, another important facility
+eﬀect, and ﬁnd that it does not necessarily require a fully kinetic simulation as the incident ﬂux
+and energy of the sampled charge-exchange ion are negligibly small. Finally, we demonstrate
+that the carbon deposition rate on the thruster is signiﬁcantly inﬂuenced by the angular
+dependence of the sputtered carbon, with a nearly 50% eﬀect.
+Nomenclature
+𝐸
+=
+electric ﬁeld, V · m−1
+𝐸B
+=
+binding energy of carbon atoms, eV
+𝐸b
+=
+kinetic energy of a beam ion, eV
+𝐸c
+=
+kinetic energy of a sputtered carbon particle, eV
+𝐸i
+=
+kinetic energy of an incident ion, eV
+𝑒
+=
+elementary charge, C
+𝐹col
+=
+DSMC module interval
+𝐹num
+=
+superparticle factor
+∗Postdoctoral Researcher, Department of Aerospace Engineering, University of Illinois, Urbana-Champaign, Member AIAA.
+†Professor, Department of Aerospace Engineering, University of Illinois, Urbana-Champaign, Fellow AIAA.
+arXiv:2303.07496v2  [physics.plasm-ph]  16 Mar 2023
+
+𝑓
+=
+probability function
+𝑔
+=
+relative speed of colliding particles, m · s−1
+𝑗i
+=
+incident ion particle ﬂux on wall, m−2 · s−1
+𝑗n,ex
+=
+thruster exit particle ﬂuxes of Xe and Xe+, m−2 · s−1
+𝑗total
+=
+total ﬂuxes of heavy particles, m−2 · s−1
+𝑘B
+=
+Boltzmann constant, m2 · kg · s−2
+𝐿/𝐷
+=
+aspect ratio of the vacuum chamber
+𝑚
+=
+interatomic potential exponent parameter
+𝑚e
+=
+electron mass, kg
+𝑛ex
+=
+number density at the thruster exit, m−3
+𝑛n,i,e,CEX,c
+=
+number densities of Xe, Xe+, e−, Xe+
+CEX, and C, m−3
+𝑛0
+=
+reference number density, m−3
+𝑅
+=
+thruster exit radius, m
+𝑟
+=
+radial coordinate, m
+𝑇e0
+=
+reference electron temperature, K
+𝑊n,i
+=
+species weighting factors of Xe and Xe+
+𝑥, 𝑦, 𝑧
+=
+Cartesian coordinates, m
+𝑥0, 𝑦0, 𝑧0
+=
+center positions of the thruster exit in (𝑥, 𝑦, 𝑧), m
+𝑌
+=
+total sputter yield
+𝑌D
+=
+diﬀerential sputter yield
+𝑌0
+=
+normal incident sputter yield
+𝑌′
+=
+angular dependence of sputter yield
+𝛼
+=
+polar emitted angle of a sputtered carbon particle, deg
+𝛽
+=
+azimuthal emitted angle of a sputtered carbon particle, deg
+Δ𝑡n,i,e
+=
+timesteps of Xe, Xe+ and e−, s
+Δ𝑥
+=
+cell size, m
+𝜀0
+=
+permittivity of free space, F · m−1
+𝜂u
+=
+propellant utilization eﬃciency
+𝜃
+=
+polar angle of an incident ion, deg
+𝜆
+=
+mean free path, m
+𝜆D
+=
+Debye length, m
+𝜌
+=
+volume charge density, C · m−3
+2
+
+𝜎CEX
+=
+charge exchange collision cross-section, m2
+𝜙
+=
+electric potential, V
+𝜙0
+=
+reference electric potential, V
+Ω
+=
+solid angle, sr
+𝜔pe
+=
+plasma frequency, s−1
+I. Introduction
+The use of electric propulsion (EP) on satellites has been increasing in recent decades [1]. In particular, gridded ion
+thrusters (GIT) have been widely developed and used for their high speciﬁc impulse and high eﬃciency [2]. Ground
+facility testing is essential to estimate their performance and lifetime for actual missions. However, there are several
+limitations in ground testing [3]. Typical operating chamber pressures are approximately three orders of magnitude
+higher than the ambient gas pressures of 10−9 Torr on orbit (at 1000 km). At such high background pressure, the lifetime
+of ion grid optics is impacted by erosion driven by charge exchange (CEX) ions. Another limitation is the surrounding
+wall of the vacuum chamber. The high energy ion bombardment on the wall sputters wall material, and its deposition
+masks erosion caused by CEX backﬂow ions. In addition, ion beam neutralization depends on the neutralizer to ion
+beam plasma bridge, which can be aﬀected by nearby wall surfaces and CEX collisions. For reasons such as these, it is
+important to understand the interaction between the thruster plasma plume and the ground facility.
+Numerical simulation, such as Particle-in-Cell (PIC) [4] and Direct Simulation Monte Carlo (DSMC) [5], is a strong
+tool to isolate facility eﬀects from on-orbit performance. Several computational studies investigate the EP thruster
+plume in space and how the plume interacts with the spacecraft via CEX ions [6–18]. Most previous studies of the EP
+thruster plumes do not model electrons as particles and assumed a Boltzmann or polytropic relationship for electron
+temperature. Among them, some studies assumed quasi-neutrality [8–14], and other studies use a ﬂuid approach for
+electrons (hybrid-PIC) [15–18]. However, the hybrid-PIC approach cannot even resolve ion beam neutralization close to
+the thruster and electron temperature in the transverse direction since the electrons are nonequilibrium and anisotropic
+in nature [18]. Our previous studies showed that the energy of CEX ions incident on the solar array panels diﬀers by one
+order of magnitude between the Boltzmann and fully kinetic results [6, 7], which also indicates the importance of the
+fully kinetic approach for vacuum chamber modeling.
+A few studies have investigated the CEX ion population in a vacuum chamber, which has relatively high background
+pressure. Korkut et al. [10] investigated the diﬀerence in the CEX ion distribution between the in-space and in-chamber
+conditions for several GIT conﬁgurations using a quasi-neutral Boltzmann approach. The study showed that the CEX
+ion number density increased as the background neutral number density increased by changing the vacuum pump size.
+Cai [17] modeled the ground operation of a cluster of BHT-200 Hall thrusters using a hybrid-PIC approach. The study
+3
+
+captured the cluster eﬀect, including CEX ions created by ﬁnite background pressure. Unlike the above studies, Wang et
+al. [19] simulated beam ion plumes inside a vacuum chamber using a fully kinetic approach, which directly models an
+electron as a particle. The study showed the diﬀerence in the electric potential in the vacuum chamber from in space and
+the CEX ion distribution in the vacuum chamber using the overlay approach. However, their ion source size, gas species,
+and propellant utilization eﬃciency were diﬀerent from typical conditions of GITs that have actually been operated in
+space. Therefore, further eﬀorts are required to investigate the EP thruster plume interaction with the vacuum chamber.
+As for the facility eﬀect, not only the background pressure eﬀect but also the backsputtering is another main
+focus of this study. Backsputtering is one of the largest concerns for higher-power GIT testing [20–22]. Although EP
+testing facilities are lined with graphite to reduce the backsputtering caused by the high-energy ion beam impingement,
+investigations demonstrate that deposition on the thruster still occurs, resulting in high uncertainties in the measurement of
+both thruster component erosion rates and the proportion of deposited carbon ﬁlms associated with thruster erosion [23].
+Some numerical studies have modeled backsputtered carbon to identify how much backsputtered carbon deposits on
+the thruster [24–26]. Gilland et al.[24] calculated the sputtered carbon using the DSMC method using a Hall thruster
+plume model numerically obtained in a diﬀerent study [27]. However, the simulated deposition rate was ﬁve times
+larger than that experimentally observed. Zheng et al. [25] also calculated sputtered carbon using an analytical GIT
+thruster plume and found the eﬀective beam target geometry required to reduce the backsputtering. Choi et al. [26]
+numerically simulated the near-thruster region to understand the origins of carbon deposited on the inner wall of the
+discharge channel, e.g., carbon sputtering of the ground facility, the inner pole cover, or the outer pole cover.
+Although a number of eﬀorts have been made to investigate the facility eﬀect, there is no simulation for an entire
+vacuum chamber with the fully kinetic PIC approach. Furthermore, no study has simulated backsputtering and the
+thruster plume simultaneously. The former simulation is important for clarifying how the exact electric ﬁeld solved by
+the fully kinetic approach diﬀers from the commonly used Boltzmann approach and, ultimately, to know how it aﬀects
+the facility plasma. The latter is also important to get a more explicit understanding of how the thruster plume in the
+vacuum chamber causes sputtering. Therefore, through three-dimensional fully kinetic electrostatic simulations, this
+study seeks to understand 1) the diﬀerence between the GIT plasma plume in space and in the vacuum chamber, 2) the
+impact of the Boltzmann assumption on the facility plasma, 3) the eﬀect of the thruster plume density on the facility
+plasma, and 4) the inﬂuence of the ion-surface interaction model on carbon backsputtering.
+Solving a fully kinetic simulation of an actual EP plume, which has a number density of ∼1015 m−3 in a 1-meter
+scale computational geometry, is presently not possible with current computer resources. Therefore, many previous fully
+kinetic EP plume simulations have either used extremely small thrusters (about 10 times the Debye length) or scaling
+techniques [18, 19]. However, dimensional scaling does not scale with the Debye length, and reducing ion-to-electron
+mass ratio greatly inﬂuences plasma properties [28]. We calculate the actual GIT operation geometry using the real
+ion-to-electron (Xe+/e−) mass ratio without dimensional scaling using our in-house 3-D PIC-DSMC solver, Cuda-based
+4
+
+Hybrid Approach for Octree Simulations (CHAOS) [29], which has MPI-CUDA parallelization strategies. This study
+selects maximum thruster density as 4 × 1014 m−3, which is one order of magnitude lower than that of GITs commonly
+used in space due to computational limitations. However, the investigation of the density eﬀect, the third objective of
+this study, allows us to predict what would happen at higher densities. In addition, since this density is only a few times
+smaller than the actual thruster density at the minimum throttle level [30, 31], the result is comparable to an actual
+ground ﬁring experiment.
+The outline of this article is as follows. Section II reviews our plasma modeling approach and describes the
+ion-surface interaction model newly implemented in CHAOS. Section III explains the diﬀerent conditions, such as
+geometry, electric ﬁeld model, and plasma densities considered. Finally, in Section IV, the comparisons between the
+simulated cases are presented and analyzed based on the objectives of this study.
+II. Numerical Approach
+This section discusses the computational framework implemented in CHAOS to couple the PIC and DSMC
+approaches to calculate the self-consistent electric ﬁeld. In the ion thruster plasma plume, the time and length scales
+that regulate the two primary physical processes, namely collisions and the electric ﬁeld, diﬀer by at least two orders
+of magnitude as a result of the variations in the particle number densities, velocities, and mass of the plume species.
+CHAOS has been extensively used for ion thruster plume simulations and has several computational techniques, which
+are described in our previous papers [6, 7, 29, 32]. Here we brieﬂy present an overview of the DSMC and PIC modules
+in Section II.A. Section II.B discusses the numerical methodologies used to couple the DSMC and PIC approaches that
+model these physical processes with disparate time and length scales.
+In addition, we have extended CHAOS to model ground facility environments in this work. There are two important
+plasma-surface interactions; charge absorption and sputtering. Most ions lose their positive charge and are neutralized
+when they hit the wall. Since an important objective of this study is to model sputtered particles from the vacuum
+chamber walls, Section II.C discusses the surface interaction models used in this study.
+A. DSMC and PIC Modules
+The DSMC module models three types of collisions: momentum exchange (MEX) collisions between Xe-Xe and
+Xe-Xe+, and CEX collisions between Xe-Xe+. The collision cross sections for MEX between neutral particles and the
+MEX and CEX collisions between neutral particles and ions are obtained from Refs. [33], and [34], where the details of
+the collision scheme are described by Korkut et al. [35] and Serikov et al. [36]. The no-time-counter (NTC) collision
+scheme proposed by Serikov et al. [36] is used in this study since it accounts for the disparate timesteps and weighting
+factors of ions and neutral particles. The neutral particles move only when the DSMC module is executed since the
+velocity of neutral particles is updated only by the DSMC collisions and not by the electric ﬁeld computed in the PIC
+5
+
+module. In contrast, the ions and electrons move every iteration.
+The main objective of the PIC module is to compute the self-consistent electric ﬁeld based on the spatial distribution
+of the charged particles. We calculate electric potential by a fully kinetic approach as an explicit PIC technique [29] and
+a quasi-neutral approach [6, 7] as well. In the fully kinetic approach, the electric ﬁeld, 𝐸, is solved based on Poisson’s
+equation as follows:
+∇2𝜙= −𝜌
+𝜀0
+,
+(1)
+𝐸= −∇𝜙,
+(2)
+where 𝜙is the electric potential, 𝜌is the volume charge density and 𝜖0 is the permittivity of free space in vacuum. As in
+our previous works [6, 7, 29, 32], a ﬁnite volume approach based on an unstructured octree grid is used to solve Eq. (1).
+The electric grid satisﬁes the grid reﬁnement criteria that the octree cell size must be smaller than the local Debye length.
+Quasi-neutral assumptions, such as a Boltzmann model, are often used and be adequate in modeling the core region
+of the ion thruster plume [11, 35]. In contrast to the fully kinetic approach, the quasi-neutral approach does not have cell
+size criteria based on the local Debye length, signiﬁcantly reducing the computational cost. We also use the Boltzmann
+model to compare those obtained from the fully kinetic PIC-DSMC simulations. The electric potential for the Boltzmann
+case is computed as follows:
+𝜙= 𝜙0 + 𝑘𝐵𝑇e0
+𝑒
+ln
+ 𝑛e
+𝑛0
+
+,
+(3)
+where 𝜙0 is the reference potential, 𝑛0 is the reference number density, 𝑘B is the Boltzmann constant, 𝑇𝑒0 is the reference
+electron temperature, and 𝑒is the elementary charge. The electron number density, 𝑛e, is obtained by invoking the
+quasi-neutrality assumption with 𝑛e = 𝑛i. In the Boltzmann cases, the electric ﬁeld is calculated by Eq. (2) based on the
+potential obtained by Eq. (3).
+B. PIC-DSMC Coupling
+In this section, we brieﬂy explain the PIC and DSMC coupling method used in CHAOS (see Ref. [6] for more
+details). First, CHAOS uses a separate linearized forest of octrees and domain decomposition for the PIC and DSMC
+simulations. A forest of octrees (FOT) is constructed and linearized using a Morton Z-curve to store only the ﬁnal leaf
+nodes obtained during the octree adaptive mesh reﬁnement (AMR) process. We apply the adaptive mesh reﬁnement
+method to the octree leaf nodes since the number density can vary widely in the computational domain for expanding
+jets and beams. In addition to the variation of the local length scales, the mean free path and Debye length diﬀer by
+at least three orders of magnitude for ion thruster plumes. Typically, the Debye length is on the order of 0.1-1 mm,
+while the mean free path is larger than 1 m. Therefore, to resolve these disparate length scales without compromising
+computational eﬃciency, we use two linear FOTs. The FOT constructed to resolve the local mean free path criterion,
+6
+
+Δ𝑥< 𝜆, in the DSMC module is called the C-FOT, and the FOT constructed to resolve the local Debye length criterion,
+Δ𝑥< 𝜆D in the PIC module is called the E-FOT. This strategy of using two separate grids was ﬁrst proposed by Serikov
+et al. [36].
+Second, weighting factors, 𝑊, are used to increase the number of charged computational particles compared with
+the neutral particles due to the disparate length scales of the C- and E-FOTs, and disparate number densities of the
+neutral particles and CEX ions. Third, the time-slicing of the DSMC and PIC modules and species-dependent timesteps
+is implemented due to the diﬀerent timescales for collision and plasma frequencies. The positions of the neutral
+particles, ions, and electrons are updated with timesteps of Δ𝑡n ≫Δ𝑡i = Δ𝑡e to reconcile these disparate timescales. In
+addition, the DSMC module is called every 𝐹col PIC iteration to reduce the calculation cost when the timestep of ions
+and electrons is very small. This study uses 𝐹col = 100 for fully kinetic simulations. Also, for modeling ion-neutral
+collisions, we use an additional relationship between timesteps, 𝐹col, and weighting factors to account for the large
+timesteps species connections [35]:
+Δ𝑡i · 𝐹col
+Δ𝑡n
+= 𝑊i
+𝑊n
+.
+(4)
+Fourth, after the spatial variation of the electric ﬁeld in the plume simulations reaches a steady state, the electric-ﬁeld
+macroparameters are sampled. However, since the low-velocity CEX ions attracted toward the backﬂow region move
+slowly, they require many more timesteps and, thus, more number iterations to reach a steady state. For the thruster
+plume simulations performed in this article, the electric ﬁeld reaches a steady state at nearly 20 µs, while the neutral
+and ion ﬂux reaches a steady state at nearly 400 µs. The Poisson solver is not used after the electric ﬁeld reaches a
+steady state to save computational time without compromising accuracy. Instead, the sampled steady-state electric
+ﬁeld continues to accelerate the charged particles. This ensures that more DSMC collisions are sampled to obtain
+good statistics for MEX and CEX ions while also saving computational time that would have been used to sample the
+steady-state electric ﬁeld. Such an approximation is acceptable because the number density of CEX ions is typically less
+than 1% of the beam ion density and therefore does not signiﬁcantly aﬀect the electric ﬁeld. Figure 18 and Table 5 in
+the appendix section V.A explain this computational strategy in detail and show how the number of computed particles
+evolves.
+C. Ion-Surface Interaction Models
+Neutralized ions aﬀect the background pressure distribution because the conductive wall surface removes the charge
+from ions and neutralizes them. This modeling is especially important when the propellant utilization eﬃciency is
+greater than 0.5 since the ﬂux of heavy particles as ions become dominant, where the propellant utilization eﬃciency,
+𝜂u, is calculated as follows:
+𝜂u =
+𝑗ex
+𝑗total
+,
+(5)
+7
+
+where 𝑗ex and 𝑗total are the particle ﬂuxes of accelerated ions and total heavy particles exhausted from the thruster. We
+assume all incident ions are neutralized at the wall. When hitting the wall, a computational ion particle changes its type
+to a neutral particle and leaves the surface with speed accommodated to the wall temperature. When we change the
+type of species, the diﬀerences in timestep and species weight between neutral particles and ions must be considered.
+However, each incident ion corresponds to one neutral particle since Eq. (4) is satisﬁed. In the fully kinetic simulations,
+we assume all electrons are absorbed into the wall, which means that the computational electron particles are deleted
+when they reach the computational domain boundary.
+Regarding sputtered carbon, we assume it is mono-atomic for simplicity, although the experimental result shows
+some carbon clusters (e.g., C2 and C3) [37]. We also assume that the sticking coeﬃcient of a carbon particle is unity,
+which means that the computational carbon particles are deleted from the calculation when they hit any walls. Carbon
+ﬂow is assumed to be collisionless, i.e., carbon particles do not collide with Xe, Xe+, or each other.
+The total sputter yield is calculated according to the work of Yim [38], who surveyed low energy (< 1000 eV) xenon
+ion impact sputter yields to develop a coherent baseline set of sputter yield data ﬁts for modeling electric propulsion
+systems. The total sputter yield, 𝑌(𝐸i, 𝜃), is calculated as a multiplicative factor of the energy-dependent normal sputter
+yield, 𝑌0(𝐸i), and the angular dependence, 𝑌′(𝜃), as follows:
+𝑌(𝐸i, 𝜃) = 𝑌0(𝐸i) · 𝑌′(𝜃),
+(6)
+where 𝐸i is the total kinetic energy of the incident ion, and 𝜃is the polar angle of the incident ion. Detailed expressions
+of 𝑌(𝐸i, 𝜃) and 𝑌0(𝐸i) are given in Ref. [38].
+We compare two types of angular distribution: cosine distribution and a semi-empirical expression based on
+experimental measurements [39]; the latter is denoted as Yim’s model. Cosine distributions are commonly assumed in
+most sputtering models of electric propulsion devices [24, 26, 40]. However, Yim [39] presented the angular distribution
+of the diﬀerential yield, 𝑌D, as a function of incident ion energy, 𝐸i, polar angle of an incident ion, 𝜃, polar angle of a
+sputtered carbon particle, 𝛼, and azimuthal angle of sputtered carbon particle, 𝛽, as shown in the Fig 1. The detailed
+explanation of 𝑌D is given in Ref. [39]. The total sputter yield, 𝑌(𝐸i, 𝜃), is also obtained from the solid angle integral of
+the diﬀerential yield, 𝑌D (𝐸i, 𝜃, 𝛼, 𝛽), i.e.:
+𝑌(𝐸i, 𝜃) =
+∫
+𝑌D (𝐸i, 𝜃, 𝛼, 𝛽) 𝑑Ω =
+∬
+𝑌D (𝐸i, 𝜃, 𝛼, 𝛽) sin 𝛼𝑑𝛼𝑑𝛽.
+(7)
+where Ω is a solid angle (Ω = sin 𝛼· 𝛼· 𝛽). In this work, we recover this diﬀerential sputter yield using the acceptance-
+rejection method [41] to determine the sputtered angles of the surface carbon (𝛼, 𝛽) for the given incident Xe+ energy,
+𝐸i and angle 𝜃. In this model, the probability function of the emission angle of a sputtered carbon atom, 𝑓(𝐸i, 𝜃, 𝛼, 𝛽),
+8
+
+is 𝑌D (𝐸i, 𝜃, 𝛼, 𝛽) sin 𝛼. Figure 2 shows the diﬀerential sputtering yield of carbon when i = 500 eV and 𝜃= 30◦as an
+example. The original probability function (label: Eq.) and the Monte Carlo sampling result in this study (label: MC)
+are in good agreement, which shows that the diﬀerential sputtering yield calculation has been successfully implemented.
+Surface normal
+Incident
+surface
+Incident ion
+Sputtered carbon
+Ei
+β
+θ
+α
+Ec
+Fig. 1
+Coordinate system deﬁned for a sputtering model in this study.
+Probability, arb
+Azimuthal angle, 𝜷𝜷
+Polar angle , 𝜶𝜶
+15∘: Eq.
+45∘: Eq.
+75∘: Eq.
+[0∘–30∘]: MC
+[30∘– 60∘]: MC
+[60∘– 90∘]: MC
+Fig. 2
+Yim’s [39] diﬀerential sputtering yield of carbon when 𝐸i = 500 eV and 𝜃= 30◦as an example. The solid
+lines (label: Eq.) show the original probability function, 𝑓(𝐸i, 𝜃, 𝛼, 𝛽) = 𝑌D (𝐸i, 𝜃, 𝛼, 𝛽) sin 𝛼. The cross plots
+(label: MC) show the result of Monte Carlo sampling implemented in this study using the acceptance-rejection
+method.
+9
+
+The energy of the sputtered carbon from the surface, 𝐸c, is characterized using the Sigmund-Thompson energy
+distribution [42, 43]. The probability function, 𝑓(𝐸c), is given as follows:
+𝑓(𝐸c) ∝
+𝐸c
+(𝐸c + 𝐸B)3−2𝑚,
+(8)
+where 𝐸B = 7.4 eV is the binding energy, and 𝑚= 1
+3 is the interatomic potential exponent parameter [26]. This study
+assumed that the sputtered carbon energy follows this energy distribution function, with the maximum value being the
+energy of the colliding ions. This function reaches a maximum value when 𝐸c =
+𝐸B
+2(1−𝑚) . Similar to the diﬀerential
+sputtering yield, we reproduce this probability function in our DSMC code using the acceptance-rejection method [41].
+III. Simulation Conditions
+A. Calculation Geometry
+The target vacuum chamber geometry is shown in Fig. 3 for an ion thruster installed in a cubic vacuum chamber.
+Unlike in our previous works [6, 7], this study only simulates a quarter domain due to symmetry to further save
+computational eﬀort. Figure 4 shows the simulation setup seen from the 𝑥-𝑦plane (a) and the 𝑧-𝑦plane (b). On the
+symmetric boundaries (𝑥= 0 m and 𝑦= 0 m), the specular reﬂection boundary condition (BC) is implemented in
+the DSMC module, and the Neumann BC is implemented in the PIC module, i.e., 𝜕𝜙/𝜕𝑥= 0 or 𝜕𝜙/𝜕𝑦= 0. For
+the in-chamber conditions, a fully diﬀuse reﬂection condition is implemented on the wall BCs in the DSMC module,
+i.e., heavy particles are accommodated with the wall temperature of 300 K. As mentioned in Section II.C, ions are
+neutralized when they reach the wall, and electrons are absorbed by the wall. The walls are grounded in the PIC module,
+meaning a Dirichlet BC of 𝜙= 0 V is implemented on the wall domain boundaries (𝑥= 0.4 m, 𝑦= 0.4 m, 𝑧= 0 m, and
+𝑧= 0.8 m planes).
+Numerical pumps, shown as the deep blue volume in Figs. 3 and 4, are introduced to discharge heavy particles from
+the vacuum chamber. Any computational particles entering this volume are deleted from the calculation, which is the
+same method used in our previous study [11]. The pump location is at the corner of the downstream wall so as not to
+disturb the plume expansion. The cross-section area of the numerical pump in the 𝑧-𝑦plane is 5 × 5 cm2 to represent a
+typical vacuum chamber background pressure. The pumping speed of these numerical pumps is about 20 kL/s, which is
+the typical order of the pumping speed of a single cryopump [44].
+The center position of the cylindrical thruster exit with a radius of 0.0625 m is (𝑥0, 𝑦0, 𝑧0) = (0.0 m, 0.0 m, 0.1 m).
+The domain includes the thruster body with the thruster exit oﬀset from the inlet plane at 𝑧= 0.1 m. The dimension of
+the thruster is the same as used in our previous calculation of an ion thruster system in space [6, 7]. The boundary
+condition of the thruster body, including the thruster exit, is the same as the domain wall BC; diﬀuse reﬂection and 0 V
+Dirichlet electric potential BCs.
+10
+
+Numerical
+pumps
+Chamber walls
+z
+x
+y
+Calculation geometry
+(quarter symmetric)
+Thruster exit
+Thruster body
+Fig. 3
+Three-dimensional schematic of the target vacuum chamber geometry. This study only simulates a
+quarter domain (blue volume) due to symmetry.
+x (m)
+y (m)
+0.0625
+0.0
+0.125
+0.125
+0.0
+0.40
+0.40
+Neutral/Ion/
+Electron source
+Symmetric B.C.
+Thruster
+body
+Chamber
+wall
+(Numerical pump)
+Symmetric B.C.
+∂φ/∂x = 0
+φ = 0 V
+∂φ/∂y = 0
+φ = 0 V
+(a) In 𝑥-𝑦plane
+y (m)
+Symmetric B.C., 
+Thruster body,
+Numerical pump
+0.80
+0.0
+0.125
+0.40
+5 cm
+5 cm
+z (m)
+Chamber Wall B.C.,
+0.1
+0.0
+φ = 0 V
+φ = 0 V
+∂φ/∂y = 0
+(b) In 𝑧-𝑦plane
+Fig. 4
+Computational domain setups in two-dimensional planes. Symmetric BCs are applied on the 𝑥= 0 m
+and 𝑦= 0 m planes. Dirichlet and Neumann BCs are imposed on the outer boundary for the in-chamber and
+in-space cases, respectively.
+B. Case Description
+We test ﬁve conditions covering diﬀerent simulation geometries, electric potential model, and ion density at the
+thruster exit, as shown in Table 1. The in-space geometry simulation, designated as "0," is calculated to understand the
+diﬀerence between the space and chamber environments. Unlike the chamber geometry conditions, outer boundaries
+are modeled as a vacuum using charge-conserving energy-based (CCE) open BCs developed by Jambunathan and
+Levin [32]. The fully kinetic simulations are designated as "A," and the simulations using a quasi-neutral Boltzmann
+approach are designated as "B." The in-chamber simulations selected to study the eﬀect of number density on the plume
+and facility plasma characteristics with thruster exit ion number densities of 4.0 × 1013 m−3 and 4.0 × 1014 m−3 are
+designated as "1" and "2," respectively.
+11
+
+Table 1
+Test conditions of each case ID.
+Case ID
+Simulation geometry
+E-ﬁeld solver
+Xe+ number density, 𝑛0
+Plasma frequency, 𝜔pe
+0A
+In-space
+Fully kinetic
+4.0 × 1014 m−3
+5.63 × 108 s−1
+1A
+In-chamber
+Fully kinetic
+4.0 × 1013 m−3
+1.78 × 108 s−1
+2A
+In-chamber
+Fully kinetic
+4.0 × 1014 m−3
+5.63 × 108 s−1
+1B
+In-chamber
+Boltzmann
+4.0 × 1013 m−3
+1.78 × 108 s−1
+2B
+In-chamber
+Boltzmann
+4.0 × 1014 m−3
+5.63 × 108 s−1
+Table 2 shows the thruster exit condition of each species type. The number density ratio of neutrals to ions is equal
+to 20, and the ratio of ions to electrons is equal to four, similar to our previous works [6, 7]. At this inﬂow BC, the
+neutral particles and electrons are assumed to have a uniform proﬁle in density and initialized with a full Maxwellian in
+the cross-stream direction and a half-Maxwellian in the streamwise direction. The ions have a 12◦Gaussian distribution
+in number density versus radial distance from the center of the thruster [45], and the thermal distribution of the ion
+beam at the thruster exit is neglected. In the high-density conditions (0A, 2A, and 2B), the neutral particle ﬂux at the
+thruster exit is 𝑗n = 1.6 × 1018 m−2s−1, whereas the average ion particle ﬂux at the thruster exit is 𝑗ex = 1.0 × 1019
+m−2s−1. According to Eq (5), 𝜂u = 𝑗ex/( 𝑗ex + 𝑗n) = 0.86, which is similar to that of well-established thrusters [20, 21].
+For the Boltzmann cases, the reference potential (𝜙0 in Eq. (3)) is set at 0 V since the exit plasma potential must be the
+same as that of the thruster grid if the beam is completely neutralized. Similarly, 𝑇e0 is 23,200 K (2 eV), and 𝑛0 is the
+same as maximum ion number density shown in Table 1.
+Table 2
+Thruster exit parameters for each speciess.
+Thruster exit conditions
+Xe
+Xe+
+e−∗
+Bulk velocity (m/s)
+200
+40,000
+0
+Density, 𝑛ex/𝑛0†
+20
+1.0
+0.25
+Temperature (K)
+300
+-
+23,210 (2 eV)
+Inlet type
+Half-Maxwellian
+12◦Gaussian beam
+Half-Maxwellian
+∗Electrons are only modeled in the fully kinetic cases (0A, 1A, and 2A).
+† 𝑛0 is 4.0 × 1013 m−3 for the 1A and 1B cases, and 4.0 × 1014 m−3 for the 0A, 2A, and 2B cases.
+Table 3 shows the PIC-DSMC parameters for all cases. In the kinetic simulations, the ion and electron timesteps
+should follow Δ𝑡𝑒< 0.1/𝜔pe. 𝜔pe is plasma frequency calculated as 𝜔pe =
+√︁
+𝑛0𝑒2/𝑚e𝜀0, where 𝑒, 𝑚e, and 𝜀0 are the
+elementary charge, the mass of an electron, and the permittivity of the vacuum. The plasma frequency for each case is
+shown in Table 1. In this work, we choose a timestep of 2.8 × 10−10 s for the low-density case (1A) and 1.0 × 10−10 s for
+the high-density cases (0A and 2A), similar to our previous work [7]. In the time-slicing method of the DSMC and PIC
+modules, described in Section II.B, 𝐹col = 100 is used for the fully kinetic simulations (0A, 1A, and 2A). In this study,
+the criterion for the E-FOT cell size is Δ𝑥< 𝜆𝐷for a ﬁrst-order accurate PIC result, resulting in the minimum cell
+12
+
+size of 1.5 × 10−3 m for the low-density case (1A) and 7.8 × 10−4 m for the high-density cases (0A and 2A). For the
+Boltzmann cases, we use timesteps of 2.8 × 10−8 s regardless of the number density and larger cell size as the criterion
+for the E-FOT since electrons are not explicitly modeled under the quasi-neutral assumption. The superparticle factor,
+𝐹num, and species weight, 𝑊, are chosen such that there are at least 15 particles per species per cell both for C-FOT and
+E-FOT, as shown in Table 3.
+Table 3
+PIC-DSMC parameters for all cases.
+Simulation parameters
+0A
+1A
+2A
+1B
+2B
+Xe timestep, Δ𝑡n (s)
+4.0 × 10−6
+5.6 × 10−6
+4.0 × 10−5
+5.6 × 10−6
+5.6 × 10−6
+Xe+/e−timestep, Δ𝑡i = Δ𝑡e (s)
+1.0 × 10−10
+2.8 × 10−10
+1.0 × 10−10
+2.8 × 10−8
+2.8 × 10−8
+DSMC interval, 𝐹col
+100
+100
+100
+1
+1
+Superparticle factor, 𝐹num
+1.2 × 106
+1.0 × 106
+1.2 × 107
+1.0 × 106
+2.0 × 107
+Species weight, 𝑊𝑖/𝑊𝑛∗
+0.0025
+0.005
+0.00025
+0.005
+0.005
+∗𝑊𝑛= 1 in all cases.
+CHAOS uses multiple GPUs with MPI-Cuda parallelization strategies. The demonstration of strong scaling studies
+is given in Ref. [29]. This study used NVIDIA A100 GPUs on Delta at the National Center for Supercomputing
+Applications for all cases. For the 0A and 2A cases, higher-density kinetic cases, the total simulation runtimes to obtain
+a steady PIC ﬁeld were about 40 hours with 64 GPUs. An additional calculation to obtain a steady DSMC ﬁeld took
+about two days. For the 1A, 1B, and 2B cases, we used 16 GPUs, and the total simulation runtimes were about two days,
+including steady-ﬁeld sampling. The sputtering calculation cost was reduced by restarting the calculation from the
+steady-state DSMC results with a total sputtering simulation runtime of about 5 hours.
+IV. Results and Discussions
+A. Eﬀect of Ground Facility Boundary Condition on the Ion Plumes
+This section discusses how the ground facility environment aﬀects the ion thruster plume compared to the space
+environment. The ﬁrst large diﬀerence is the neutral background density. Unlike in-space operation, heavy particles
+stay inside the vacuum chamber until exhausted through the vacuum pumps, resulting in ﬁnite background pressure.
+Figure 5a shows the normalized Xe neutral particle number density in the 𝑥= 0 m plane for the in-space (0A) versus
+in-chamber (2A) cases. Although the thruster exit neutral density is set at 𝑛n/𝑛0 = 20, the neutral density of the
+in-chamber case is higher than that of the in-space case. The streamlines in Fig. 5a show the 𝑧- and 𝑦-velocity of neutral
+particles. In the in-chamber case, the ejected neutral particles ﬂow to the bottom-right numerical pump, in contrast to
+the in-space case. At the downstream wall, neutralized ions create another neutral particle source. The normalized
+number density on the thruster axis is shown in Fig. 5b as a function of the normalized distance from the thruster exit.
+As seen from this plot, the background neutral density increases by a factor of 10–100 or more in the ground test, and its
+13
+
+distribution also changes. The ﬁgure also includes the results of other in-chamber cases, 1A, 1B, and 2B. There is little
+diﬀerence in the background neutral density distribution normalized by the exit ion density, regardless of the density
+and the method used to calculate the potential. The average background pressure in the chamber is 0.034 µTorr for the
+1A and 1B cases and 0.34 µTorr for the 2A and 2B cases.
+0.4
+0.3
+0.2
+0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+In-space (0A)
+0.0             0.2             0.4             0.6             0.8
+z/m
+In-chamber (2A)
+𝒏𝒏𝒏𝒏/𝒏𝒏𝟎𝟎
+50
+45
+40
+35
+30
+25
+20
+15
+10
+5
+0
+y/m
+(a) In the thruster center plane (𝑥= 0 m)
+(b) Along the thruster axis (𝑥= 0 m, 𝑦= 0 m)
+Fig. 5
+Neutral particle (Xe) number density comparison between the in-space (0A) and in-chamber cases (1A,
+2A, 1B, and 2B), where n0 = 4.0 × 1013 m−3 in the 1A and 1B cases, and n0 = 4.0 × 1014 m−3 in the 0A, 2A, and
+2B cases. The streamlines shown in (a) are obtained from the neutral particle velocities. 𝑧0 and 𝑅in (b) are the
+thruster exit 𝑧-position of 0.1 m and the thruster radius of 0.0625 m, respectively
+The grounded vacuum chamber walls also aﬀect the electric potential of the plasma plume, which changes the ﬂow
+of electrons with small mass and CEX ions with small velocity. Figure 6a shows the electric potential contours in the
+𝑥= 0 m plane for the in-space (0A) versus in-chamber (2A) cases. The in-space case yields a higher potential in the
+plume core region due to diﬀerences in the downstream electric BC. Figure 6b shows the line plots of the electric
+potential on the thruster axis. The neutralization region near the thruster exit ((𝑧−𝑧0)/𝑅< 0.05), where the ion density
+is larger than the electron density, shows the formation of a sheath and an increase in electric potential (see the enlarged
+plot at the lower left in Fig. 6b). Looking at the region close to the downstream wall ((𝑧−𝑧0)/𝑅> 11), a sheath is also
+formed in the chamber due to the Dirichlet and charge-absorbing particle BCs on the edge of the domain, in contrast to
+the in-space case with the Neumann electrical BC (see the enlarged plot at the upper right in Fig. 6b). The downstream
+wall with a lower potential than the plume decreases the electric potential in the entire plume.
+The ground facility eﬀects shown in this section change the population of CEX ions, one of the major causes of
+spacecraft backﬂow contamination. Figure 7a shows the normalized number density and streamlines of CEX ions in the
+𝑥= 0 m plane for the in-space (0A) versus in-chamber (2A) cases. In the in-space case, many CEX ions are produced
+close to the thruster and spread to the downstream and oﬀ-axis region. In the in-chamber case, however, a large density
+14
+
+0.4
+0.3
+0.2
+0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+y/m
+In-space (0A)
+0.0             0.2             0.4             0.6             0.8
+z/m
+In-chamber (2A)
+𝝓𝝓(𝑽𝑽)
+20
+18
+16
+14
+12
+10
+8
+6
+4
+2
+0
+(a) In the thruster center plane (𝑥= 0 m)
+(b) Along the thruster axis (𝑥= 0 m, 𝑦= 0 m)
+Fig. 6
+Electric potential comparison between the in-space (0A) and in-chamber (2A) cases. 𝑧0 and 𝑅in (b) are
+the thruster exit 𝑧-position of 0.1 m and the thruster radius of 0.0625 m, respectively.
+region exists downstream in the ion beam, and the CEX ions are more spread in the cross-stream direction. The CEX
+ion number density in the in-chamber case is only a few times larger near the thruster exit but about 100 times larger
+than the in-space case at (𝑧−𝑧0)/𝑅∼10, as shown in Fig. 7b. This is because the neutral background density in the
+chamber is large downstream, as shown in Fig. 5, resulting in more of the CEX ions being produced downstream. The
+CEX ion density decreases near the thruster ((𝑧−𝑧0)/𝑅< 0.5), and the rate of decrease is larger in space. This suggests
+that the larger potential gradient created by the sheath in space makes more CEX ions ﬂow back onto the thruster, as
+shown in the enlarged plot at the lower left in Fig. 6b.
+B. Eﬀect of Boltzmann Assumption on the Ion Plumes in the Ground Facility
+This section compares the results obtained from a fully kinetic simulation to that obtained from the quasi-neutral
+Boltzmann simulation, which has been commonly used to simulate the electric propulsion thruster plumes. Figure 8a
+shows the electric potential contours in the 𝑥= 0 m plane for the fully kinetic (2A) versus Boltzmann (2B) cases. It can
+be seen that the maximum potential is 15 V near the thruster exit and approximately 0 V outside the plume in the fully
+kinetic case. In the Boltzmann case, however, the maximum potential is 0 V near the thruster exit and approximately -15
+V outside the plume. This diﬀerence is because the quasi-neutral Boltzmann case does not reproduce the sheath between
+the plume and thruster exit. The electric potential in the cross-stream direction (𝑦-direction in Fig. 8a) at 𝑧= 0.45 m is
+shown in Fig. 8b. While the potential diﬀerence between the center of the plume and its edge is about -10 V in both
+cases, the minimum and maximum potentials diﬀer signiﬁcantly.
+Next, we investigate how this diﬀerence in electric potential aﬀects the facility plasma, i.e., the ions produced by
+15
+
+0.4
+0.3
+0.2
+0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+y/m
+In-space (0A)
+0.0             0.2             0.4             0.6             0.8
+z/m
+In-chamber (2A)
+𝒏𝒏𝐂𝐂𝐂𝐂𝐂𝐂/𝒏𝒏𝟎𝟎
+5.0x10-3
+2.3x10-3
+1.1x10-3
+5.0x10-4
+2.3x10-4
+1.1x10-4
+5.0x10-5
+2.3x10-5
+1.1x10-5
+5.0x10-6
+(a) In the thruster center plane (𝑥= 0 m)
+(b) Along the thruster axis (𝑥= 0 m, 𝑦= 0 m)
+Fig. 7
+CEX ion number density comparison between the in-space (0A) and in-chamber (2A) cases, where
+n0 = 4.0 × 1014 m−3. The streamlines shown in (a) are obtained from the CEX ion velocities. 𝑧0 and 𝑅in (b) are
+the thruster exit 𝑧-position of 0.1 m and the thruster radius of 0.0625 m, respectively.
+0.4
+0.3
+0.2
+0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+y/m
+𝝓𝝓(𝑽𝑽)
+10
+8
+6
+4
+2
+0
+-2
+-4
+-6
+-8
+-10
+Fully kinetic (2A)
+0.0             0.2             0.4             0.6             0.8
+z/m
+Boltzmann (2B)
+(a) In the thruster center plane (𝑥= 0 m)
+0V wall
+(b) Along the 𝑦-direction (𝑥= 0 m, 𝑧= 0.45 m)
+Fig. 8
+Electric potential comparison between the fully kinetic (2A) and Boltzmann (2B) cases. 𝑅in (b) is the
+thruster radius of 0.0625 m.
+collisions between ions and neutral particles. Figure 9a shows the normalized number density and streamlines of CEX
+ion on the 𝑥= 0 m plane for the fully kinetic (2A) and Boltzmann (2B) cases, respectively. The streamlines of CEX ions
+are mostly perpendicular to the 𝑦-max wall in the fully kinetic case, whereas in the Boltzmann case, the streamlines
+seem to go behind the thruster. This is because the potential becomes small in the region of low ion density using the
+16
+
+Boltzmann relation (Eq. (3)), attracting the slow CEX ions into the small potential region. Looking at the CEX ion
+number density outside the beam ion plume, the CEX ion density is higher in the Boltzmann case. Figure 9b shows the
+CEX ion number density in the cross-stream direction (𝑦-direction on the Fig. 9a plane) at 𝑧= 0.45 m. A comparison of
+the fully kinetic and the Boltzmann cases shows that the diﬀerence in the number density is about 1.3 times larger inside
+the beam ion plume but 5 times larger outside the plume for the Boltzmann case. The potential diﬀerence shown in
+Fig.8 explains this density diﬀerence. Since the outer walls of the chamber are subject to a Dirichlet condition of 0 V, a
+negative electric ﬁeld is formed near the wall in the Boltzmann case, which traps slow CEX ions in the vacuum chamber.
+0.4
+0.3
+0.2
+0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+y/m
+Fully kinetic (2A)
+0.0             0.2             0.4             0.6             0.8
+z/m
+Boltzmann (2B)
+𝒏𝒏𝐂𝐂𝐂𝐂𝐂𝐂/𝒏𝒏𝟎𝟎
+5.0x10-3
+2.3x10-3
+1.1x10-3
+5.0x10-4
+2.3x10-4
+1.1x10-4
+5.0x10-5
+2.3x10-5
+1.1x10-5
+5.0x10-6
+(a) In the thruster center plane (𝑥= 0 m)
+(b) Along the 𝑦-direction (𝑥= 0 m, 𝑧= 0.45 m)
+Fig. 9
+CEX ion number density comparison between the fully kinetic (2A) and Boltzmann (2B) cases, where
+n0 = 4.0 × 1014 m−3. The streamlines shown in (a) are obtained from the CEX ion velocities. 𝑅in (b) is the
+thruster radius of 0.0625 m.
+Since we are interested in sputtering, we directly sample the computational ion particles to investigate the particle
+ﬂux, energy, and angle of the facility plasma incident on the side walls at 𝑥= 0.4 m and 𝑦= 0.4 m. Due to the large
+velocity of 40,000 m/s in the streamwise direction, beam ions do not reach the side walls unless they collide with neutral
+particles. Figure 10 shows the ﬂux, energy, and angle of incident ions on the 𝑥= 0.4 m and 𝑦= 0.4 m walls for MEX
+ions (top) and CEX ions (bottom). For the incident energy and angle, the markers and color bands indicate the average
+values and the standard deviations, respectively. The detailed energy distribution and angle distribution in each bin are
+given in the appendix section V.B for the 2A case. The particle ﬂuxes of these two types of ions are both on the order
+of 1013–1014 /m2s, which is very small compared to the ﬂux of the beam ions (𝑗ex = 1.0 × 1019 /m2s). As shown in
+Figs 10a-c, for the MEX ions, there is almost no diﬀerence between the fully kinetic and Boltzmann cases. Because
+MEX ions originally have relatively large energy, the electric potential diﬀerence has a small impact on the trend of
+MEX results. The incident ﬂux of MEX ions increases as the distance increases because ions with larger 𝑧-velocities
+17
+
+travel long distances in the 𝑧-direction before hitting walls. The incident energies and angles tend to increase similarly
+for the same reason as the ﬂux. In contrast to the MEX ions, CEX ions, initially slow neutral particles, acquire energy
+mostly from the electric potential and move along the electric ﬁeld shown in Fig 9a. Since the amount of CEX ions
+produced is almost the same in the fully kinetic and Boltzmann cases, the ﬂuxes are comparable, but the incident
+energies and angles diﬀer, as shown in Figs. 10d-f. As we explain for Fig 8, in the Boltzmann case, the potential barrier
+on the chamber reduces the incident energy. The incident angle is reduced at (𝑧−𝑧0)/𝑅< 2 due to the CEX ions going
+behind the thruster, where the ion density is small.
+x,y-wall
+Thruster
+Ei
+Ion
+𝜽𝜽
+z-z0
+R
+MEX ion
+CEX ion
+(a)
+(b)
+(c)
+(d)
+(e)
+(f)
+Incident ion flux, ji, (m-2s-1)
+Incident ion flux, ji, (m-2s-1)
+Incident ion energy, Ei, (eV)  
+Incident ion energy, Ei, (eV)  
+Incident ion angle, 𝜃𝜃, (deg)  
+Incident ion angle, 𝜃𝜃, (deg)  
+Fig. 10
+Particle ﬂux, energy, and angle of the incident ions on the side walls (𝑥= 0.4 m and 𝑦= 0.4 m) for the
+MEX ions (top) and CEX ions (bottom) in the 2A and 2B cases. On the energy and angle plots, the markers
+indicate the average values, and the color bands indicate the standard deviation in each bin. 𝑧0 and 𝑅are the
+thruster exit 𝑧-position of 0.1 m and the thruster radius of 0.0625 m, respectively.
+In this study, the reference potential, 𝜙0, is set to 0 V, the voltage at the thruster exit. However, as seen in the kinetic
+simulation, the maximum potential is around 15 V. If we use this value as 𝜙0, the potential distribution in the Boltzmann
+case would be closer to that obtained by the kinetic simulation, except for at the sheath region. Nevertheless, obtaining
+this reference potential requires prior kinetic simulations or experiments, and it is impossible to perform self-consistent
+calculations using a Boltzmann simulation alone. Therefore, the fully kinetic simulation remains a crucial tool to
+capture the potential of EP plumes accurately.
+18
+
+C. Eﬀect of Thruster Exit Number Density on the Ion Plumes in the Ground Facility
+This section investigates the eﬀect of thruster exit number density on the facility plasma using a fully kinetic
+simulation. Figure 11a shows the electric potential contours in the 𝑥= 0 m plane for the low-density (1A) and
+high-density (2A) cases. In these fully kinetic simulations, the sheaths are created both at the thruster exit and the
+downstream wall. However, because of the large local positive charge density inside the sheath, i.e., the right-hand-side
+of Poisson’s equation (Eq. 1), the maximum potential in the high-density case is larger than that in the low-density case.
+The potential as a function of 𝑦-position is shown in Fig. 11b and indicates that the high-density case has a potential
+gradient (i.e., electric ﬁeld, 𝐸) of more than twice as large as the low-density case at the edge of the beam ion plume
+(2 < 𝑦/𝑅< 3).
+0.4
+0.3
+0.2
+0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+y/m
+0.0             0.2             0.4             0.6             0.8
+z/m
+𝝓𝝓(𝑽𝑽)
+10
+8
+6
+4
+2
+0
+-2
+-4
+-6
+-8
+-10
+𝒏𝒏𝟎𝟎= 𝟒𝟒× 𝟏𝟏𝟎𝟎𝟏𝟏𝟏𝟏𝐦𝐦−𝟑𝟑(1A)
+𝒏𝒏𝟎𝟎= 𝟒𝟒× 𝟏𝟏𝟎𝟎𝟏𝟏𝟏𝟏𝐦𝐦−𝟑𝟑(2A)
+(a) In the thruster center plane (𝑥= 0 m)
+0V wall
+(b) Along the 𝑦-direction (𝑥= 0 m, 𝑧= 0.45 m)
+Fig. 11
+Electric potential comparison between the low-density (1A) and high-density (2A) cases. 𝑅in (b) is the
+thruster radius of 0.0625 m.
+Figure 12a shows the normalized number density and streamlines of CEX ions in the 𝑥= 0 m plane, where the
+normalizing number densities, n0, are diﬀerent: n0 = 4.0 × 1013 m−3 for the 1A case and n0 = 4.0 × 1014 m−3 for the 2A
+case, respectively. Even after the CEX ion density is normalized by their exit ion number density, the high-density
+case shows an approximately 10 times larger number density. The diﬀerence can be quantitatively seen in Fig. 12b,
+which shows the CEX number density in the cross-stream direction at 𝑧= 0.45 m. The following equation expresses the
+production rate of CEX ions:
+𝑑𝑛CEX
+𝑑𝑡
+= 𝑛i𝑛n𝑔𝜎CEX
+(9)
+where 𝑔is the relative speed between an ion and a neutral particle, and 𝜎CEX is the CEX collision cross-section. The
+amount of CEX ions produced would increase with the square of the rate of increase in 𝑛0 since 𝑛n ∝𝑛0 and 𝑛i ∝𝑛0
+19
+
+(see Table 2). Therefore, the diﬀerence shown in Fig. 12a is reasonable.
+0.4
+0.3
+0.2
+0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+y/m
+0.0             0.2             0.4             0.6             0.8
+z/m
+𝒏𝒏𝐂𝐂𝐂𝐂𝐂𝐂/𝒏𝒏𝟎𝟎
+5.0x10-3
+2.3x10-3
+1.1x10-3
+5.0x10-4
+2.3x10-4
+1.1x10-4
+5.0x10-5
+2.3x10-5
+1.1x10-5
+5.0x10-6
+𝒏𝒏𝟎𝟎= 𝟒𝟒× 𝟏𝟏𝟎𝟎𝟏𝟏𝟏𝟏𝐦𝐦−𝟑𝟑(1A)
+𝒏𝒏𝟎𝟎= 𝟒𝟒× 𝟏𝟏𝟎𝟎𝟏𝟏𝟏𝟏𝐦𝐦−𝟑𝟑(2A)
+(a) In the thruster center plane (𝑥= 0 m)
+(b) Along the 𝑦-direction (𝑥= 0 m, 𝑧= 0.45 m)
+Fig. 12
+CEX ion number density comparison between the low-density (1A) and high-density (2A) cases, where
+n0 = 4.0 × 1013 m−3 in 1A, n0 = 4.0 × 1014 m−3 in 2A. The streamlines shown in (a) are obtained from the CEX
+ion velocities. 𝑅in (b) is the thruster radius of 0.0625 m.
+Similar to Fig. 10, we sample incident ions on the side walls to compare the variation due to number density.
+Figure 13 shows the particle ﬂux, energy, and angle of incident ions on the 𝑥= 0.4 m and 𝑦= 0.4 m walls for MEX
+ions (top) and CEX ions (bottom), respectively. The wall incident ﬂux of MEX ion shown in Fig 13 diﬀers by a factor
+of approximately 100 since the eﬀect of density changes the collision rate between neutrals and ions, as described in
+the previous paragraph. In terms of the incident energy and angle of the MEX ions (Figs 13b, c), however, there are
+no diﬀerences similar to the kinetic-Boltzmann comparison (Fig. 10). In contrast, for the CEX ion, in addition to the
+diﬀerence in the ﬂux, there is also a diﬀerence in energy. As shown in Fig. 11, the higher the density, the greater the
+potential, and therefore the greater the incident energy of the CEX ions. Because of the similar potential distribution,
+the energy curves are also similar, and the surface incidence angles show little diﬀerence.
+D. Eﬀect of Sputter Model on Carbon Backsputtering
+This section calculates the spatial distribution of sputtered carbon and the amount of backsputtered carbon deposited
+on the thruster face for the diﬀerent sputtering models and ion beam currents. Sputtering is mainly caused by high-energy
+beam ions incident on vacuum chamber downstream walls or a beam dump. Figure 14 shows the results obtained by
+sampling ions incident on this downstream surface. The position on the ﬂux plot where the ﬂux suddenly decreases
+is the edge of the beam ion plume (𝑟/𝑅= 4), which shows the ion beam width in each case. Outside of the plume
+(𝑟/𝑅> 4), where the ﬂux is less than 10% of its maximum value, the ﬂux and energy distribution vary from case to
+20
+
+x,y-wall
+Thruster
+Ei
+Ion
+𝜽𝜽
+z-z0
+R
+MEX ion
+CEX ion
+(a)
+(b)
+(c)
+(d)
+(e)
+(f)
+Incident ion flux, ji, (m-2s-1)
+Incident ion flux, ji, (m-2s-1)
+Incident ion energy, Ei, (eV)  
+Incident ion energy, Ei, (eV)  
+Incident ion angle, 𝜃𝜃, (deg)  
+Incident ion angle, 𝜃𝜃, (deg)  
+Fig. 13
+Particle ﬂux, energy, and angle of the incident ions on the side walls (𝑥= 0.4 m and 𝑦= 0.4 m) for the
+MEX ions (top) and CEX ions (bottom) in the 1A and 2A cases. On the energy and angle plots, the markers
+indicate the average values, and the color bands indicate the standard deviation in each bin. 𝑧0 and 𝑅are the
+thruster exit 𝑧-position of 0.1 m and the thruster radius of 0.0625 m, respectively.
+case. Inside the beam ion plume (𝑟/𝑅< 4), all cases show the same distribution. Although the CEX ions incident
+on the side wall depends on the electric potential model and thruster exit number density, the CEX ﬂux and incident
+energy shown in Fig. 10 is suﬃciently smaller than that of beam ions shown in Fig. 14. As for MEX ions, they have
+high enough energy to cause sputtering, but there is no diﬀerence between the fully kinetic and Boltzmann cases, as
+shown in Fig. 10. Therefore, because the inﬂuence of electric ﬁeld modeling on backsputtering is negligible, additional
+sputtering calculations only for the 1B and 2B cases, the Boltzmann calculations, are considered.
+Figure 15 shows the sputtered carbon distribution on the thruster center plane (𝑥= 0 m) for the 2B case, where the
+result obtained with the cosine distribution is shown at the top, and the result by using Yim’s model [39] is shown at the
+bottom. Yim’s model shows a more ﬂattened distribution in the 𝑦-direction because it incorporates the experimental
+results that sputtered carbon has a larger polar angle than that assumed by cosine distribution, as seen in Ref [46]. To
+obtain the backsputtered ﬂux, we sample the sputtered carbon particles crossing the thruster face plane (𝑧= 0.1 m),
+collecting the sampled particles based on the 𝑟-coordinate and divided by bins with 𝑑𝑟= 0.5𝑅, as shown in Fig. 16a.
+The particles crossing within 𝑟< 𝑅are deposited on the thruster surface. Figure 16b shows the particle ﬂux of sputtered
+carbon on the 𝑧= 0.1 m plane, where it can be seen that the obtained ﬂuxes are also ﬂatter and smaller in Yim’s model.
+Deposition rates of sputtered material have been mostly measured in experiments right next to the thruster in the same
+21
+
+Thruster
+Ei
+Ion
+𝜽𝜽
+In-chamber
+r
+R
+Norm incident ion flux, ⁄
+𝑗𝑗i 𝑗𝑗0
+Incident ion energy, Ei, (eV)  
+Incident ion angle, 𝜃𝜃, (deg)  
+Fig. 14
+Particle ﬂux, energy, and angle of the incident ions on the downstream wall (𝑧= 0.8 m), where
+𝑗0 = 1.0 × 1018 /m2s in the 1A and 1B cases, 𝑗0 = 1.0 × 1019 /m2s in the 2A and 2B cases. On the energy and angle
+plots, the markers indicate the average values, and the color bands indicate the standard deviation in each bin.
+𝑟and 𝑅are the distance from the thruster center axis and the thruster radius of 0.0625 m.
+plane as the thruster exit [21, 24]. The present simulation shows that the ﬂux in the 𝑟-direction is fairly uniform in Yim’s
+model, indicating that the deposition rate to the thruster exit can be replaced by a measurement next to the thruster.
+0.4
+0.3
+0.2
+0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+y/m
+Cosine distribution (2B)
+𝒏𝒏𝐜𝐜/𝒏𝒏𝟎𝟎
+0.20
+0.18
+0.16
+0.14
+0.12
+0.10
+0.08
+0.06
+0.04
+0.02
+0.00
+0.0             0.2             0.4             0.6             0.8
+z/m
+Yim’s distribution (2B)
+Fig. 15
+Number density of sputtered carbon in the thruster center plane (𝑥= 0 m) for the 2B case, where
+𝑛0 = 4.0 × 1014 m−3. Two types of sputter diﬀerential yield are tested: cosine distribution (top) and Yim’s
+model [39] (bottom). The streamlines are obtained from the carbon particle velocities.
+Table 4 shows the carbon deposition rate on the thruster exit, which is the white area in Fig. 15 and also the 𝑟/𝑅< 1
+region in Fig. 16b, for the low-density (1B) and high-density (2B) cases. Here, the sticking coeﬃcient of the carbon to
+the thruster exit is assumed to be unity, the same as that of the chamber walls. Due to the 10 times larger beam current,
+the deposition particle ﬂux is 10 times larger in the 2B case than in the 1B case. When being compared to diﬀerent
+current densities and thruster sizes, the number ﬂux is converted to the thickness using carbon density of 2.25 g/cm3
+and then normalized by the total ion beam current [40]. The deposition rates per beam ampere obtained are 46 and 21
+22
+
+x
+y
+0.4
+0.0
+0.0
+0.4
+r =
+
+x2 + y2
+Sampling 
+range,
+dr = 0.5 R
+r = R
+(a) Schematic of sputtered carbon sampling
+Inside 
+thruster exit
+Outside
+(m-2s-1)
+(m)
+(b) Particle ﬂux as a function of radial distance
+Fig. 16
+Sputtered carbon particle crossing the thruster face plane (𝑧= 0.1 m). The ﬂuxes within 𝑟/𝑅< 1 are
+deposited on the thruster surface, where 𝑟and 𝑅are the distance from the thruster center axis and the thruster
+radius of 0.0625 m.
+for the cosine distribution and Yim’s model, respectively, for both the 1B and 2B cases, as shown in Table 4, which also
+shows the fractions of backsputtered carbon at the side wall to the total. As mentioned in the ﬁrst paragraph of this
+section, these fractions are very small but increase as the density increase because the number of high-energy MEX ions
+incident on the side walls increases as the background neutral density increases, as shown in Fig. 13. However, note that
+for even higher background pressure conditions, the eﬀect of collisions between ions and background neutral particles
+on the amount of back sputtering would be larger and non-negligible.
+Table 4
+DSMC result of the backsputtered carbon on the thruster exit for the 1B and 2B cases.
+Case
+Sputtered particles
+angular distribution
+Backsputtered particle
+ﬂux (m−2s−1)
+Deposition rate
+/beam amp. (µm/kh/A)
+Particle fraction
+from side walls, %
+1B
+Cosine
+2.91 × 1015
+46.3
+0.011
+Yim’s model
+1.31 × 1015
+20.9
+0.007
+2B
+Cosine
+2.90 × 1016
+46.2
+0.103
+Yim’s model
+1.32 × 1016
+21.0
+0.065
+Finally, we compare the deposition rates obtained in this study to that measured in experimental studies [20–22].
+Because the deposition rate depends not only on the beam current but also on the chamber geometry, analytical
+estimation [40] is carried out as a function of chamber length. Therefore, we also investigate the eﬀect of chamber
+length on the deposition rate by changing the 𝑧-direction length of the vacuum chamber between 0.8 m (original), 1.6 m
+(two times longer), and 3.2 m (four times longer), using the 1B case as a reference.
+23
+
+Figure 17 shows the carbon deposition rate normalized by the ion beam current of this study and the experimental
+results as a function of the distance from the thruster exit to the downstream target or wall. Based on the formula in the
+previous study [40], which uses the cosine distribution in sputtered angle, the deposition rate per beam current can be
+estimated as a function of chamber length, given the chamber aspect ratio (𝐿/𝐷) and beam ion energy (𝐸b). This study
+uses the same coeﬃcients of chamber geometry and the plume of the previous studies [20–22] as described in Ref. [40].
+The letters (a)-(d) shown in Fig. 17 represent the thruster operating conditions; (a) indicates this study, (b) indicates
+Polk [20] (NSTAR), (c) indicates Hickman [21] (NEXT), and (d) indicates Williams [22] (NEXIS). Our cosine results
+agree with analytical line (a), which also assumes a cosine distribution. However, our deposition rates with Yim’s more
+realistic model are lower than the estimation. In other words, the cosine distribution prediction would overestimate the
+carbon deposition rate. The experimental backsputtered particle distribution should be closer to the Yim distribution
+than the cosine distribution. The prediction lines that assume the cosine distribution exceed the experimental results, a
+reason that can be attributed to the diﬀerence in the angular models we have presented.
+(b) Polk[20]
+(c) Hickman[21]
+(d) Williams[22]
+(a) This study
+Cosine
+Yim’s
+(a) ⁄
+𝐿𝐿𝐷𝐷= 1, 𝐸𝐸b = 1100 eV
+(b) ⁄
+𝐿𝐿𝐷𝐷= 3, 𝐸𝐸b = 1100 eV
+(c) ⁄
+𝐿𝐿𝐷𝐷= 3, 𝐸𝐸b = 1800 eV
+(d) ⁄
+𝐿𝐿𝐷𝐷= 3, 𝐸𝐸b = 5500 eV
+Fig. 17
+Deposition rate per ion beam current of this study and previous experimental works [20–22]. The line
+plots show the analytical backsputtering rate estimation by Van Noord and Soulas [40]; (a) indicates this study,
+(b) indicates Polk [20] (NSTAR), (c) indicates Hickman [21] (NEXT), and (d) indicates Williams [22] (NEXIS),
+where 𝐿/𝐷is the aspect ratio of the vacuum chamber (length over diameter), and 𝐸b is the ion beam energy.
+V. Conclusion
+In this article, we have simulated ion thruster plumes in a vacuum chamber and space conﬁgurations using the
+in-house multi-GPU CHAOS solver. This study applies a fully kinetic PIC-DSMC approach to three-dimensional
+vacuum chamber geometry without dimensional scaling for the ﬁrst time. We have investigated the eﬀect of vacuum
+24
+
+chamber geometry, Boltzmann modeling, and plasma density on electric potential and facility plasma, which includes
+the ions generated by collisions between beam ions and background neutral gas. The comparison between in-space
+and in-chamber geometries has been carried out using fully kinetic simulations. The grounded walls on the domain
+boundary reduce the electric potential of the plume, and the higher background neutral number density signiﬁcantly
+increases the CEX ion number density by 100 times, especially downstream. These diﬀerences suggest the importance
+of simulating ground thruster operation.
+A fully kinetic approach allows the electric potential to be obtained without assuming a reference potential, which
+is required in the Boltzmann cases assuming quasi-neutrality and an isothermal electron temperature. Since the
+quasi-neutral Boltzmann simulation does not reproduce ion sheath near the thruster exit and grounded walls, a smaller
+electric potential is calculated than that of the fully kinetic case, resulting in non-physical CEX ion ﬂow in the thruster
+oﬀ-axis region. This sheath modeling is essential, especially for simulating a ground facility surrounded by metallic
+walls. Further investigation on the electrical facility eﬀect will be presented in future work. However, with respect to
+sputtering, this diﬀerence is insigniﬁcant because the CEX ion ﬂux and energy are negligibly small compared to beam
+ions.
+The higher ion number density at the thruster exit results in not only a high number density of the facility plasma but
+a larger incident energy of CEX ions due to the increase in electric potential inside the thruster plume. Our results
+predict that the maximum electric potential would increase and more facility plasma would be produced as the thruster
+plume density increases. The ion thrusters used in actual missions, which have about ten times larger plume density,
+would see even more erosion and be exposed to more contamination than our simulation results.
+In addition to plasma plume modeling, we have also performed simulations of carbon backsputtered from the
+vacuum chamber walls. A sputtering module has been newly implemented in CHAOS, and two angular distribution
+models for sputtered carbon are compared. Assuming Yim’s model, a semi-empirical expression based on experimental
+measurements, the amount of carbon backsputtered from the walls is less than half of the classical cosine distribution.
+Although the percentage of backsputtered carbon from the side walls is small for the geometries in this study, the fraction
+of Yim’s model also becomes almost half of the cosine distribution. Comparisons using diﬀerent chamber lengths with
+previous experiments and analytical models reveal that analytical models using the cosine distribution overestimate
+experiments, indicating the importance of an accurate angle-dependent sputtering model. Since this study demonstrates
+the simultaneous calculation of carbon and Xe ions, the CEX collisions between sputtered carbon and plasma will be
+studied in future work.
+25
+
+Appendix
+A. Convergence Study and Parameters for Steady-state Sampling
+This section shows the convergence of the PIC-DSMC calculation and how we obtain a steady-state result. Figure 18
+shows the number of neutral particles, all ion, electron, and CEX ion computational particles as a function of PIC
+timestep. As a result of the time-slicing between the DSMC and PIC modules and species-dependent timesteps, the time
+scale of neutral particles and ion/electron is diﬀerent, as shown at the top of the ﬁgure. We start the E-FOT sampling at
+240,000 PIC timestep and ﬁx the E-ﬁeld at 280,000 PIC timestep. After the number of CEX ions reaches a steady
+state at four million PIC timesteps (40,000 DSMC timesteps), the C-FOT sampling, including neutral particle and ion
+information, starts and continues until eight million PIC timesteps (80,000 DSMC timesteps). The sampling steps for
+each case are shown in Table 5.
+C-FOT sampling
+E-FOT 
+sampling
+E-field 
+is fixed
+Fig. 18
+Total number of the computational particles during the calculation of the 2A case.
+Table 5
+Number of timesteps prior to sampling and used for sampling.
+Simulation parameters
+0A
+1A
+2A
+1B
+2B
+Total C-FOT steps prior to sampling
+40,000
+30,000
+40,000
+100,000
+100,000
+Total C-FOT steps used for sampling
+40,000
+70,000
+40,000
+100,000
+100,000
+Total E-FOT steps prior to sampling
+240,000
+200,000
+240,000
+100,000
+100,000
+Total E-FOT steps used for sampling
+40,000
+40,000
+40,000
+100,000
+100,000
+26
+
+We also show the total number of computational particles and FOTs in Table 6. In the high-density fully kinetic
+cases (0A and 2A), the number of E-FOTs and ion and computational electron particles required increases due to the
+small Debye length. On the other hand, since the number of neutral particles required for the calculations remains the
+same, the weighting factor is adjusted as shown in Table 3 to achieve a similar number of neutral particles for each
+calculation, thus reducing the memory cost required for these calculations.
+Table 6
+Steady-state computational particles and leaf node information for each case.
+Case ID
+0A
+1A
+2A
+1B
+2B
+No. of comp Xe particles
+9.9 × 106
+1.3 × 108
+1.1 × 108
+1.3 × 108
+6.5 × 107
+No. of comp Xe+ particles
+1.8 × 108
+1.1 × 107
+1.9 × 108
+1.1 × 107
+5.9 × 106
+No. of comp CEX Xe+ particles
+3.6 × 105
+8.4 × 104
+6.9 × 106
+7.5 × 104
+4.1 × 105
+No. of comp e−particles
+1.8 × 108
+1.1 × 107
+1.8 × 108
+-
+-
+Total no. of C-FOT leaf nodes
+3.5 × 105
+6.8 × 105
+5.2 × 105
+5.4 × 105
+5.2 × 105
+Total no. of E-FOT leaf nodes
+7.8 × 106
+5.3 × 105
+8.1 × 106
+8.9 × 104
+7.1 × 104
+B. Energy and Angle Distribution of Facility Plasma Incident on the Side Walls
+This section shows the detailed energy and angle distribution for the 2A case, which is considered to be most close
+to an actual thruster operation condition. Figures 19 and 20 show the energy, 𝐸i, and angle, 𝜃, distribution of incident
+ions on the side wall for MEX and CEX ions, respectively. The computational ion particles are sampled when they hit
+the walls, and the total number of the sampled computational particles is 2.0 million for MEX ions and 1.7 million
+for CEX ions. The results are divided into 6 spatial bins between 𝑧= 0.1 m, the thruster exit position, and 𝑧= 0.7
+m, as shown in the sketch at the upper left in each ﬁgure. Looking at the MEX ions, as the incident position moves
+downstream, the peak energy and the spread of the distribution increase. A similar trend can be observed for the incident
+angles. As for CEX ions, the energy trend is opposite to the MEX ions. As the incident position moves downstream, the
+peak energy and the spread of the distribution decrease. There is no dependency of incident position on the incident
+angle on the incident position.
+Acknowledgments
+This work was partially supported by NASA through the Joint Advanced Propulsion Institute, a NASA Space
+Technology Research Institute, grant number 80NSSC21K1118. This work used Expanse at the San Diego Supercomputer
+Center and Delta at the National Center for Supercomputing Applications through allocation TG-PHY220010 from the
+Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) program, which is supported
+by National Science Foundation grants #2138259, #2138286, #2138307, #2137603, and #2138296.
+27
+
+Incident angle , 𝜃𝜃
+Incident energy, E, (eV)
+Thruster
+Ei
+Ion
+𝜽𝜽
+z
+MEX ion sampling
+Incident ion energy, Ei, (eV)  
+Fig. 19
+Angular (lower left) and energy (right) distributions of MEX ions incident on the side walls in the 2A
+case. The computational MEX ions are sampled at the corresponding locations shown in the upper left sketch.
+Incident angle , 𝜃𝜃
+Incident energy, E, (eV)
+Thruster
+Ei
+Ion
+𝜽𝜽
+z
+CEX ion sampling
+Incident ion energy, Ei, (eV)  
+Fig. 20
+Angular (lower left) and energy (right) distributions of CEX ions incident on the side walls in the 2A
+case. The computational CEX ions are sampled at the corresponding locations shown in the upper left sketch.
+References
+[1] Lev, D., Myers, R. M., Lemmer, K. M., Kolbeck, J., Koizumi, H., and Polzin, K., “The Technological and Commercial Expansion
+of Electric Propulsion,” Acta Astronautica, Vol. 159, 2019, pp. 213–227. https://doi.org/10.1016/j.actaastro.2019.03.058.
+[2] Holste, K., Dietz, P., Scharmann, S., Keil, K., Henning, T., Zschätzsch, D., Reitemeyer, M., Nauschütt, B., Kiefer, F., Kunze, F.,
+Zorn, J., Heiliger, C., Joshi, N., Probst, U., Thüringer, R., Volkmar, C., Packan, D., Peterschmitt, S., Brinkmann, K.-T., Zaunick,
+H.-G., Thoma, M. H., Kretschmer, M., Leiter, H. J., Schippers, S., Hannemann, K., and Klar, P. J., “Ion Thrusters for Electric
+28
+
+Propulsion: Scientiﬁc Issues Developing a Niche Technology into a Game Changer,” The Review of Scientiﬁc Instruments,
+Vol. 91, No. 6, 2020, p. 061101. https://doi.org/10.1063/5.0010134.
+[3] Foster, J. E., Topham, T., and Sperry, A., “Review of Facility Eﬀects on Gridded Ion Thruster Operation and Performance,”
+Proceedings of the 37th International Electric Propulsion Conference, IEPC-2022-279, June 2022.
+[4] Birdsall, C. K., “Particle-In-Cell Charged-Particle Simulations, Plus Monte Carlo Collisions with Neutral Atoms, PIC-MCC,”
+IEEE Transactions on Plasma Science, Vol. 19, No. 2, 1991, pp. 65–85. https://doi.org/10.1109/27.106800.
+[5] Bird, G. A., “Direct Simulation of High-Vorticity Gas Flows,” Physics of Fluids, Vol. 30, No. 2, 1987, p. 364. https:
+//doi.org/10.1063/1.866386.
+[6] Jambunathan, R., and Levin, D. A., “Kinetic, 3-D, PIC-DSMC Simulations of Ion Thruster Plumes and the Backﬂow Region,”
+IEEE Transactions on Plasma Science, Vol. 48, No. 6, 2020, pp. 2017–2034. https://doi.org/10.1109/TPS.2020.2988010.
+[7] Nuwal, N., Jambunathan, R., and Levin, D. A., “Kinetic Modeling of Spacecraft Surfaces in a Plume Backﬂow Region,” IEEE
+Transactions on Plasma Science, Vol. 48, No. 12, 2020, pp. 4305–4325. https://doi.org/10.1109/TPS.2020.3039110.
+[8] Tajmar, M., Gonzalez, J., and Hilgers, A., “Modeling of Spacecraft-Environment Interactions on SMART-1,” Journal of
+Spacecraft and Rockets, Vol. 38, No. 3, 2001, pp. 393–399. https://doi.org/10.2514/2.3697.
+[9] Wang, J., Brinza, D., and Young, M., “Three-Dimensional Particle Simulations of Ion Propulsion Plasma Environment for
+Deep Space 1,” Journal of Spacecraft and Rockets, Vol. 38, No. 3, 2001, pp. 433–440. https://doi.org/10.2514/2.3702.
+[10] Korkut, B., and Levin, D. A., “Three-Dimensional Simulations of Backﬂows from Ion Thruster Plumes Using Unstructured
+Grid Reﬁnement,” Journal of Propulsion and Power, Vol. 33, No. 1, 2017, pp. 264–275. https://doi.org/10.2514/1.B35847.
+[11] Korkut, B., Levin, D. A., and Tumuklu, O., “Simulations of Ion Thruster Plumes in Ground Facilities Using Adaptive Mesh
+Reﬁnement,” Journal of Propulsion and Power, Vol. 33, No. 3, 2017, pp. 681–696. https://doi.org/10.2514/1.B35958.
+[12] Cai, G., Zheng, H., Liu, L., Ren, X., and He, B., “Three-Dimensional Particle Simulation of Ion Thruster Plume Impingement,”
+Acta Astronautica, Vol. 151, 2018, pp. 645–654. https://doi.org/10.1016/j.actaastro.2018.07.007.
+[13] Araki, S. J., “Multiscale Coupling of Spacecraft Charging Model With Electric Propulsion Plume Simulation,” IEEE Transactions
+on Plasma Science, Vol. 47, No. 11, 2019, pp. 4898–4908. https://doi.org/10.1109/TPS.2019.2945534.
+[14] Kang, S. H., “PIC-DSMC Simulation of a Hall Thruster Plume with Charge Exchange Eﬀects Using pdFOAM,” Aerospace,
+Vol. 10, No. 1, 2023, p. 44. https://doi.org/10.3390/aerospace10010044.
+[15] Roy, R. I. S., Hastings, D. E., and Taylor, S., “Three-Dimensional Plasma Particle-in-Cell Calculations of Ion Thruster Backﬂow
+Contamination,” Journal of Computational Physics, Vol. 128, No. 1, 1996, pp. 6–18. https://doi.org/10.1006/jcph.1996.0192.
+[16] Choi, Y., Keidar, M., and Boyd, I. D., “Particle Simulation of Plume Flows from an Anode-Layer Hall Thruster,” Journal of
+Propulsion and Power, Vol. 24, No. 3, 2008, pp. 554–561. https://doi.org/10.2514/1.28384.
+29
+
+[17] Cai, C., “Numerical Studies on Plasma Plume Flows from a Cluster of Electric Propulsion Devices,” Aerospace Science and
+Technology, Vol. 41, 2015, pp. 134–143. https://doi.org/10.1016/j.ast.2014.12.018.
+[18] Wang, J., and Hu, Y., “On the Limitations of Hybrid Particle-In-Cell for Ion Thruster Plume Simulations,” Physics of Plasmas,
+Vol. 26, No. 10, 2019, p. 103502. https://doi.org/10.1063/1.5111791.
+[19] Wang, J., Han, D., and Hu, Y., “Kinetic Simulations of Plasma Plume Potential in a Vacuum Chamber,” IEEE Transactions on
+Plasma Science, Vol. 43, No. 9, 2015, pp. 3047–3053. https://doi.org/10.1109/TPS.2015.2457912.
+[20] Polk, J. E., “The Eﬀect of Carbon Deposition on Accelerator Grid Wear Rates In Ion Engine Ground Testing,” AIAA Paper
+2000-3662, July 2000.
+[21] Hickman, T., Arrington, L., Frandina, M., and Soulas, G., “Overview of Diagnostics for the NEXT Long Duration Test,” AIAA
+Paper 2005-4064, July 2005. https://doi.org/10.2514/6.2005-4064.
+[22] Williams, G., Foster, J., Miller, J., Haag, T., Fong, D., Van Noord, J., Malone, S., Hickman, T., Crable, V., and Patterson, M.,
+“Wear-Testing of a 21 kW, 7600 s Ion Thruster,” AIAA Paper 2005-4396, July 2005. https://doi.org/10.2514/6.2005-4396.
+[23] Jovel, D. R., Walker, M. L. R., and Herman, D., “Review of High-Power Electrostatic and Electrothermal Electric Propulsion,”
+Journal of Propulsion and Power, Vol. 38, No. 6, 2022, pp. 1051–1081. https://doi.org/10.2514/1.B38594.
+[24] Gilland, J. H., Williams, G., Burt, J. M., and Yim, J., “Carbon Back Sputter Modeling for Hall Thruster Testing,” AIAA Paper
+2016-4941, July 2016. https://doi.org/10.2514/6.2016-4941.
+[25] Zheng, H., Cai, G., Liu, L., Shang, S., and He, B., “Three-Dimensional Particle Simulation of Back-Sputtered Carbon in Electric
+Propulsion Test Facility,” Acta Astronautica, Vol. 132, 2017, pp. 161–169. https://doi.org/10.1016/j.actaastro.2016.12.016.
+[26] Choi, M., Yim, J. T., Williams, G. J., Herman, D. A., and Gilland, J. H., “Hybrid-PIC Simulation of Backsputtered Carbon
+Transport in the Near-Field Plume of a Hall Thruster,” Proceedings of the 35th International Electric Propulsion Conference,
+IEPC-2017-537, October 2017.
+[27] Lopez Ortega, A., Katz, I., Mikellides, I. G., and Goebel, D. M., “Self-Consistent Model of a High-Power Hall Thruster Plume,”
+IEEE Transactions on Plasma Science, Vol. 43, No. 9, 2015, pp. 2875–2886. https://doi.org/10.1109/TPS.2015.2446411.
+[28] Yuan, T., Ren, J., Zhou, J., Zhang, Z., Wang, Y., and Tang, H., “The Eﬀects of Numerical Acceleration Techniques on PIC-MCC
+Simulations of Ion Thrusters,” AIP Advances, Vol. 10, No. 4, 2020, p. 045115. https://doi.org/10.1063/1.5113561.
+[29] Jambunathan, R., and Levin, D. A., “CHAOS: an Octree-Based PIC-DSMC Code for Modeling of Electron Kinetic Properties
+in a Plasma Plume Using MPI-CUDA Parallelization,” Journal of Computational Physics, Vol. 373, 2018, pp. 571–604.
+https://doi.org/10.1016/j.jcp.2018.07.005.
+[30] Roy, R. I. S., Hastings, D. E., and Gatsonis, N. A., “Numerical Study of Spacecraft Contamination and Interactions by
+Ion-Thruster Eﬄuents,” Journal of Spacecraft and Rockets, Vol. 33, No. 4, 1996, pp. 535–542. https://doi.org/10.2514/3.26796.
+30
+
+[31] Takao, Y., Kataharada, H., Miyamoto, T., Masui, H., Yamamoto, N., and Nakashima, H., “Performance Test of Micro Ion Thruster
+Using Microwave Discharge,” Vacuum, Vol. 80, No. 11, 2006, pp. 1239–1243. https://doi.org/10.1016/j.vacuum.2006.01.071.
+[32] Jambunathan, R., and Levin, D. A., “A Self-Consistent Open Boundary Condition for Fully Kinetic Plasma Thruster Plume
+Simulations,” IEEE Transactions on Plasma Science, Vol. 48, No. 3, 2020, pp. 610–630. https://doi.org/10.1109/TPS.2020.
+2968887.
+[33] Araki, S. J., and Wirz, R. E., “Ion–Neutral Collision Modeling Using Classical Scattering With Spin-Orbit Free Interaction
+Potential,” IEEE Transactions on Plasma Science, Vol. 41, No. 3, 2013, pp. 470–480. https://doi.org/10.1109/TPS.2013.2241457.
+[34] Miller, J. S., Pullins, S. H., Levandier, D. J., Chiu, Y. H., and Dressler, R. A., “Xenon Charge Exchange Cross Sections for
+Electrostatic Thruster Models,” Journal of Applied Physics, Vol. 91, No. 3, 2002, pp. 984–991. https://doi.org/10.1063/1.1426246.
+[35] Korkut, B., Li, Z., and Levin, D. A., “3-D Simulation of Ion Thruster Plumes Using Octree Adaptive Mesh Reﬁnement,” IEEE
+Transactions on Plasma Science, Vol. 43, No. 5, 2015, pp. 1706–1721. https://doi.org/10.1109/TPS.2015.2415458.
+[36] Serikov, V. V., Kawamoto, S., and Nanbu, K., “Particle-In-Cell Plus Direct Simulation Monte Carlo (PIC-DSMC) Approach
+for Self-Consistent Plasma-Gas Simulations,” IEEE Transactions on Plasma Science, Vol. 27, No. 5, 1999, pp. 1389–1398.
+https://doi.org/10.1109/27.799817.
+[37] Oyarzabal, E., Doerner, R. P., Shimada, M., and Tynan, G. R., “Carbon Atom and Cluster Sputtering Under Low-Energy Noble
+Gas Plasma Bombardment,” Journal of Applied Physics, Vol. 104, No. 4, 2008, p. 043305. https://doi.org/10.1063/1.2968549.
+[38] Yim, J. T., “A Survey of Xenon Ion Sputter Yield Data and Fits Relevant To Electric Propulsion Spacecraft Integration,”
+Proceedings of the 35th International Electric Propulsion Conference, IEPC-2017-060, October 2017.
+[39] Yim, J. T., “Diﬀerential Yields and Uncertainty Assessments for Electric Propulsion Plume Impingement Sputter Redeposition
+Contamination,” Proceedings of the 37th International Electric Propulsion Conference, IEPC-2022-580, June 2022.
+[40] Van Noord, J., and Soulas, G., “A Facility and Ion Thruster Backsputter Survey for Higher Power Ion Thrusters,” AIAA Paper
+2005-4067, July 2005. https://doi.org/10.2514/6.2005-4067.
+[41] Robert, C. P., and Casella, G., Monte Carlo Statistical Methods (Springer Texts in Statistics), Springer-Verlag, Berlin, Heidelberg,
+2005.
+[42] Sigmund, P., “Sputtering by Ion Bombardment Theoretical Concepts,” Sputtering by Particle Bombardment I: Physical
+Sputtering of Single-Element Solids, edited by R. Behrisch, Springer Berlin Heidelberg, Berlin, Heidelberg, 1981, pp. 9–71.
+https://doi.org/10.1007/3540105212_7.
+[43] Gnaser, H., “Energy and Angular Distributionsof Sputtered Species,” Sputtering by Particle Bombardment: Experiments and
+Computer Calculations from Threshold to MeV Energies, Springer Berlin Heidelberg, Berlin, Heidelberg, 2007, pp. 231–328.
+https://doi.org/10.1007/978-3-540-44502-9_5.
+31
+
+[44] Spektor, R., “Analytical Pumping Speed Models for Electric Propulsion Vacuum Facilities,” Journal of Propulsion and Power,
+Vol. 37, No. 3, 2021, pp. 391–399. https://doi.org/10.2514/1.B37998.
+[45] Hyakutake, T., Nishida, M., Kuninaka, H., and Toki, K., “DSMC-PIC Analysis of a Plume from MUSES-C Ion Engines,”
+Transactions of the Japan Society for Aeronautical and Space Sciences, Vol. 46, No. 151, 2003, pp. 24–30. https://doi.org/10.
+2322/tjsass.46.24.
+[46] Tran, H., and Chew, H. B., “Surface Morphology and Carbon Structure Eﬀects on Sputtering: Bridging Scales Between Molecular
+Dynamics Simulations and Experiments,” Carbon, Vol. 205, 2023, pp. 180–193. https://doi.org/10.1016/j.carbon.2023.01.015.
+32

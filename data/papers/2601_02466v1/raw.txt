@@ -1,0 +1,2216 @@
+A possible challenge for Cold and Warm Dark Matter
+Simona Vegetti1, Simon D. M. White1, John P. McKean2,3,4,
+Devon M. Powell1, Cristiana Spingola5, Davide Massari6, Giulia Despali6,7,8,
+Christopher D. Fassnacht9
+1Max Planck Institute for Astrophysics, Karl-Schwarzschild-Straße 1, 85748 Garching
+bei M¨unchen, Germany.
+2Kapteyn Astronomical Institute, University of Groningen, PO Box 800, NL-9700 AV
+Groningen, The Netherlands.
+3South African Radio Astronomy Observatory, Krugersdorp 1740, P.O. Box 443,
+South Africa.
+4Department of Physics, University of Pretoria, Lynnwood Road, Pretoria, 0083,
+South Africa.
+5Istituto di Radioastronomia, INAF, via Gobetti 101, I-40129 Bologna, Italy.
+6Osservatorio di Astrofisica e Scienza dello Spazio, INAF, via Gobetti 93/3, I-40129
+Bologna, Italy.
+7Dipartimento di Fisica e Astronomia, Alma Mater Studiorum Universit`a di Bologna,
+via Gobetti 93/2, I-40129 Bologna, Italy.
+8Sezione di Bologna, INFN, Viale Berti Pichat, I-40127 Bologna, Italy.
+9Department of Physics and Astronomy, University of California Davis, 1 Shields
+Avenue, Davis, CA, USA, 95616.
+1
+arXiv:2601.02466v1  [astro-ph.CO]  5 Jan 2026
+
+Measuring the density profile and mass concentration of dark-matter haloes is a key
+test of the standard cold dark matter paradigm. Such objects are dark and thus chal-
+lenging to characterise, but they can be studied via gravitational lensing. Recently,
+a million-solar-mass object was discovered superposed on an extended and extremely
+thin gravitational arc. Here we report on extensive tests of various assumptions for the
+mass density profile and redshift of this object. We find models that best describe the
+data have two components: an unresolved point-mass of radius ≤10 pc centred on an
+extended mass distribution with an almost constant surface density out to a trunca-
+tion radius of 139 pc. These properties do not resemble any known astronomical object.
+However, if the object is dark matter-dominated, its structure is incompatible with cold
+dark matter models, but may be compatible with a self-interacting dark matter halo
+where the central region has collapsed to form a black hole. This detection could thus
+carry substantial implications for our current understanding of dark matter.
+Dark matter makes up 85% of cosmic matter, but its nature is still unknown. The Cold Dark
+Matter (CDM) paradigm, in which dark matter consists of massive non-relativistic, collisionless
+elementary particles, agrees well with a wide variety of astrophysical observations. However, it remains
+largely untested on sub-galactic scales. One prediction of this model is that cosmic structure formed
+through a hierarchical bottom-up process. As a result, a large population of low-mass dark-matter
+haloes (down to planetary mass scales) is expected to exist both (1) as sub-haloes in massive galaxy
+and cluster haloes and (2) in the field, with mass functions and mass density profiles that have
+been well characterised through extensive numerical simulations [e.g. 1]. Modifications of CDM in
+which dark matter particles have a non-negligible thermal velocity at early times (i.e. warm dark
+matter; WDM) can predict orders of magnitude fewer low-mass haloes, and these have significantly
+less concentrated mass density profiles [e.g. 2, 3]. The reduction of the number of haloes and their
+concentration is directly related to the mass of the WDM particle.
+Self-interacting dark matter (SIDM), where the particles have both gravitational and non-
+gravitational interactions, can redistribute energy and momentum within haloes, modifying their
+dark matter distribution and thus creating more diverse density profiles than in CDM [e.g., 4–8].
+If the self-interaction cross-section is high enough, haloes can evolve to have a highly concentrated
+density profile at the centre. Such objects form via a runaway contraction process, known as the
+gravo-thermal catastrophe, or core-collapse [9–11], and can be considerably more centrally concen-
+trated than CDM haloes of the same mass. Core collapse rapidly leads to the formation of a central
+black hole, which, unlike in CDM models, is not dependent on complex and uncertain baryonic pro-
+cesses. Therefore, directly measuring the number and density profile of dark matter haloes at low
+masses (below 108M⊙, where M⊙is the mass of the Sun) can robustly discriminate between dark
+matter models. These objects are expected to be dark matter dominated, and most should be com-
+pletely dark. They can thus only be studied with a gravitational probe, such as strong gravitational
+lensing.
+The JVAS B1938+666 system comprises a massive elliptical galaxy at redshift zlens = 0.881 that
+gravitationally lenses a powerful radio source at redshift zsrc = 2.059 [12–16]. At near-infrared wave-
+lengths (2.1 µm; observed-frame), the host galaxy of the radio source forms an almost complete
+Einstein ring [13, 15], against which, a (1.9 ± 0.1) × 108 M⊙dark object has been detected via its
+gravitational lensing effect [17]. The radio source was observed with the global Very Long Baseline
+Interferometry (VLBI) network at 1.7 GHz (observed frame), revealing a spectacular and very thin
+gravitational arc extending over about 200 milliarcseconds with a width of at most a few milliarcsec-
+onds [18]. This arc is clearly separated on the sky from the infrared Einstein ring, and a gravitational
+imaging analysis of the 1.7 GHz visibility data by Powell et al. [19] detected (at 26σ) the gravitational
+effects of a second perturber (detection V) that has no obvious luminous counterpart in near-infrared
+W. M. Keck Telescope adaptive optics data. Powell et al. [19] estimated a mass of ∼106 M⊙for
+this object under the assumptions that it lies within the lens galaxy and that its mass profile is well
+described by a truncated singular isothermal sphere. For clarity, we note that gravitational imaging
+refers to the lens modelling technique in which low-mass haloes are imaged as regularised pixellated
+corrections to the otherwise smooth lensing potential. This concept was first introduced by Koop-
+mans [20]. The term is sometimes erroneously used to describe detections obtained with methods
+that assume a parametrized model for the perturber mass distribution.
+We apply the lens modelling code pronto [21–26], extended to allow the analysis of high-angular
+resolution interferometric data, to investigate the likely nature of detection V. We test and compare
+2
+
+a wide variety of different parametric models for its mass density profile and redshift using the
+logarithmic Bayesian evidence (ln E, that is, the natural logarithm of the probability of a model
+given the data). These models are chosen to span the most likely candidates for the nature of this
+unprecedentedly low-mass object: a compact nucleus or black hole, described by a point mass; a
+globular cluster, described by a King or Plummer profile; a dark matter halo or subhalo, described
+by a conventional Navarro–Frenk–White profile, a truncated singular isothermal profile or a broken
+power-law profile; and an ultra-compact dwarf galaxy, described by a S´ersic profile. We consider
+both uninformative priors for the parameters and priors based on observed systems. We also consider
+composite models that superpose an unresolved central component (a black hole or compact nucleus)
+on an extended component. We also compare models with the perturber within the lens (at a redshift
+of 0.881) to models where it is at an unknown redshift along the line of sight.
+In total, we tested 23 different models (Tables 1 and 2 and Methods). The best-fitting model
+(Figure 1 and Extended Data Table 1) is an object at the main lens redshift made up of a point mass
+and a uniform, face-on disc (or the equivalent limits of the S´ersic and broken power-law profiles).
+We designate this as our reference model and give the evidence for other models as ∆ln E relative
+to it. However, we note that this model has a sharp surface-density cut-off at the boundary (139
+pc), which is challenging to reconcile with the profiles of known astrophysical systems. This may
+reflect some inadequacy of our main lens model at these small scales, or some un-modelled line-of-
+sight effect that modifies the surface brightness of the radio arc on scales larger than the low mass
+perturber. The best astrophysically plausible model we have found for the extended component is a
+Plummer sphere, but this is already disfavoured by ∆ln E = −17. A model with no perturber has
+∆ln E = −388, corresponding to 28σ for Gaussian statistics.
+Adopting a single point mass model for the perturber leads to a total mass of Mt = (1.450 ±
+0.066) × 106 M⊙, but the data strongly disfavour this model with ∆ln E = −128. Hence, our lensing
+analysis rules out a black hole or unresolved “point” mass interpretation at high statistical signifi-
+cance. The number density of globular clusters around the Einstein radius of elliptical galaxies is, in
+some cases, comparable to that of dark-matter sub-haloes (Supplementary Information). Depending
+on the adopted prior on cluster parameters, the VLBI data disfavour a King model with a ∆ln E
+between −52 and −122. The best-fitting King profile with a finite truncation radius has a mass of
+(3.05 ± 0.57)×106M⊙, a core radius of rc = 9.39±1.21 pc and a tidal radius of rt = 24.7±22.4 kpc.
+These properties are extreme compared to known globular clusters, but not outside the observed
+range (Extended Data Figure 1). Given the values of the Bayesian evidence, we conclude that the
+detected object is very unlikely to be a globular cluster in the main lens.
+On the other hand, the best-fitting single-component NFW profiles [27] both for a field halo (at
+z = 1.469) and for a sub-halo in the lens are highly concentrated, with log cvir = log(rvir/rs) =
+2.91±0.09 and log cv = log
+
+2 × (Vmax/ (Hzrmax))2
+= 7.25±0.17, respectively. For comparison, the
+expected concentrations at these masses and redshifts in a ΛCDM cosmology are log cvir = 1.10±0.15
+[28] and log cv = 3.90 ± 0.02 [29]. Hence, we find a discrepancy at the 10 to 20σ level between our
+observations and theoretical expectations. Imposing such a ΛCDM prior leads to a dramatic drop in
+Bayesian evidence of −75 and −147 for the field halo and subhalo cases, respectively (see Extended
+Data Figure 2 for a comparison of the measured and predicted maximum radius and velocity). Adding
+a central point mass reduces the tension between the inferred NFW parameters and the ΛCDM
+expectation to 3 and 6σ, but this has little meaning since adding a point mass of the mass we infer
+would substantially modify the central profile of the host halo. Even with the NFW parameters and
+the central point mass left free, all NFW models for the extended component are strongly excluded by
+the data, with the best model of this family (for which the mass of the compact object is 0.3×Mmax)
+having ∆ln E = −31 relative to our best-fit model.
+In our analysis, detection V is best explained by a uniform-surface-density, face-on disk of outer
+radius R = 139 ± 4 pc centred on an unresolved component containing 19% of the total mass,
+(1.8±0.1)×106M⊙. The central object could potentially be a black hole or a nuclear star cluster. In
+CDM and WDM, the formation of a black hole at the centre of galaxies is the result of complex and
+uncertain baryonic processes. In the mass regime of detection V, haloes are expected to have no stars
+and to be well described by a single NFW profile. A fully dark halo with properties consistent with
+our best-fit model thus seems extremely implausible in CDM and WDM models (see Supplementary
+Information for more details). However, for suitably chosen cross-sections, it may be achievable in
+SIDM models, where gravothermal evolution and core collapse can lead to the formation of black
+holes at the centre of dark matter haloes [e.g. 7, 11, 30]. Reproducing the VLBI data would require a
+3
+
+halo that had a CDM equivalent with a maximum circular velocity Vmax ∼5 km s−1 and that is deep
+in the core-collapse regime by the observed redshift of 0.881, implying a velocity averaged interaction
+cross-section ∼800 cm2 g−1, or more (Extended Data Figure 3 and Supplementaty Information).
+Alternatively, the lensing signature of detection V could be that of an ultracompact galaxy with
+a central massive black hole or nuclear star cluster. These are a distinct class of small, dense stellar
+systems with masses lying between those of globular clusters and those of normal dwarf galaxies.
+First discovered in nearby galaxy clusters such as Fornax and Virgo [e.g. 31], they are some of the
+densest galaxies currently known. Ultracompact galaxies are thought to form in a variety of ways, for
+example, by tidal stripping of dwarf galaxies in dense environments. Our best-fit model has an overall
+size and mass consistent with those of known ultracompact galaxies and local nuclear star clusters
+(Extended Data Figure 1 and Supplementary Information), although their radial light distributions
+are markedly more centrally concentrated than the uniform mass surface density favoured here.
+This is the third object to be individually gravitationally imaged to date [17, 32]. All three
+detections have properties which, at different statistical levels, appear unusual when compared
+to dark-matter-dominated haloes in the CDM and WDM paradigms [33–36]. Our analysis (see
+Supplementary Information for more details), together with those of previous detections, suggests
+that if deeper observations confirm that these objects are dark-matter-dominated rather than star-
+dominated, as ultracompact galaxies and nuclear star clusters are, then dark matter cannot be
+collisionless. Hence, our results could have important implications for the nature of dark matter and
+the standard cosmological model. However, more numerical and theoretical work is needed to obtain
+robust predictions from SIDM models at the spatial scales and evolutionary phases relevant to the
+VLBI data, and to verify that all three detections are consistently explained by the same parameters
+for the SIDM cross-section.
+Methods
+Data
+The data for the radio source JVAS B1938+666 used in this analysis were taken with a global VLBI
+array consisting of the European VLBI Network (EVN, 11 antennas), the Very Long Baseline Array
+(VLBA, 10 antennas) and the Green Bank Telescope, at a central observing frequency of 1.7 GHz and
+with a bandwidth of 64 MHz [18]. This observational set-up resulted in an angular resolution (the
+so-called beam size) of 7.4 mas × 4.7 mas, for a natural weighting of the visibilities. The observation
+lasted 14 h with a data recording rate of 512 Mbits s−1 (ID: GM068, principal investigator McKean).
+Using these data, an extended, but extremely thin gravitational arc was found [18], superposed
+on which a low-mass object was discovered by Powell et al. [19]. Here, we focus on the properties
+of this new object (detection V) and consider possible explanations for its nature in the context of
+known astrophysical objects and various dark-matter models.
+Lens model
+We use the Bayesian lens modelling code pronto [21–26], which fits the data directly in visibility
+space. The background unlensed source is reconstructed in a pixellated, regularised fashion on a
+Delaunay tessellation with a magnification-adaptive resolution. The sum of the following components
+gives the mass density profile of the macro-model: an elliptical power law for the main lens galaxy,
+multipoles of order m = 3 and m = 4 (as defined by [37]), and an external shear component of
+strength Γ and position angle Γθ. We also include the contribution of a ∼108M⊙low-mass halo,
+first detected by [17] in the same gravitational lens system (in the following referred to as detection
+A). Powell et al. [19] have shown that, while the VLBI data do not provide a strong constraint on
+the redshift of detection A, they strongly disfavour the z = 1.4 value proposed by [38]. Recently,
+Tajalli et al. [36] have presented a re-analysis of the W. M. Keck Telescope adaptive optics (Keck AO
+hereafter) data for JVAS B1938+666, showing that detection A is indeed a field halo, but at much
+lower redshift, z = 0.13 ± 0.07. We note that the Keck AO data, when compared with the VLBI
+data analysed here, are significantly more sensitive to the presence and properties of detection A, as
+it falls right on top of the lensed (rest-frame) optical emission, while offset relative to the 1.7-GHz
+arc. In fact, it was demonstrated in ref. [19] that assumptions about detection A do not affect the
+detection and the inferred properties of the object under study here (which we refer to as detection
+V). Hence, for simplicity, we include detection A as a pseudo-Jaffe sub-halo at the lens redshift.
+4
+
+The dimensionless surface mass density (that is, the convergence) profile for an elliptical power
+law of axis ratio q and three-dimensional (3D) slope γ (with γ = 2 representing an isothermal profile)
+is given by
+κ(R) = κ0
+
+1 −γ
+4
+
+qγ−3/2
+(R/rp)(γ−1) ,
+(1)
+with radius R =
+p
+q2(r2c + x2) + y2 and normalisation κ0. We calculate the corresponding deflection
+angle using fastell [39]. With the exception of the core radius (rc ≡10−4 arcsec), the pivot radius
+(rp ≡1 arcsec) and the redshift of detection A (zA ≡zlens) all other parameters of the macro-
+model are left free to vary (for a total of 16 free parameters including the strength of the source
+regularisation).
+We model detection V with the following circularly symmetric profiles: a single power law (PL),
+a broken power law (bPL), a truncated singular isothermal or pseudo-Jaffe (PJ) profile, a Navarro-
+Frenk-White (NFW) profile, a King model (KG), a S´ersic (SER) profile, a Plummer (PLU) profile and
+a point mass (PM). We also tested an elliptical power law (ePL) profile and a number of composite
+models that add a central point mass to one of the above models for the extended component. In all
+cases, we keep the position on the sky free.
+The convergence of the PL model follows equation (1) with q = 1. Free parameters of the model
+are the normalisation κ0 and the slope γ. For the core radius, we choose a very small value that is well
+below the resolution of the data. We consider both a sub-halo model (PL) where the redshift is fixed
+to that of the main deflector and a field halo model (PLfield) where the redshift is a free parameter.
+For the broken power law model, we adopt the representation of ref. [40] for the convergence
+κ(x) =
+(
+κb x−t1
+for x ≤1
+κb x−t2
+for x > 1 ,
+(2)
+where x = R/rb. The break radius rb, the inner and outer logarithmic slopes t1 and t2, and the
+normalisation at the break radius κb are all adjustable parameters.
+The PJ profile [41] is described as follows:
+κ(x) = κ0
+ 1
+x −
+1
+√
+1 + x2
+
+,
+(3)
+with x = R/rt. This model has two degrees of freedom, that is, the total mass Mt = 2πr2
+t κ0Σc and
+the truncation radius rt, where Σc is the critical surface-mass density.
+The convergence of the NFW [27] profile is given by
+κ(x) = 2κs
+1 −F(x)
+x2 −1
+,
+(4)
+with x = R/rs, κs = ρsrsΣ−1
+c
+and
+F(x) =
+
+
+
+
+
+1
+√
+x2−1 tan−1√
+x2 −1
+for x > 1
+1
+√
+1−x2 tanh−1√
+1 −x2
+for x < 1
+1
+for x = 1
+.
+(5)
+Here, the density ρs and the surface-mass density κs are taken at the scale radius rs. We consider
+two cases: one in which the object is a sub-halo within the lens galaxy (NFW) and one in which its
+redshift can vary between the observer and the source (NFWfield). For sub-haloes, we characterise
+the profile by the peak circular velocity radius rmax and Mmax, the corresponding enclosed mass in
+3D; further, we compare to N-body simulations using the concentration cv = 2 × (Vmax/ (Hzrmax))2,
+where Vmax is the peak circular velocity and Hz is the Hubble constant at redshift z. For field
+haloes, we use the more conventional parameter pair: the virial mass Mvir and the concentration
+cvir = rvir/rs. For both the PLfield and the NFWfield models, the prior on the redshift is set to be
+uniform in the comoving distance of the perturber.
+5
+
+The King model is used to represent globular cluster (GC) profiles. Its convergence is given by
+the following expression
+κ(x) = κ0
+
+1
+√
+1 + x2 −
+1
+√
+1 + t2
+
+,
+(6)
+where x = R/rc and t = rt/rc. The degrees of freedom in this case are the core radius rc, the
+truncation (or “tidal”) radius rt and the total mass. The latter is given by Mt = πκ0r2
+cΣcf(t), with
+f(t) = log(1 + t2) + t2 −4
+√
+1 + t2  √
+1 + t2 −1
+
+1 + t2
+.
+(7)
+We consider three cases. In the first, the truncation radius rt is taken to be equivalent to the tidal
+radius, estimated using the expression [42]
+rt = 2
+3
+
+Mt
+2Mlens(< d)
+1/3
+d .
+(8)
+Here, d is the projected distance of the detected object from the centre of the lens galaxy and
+Mlens(< d) is the mass of the main deflector within a sphere of radius d. We refer to this model as
+KGtd and set the prior on the concentration c = log rt/rc to be uniform between 0.3 and 2.7, in line
+with typical values for GCs in the Local Universe [43]. For the second case (KG), we leave the total
+mass, the core radius, and t−1 = rc/rt free to vary, with the prior on the latter being uniform between
+10−4 and 0.5 to encompass all known values for GCs and ultra-compact dwarf galaxies (UCDs; see
+below for more details). For the third version of the King profile (KG∞) we allow rt →∞. As the
+total mass of this profile is not finite, we define as free parameters the mass Mmax within the peak
+circular velocity radius rmax ∼2.919 × rc and the core radius itself, rc.
+The majority of UCDs have been shown to be well described by a multi-component King or S´ersic
+profiles [see, for example, ref. 44]. The convergence profile of the latter is given by
+κ(x) = κe exp
+h
+−bn(x1/n −1)
+i
+,
+(9)
+with x = R/Re. There are three degrees of freedom: the effective radius Re, the index n and the
+total mass Mt = 2πR2
+eκeΣcn exp (bn)/b2n
+n Γ [2n]. Here, Γ [2n] is the complete gamma function. The
+constant bn is set by the requirement that half the total mass be projected within Re. In the limit
+n →0
+κ(x) =
+(
+Mt
+2 x2
+for x <
+√
+2
+Mt
+for x ≥
+√
+2 .
+(10)
+Hence, in this case, the S´ersic profile has a constant surface mass density and a finite size, and we
+refer to it as a uniform disk (UD). This model has only two degrees of freedom: the total mass and
+the effective radius. It is also a limiting case of the bPL model for t1 = 0 and t2 →∞.
+The Plummer profile (PLU) was initially introduced to describe the light distribution of globular
+clusters [45] and is now often used as an example of a simple, fully analytic model for spherical stellar
+systems. We consider it because, with an additional central point mass, it turns out to be a relatively
+good description of our data. The convergence of the Plummer model is given by
+κ(x) =
+κ0
+(1 + x2)2 ,
+(11)
+with x = r/rs. We take the free parameters of this model to be the total mass Mt and the scale
+radius rs.
+Model ranking
+Tables 1 and 2 list the mean and 1σ uncertainty on the inferred parameters for all the different
+profiles that we tested. When the perturbers are located at a higher redshift than the main lens, we
+quote their position on the latter plane. Regardless of the assumed mass density profile, the object
+is detected at high statistical significance, with a Bayes factor relative to a model with no perturber
+of 241 ≤∆ln Es ≤388, corresponding to a detection significance between 22 and 28σ assuming
+Gaussian statistics.
+6
+
+The best-fitting model is the UD+PM model. In the following, the Bayes factor of a given model
+M is measured, unless otherwise specified, relative to this best model, that is, ∆ln E = ln EM −
+ln EUP+PM. Extended Data Table 1 reports the inferred parameters for the macro-model (including
+detection A). We only quote these parameters for the best model (UD +PM), but we find that they
+change very little for different models for the profile of detection V. Images of the system at a variety
+of scales, showing the position of detections A and V relative to the lensed source emission in the
+radio and the near-IR can be found in fig. 1 of Powell et al. [19].
+For models that do not include the PM component, we find small differences in the Bayes factor
+(at most 4) between those with the perturber at the redshift of the lens and those where its redshift
+is free. The latter converge to z ∼1.4 and are characterised by steeper slopes for the PL models
+and higher concentrations for the NFW profiles. This is related to the degeneracy between these
+quantities and redshift, whereby objects located along the line-of-sight need to be more massive and
+to have steeper or more concentrated profiles to provide the most similar lensing effect to an object
+within the lens (Tajalli et al. in prep.). Once a PM component is included, the field models converge
+to a redshift consistent with that of the main lens, and their Bayes factor increases considerably.
+This indicates that detection V is very likely within the main deflector. In the following, we therefore
+focus primarily on sub-halo models with z ≡zlens.
+The top model UD+PM is followed closely by SER+PM (∆ln E = −3.5) and bPL+PM (∆ln E =
+−11). This is not surprising, since the parameters found for these two models are close to the
+limits where their mass profiles become identical to that of UD+PM. However, all three models are
+bounded by an implausibly steep surface mass density cut-off. The fourth best model is PLU+PM
+(∆ln E = −17). This result is also unsurprising since equation (11) shows the convergence of this
+profile to be almost constant out to the scale radius, where it cuts off steeply. Sub-halo models with
+a point mass and an extended profile more similar to those usually assumed for dark-matter haloes
+or real stellar systems are significantly disfavored relative to these top models, with Bayes factors
+ranging from ∆ln E = −30 for PJ+PM to ∆ln E = −40 for ePL+PM. The best model without a
+central point mass is bPL with ∆ln E = −27, followed by PL, SER, PJ and NFW in that order,
+with the last having a high concentration and ∆ln E = −44; when a ΛCDM concentration prior is
+adopted, this drops catastrophically to ∆ln E = −147. All versions of the King profile are strongly
+disfavoured, with Bayes factors ranging from −52 for KG∞to −122 for KGtd. A point mass is also
+very strongly excluded with ∆ln E = −128. Hence, from the lens modelling alone, we conclude that
+the data exclude a naked black hole or a compact system with a radius less than 10 or 20 pc. In
+the Supplementary Information, we discuss how these profile properties compare to predictions from
+different dark-matter models and to the observed properties of GCs and UCDs.
+Strong gravitational lensing is known to provide a robust and model-independent measure of the
+projected mass within an appropriately chosen radius. Our results show, however, that in the system
+we consider here, the projected mass profile is tightly constrained over a broad range of radii. This
+is a consequence of the fact that, for low-mass perturbers, the angular size of the source is larger
+than that of the deflector, so that the observed image structure constrains the enclosed mass over a
+range of radii. In the specific case of detection V, we find all models that provide a decent fit to the
+data agree in the values they predict for the enclosed (cylindrical) mass, Mcyl, both at 20 and (most
+tightly) at 90 pc. This applies to perturbers both within and along the line of sight to the main lens.
+Indeed, of the 12 models with ∆log E > −40, 10 give a best value of Mcyl,90 that differs by less than
+3% from that of the best model, while for Mcyl,20, 10 models differ from the best model by less than
+8%.
+Models such as KGtd and PM that do not lead to the correct mass at either radius, or the
+NFWCDM model, which fails to match at 20 pc, are strongly disfavoured. Leaving aside these models,
+the ranking of the other profiles depends both on the curvature of the Mcyl profile between 20 and 90
+pc and on the rapidity with which the mass increases at larger radii. Thus, the gradient of the UD+PM
+and PLU+PM models is increasing outwards, while for the models with −27 > ∆log E > −32, it is
+constant over this range, and for most of the less favoured models it is decreasing outwards (Fig. 1
+and Supplementary Fig. 1). We demonstrate explicitly that the data also constrain the profile beyond
+90 pc by running a bPL+PM model for which the inner point mass, the break radius and the outer
+slope were left free, but the inner slope was fixed to that of the best PL+PM model. We found this
+model to predict an essentially identical Mcyl(R) to PL+PM within the break radius, 98 pc, but a
+markedly steeper profile at larger radii (t2 = 1.96 as compared to t1 = 1.155). The ∆log E for this
+extra model was −32, a full 7 units better than the PL+PM model, indicating that a reduced mass
+beyond 100 pc is strongly preferred by the data. Presumably, this reflects the fact that the lensed arc
+7
+
+extends well beyond this distance, and its surface brightness distribution provides extra constraining
+power.
+Irrespective of the choice of model, the position of the perturber on the plane of the lens is
+extremely well-constrained, with an average error of σx = 0.1 mas and σy = 0.2 mas (equivalent to
+0.8-1.6 pc in the plane of the lens). The error on the x coordinate is smaller by a factor of 2 because
+of the corresponding smaller size of the lensed arc in the x direction, a result of the strong tangential
+magnification experienced by the background source, together with the location of the critical curves;
+any small shift of the perturber along x corresponds to a substantial change in its gravitational effect.
+The position is also consistent among the different models, with a standard deviation of 1.1 and 1.5
+mas along the x and y axes, respectively. The largest shift relative to our best model is displayed
+by the PM model, with |∆x| = 5 mas and |∆y| = 4 mas. This is related to the fact that the PM
+is the most centrally concentrated profile we consider, and so, has the largest capability to perturb
+the lensed images. If located closer to the arc, a PM would further split the arc into further multiple
+images, but there is no evidence for this in the observational data.
+Supplementary Fig. 1 compares the Mcyl(R) curves for all our profile models, while Supplementary
+Figs. 2-24 display the full posterior distributions for their parameters.
+8
+
+Declarations
+Acknowledgments.
+S. V. and D. M. are grateful to Laura V. Sales, Eric Peng and Francesco
+Calura for kindly sharing the data required to reproduce Fig. 2 of Wang et al. [44] and Fig. 12 of
+Calura et al. [46], respectively. S. V. thanks Alessandro Zocco for providing clever computational
+solutions. S. V. thanks Haibo-Yu, Daneng Yang and Shin’ichiro Ando for insightful discussion on
+SIDM. This research was carried out on the High-Performance Computing resources of the Raven
+cluster at the Max Planck Computing and Data Facility (MPCDF) in Garching, operated by the
+Max Planck Society (MPG). S. V., and D. M. P. have received funding from the European Research
+Council (ERC) under the European Union’s Horizon 2020 research and innovation programme (grant
+agreement No 758853). S. V. thanks the Max Planck Society for support through a Max Planck
+Lise Meitner Group. This work is based on the research supported in part by the National Research
+Foundation of South Africa (Grant Number: 128943). C. S. acknowledges financial support from
+INAF under the project “Collaborative research on VLBI as an ultimate test to ΛCDM model” as
+part of the Ricerca Fondamentale 2022. This work was supported in part by the Italian Ministry
+of Foreign Affairs and International Cooperation, grant number PGRZA23GR03 and by the Ital-
+ian Ministry of University and Research (grant number FIS-2023-01611 - CUP C53C25000300001).
+D. M. acknowledges financial support from PRIN-MIUR-22: CHRONOS: adjusting the clock(s) to
+unveil the CHRONO-chemo-dynamical Structure of the Galaxy” (PI: S. Cassisi). G. D. acknowledges
+the funding by the European Union - NextGenerationEU, in the framework of the HPC project –
+“National Centre for HPC, Big Data and Quantum Computing” (PNRR - M4C2 - I1.4 - CN00000013
+– CUP J33C22001170001).
+Author contributions statement.
+S. V. has contributed to the development of the lens modelling
+code and has carried out all the analysis presented in the paper. S. D. M. W. has derived the fit to
+the SIDM profiles and contributed extensively to the interpretation of the results. J. P. M. initiated
+and led the data collection, and contributed to the calibration and imaging. D. M. P. was the main
+developer of pronto and has contributed to the smooth modelling of the data. C. S. has contributed
+to this work by calibrating the VLBI data and writing the Data section. D. M. has contributed to
+the interpretation of the results in terms of globular cluster properties. G. D. has contributed to the
+interpretation of the results and discussions on SIDM predictions. C. D. F. has contributed to the
+interpretation of the results and obtained the Keck AO data that were used for the first detection of
+A.
+Data
+availability.
+The
+dataset
+is
+publicly
+available
+on
+the
+EVN
+archive
+https://archive.jive.nl/scripts/portal.php (bbservation ID: GM068, principal investigator McKean).
+Code availability.
+The modelling code pronto is not publicly available. The reader interested
+in using this code can contact svegetti@mpa-garching.mpg.de. The methodology used for the lens
+modelling is fully explained by Powell et al. [25].
+Competing interests statement.
+The authors declare no competing interests.
+9
+
+Tables
+Table 1: Summary statistics for models of detection V that are the same redshift
+of the main lens. Inferred parameters of the mass profile models tested for detection V that
+are at the same redshift of the main lens, z = 0.881. ∆ln E is the Bayes factor relative to the
+model that fits the best over all those considered. This model is preferred over a model with no
+perturber by ∆ln Es = 388. Models are listed in order of decreasing ∆ln E. Here M is the mass of
+the extended component within rmax for all NFW models and for the KG∞model, and the total
+mass Mt for all other models. The characteristic radius Rch is the effective radius of the extended
+component for all S´ersic models and for the uniform disk with a point-mass (UD+PM) and the
+Plummer with a point-mass (PLU+PM) models, the truncation radius for all the pseudo-Jaffe
+(PJ) models, the core radius for all the King models, rmax for all NFW models, and the break
+radius for the broken power-law (bPL) models. Mcyl,90 is the cylindrical mass within a radius of
+90 pc. MPM is the total mass of the point-mass component in composite models.
+Model
+∆ln E
+M
+MPM
+Mcyl,90
+Rch
+[106M⊙]
+[105M⊙]
+[106M⊙]
+[pc]
+UD+PM
+0
+1.76 ± 0.10
+4.25 ± 0.21
+1.167 ± 0.039
+98 ± 3
+n →0
+SER+PM
+−3.5
+1.79 ± 0.11
+4.24 ± 0.20
+1.175 ± 0.038
+98 ± 3
+n = 0.071 ± 0.046
+bPL+PM
+−11
+1.84 ± 0.12
+3.70 ± 0.33
+1.155 ± 0.043
+142 ± 5
+t1 = 0.41 ± 0.08
+t2 = 14 ± 3
+PLU+PM
+−17
+2.63 ± 0.25
+3.80 ± 0.26
+1.178 ± 0.043
+136 ± 10
+-
+bPL
+−27
+2.12 ± 0.14
+-
+1.164 ± 0.039
+193 ± 20
+t1 = 1.29 ± 0.04
+t2 = 14 ± 4
+PJ+PM
+−30
+3.42 ± 0.43
+1.93 ± 0.36
+1.164 ± 0.033
+266 ± 48
+-
+NFW+PM
+−31
+0.97 ± 0.17
+3.03 ± 0.32
+1.168 ± 0.037
+145 ± 30
+log cV = 5.36 ± 0.20
+PL
+−38
+-
+-
+1.182 ± 0.033
+-
+γ = 2.330 ±0.032
+SER
+−39
+4.54 ± 0.67
+-
+1.197 ± 0.035
+323 ± 84
+n = 7.39 ± 0.72
+PJ
+−39
+2.85 ± 0.27
+-
+1.228 ± 0.040
+151 ± 19
+-
+PL+PM
+−39
+-
+1.83 ± 0.42
+1.169 ± 0.032
+-
+γ = 2.155 ± 0.060
+ePL+PM
+−40
+-
+1.81 ± 0.42
+1.190 ± 0.034
+-
+γ = 2.155 ± 0.056
+θ = 95 ± 11 [deg]
+q = 0.58 ± 0.13
+NFW
+−44
+0.36 ± 0.03
+-
+1.197 ± 0.045
+24 ± 4
+log cV = 7.25 ± 0.17
+KG∞
+−52
+0.43 ± 0.04
+-
+1.165 ± 0.049
+9.24 ± 1.18
+-
+KG
+−53
+3.05 ± 0.57
+-
+1.165 ± 0.050
+9.39 ± 1.21
+rt = (2.47 ± 2.24)×104 [pc]
+KGtd
+−122
+0.87 ± 0.04
+-
+0.871 ± 0.037
+10 ± 5
+rt = 40.89 ± 0.58 [pc]
+PM
+−128
+1.45 ± 0.07
+-
+-
+-
+-
+NFWCDM
+−147
+0.81 ± 0.03
+-
+1.182 ± 0.042
+85 ± 6
+log cV = 5.96 ± 0.07
+10
+
+Table 2: Summary statistics for models of detection V where the redshift is a free
+parameter. ∆ln E is the Bayes factor relative to the model that fits best over all those considered,
+that is, the UD+PM in Table 1.
+Model
+∆ln E
+Mvir
+MPM
+Mcyl,90
+z
+[106M⊙]
+[105M⊙]
+[106M⊙]
+NFWfield+PM
+−34
+5.63 ± 0.75
+3.12 ± 0.35
+1.209 ± 0.051
+log cvir = 1.68 ± 0.08
+0.925 ± 0.059
+PLfield
+−40
+-
+-
+1.632 ± 0.211
+γ = 2.405 ± 0.043
+1.32 ± 0.16
+NFWfield
+−40
+2.86 ± 0.21
+-
+1.516 ± 0.086
+log cvir = 2.91 ± 0.09
+1.469 ± 0.046
+PLfield+PM
+−41
+-
+1.82 ± 0.45
+1.241 ± 0.089
+γ = 2.202 ± 0.055
+0.983 ± 0.084
+NFWCDM,field
+−75
+4.04 ± 0.27
+-
+1.226 ± 0.039
+log cvir = 2.18 ± 0.04
+0.883 ± 0.028
+11
+
+Figures
+20
+90
+200
+푅[pc]
+0.5
+1.2
+2.0
+푀cyl[106푀⊙]
+UD+PM, SER+PM
+bPL+PM
+PLU+PM
+bPL
+PJ+PM
+Figure 1: The cylindrical mass profile (Mcyl) for the six best-fitting models at z = zlens. The
+vertical lines represent the 20 and 90 pc radii, which is also where the different models most closely
+agree with each other. The horizontal lines are the corresponding values of Mcyl for the uniform disk
+and point mass (UD+PM) model. In the legend, models appear in order of decreasing Bayes factor.
+Note that the top two models, a uniform disk with a point mass and a S´ersic profile with a point
+mass (denoted UD+PM and SER+PM, respectively), are plotted as a single curve and uncertainty
+band since the differences between them are too small to be easily distinguished at this plotting scale.
+Also shown are the cylindrical mass profiles for a broken power-law with a point mass (bPL+PM), a
+Plummer sphere with a point mass (PLU+PM), a broken power-law (bPL) and a pseudo-Jaffe with a
+point mass (PJ+PM). The uncertainty bands represent the 1-σ confidence interval around the mean.
+12
+
+Extended Data
+1
+2
+3
+4
+c
+−2
+−1
+0
+1
+log 푀t[105푀⊙]
+(a)
+MW GC
+KG
+KGtd
+3
+6
+9
+12
+log 푀∗[푀⊙]
+0.0
+1.5
+3.0
+4.5
+log 푅h[pc]
+(b)
+Calura+22
+Mestric+22
+Norris+14
+Norris+14 dSph
+Wang+23
+UD+PM
+SER
+KG
+Extended Data Figure 1: Comparison with known stellar systems. Panel (a): Mass and
+concentration for the GCs in the Milky Way [black circles, 47] and for the KGtd and KG models of
+detection V (coloured points, mean value and 1-σ uncertainty). Panel (b): relation between stellar
+mass and effective radius from observations of different types of objects: dSph galaxies at z = 0
+[green diamonds, 48], strongly lensed star-forming clumps at z = 2 to 6 [gray stars, 49], eUCDs in
+the Virgo cluster [pink squares, 44], dEs, dS0s, nuclear star clusters, GCs, UCDs, cEs and YMCs at
+z = 0 [coral crosses, 48]. The yellow diamonds represent simulated star-forming stellar clusters at
+z ∼6. The green, red and black dots are detection V when modelled with a S´ersic profile of index
+n ∼7, a King profile and a S´ersic profile of index n →0 with a point-mass, respectively.
+13
+
+10
+20
+40
+80
+푉max [km/s]
+0.01
+0.1
+1
+10
+100
+푟max [kpc]
+NFW
+NFWCDM,field
+NFWCDM
+5
+4
+3
+2
+1
+0
+−1
+−2
+−3
+−4
+log(푑2푁cdm/푑ln 푉max/푑ln 푟max)
+Extended Data Figure 2: Comparison with CDM predictions. The contours represent
+the number density of CDM subhaloes with Msub > 105h−1M⊙. These were obtained using the
+SASHIMI-C semi-analytical subhalo model [50, 51] assuming a host redshift and mass of zh = 0.881
+and Mh = 1012M⊙. The coloured crosses show the Vmax and rmax mean values and 1-σ uncertainties
+inferred for different models of the detected object: an NFW profile with free concentration (NFW,
+∆ln E = −44), an NFW halo with concentration drawn from the mass-concentration relation in [28]
+(NFWCDM,field, ∆ln E = −75) and an NFW subhalo with concentration drawn from [29] (NFWCDM,
+∆ln E = −147).
+14
+
+−2.5
+0.0
+2.5
+log 푅[kpc]
+0
+1
+log 푉c[km/s]
+log 푟m= -0.23, log 푣m= 0.68
+log 푟m= 0.16, log 푣m= 0.97
+log 푟m= 0.57, log 푣m= 1.29
+UD+PM
+Extended Data Figure 3: Comparison with SIDM predictions. Projected “circular veloc-
+ity” versus projected radius for different SIDM haloes (solid lines), for their CDM NFW analogues
+(dashed-dotted lines) and for our best-fit model, a uniform disk with a point mass (UD+PM). The
+vertical and horizontal lines represent the 90 pc radius at which all models for the detected object
+agree most closely, and the corresponding circular velocity. The NFW profiles are labelled according
+to their log values of Vmax and rmax. The uncertainty band in the UD+PM curve represent the 1-σ
+error around the mean value.
+Extended
+Data
+Table
+1:
+Macro-model
+parameters
+Inferred
+macro-model
+param-
+eters, including the mass and
+position of detection A, for the
+best-fit case where detection V
+is modelled as a uniform disk
+with a point-mass (UD+PM).
+κ0
+0.622 ± 0.003
+θ [deg]
+−18.6 ± 0.2
+f
+0.811 ± 0.002
+x [arcsec]
+−0.1234 ± 0.0003
+y [arcsec]
+−0.1187 ± 0.0004
+γ
+1.747 ± 0.006
+Γ
+0.0494 ± 0.0008
+Γθ [deg]
+80.5 ± 0.2
+a3
+−0.0046 ± 0.0003
+b3
+0.0025 ± 0.0002
+a4
+−0.0004 ± 0.0001
+b4
+−0.0044 ± 0.0002
+Mt,A [107M⊙]
+7.83 ± 1.13
+xA [arcsec]
+−0.123 ± 0.001
+yA [arcsec]
+0.456± 0.004
+15
+
+Supplementary Information
+Comparison with dark matter models
+We have tested 23 models for the mass density profiles of detection V. Here, we discuss in more
+detail the implications of its inferred structure for the nature of dark matter, assuming that it is
+a dark matter-dominated object. Given the area of sky probed by the data, Powell et al. [19] have
+estimated the probability of detecting at least one subhalo with a mass between 106 M⊙and 107 M⊙
+to be 0.65 and 0.14, for CDM and for WDM with mwdm = 4.6 keV, respectively. Hence, detecting
+such an object is not a priori unlikely. However, we find that in CDM or WDM models, its predicted
+structure is incompatible with that inferred for our VLBI detection (see Extended Data Figure 2).
+The NFWfield halo has a fitted concentration of log cvir = 2.91 ± 0.09. A CDM NFW halo with
+a mass and redshift consistent with our analysis (Mvir ∼2.9 × 106M⊙and z ∼1.4) is expected
+to have a virial concentration of log cvir = 1.10 ± 0.15 [28] or log cvir = 1.04 ± 0.09 [52], depending
+on the assumed concentration-mass relation. Hence, the mean log inferred value is 10 or 14σ larger
+than the median of the lognormal distributions predicted by N-body simulations; here σ is the sum
+in quadrature of the uncertainty on the inferred value and the scatter in the lognormal relations.
+Similarly, the NFW subhalo model has a log cv = 7.25 ± 0.17, which is 20σ larger than the median
+value of log cv = 3.90 ± 0.02 [29] predicted for a subhalo with a peak circular velocity of Vmax = 7.98
+km s−1 and peak radius rmax = 24 pc at z = 0.881.
+To quantify the statistical level at which the CDM model is incompatible with the data, we
+consider two extra models, NFWCDM,field and NFWCDM. The former has a free redshift and cvir
+drawn from a lognormal distribution with median and scatter taken from numerical simulations
+[specifically from ref. 28]. The second model assumes the perturber to be at the same redshift as the
+lens, and its rmax is drawn from a lognormal distribution with median and scatter taken from [29]. The
+NFWCDM,field model prefers a halo at z = 0.883 ± 0.028 (this is consistent with the lens redshift within
+uncertainties) with Mvir = (4.04 ± 0.27) ×106M⊙and log cvir = 2.18 ± 0.04, but with ∆ln E = −75.
+The subhalo model NFWCDM gives a best fit for a subhalo with Mmax = (8.13 ± 0.27) × 105M⊙
+within rmax = 85.0 ± 5.7 pc, but with ∆ln E = −147. In both cases, the inferred concentrations
+are very far out in the high-concentration tail of the predicted distributions, leading to the models
+being very strongly disfavoured, at a level between 12 and 17σ. We note that the relatively low
+redshift inferred for NFWCDM,field is due to a combination of the redshift dependence of the mass
+concentration relation and the fact that most of the prior volume is at relatively low concentration
+values; that is, perturbers at lower redshift can provide a similar lensing effect to higher redshift ones
+for a smaller and hence more probable concentration (Tajalli et al. in prep.).
+Once a point mass is added to the NFW model, we infer smaller concentrations for the extended
+component, log cV = 5.36 ± 0.20 at z ≡zlens and log cvir = 1.69 ± 0.08 at z = 0.925 ± 0.059. These
+values are nominally 6 and 3σ larger than the predicted values for dark-matter-only objects of the
+same mass and redshift, but a direct comparison to such predictions is not appropriate. This is
+because a central black hole would substantially increase the concentration of a dark matter halo,
+reducing or eliminating the conflict with our observational data, and more importantly, because our
+inferred black hole masses are much larger than is plausible in CDM haloes of such low mass, which,
+in addition, are not even expected to form stars. Ultimately, however, all variations of the NFW
+models are highly disfavoured by the data when compared to the best-fitting UD+PM model. Hence,
+we conclude that if our detection is confirmed to be dark-matter dominated, it will rule out CDM
+at a statistical level between 8 and 17σ, and WDM with even higher significance, increasing with
+decreasing particle mass.
+Existing gravothermal fluid models [e.g. 11], semi-analytical models [e.g. 30, 53] and N-body sim-
+ulations [e.g. 7] indicate that SIDM haloes can have density profiles with super-isothermal slopes
+in their inner regions once they are deep in the core collapse phase of their evolution. To inves-
+tigate whether the properties of detection V are consistent with SIDM expectations, we focus on
+the gravothermal fluid model by ref. [11]. Specifically, we fit the mass density profile at the latest
+available time for their n = 3.7 model (their Figure E1) and derive from it the corresponding pro-
+jected “circular velocity” profile, defined as Vc(x)/Vmax = 0.61
+p
+Mcyl(x)/(ρsr3s x), with x = R/rs.
+Here ρs, rs and Vmax should be understood to be the parameters of the NFW halo in the absence
+of dark-matter interactions. Since fluid models, such as the one considered here, follow the evolu-
+tion of idealised haloes decoupled from their cosmological context, these NFW equivalent parameters
+are independent of time. This is in contrast to “real” CDM haloes that grow substantially in time
+16
+
+through accretion and merging. However, we know of no cosmological SIDM simulations with spa-
+tial resolution adequate for comparison with the VLBI data. Hence, we cannot determine how the
+structure of an SIDM halo with mass as small as detection V has been affected by the fact that it
+has assembled progressively with time rather than being present, effectively in isolation, since some
+early epoch. We therefore take Vmax and rmax (equivalently ρs and rs) to be the values for a z =
+0.881 CDM analogue, which we assume to have evolved in isolation for the Hubble time at redshift z.
+This is likely to overestimate the structure modification due to self-interactions, so the cross-sections
+needed to match the observation can be taken as lower limits on those needed in a more realistic
+halo assembly model.
+Our best-fitting model, UD+PM, is most robustly constrained at a radius of 90 pc, with
+Vc(90 pc) = 7.47 ± 0.12 km s−1. Extended Data Figure 3 shows circular velocity profiles for SIDM
+haloes with differing masses, together with those of their CDM analogues. The mass-concentration
+relation of the latter is assumed to be given by the median estimated by ref. [28] at z = 0.881. We
+find that an SIDM profile will have Vc at 90 pc matching the observed value if its CDM analogue
+has Vmax = 4.80 km s−1 and rmax = 0.60 kpc. Assuming this halo has been evolving for the age of
+the Universe at z = 0.881 and adopting the normalising time-scale by ref. [11] gives a lower limit
+on the effective cross-section of σc,0/mdm = 796 cm2 g−1. We caution, however, that this number is
+proportional to V −3
+maxr2
+max and so is very sensitive to the assumed Vmax–rmax relation and its scatter.
+Looking more closely at Extended Data Figure 3, it can be seen that the theoretical SIDM profile
+is not a good match to that inferred from the observations; its mean slope over the observationally
+well-determined range is significantly shallower. Soon after the time shown, the SIDM model will
+form a black hole, which will then grow rapidly through Bondi accretion, potentially reaching masses
+similar to that of the central component of our UD+PM model. Unfortunately, however, there are
+no reliable calculations of this initial black hole growth phase, and so, no detailed predictions of the
+post-collapse Mcyl(R) that we can compare with the data. The discrepancy in slope between our
+observations and the predictions from ref. [11] may be related to the fact that their profile is that of
+an idealised isolated SIDM halo that is still in the long-mean-free-path stage of its evolution. Gad-
+Nasr et al. [54] have simulated even later (but still pre-collapse) phases, where the inner regions are
+deep into the short-mean-free-path regime. Their work offers some indication that it may be possible
+to achieve profile shapes similar to those required observationally for appropriately chosen velocity-
+dependent cross-sections. Verifying this must await simulations, which can follow evolution through
+black hole formation and the subsequent Bondi accretion phase. Only then will it be possible to tell
+whether objects with the structure observed for detection V can form naturally in a SIDM-dominated
+Universe, and, if so, what parameters this requires for the scattering cross-section.
+Comparison with GCs and UCDs
+In the mass range relevant for our main lens, the number of globular clusters (GCs) in a galaxy is
+expected to be significant and, in some cases, comparable to the number of dark matter subhaloes and
+field haloes [55]. The lens galaxy in the gravitational lens system JVAS B1938+666 is an early-type
+that has a stellar mass within the Einstein radius of 4.7×1010M⊙[15], which implies a total number
+of GCs around 250 [55]. Assuming that the spatial density of the GCs follows a S´ersic profile with
+the same index and effective radius as the host galaxy [56] and adopting the mass function by Jord´an
+et al. [57], we estimate a density of about 100 GCs per square arcsec in an annulus of 5 milliarcseconds
+around the lensed images. As a comparison, the expected number density of subhaloes within the
+same area and between (106 to 109M⊙) is (9.46 ± 0.04) × 105 f−1
+sub arcsec−2 or (1.135 ± 0.005) × 104
+per square arcsec for a dark matter fraction in substructure of 0.012 [58], where the error reflects
+the uncertainty on the total lens mass. Given the lens and source redshifts, field haloes are expected
+to be roughly an order of magnitude more numerous [59]. Only a fraction of haloes and subhaloes
+are expected to core-collapse and so be detectable through their lensing effect. Hence, the relative
+probability of detecting a dark matter halo or a GC and an ultracompact dwarf (UCD) will depend
+on the details of the dark-matter model, on the as-yet unknown fraction of dark matter in subhaloes,
+as well as on the exact sensitivity of the data to the presence of each population.
+The KG models we use to describe typical GCs are all strongly disfavoured. Those highest in
+the ranking are KG∞and KG, which have a very similar ∆ln E of −52 and −53, respectively. The
+characteristics of these two models that are best constrained are Mcyl,90 ≃106 M⊙and rc ≃10
+pc. Although rare, Milky Way GCs exhibiting similar properties exist, the closest example being
+NGC 2419, a GC located in the distant Galactic halo [60]. In fact, according to the Baumgardt
+17
+
+catalogue of Milky Way GCs, NGC 2419 has a current mass of ∼8 × 105 M⊙(and an initial mass,
+decreased by internal dynamical processes, of 1.4 × 106 M⊙) and a core radius of 8.3 pc. The KGtd
+model is even more strongly disfavoured, and has a concentration that is very small for a GC of
+its mass (see Extended Data Figure 1, panel (a)). Massive clusters tend to have shorter internal
+dynamical timescales ([see e.g., 43]), which favours evolution of the cluster structure towards higher
+concentration (as shown by the trend in panel (a) of Extended Data Figure 1). To be this massive yet
+with such low concentration, a cluster would have to be born already extended [lower stellar density
+implies longer dynamical timescales, 61]. The closest example to this case is once again NGC 2419,
+which has the longest relaxation time at the half-light radius [43] among all Milky Way GCs. Our
+KGtd model is even less concentrated than this exceptional cluster.
+It is worth noting that a recent exploration of resolved Milky Way GCs has confirmed that
+the structural parameters recovered with the unprecedentedly deep Euclid photometry are in good
+agreement with previous studies based on brighter, more massive stars. Even including stars with a
+mass as low as 0.16 M⊙, deviations from standard King models only become mildly relevant in the
+outermost regions, close to the cluster tidal radius [62]. This can affect the size of the tidal radius
+only by up to 20%. Given all these considerations and the fact that the KGtd and KG models are
+both strongly disfavoured by the data (although at very different levels), we deem it highly unlikely
+that the object under study is a GC, even if its recovered properties are not completely out of the
+range of those observed in the Milky Way.
+UCDs were discovered in the early 2000s [31, 63, 64] as a new class of object whose properties lie
+between those of GCs and dwarf galaxies: their effective radii span an approximate range between 10
+and 100 pc, they have stellar masses between 106 and 108 M⊙, and typical luminosities of L ∼107L⊙
+[e.g. 48, 65–67]. They are some of the most compact stellar systems currently known, and even
+though they were initially discovered in galaxy clusters, they have since been observed in lower-
+density environments also [68]. Different mechanisms have been proposed for the formation of different
+subgroups of UCDs [e.g. 68–70]. According to one of these scenarios, some UCDs arise from the tidal
+stripping of dwarf galaxies; what is observed today is then the remnant stellar core of the parent
+object [e.g. 64, 71–75]. This hypothesis is supported by observations in the local Universe of UCDs
+with extended envelopes (eUCDs) and tidal features, as well as with a central super-massive black
+hole. Single-component profiles, such as a King, a S´ersic or a de Vaucouleurs profile, describe well the
+light distribution of regular UCDs. However, in the case of eUCDs, they assume extreme parameters,
+such as poorly bounded tidal radii and very large concentrations (∼3) for a King profile, and large
+indices of around 8 for a S´ersic profile [44]. This behaviour is similar to that displayed by our KG
+and SER models. As shown in panel (b) of Extended Data Figure 1, if we assume that the total mass
+of the SER model is in stars, the object under study has a size and mass which lie on the edge of
+the distribution of these properties for eUCDs in the Virgo Cluster.
+Our profile modelling for detection V strongly supports an additional unresolved central com-
+ponent, however, and such a structure is much more compatible with the properties of a subset of
+UCDs that contain a compact nuclear star cluster (NSC). For example, our top model in the rank-
+ing (UD+PM) has a mass and a size entirely consistent with the nucleated UCD population in the
+Virgo cluster (see the black symbol in panel (b) of Extended Data Figure 1). Moreover, the inferred
+ratio between the masses of the two components is consistent with observations of the inner regions
+of at least some UCDs hosting a NSC [76]. The starkest inconsistency between the properties of our
+favoured model and those observed in UCDs is the sharp mass cut-off beyond 90 pc, as shown in panel
+(a) of Supplementary Figure 1. This is challenging on astrophysical grounds, but could be due to the
+limitations of the macro-model for the main lens on these small angular scales, or to some unmodelled
+line-of-sight process affecting the radio data. The latter seems less likely given the observed surface
+brightness distribution of the gravitational arc. UCDs and eUCDs have so far been observed only
+within galaxy clusters, which may also disfavour this interpretation. Ultimately, only a meaningful
+limit on the luminosity of detection V could provide a more definitive indication of its nature. If no
+stars were to be detected, it cannot be a UCD, since such objects are gravitationally dominated by
+their stars. However, this is beyond the reach of current optical and near-IR observing facilities.
+Cylindrical mass profile
+Supplementary Figure 1 displays the cylindrical mass profiles for most tested models.
+18
+
+Posterior distributions
+Supplementary Figures 2 to 24 display the posterior distribution for the parameters of all the mass
+density profiles tested for detection V. Note that in most of these plots, we use the projected mass
+within 90 pc as the amplitude parameter because it is very well constrained and almost independent
+of the other parameters.
+19
+
+20
+90
+200
+푅[pc]
+0.5
+1.2
+2.0
+푀cyl[106푀⊙]
+(a)
+UD+PM
+SER
+20
+90
+200
+푅[pc]
+0.5
+1.2
+2.0
+푀cyl[106푀⊙]
+(b)
+PJ+PM
+PJ
+20
+90
+200
+푅[pc]
+0.5
+1.2
+2.0
+푀cyl[106푀⊙]
+(c)
+NFW+PM
+NFWfield+PM
+NFW
+NFWfield,CDM
+NFWCDM
+20
+90
+200
+푅[pc]
+0.5
+1.2
+2.0
+푀cyl[106푀⊙]
+(d)
+bPL+PM
+bPL
+PL
+PL+PM
+ePL+PM
+20
+90
+200
+푅[pc]
+0.5
+1.2
+2.0
+푀cyl[106푀⊙]
+(e)
+KG∞
+KGtd
+20
+90
+200
+푅[pc]
+0.5
+1.2
+2.0
+푀cyl[106푀⊙]
+(f)
+PLfield
+NFWfield
+PLfield+PM
+Supplementary Figure 1: Cylindrical mass profiles. Panel (a): cylindrical mass profiles for the
+uniform disk plus point mass and S´ersic models. Panel (b): cylindrical mass profiles for the Pseudo-
+Jaffe models. Panel (c): cylindrical mass profiles for the NFW models with a redshift consistent
+with that of the main lens. Panel (d): cylindrical mass profiles for the power-law models. Panel
+(e): cylindrical mass profiles for the King models. We do not plot the KG model because it is
+indistinguishable from the KG∞one at this plotting scale. Panel (f): cylindrical mass profiles for
+the profiles with the redshift as a free parameter. In all panels, the vertical lines represent the 20
+and 90 pc radii, which are also where the different models agree most closely. The horizontal lines
+are the corresponding values of Mcyl for the UD+PM model. In the legends, models appear in order
+of decreasing Bayes factor. The uncertainty bands represent the 1-σ confidence interval around the
+mean.
+20
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+4.0
+4.5
+5.0
+푀PM[105푀⊙]
+90
+100
+110
+푅e[pc]
+0.0852
+0.0855
+0.0858
+푦[arcsec]
+0.3159
+0.3160
+0.3161
+푥[arcsec]
+0.3159
+0.3160
+0.3161
+푥[arcsec]
+0.0852
+0.0855
+0.0858
+푦[arcsec]
+90
+100
+110
+푅e[pc]
+4
+5
+푀PM[105푀⊙]
+UD+PM
+Supplementary Figure 2: Posterior distributions for the parameters of the uniform disk
+plus point-mass model. The contours represent the 1- and 2-σ confidence regions.
+21
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+4.0
+4.5
+푀PM[105푀⊙]
+90
+100
+110
+푅e[pc]
+0.0
+0.1
+0.2
+푛
+0.0851
+0.0855
+0.0859
+푦[arcsec]
+0.3159
+0.3160
+0.3161
+푥[arcsec]
+0.3159
+0.3160
+0.3161
+푥[arcsec]
+0.0852
+0.0855
+0.0858
+푦[arcsec]
+0.0
+0.1
+0.2
+푛
+90
+100
+110
+푅e[pc]
+4.0
+4.5
+푀PM[105푀⊙]
+SER+PM
+Supplementary Figure 3: Posterior distributions for the parameters of the S´ersic plus
+point-mass model. The contours represent the 1- and 2-σ confidence regions.
+22
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+200
+400
+600
+푅e[pc]
+6
+8
+10
+푛
+0.0855
+0.0860
+0.0865
+푦[arcsec]
+0.31545
+0.31570
+0.31595
+푥[arcsec]
+0.3156
+0.3158
+푥[arcsec]
+0.0855
+0.0860
+0.0865
+푦[arcsec]
+6
+8
+10
+푛
+200
+400
+600
+푅e[pc]
+SER
+Supplementary Figure 4: Posterior distributions for the parameters of the S´ersic model.
+The contours represent the 1- and 2-σ confidence regions.
+23
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+3
+4
+푀PM[105푀⊙]
+100
+130
+160
+푟s[pc]
+0.0853
+0.0856
+0.0859
+푦[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.0853
+0.0856
+0.0859
+푦[arcsec]
+100
+130
+160
+푟s[pc]
+3
+4
+푀PM[105푀⊙]
+PLU+PM
+Supplementary Figure 5: Posterior distributions for the parameters of the Plummer
+plus point-mass model. The contours represent the 1- and 2-σ confidence regions.
+24
+
+1.1
+1.2
+푀cyl,90[106푀⊙]
+1
+2
+3
+푀PM[105푀⊙]
+200
+400
+푟t[pc]
+0.0852
+0.0856
+0.0860
+푦[arcsec]
+0.3156
+0.3158
+0.3160
+푥[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.0852
+0.0856
+0.0860
+푦[arcsec]
+200
+400
+푟t[pc]
+1
+2
+3
+푀PM[105푀⊙]
+PJ+PM
+Supplementary Figure 6: Posterior distributions for the parameters of the Pseudo-Jaffe
+plus point-mass model. The contours represent the 1- and 2-σ confidence regions.
+25
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+100
+150
+200
+푟t[pc]
+0.0860
+0.0865
+푦[arcsec]
+0.3154
+0.3156
+0.3158
+푥[arcsec]
+0.3154
+0.3156
+0.3158
+푥[arcsec]
+0.0860
+0.0865
+푦[arcsec]
+100
+150
+200
+푟t[pc]
+PJ
+Supplementary Figure 7: Posterior distributions for the parameters of the Pseudo-Jaffe
+model. The contours represent the 1- and 2-σ confidence regions.
+26
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+3
+4
+푀PM[105푀⊙]
+10
+20
+푡2
+0.2
+0.4
+0.6
+푡1
+140
+160
+푟b[pc]
+0.0853
+0.0856
+0.0859
+푦[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.0853
+0.0856
+푦[arcsec]
+140
+160
+푟b[pc]
+0.2
+0.4
+0.6
+푡1
+10
+20
+푡2
+3
+4
+푀PM[105푀⊙]
+bPL+PM
+Supplementary Figure 8: Posterior distributions for the parameters of the broken power-
+law plus point-mass model. The contours represent the 1- and 2-σ confidence regions.
+27
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+10
+20
+푡2
+1.2
+1.3
+1.4
+푡1
+150
+200
+250
+푟b[pc]
+0.0855
+0.0860
+푦[arcsec]
+0.3156
+0.3158
+푥[arcsec]
+0.3156
+0.3158
+푥[arcsec]
+0.0855
+0.0860
+푦[arcsec]
+150
+200
+250
+푟b[pc]
+1.2
+1.3
+1.4
+푡1
+10
+20
+푡2
+bPL
+Supplementary Figure 9: Posterior distributions for the parameters of the broken power-
+law model. The contours represent the 1- and 2-σ confidence regions.
+28
+
+1.1
+1.2
+푀cyl,90[106푀⊙]
+1
+2
+3
+푀PM[105푀⊙]
+2.0
+2.2
+훾
+0.0852
+0.0856
+0.0860
+푦[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.0852
+0.0856
+0.0860
+푦[arcsec]
+2.0
+2.2
+훾
+1
+2
+3
+푀PM[105푀⊙]
+PL+PM
+Supplementary Figure 10: Posterior distributions for the parameters of the power-law
+plus point-mass model. The contours represent the 1- and 2-σ confidence regions.
+29
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+1
+2
+3
+푀PM[105푀⊙]
+2.0
+2.2
+훾
+0.2
+0.6
+1.0
+푞
+70
+100
+130
+휃[deg]
+0.0855
+0.0860
+0.0865
+푦[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.0855
+0.0860
+푦[arcsec]
+70
+100
+130
+휃[deg]
+0.2
+0.6
+1.0
+푞
+2.0
+2.2
+훾
+1
+2
+3
+푀PM[105푀⊙]
+ePL+PM
+Supplementary Figure 11: Posterior distributions for the parameters of the elliptical
+power-law plus point-mass model. The contours represent the 1- and 2-σ confidence regions.
+30
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+2.3
+2.4
+훾
+0.0855
+0.0860
+푦[arcsec]
+0.3156
+0.3158
+0.3160
+푥[arcsec]
+0.3156
+0.3158
+0.3160
+푥[arcsec]
+0.0855
+0.0860
+푦[arcsec]
+2.3
+2.4
+훾
+PL
+Supplementary Figure 12: Posterior distributions for the parameters of the power-law
+model. The contours represent the 1- and 2-σ confidence regions.
+31
+
+1.0
+1.2
+1.4
+푀cyl,90[106푀⊙]
+1
+2
+3
+푀PM[105푀⊙]
+0.8
+1.0
+1.2
+푧
+2.1
+2.2
+2.3
+훾
+0.0852
+0.0856
+0.0860
+푦[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.0852
+0.0856
+0.0860
+푦[arcsec]
+2.2
+2.4
+훾
+0.8
+1.0
+1.2
+푧
+1
+2
+3
+푀PM[105푀⊙]
+PLﬁeld+PM
+Supplementary Figure 13: Posterior distributions for the parameters of the free-redshift
+power-law plus point mass model. The contours represent the 1- and 2-σ confidence regions.
+32
+
+1.0
+1.5
+2.0
+푀cyl,90[106푀⊙]
+1.0
+1.4
+1.8
+푧
+2.3
+2.4
+2.5
+훾
+0.0850
+0.0855
+0.0860
+푦[arcsec]
+0.3157
+0.3160
+0.3163
+푥[arcsec]
+0.3157
+0.3160
+0.3163
+푥[arcsec]
+0.0850
+0.0855
+0.0860
+푦[arcsec]
+2.3
+2.4
+2.5
+훾
+1.0
+1.4
+1.8
+푧
+PLﬁeld
+Supplementary Figure 14: Posterior distributions for the parameters of the free-redshift
+power-law model. The contours represent the 1- and 2-σ confidence regions.
+33
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+2
+3
+4
+푀PM[105푀⊙]
+100
+200
+푟max[pc]
+0.0853
+0.0856
+0.0859
+푦[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.0853
+0.0856
+0.0859
+푦[arcsec]
+100
+200
+푟max[pc]
+2
+3
+4
+푀PM[105푀⊙]
+NFW+PM
+Supplementary Figure 15: Posterior distributions for the parameters of the NFW plus
+point mass model. The contours represent the 1- and 2-σ confidence regions.
+34
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+20
+30
+푟max[pc]
+0.0855
+0.0860
+0.0865
+푦[arcsec]
+0.3154
+0.3156
+0.3158
+푥[arcsec]
+0.3154
+0.3156
+0.3158
+푥[arcsec]
+0.0855
+0.0860
+0.0865
+푦[arcsec]
+10
+20
+30
+푟max[pc]
+NFW
+Supplementary Figure 16: Posterior distributions for the parameters of the NFW model.
+The contours represent the 1- and 2-σ confidence regions.
+35
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+80
+100
+푟max[pc]
+0.0842
+0.0846
+0.0850
+푦[arcsec]
+0.3150
+0.3155
+푥[arcsec]
+0.3150
+0.3155
+푥[arcsec]
+0.0842
+0.0846
+0.0850
+푦[arcsec]
+80
+100
+푟max[pc]
+NFWCDM
+Supplementary Figure 17: Posterior distributions for the parameters of the NFWCDM
+model. The contours represent the 1- and 2-σ confidence regions. The prior on rmax is informed by
+CDM simulations.
+36
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+2
+3
+4
+푀PM[105푀⊙]
+1.4
+1.6
+1.8
+log 푐vir
+0.8
+1.0
+푧
+0.0854
+0.0856
+0.0858
+푦[arcsec]
+0.3158
+0.3159
+0.3160
+푥[arcsec]
+0.3158
+0.3160
+푥[arcsec]
+0.0853
+0.0856
+0.0859
+푦[arcsec]
+0.8
+1.0
+푧
+1.4
+1.6
+1.8
+log 푐vir
+2
+3
+4
+푀PM[105푀⊙]
+NFWﬁeld+PM
+Supplementary Figure 18: Posterior distributions for the parameters of the free-redshift
+NFW plus point mass model. The contours represent the 1- and 2-σ confidence regions.
+37
+
+1.4
+1.6
+1.8
+푀cyl,90[106푀⊙]
+1.4
+1.5
+1.6
+푧
+2.7
+2.9
+3.1
+log 푐vir
+0.085
+0.086
+푦[arcsec]
+0.3160
+0.3162
+푥[arcsec]
+0.3160
+0.3162
+푥[arcsec]
+0.085
+0.086
+푦[arcsec]
+2.7
+2.9
+3.1
+log 푐vir
+1.4
+1.5
+1.6
+푧
+NFWﬁeld
+Supplementary Figure 19: Posterior distributions for the parameters of the free-redshift
+NFW model. The contours represent the 1- and 2-σ confidence regions.
+38
+
+1.1
+1.2
+1.3
+푀cyl,90[106푀⊙]
+0.8
+0.9
+푧
+2.1
+2.2
+2.3
+log 푐vir
+0.0860
+0.0864
+0.0868
+푦[arcsec]
+0.3154
+0.3156
+0.3158
+푥[arcsec]
+0.3154
+0.3156
+0.3158
+푥[arcsec]
+0.0860
+0.0864
+0.0868
+푦[arcsec]
+2.1
+2.2
+2.3
+log 푐vir
+0.8
+0.9
+푧
+NFWCDM,ﬁeld
+Supplementary Figure 20: Posterior distributions for the parameters of the free-redshift
+NFWCDM model. The contours represent the 1- and 2-σ confidence regions. The prior on the
+concentration is informed by CDM simulations.
+39
+
+1.0
+1.2
+푀cyl,90[106푀⊙]
+7
+10
+13
+푟c[pc]
+0.086
+0.087
+푦[arcsec]
+0.3154
+0.3156
+0.3158
+푥[arcsec]
+0.3154
+0.3156
+0.3158
+푥[arcsec]
+0.0855
+0.0860
+0.0865
+푦[arcsec]
+7
+10
+13
+푟c[pc]
+KG∞
+Supplementary Figure 21: Posterior distributions for the parameters of the KG∞model.
+The contours represent the 1- and 2-σ confidence regions. The truncation radius is assumed to
+rt →∞.
+40
+
+1.0
+1.2
+푀cyl,90[106푀⊙]
+7
+10
+13
+푟c[pc]
+0
+105
+푟t[pc]
+0.086
+0.087
+푦[arcsec]
+0.3154
+0.3156
+0.3158
+푥[arcsec]
+0.3154
+0.3156
+0.3158
+푥[arcsec]
+0.0855
+0.0860
+0.0865
+푦[arcsec]
+0
+50000
+푟t[pc]
+7
+10
+13
+푟c[pc]
+KG
+Supplementary Figure 22: Posterior distributions for the parameters of the KG model.
+The contours represent the 1- and 2-σ confidence regions.
+41
+
+0.8
+0.9
+1.0
+푀cyl,90[106푀⊙]
+0
+10
+20
+푟c[pc]
+40
+42
+푟t[pc]
+0.085
+0.086
+푦[arcsec]
+0.3150
+0.3155
+0.3160
+푥[arcsec]
+0.3155
+0.3160
+푥[arcsec]
+0.085
+0.086
+푦[arcsec]
+40
+42
+푟t[pc]
+0
+10
+20
+푟c[pc]
+KGtd
+Supplementary Figure 23: Posterior distributions for the parameters of the KGtd model.
+The contours represent the 1- and 2-σ confidence regions. The truncation radius is assumed to be
+the same as the tidal radius.
+42
+
+1.4
+1.6
+푀t[푀⊙]
+×106
+0.081
+0.082
+푦[arcsec]
+0.310
+0.311
+0.312
+푥[arcsec]
+0.310
+0.311
+0.312
+푥[arcsec]
+0.081
+0.082
+푦[arcsec]
+PM
+Supplementary Figure 24: Posterior distributions for the parameters of the point mass
+model. The contours represent the 1- and 2-σ confidence regions.
+43
+
+References
+[1] Springel, V., et al.: The Aquarius Project: the subhaloes of galactic haloes. Mon. Not. R. Astron.
+Soc. 391(4), 1685–1711 (2008)
+[2] Lovell, M.R., et al.: The haloes of bright satellite galaxies in a warm dark matter universe. Mon.
+Not. R. Astron. Soc. 420(3), 2318–2324 (2012)
+[3] Lovell, M.R.: The halo mass function in alternative dark matter models. Mon. Not. R. Astron.
+Soc. 493(1), 11–15 (2020)
+[4] Kahlhoefer, F., Kaplinghat, M., Slatyer, T.R., Wu, C.-L.: Diversity in density profiles of self-
+interacting dark matter satellite halos. J. Cosmol. Astropart. Phys. 2019(12), 010–023 (2019)
+[5] Zavala, J., Lovell, M.R., Vogelsberger, M., Burger, J.D.: Diverse dark matter density at sub-
+kiloparsec scales in Milky Way satellites: Implications for the nature of dark matter. Phys. Rev.
+D 100(6), 063007 (2019)
+[6] Nishikawa, H., Boddy, K.K., Kaplinghat, M.: Accelerated core collapse in tidally stripped self-
+interacting dark matter halos. Phys. Rev. D 101(6), 063009 (2020)
+[7] Turner, H.C., Lovell, M.R., Zavala, J., Vogelsberger, M.: The onset of gravothermal core collapse
+in velocity-dependent self-interacting dark matter subhaloes. Mon. Not. R. Astron. Soc. 505(4),
+5327–5339 (2021)
+[8] Zeng, Z.C., et al.: Core-collapse, evaporation, and tidal effects: the life story of a self-interacting
+dark matter subhalo. Mon. Not. R. Astron. Soc. 513(4), 4845–4868 (2022)
+[9] Lynden-Bell, D., Wood, R.: The gravo-thermal catastrophe in isothermal spheres and the onset
+of red-giant structure for stellar systems. Mon. Not. R. Astron. Soc. 138, 495–525 (1968)
+[10] Balberg, S., Shapiro, S.L., Inagaki, S.: Self-Interacting Dark Matter Halos and the Gravothermal
+Catastrophe. Astrophys. J. 568(2), 475–487 (2002)
+[11] Outmezguine, N.J., Boddy, K.K., Gad-Nasr, S., Kaplinghat, M., Sagunski, L.: Universal
+gravothermal evolution of isolated self-interacting dark matter halos for velocity-dependent
+cross-sections. Mon. Not. R. Astron. Soc. 523(3), 4786–4800 (2023)
+[12] King, L.J., et al.: Multifrequency radio observations of the gravitational lens system B1938+666.
+Mon. Not. R. Astron. Soc. 289(2), 450–456 (1997)
+[13] King, L.J., et al.: A complete infrared Einstein ring in the gravitational lens system B1938+666.
+Mon. Not. R. Astron. Soc. 295, 41–44 (1998)
+[14] Riechers, D.A.: Molecular Gas in Lensed z>2 Quasar Host Galaxies and the Star Formation
+Law for Galaxies with Luminous Active Galactic Nuclei. Astrophys. J. 730(2), 108–123 (2011)
+[15] Lagattuta, D.J., et al.: SHARP - I. A high-resolution multiband view of the infrared Einstein
+ring of JVAS B1938+666. Mon. Not. R. Astron. Soc. 424(4), 2800–2810 (2012)
+[16] Spingola, C., et al.: SHARP - VI. Evidence for CO (1-0) molecular gas extended on kpc-scales
+in AGN star-forming galaxies at high redshift. Mon. Not. R. Astron. Soc. 495(2), 2387–2407
+(2020)
+[17] Vegetti, S., et al.: Gravitational detection of a low-mass dark satellite galaxy at cosmological
+distance. Nature 481(7381), 341–343 (2012)
+[18] McKean, J.P., Spingola, C., Powell, D.M., Vegetti, S.: An extended and extremely thin gravita-
+tional arc from a lensed compact symmetric object at redshift 2.059. Mon. Not. R. Astron. Soc.
+544, L24–L30 (2025)
+44
+
+[19] Powell, D., et al.: A million-solar-mass object detected at a cosmological distance using
+gravitational imaging. Nat. Astron. (2025)
+[20] Koopmans, L.V.E.: Gravitational imaging of cold dark matter substructures. Mon. Not. R.
+Astron. Soc. 363(4), 1136–1144 (2005)
+[21] Vegetti, S., Koopmans, L.V.E.: Bayesian strong gravitational-lens modelling on adaptive grids:
+objective detection of mass substructure in Galaxies. Mon. Not. R. Astron. Soc. 392(3), 945–963
+(2009)
+[22] Rybak, M., McKean, J.P., Vegetti, S., Andreani, P., White, S.D.M.: ALMA imaging of SDP.81 -
+I. A pixelated reconstruction of the far-infrared continuum emission. Mon. Not. R. Astron. Soc.
+451, 40–44 (2015)
+[23] Rizzo, F., Vegetti, S., Fraternali, F., Di Teodoro, E.: A novel 3D technique to study the
+kinematics of lensed galaxies. Mon. Not. R. Astron. Soc. 481(4), 5606–5629 (2018)
+[24] Ritondale, E., Auger, M.W., Vegetti, S., McKean, J.P.: Resolving on 100 pc scales the UV-
+continuum in Lyman-α emitters between redshift 2 and 3 with gravitational lensing. Mon. Not.
+R. Astron. Soc. 482(4), 4744–4762 (2019)
+[25] Powell, D., et al.: A novel approach to visibility-space modelling of interferometric gravitational
+lens observations at high angular resolution. Mon. Not. R. Astron. Soc. 501(1), 515–530 (2021)
+[26] Ndiritu, S., Vegetti, S., Powell, D.M., McKean, J.P.: A self-consistent framework to study mag-
+netic fields with strong gravitational lensing and polarised radio sources. Mon. Not. R. Astron.
+Soc. 538(2), 671–697 (2025)
+[27] Navarro, J.F., Frenk, C.S., White, S.D.M.: The Structure of Cold Dark Matter Halos. Astrophys.
+J. 462, 563–585 (1996)
+[28] Duffy, A.R., Schaye, J., Kay, S.T., Dalla Vecchia, C.: Dark matter halo concentrations in the
+Wilkinson Microwave Anisotropy Probe year 5 cosmology. Mon. Not. R. Astron. Soc. 390(1),
+64–68 (2008)
+[29] Molin´e, ´A., et al.: ΛCDM halo substructure properties revealed with high-resolution and large-
+volume cosmological simulations. Mon. Not. R. Astron. Soc. 518(1), 157–173 (2023)
+[30] Yang, D., Nadler, E.O., Yu, H.-B., Zhong, Y.-M.: A parametric model for self-interacting dark
+matter halos. J. Cosmol. Astropart. Phys. 2024(2), 032–054 (2024)
+[31] Hilker, M., Infante, L., Vieira, G., Kissler-Patig, M., Richtler, T.: The central region of the For-
+nax cluster. II. Spectroscopy and radial velocities of member and background galaxies. Astron.
+Astrophys. Suppl. 134, 75–86 (1999)
+[32] Vegetti, S., Koopmans, L.V.E., Bolton, A., Treu, T., Gavazzi, R.: Detection of a dark
+substructure through gravitational imaging. Mon. Not. R. Astron. Soc. 408(4), 1969–1981
+(2010)
+[33] Minor, Q., Gad-Nasr, S., Kaplinghat, M., Vegetti, S.: An unexpected high concentration for the
+dark substructure in the gravitational lens SDSSJ0946+1006. Mon. Not. R. Astron. Soc. 507(2),
+1662–1683 (2021)
+[34] Despali, G., et al.: Detecting low-mass haloes with strong gravitational lensing II: constraints
+on the density profiles of two detected subhaloes. Astron. Astrophys. 699, A222–A245 (2025)
+[35] Enzi, W.J.R., Krawczyk, C.M., Ballard, D.J., Collett, T.E.: The overconcentrated dark halo in
+the strong lens SDSS J0946+1006 is a subhalo: evidence for self interacting dark matter? Mon.
+Not. R. Astron. Soc. 540, 247–263 (2025)
+[36] Tajalli, M., et al.: SHARP – IX. The dense, low-mass perturbers in B1938+666 and J0946+1006:
+45
+
+implications for cold and self-interacting dark matter. Mon. Not. R. Astron. Soc. 543(1), 540–564
+(2025)
+[37] O’Riordan, C.M., Vegetti, S.: Angular complexity in strong lens substructure detection. Mon.
+Not. R. Astron. Soc. 528(2), 1757–1768 (2024)
+[38] Seng¨ul, A.C¸., Dvorkin, C., Ostdiek, B., Tsang, A.: Substructure detection reanalysed: dark
+perturber shown to be a line-of-sight halo. Mon. Not. R. Astron. Soc. 515(3), 4391–4401 (2022)
+[39] Barkana, R.: FASTELL: Fast calculation of a family of elliptical mass gravitational lens models
+(1999)
+[40] O’Riordan, C.M., Warren, S.J., Mortlock, D.J.: Galaxy mass profiles from strong lensing - III.
+The two-dimensional broken power-law model. Mon. Not. R. Astron. Soc. 501(3), 3687–3694
+(2021)
+[41] Jaffe, W.: A simple model for the distribution of light in spherical galaxies. Mon. Not. R. Astron.
+Soc. 202, 995–999 (1983)
+[42] Bellazzini, M.: Tidal radii of globular clusters and the mass of the Milky Way. Mon. Not. R.
+Astron. Soc. 347(1), 119–124 (2004)
+[43] Harris, W.E.: A New Catalog of Globular Clusters in the Milky Way (2010).
+[44] Wang, K., et al.: An evolutionary continuum from nucleated dwarf galaxies to star clusters.
+Nature 623(7986), 296–300 (2023)
+[45] Plummer, H.C.: On the problem of distribution in globular star clusters. Mon. Not. R. Astron.
+Soc. 71, 460–470 (1911)
+[46] Calura, F., et al.: Sub-parsec resolution cosmological simulations of star-forming clumps at high
+redshift with feedback of individual stars. Mon. Not. R. Astron. Soc. 516(4), 5914–5934 (2022)
+[47] Baumgardt, H., H´enault-Brunet, V., Dickson, N., Sollima, A.: Evidence for a bottom-light initial
+mass function in massive star clusters. Mon. Not. R. Astron. Soc. 521(3), 3991–4008 (2023)
+[48] Norris, M.A., et al.: The AIMSS Project - I. Bridging the star cluster-galaxy divide. Mon. Not.
+R. Astron. Soc. 443(2), 1151–1172 (2014)
+[49] Meˇstri´c, U., et al.: Exploring the physical properties of lensed star-forming clumps at 2 ≤z ≤
+6. Monthly Notices of the Royal Astronomical Society 516(3), 3532–3555 (2022)
+[50] Hiroshima, N., Ando, S., Ishiyama, T.: Modelling the evolution of dark matter substructure and
+annihilation boost. Physical Review D 97(12) (2018)
+[51] Ando, S., Ishiyama, T., Hiroshima, N.: Halo substructure boosts to the signatures of dark matter
+annihilation. Galaxies 7(3), 68 (2019)
+[52] Ludlow, A.D., et al.: The mass-concentration-redshift relation of cold and warm dark matter
+haloes. Mon. Not. R. Astron. Soc. 460(2), 1214–1232 (2016)
+[53] Ando, S., Horigome, S., Nadler, E.O., Yang, D., Yu, H.-B.: A parametric model for self-
+interacting dark matter halos. J. Cosmol. Astropart. Phys. 2025(2), 053 (2025)
+[54] Gad-Nasr, S., Boddy, K.K., Kaplinghat, M., Outmezguine, N.J., Sagunski, L.: On the late-time
+evolution of velocity-dependent self-interacting dark matter halos. J. Cosmol. Astropart. Phys.
+2024(5), 131 (2024)
+[55] He, Q., et al.: Globular clusters versus dark matter haloes in strong lensing observations. Mon.
+Not. R. Astron. Soc. 480(4), 5084–5091 (2018)
+46
+
+[56] Saifollahi, T., et al.: Euclid: Early Release Observations – Globular clusters in the Fornax galaxy
+cluster, from dwarf galaxies to the intracluster field. Astron. Astrophys. 697, 10 (2025)
+[57] Jord´an, A., et al.: The ACS Virgo Cluster Survey XVI. Selection Procedure and Catalogs of
+Globular Cluster Candidates. Astrophys. J. Suppl. Ser. 180(1), 54–66 (2009)
+[58] Hsueh, J.-W., et al.: SHARP - VII. New constraints on the dark matter free-streaming properties
+and substructure abundance from gravitationally lensed quasars. Mon. Not. R. Astron. Soc.
+492(2), 3047–3059 (2020)
+[59] Despali, G., Vegetti, S., White, S.D.M., Giocoli, C., van den Bosch, F.C.: Modelling the line-
+of-sight contribution in substructure lensing. Mon. Not. R. Astron. Soc. 475(4), 5424–5442
+(2018)
+[60] Ripepi, V., et al.: On the Remote Galactic Globular Cluster NGC 2419. Astrophys. J. Lett.
+667(1), 61–64 (2007)
+[61] Meylan, G., Heggie, D.C.: Internal dynamics of globular clusters. Astron. Astrophys. Rev. 8,
+1–143 (1997)
+[62] Massari, D., et al.: Euclid: Early Release Observations – Unveiling the morphology of two Milky
+Way globular clusters out to their periphery. Astron. Astrophys. 697, A8 (2025)
+[63] Phillipps, S., Drinkwater, M.J., Gregg, M.D., Jones, J.B.: Ultracompact Dwarf Galaxies in the
+Fornax Cluster. Astrophys. J. 560(1), 201–206 (2001)
+[64] Drinkwater, M.J., et al.: A class of compact dwarf galaxies from disruptive processes in galaxy
+clusters. Nature 423(6939), 519–521 (2003)
+[65] Ha¸segan, M., et al.: The ACS Virgo Cluster Survey. VII. Resolving the Connection between
+Globular Clusters and Ultracompact Dwarf Galaxies. Astrophys. J. 627(1), 203–223 (2005)
+[66] Mieske, S., et al.: The nature of UCDs: Internal dynamics from an expanded sample and
+homogeneous database. Astron. Astrophys. 487(3), 921–935 (2008)
+[67] Misgeld, I., Hilker, M.: Families of dynamically hot stellar systems over 10 orders of magnitude
+in mass. Mon. Not. R. Astron. Soc. 414(4), 3699–3710 (2011)
+[68] Norris, M.A., Kannappan, S.J.: The ubiquity and dual nature of ultra-compact dwarfs. Mon.
+Not. R. Astron. Soc. 414(1), 739–758 (2011)
+[69] Da Rocha, C., et al.: Two formation channels of ultra-compact dwarf galaxies in Hickson compact
+groups. Astron. Astrophys. 525, 86 (2011)
+[70] Chilingarian, I.V., Mieske, S., Hilker, M., Infante, L.: Dynamical versus stellar masses of ultra-
+compact dwarf galaxies in the Fornax cluster. Mon. Not. R. Astron. Soc. 412(3), 1627–1638
+(2011)
+[71] Bekki, K., Couch, W.J., Drinkwater, M.J., Shioya, Y.: Galaxy threshing and the origin of ultra-
+compact dwarf galaxies in the Fornax cluster. Mon. Not. R. Astron. Soc. 344(2), 399–411 (2003)
+[72] Gregg, M.D., et al.: Galaxy Threshing and Ultra-Compact Dwarfs in the Fornax Cluster.
+Astrophys. Space Sci. 285(1), 113–117 (2003)
+[73] Goerdt, T., et al.: The formation of ultra-compact dwarf galaxies and nucleated dwarf galaxies.
+Mon. Not. R. Astron. Soc. 385(4), 2136–2142 (2008)
+[74] Pfeffer, J., Griffen, B.F., Baumgardt, H., Hilker, M.: Contribution of stripped nuclear clusters to
+globular cluster and ultracompact dwarf galaxy populations. Mon. Not. R. Astron. Soc. 444(4),
+3670–3683 (2014)
+47
+
+[75] Paudel, S., et al.: The creation of a massive UCD by tidal threshing from NGC 936. Mon. Not.
+R. Astron. Soc. 526(1), 136–142 (2023)
+[76] Graham, A.W., et al.: Dot to dot: high-z little red dots in Mbh-M⋆diagrams with galaxy-
+morphology-specific scaling relations. Publ. Astron. Soc. Aust. 42, e068 (2025)
+48

@@ -1,0 +1,16 @@
+requests==2.32.5
+PyYAML==6.0.3
+pymupdf==1.26.7
+streamlit==1.41.1
+sentence-transformers==3.0.1
+torch>=2.2.0
+numpy
+# OCR support (optional)
+pytesseract==0.3.10
+Pillow>=10.0.0
+# FastAPI support
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.5.0
+# Lightning AI (optional)
+lightning>=2.0.0

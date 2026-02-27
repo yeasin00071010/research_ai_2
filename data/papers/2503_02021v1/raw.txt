@@ -1,0 +1,1444 @@
+Preprint - Submitted to [Aerospace Science and Technology]
+Operational Feasibility Analysis of a Cryogenic Active
+Intake Device for Atmosphere-Breathing Electric
+Propulsion
+Geonwoong Moona, Youngil Koa, Minwoo Yib, Eunji Juna,∗
+aKorea Advanced Institute of Science and Technology, 34141, Daejeon, Republic of Korea
+bAgency for Defense Development, 34186, Daejeon, Republic of Korea
+Abstract
+Atmosphere-breathing electric propulsion (ABEP) systems are emerging for or-
+bit maintenance in very-low-Earth orbit (VLEO) by capturing atmospheric
+propellant in situ using an intake device.
+A previous study proposed the
+cryocondensation-regeneration active intake device (CRAID) to significantly en-
+hance intake performance. This study investigates the operational feasibility of
+CRAID. A conceptual prototype model (CPM) is presented to verify its feasi-
+bility, and numerical analyses demonstrate the practical operational sequences,
+required cryocooler capacity, intake performance, and flight envelope. The nu-
+merical analyses employ the direct simulation Monte Carlo (DSMC) method
+with a phase change model and a 0D analytical model for RF ion thrusters. A
+significant improvement in intake performance is estimated based on the prac-
+tical sequences, with compression performance at least 1000 times higher than
+that of prevalent intake devices. The capability for consistent propellant supply
+is observed regardless of atmospheric conditions. A model satellite incorporating
+CPM confirms that CRAID enables complete drag compensation at altitudes
+above 190 km without limiting the upper boundary of the flight envelope.
+Keywords:
+Atmosphere-Breathing Electric Propulsion, Intake
+Device, DSMC, Very-Low-Earth-Orbit, Cryogenics
+∗Corresponding author
+Email address: eunji.jun@kaist.ac.kr (Eunji Jun)
+Preprint submitted to Aerospace Science and Technology
+March 5, 2025
+arXiv:2503.02021v1  [physics.flu-dyn]  3 Mar 2025
+
+Preprint - Submitted to [Aerospace Science and Technology]
+1. Introduction
+Very-low-Earth-orbit (VLEO) under 450 km offers numerous scientific and
+commercial benefits for satellite operation [1].
+However, the residual atmo-
+sphere exerts a significant drag force on spacecrafts and shortens their mission
+lifetimes [2]. Atmosphere-breathing electric propulsion (ABEP) is an emerging
+concept for efficient orbit maintenance in VLEO [3–5]. Fig. 1 illustrates the
+working principles of the ABEP system. Similar to air-breathing engines for
+aircraft, the ABEP system captures and compresses atmospheric flow in the
+ram direction using an intake device. The captured atmospheric gas is trans-
+ferred to the ABEP thruster through a flow channel for thrust generation.
+Figure 1: Schematic of ABEP working principles.
+The ABEP systems incorporate an ABEP thruster and an intake device
+as two key components [3, 4, 6]. First, ABEP thrusters have been considered
+based on prevalent EP mechanisms [4, 6].
+The radio-frequency ion thruster
+(RIT) is a promising candidate for ABEP due to its high specific impulse and
+electrodeless discharge. The stable operation of the RIT-based ABEP thruster
+has been demonstrated using N2 and O2 gas mixture [7–9]. Its discharge char-
+acteristics and thrust performance have been well described using 0D analytical
+models [10–13]. Second, the ABEP intake devices are designed to serve two
+functions: capture and compression. The intake device must effectively guide
+2
+
+Preprint - Submitted to [Aerospace Science and Technology]
+the VLEO atmospheric flow into the thrusters to ensure propellant capture, as
+the freestream flows at a relative orbital velocity of approximately 8 km/s with
+respect to the spacecraft. Moreover, pressurizing the captured gas is crucial for
+propellant processing in ABEP thrusters, as the VLEO atmosphere is highly
+rarefied. The performance of the ABEP intake device can be measured using
+the capture efficiency ηc and the compression ratio CR [14]:
+ηc =
+˙Nout
+˙Nin
+= noutuoutAout
+n∞u∞Ain
+,
+(1)
+CR = nout
+n∞
+,
+(2)
+where ˙N represents the particle flow rate, and n denotes the number density.
+The stream velocity is given by u, and A refers to the cross-sectional area of
+the intake device. The subscript ∞corresponds to freestream conditions, while
+in and out indicate the inlet and outlet of the intake device, respectively. The
+capture efficiency ηc represents the flow rate ratio of the captured gas entering
+the thruster to the total atmospheric freestream incident on the intake device’s
+inlet area. The compression ratio CR represents the increase in the number
+density of the captured propellant relative to the freestream atmospheric num-
+ber density.
+Various designs of the intake device have been investigated to achieve high ηc
+and CR [3, 5, 14–28]. Intake devices that incorporate a simple flow channel are
+classified as passive intake devices, which have been the focus of most previous
+studies [3, 14–25]. Previous studies have estimated that passive intake devices
+can achieve a wide range of ηc from 10 to 95%, depending on various shape
+and the gas-surface scattering characteristics of the surface material, while CR
+ranges from 6 to 650. Due to their simple and rigid structure, passive intake
+devices can offer advantages in safe-life design and vibration resistance during
+space launch. However, several challenges remain in developing a feasible intake
+device that can be integrated into a complete ABEP system. First, improve-
+ment of CR may be required to satisfy the discharge conditions of the thrusters.
+3
+
+Preprint - Submitted to [Aerospace Science and Technology]
+The average number density in VLEO decreases from approximately 1016 at 180
+km to 1015 m−3 at 300 km under normal solar activity [13, 29]. Both modeling
+and experimental studies have demonstrated that the conventional EP thrusters
+operate at a neutral gas number density of approximately 1019–1020 m−3 in the
+vicinity of the gas injection region [30–35]. Therefore, a CR of 1000 or higher
+is preferable for sustaining discharge in ABEP thrusters. Second, incorporating
+a flow regulation system may be necessary to stabilize the propellant supply, as
+the VLEO atmospheric density and temperature fluctuate severalfold depending
+on local time, geographic location, and the solar activity phase at a constant
+altitude [29]. Lastly, the large outlet diameter poses a challenge for integrat-
+ing with conventional EP thrusters, which typically employ injectors less than
+a few centimeters in diameter [36–40]. Reducing the outlet-to-inlet diameter
+ratio could maximize the captured flow rate and improve thruster compatibil-
+ity, given that passive intake devices currently have a ratio exceeding 20% [5, 15].
+As an alternative solution, active intake devices have been proposed that
+incorporate driving mechanisms in addition to the passive intake devices. Li et
+al. proposed an active intake device that adopts multi-hole plate and turbo-
+molecular pump (TMP) mechanisms [26]. Numerical simulations and subsys-
+tem experiments estimated a promising intake performance for the TMP-based
+active intake device, with an ηc of approximately 60% and a CR of 3500 or
+higher [26]. Moon et al. proposed a cryogenic active intake device concept, called
+the cryocondensation-regeneration active intake device (CRAID) [5]. CRAID
+employs cryopumping mechanisms through repeated operational sequences to
+condense and regenerate atmospheric gas in VLEO. Numerical simulations pre-
+dicted that CRAID could achieve an ηc of 42% with a CR of approximately 105
+throughout the operational cycle. CRAID presents a promising approach for
+enhancing intake performance, featuring a narrow flow channel with an outlet-
+to-inlet diameter ratio of 5%. However, its reliance on additional heat transfer
+processes and sequential operations introduces several challenges.
+First, the
+practical durations of each sequence should be determined considering system
+4
+
+Preprint - Submitted to [Aerospace Science and Technology]
+requirements to ensure sustained and repeatable operation.
+Second, a com-
+prehensive power budget analysis is essential, accounting for both cryogenic
+temperature control and thruster operation. Finally, investigating the feasibil-
+ity of a complete drag compensation maneuver is necessary for a spacecraft that
+provides sufficient propellant flow rate and power balance to support a CRAID-
+based ABEP system.
+This study aims to present the advanced concept of CRAID and investigate
+its operational feasibility. A conceptual prototype model is presented as an il-
+lustrative design for an operable CRAID system, and its feasibility is verified
+through numerical analyses. It evaluates system requirements, including prac-
+tical sequence durations and cryocooler capacity, along with the corresponding
+intake performance and the flight envelope. First, the propellant transport char-
+acteristics and required cryocooler capacity are computed using the direct sim-
+ulation Monte Carlo (DSMC) method with a phase change model. Second, the
+durations of each operational sequence are determined based on the computed
+cryocooler capacity and gas transport characteristics, and the corresponding in-
+take performance is evaluated. Finally, a power budget is estimated to support
+both CRAID and the thrusters, leading to the derivation of a spacecraft ge-
+ometry that meets the system requirements. The spacecraft’s flight envelope is
+determined to achieve complete drag compensation. The 3D DSMC method is
+employed for drag calculations, while a 0D analytical model for the RIT is used
+to estimate thrust.
+The remainder of this paper is organized into four sections. Section 2 in-
+troduces the design concept and operating mechanisms of CRAID. Section 3
+describes the physical models and numerical methodologies employed, includ-
+ing the DSMC method and a 0D analytical model for RIT. Section 4 presents the
+conceptual prototype model of CRAID and analyzes its operational feasibility.
+Finally, Section 5 summarizes the study’s conclusions and outlines directions
+for future research.
+5
+
+Preprint - Submitted to [Aerospace Science and Technology]
+2. Design Configuration and Operating Mechanisms of CRAID
+CRAID adopts the working principles of cryopumps commonly used in high-
+vacuum test facilities [5]. The cryopumps condense and trap gas molecules on
+cryopanels cooled to 10–20 K during the vacuum test, a process known as the
+condensation sequence [41]. At 20 K, most atmospheric constituents, including
+N2 and O2, exhibit extremely low saturated vapor pressures of less than 10−10
+torr [42]. At the end of the vacuum test, the cryopump switches to the regener-
+ation sequence, raising the temperature of the cryopanels and sublimating the
+condensed particles back into the gas phase.
+CRAID is designed with a temperature-adjustable cryopanel for condensing
+gas molecules, along with a conventional passive intake device [5]. The design
+components are depicted in a conceptual exploded view in Fig. 2(a), and the
+schematic diagram of the assembly is shown in Fig. 2(b). CRAID consists of
+five main components; passive intake device, cryocooler, cryopanel, reservoir,
+and two gate valves. A mass flow controller (MFC) and a thruster can be in-
+tegrated into CRAID to form a complete ABEP system. The operational cycle
+of CRAID consists of three sequences: the condensation sequence, the regener-
+ation sequence, and the cool-down sequence. The operational sequences with
+a targeted cryopanel temperature Tpan and the corresponding saturated vapor
+pressure Psat are shown in Fig. 3(a). The functioning of each design component
+in achieving these sequences is illustrated in Fig. 3(b). During the condensation
+sequence lasting for a duration of tcond, the frontal gate valve (FGV) is open
+to direct the atmospheric freestream into the reservoir. Within the reservoir,
+the cryopanel temperature is maintained at 20 K using a cryocooler. At this
+temperature, the saturated vapor pressure of atmospheric constituents is signifi-
+cantly lower than the atmospheric pressure in VLEO, allowing the captured gas
+molecules to condense onto the cryopanel. Once the desired amount of gas has
+6
+
+Preprint - Submitted to [Aerospace Science and Technology]
+(a) Conceptual image.
+(b) Schematic diagram.
+Figure 2: Design components of CRAID [5].
+condensed, the regeneration sequence proceeds for a duration of tregen. Dur-
+ing the regeneration sequence, the cryopanel temperature is increased to 54.5
+K, staying below the triple point of N2 and O2. At this elevated temperature,
+the condensed molecules sublimate and are regenerated as gaseous propellant
+within the reservoir. The pressure of the regenerated gas can be increased up to
+a saturated vapor pressure of a few torr, which exceeds the neutral gas pressure
+typically required for EP discharge. During the regeneration sequence, FGV
+is closed, and the rear gate valve (RGV) is opened to transfer the regenerated
+gas to the thruster for thrust generation. Once the regenerated gas is fully de-
+pleted during thruster operation, the cool-down sequence begins. During the
+cool-down sequence, both the FGV and RGV are closed while the cryopanel is
+7
+
+Preprint - Submitted to [Aerospace Science and Technology]
+cooled to 20 K for a duration of tcool, thereby preparing the system for the next
+operational cycle.
+8
+
+Preprint - Submitted to [Aerospace Science and Technology]
+(a) Operational sequences
+(b) Working principles
+Figure 3: Operational sequences and working principles of CRAID.
+9
+
+Preprint - Submitted to [Aerospace Science and Technology]
+3. Physical Models and Numerical Methodology
+3.1. Boltzmann equation
+The VLEO atmospheric freestream is a highly rarefied gas flow where the
+Knudsen number Kn exceeds 10. This rarefied flow can be described by the
+Boltzmann equation (BE):
+∂
+∂t(nf) + ⃗c · ∂
+∂⃗r(nf) +
+⃗F
+mp
+· ∂
+∂⃗c(nf) =
+Z ∞
+−∞
+Z 4π
+0
+n2[f ∗f ∗
+1 −ff1]crσdΩd⃗c1. (3)
+The BE describes the evolution of the particle distribution function f in phase
+space of position ⃗r and velocity ⃗c. It incorporates the binary collision operator
+on the right-hand side, accounting for the distribution functions f and f1 of
+colliding particle pairs. In Eq. (3), t denotes time, ⃗F represents the external
+force, mp is the particle mass, n is the particle number density, cr is the relative
+velocity, σ is the collision cross-section, Ωis the solid angle, and the asterisk
+represents the post-collisional distribution function.
+3.2. DSMC method
+The direct simulation Monte Carlo (DSMC) method is a particle-based sim-
+ulation technique that provides a stochastic solution to the BE [43]. The DSMC
+method calculates the time evolution of simulation particles, while accounting
+for intermolecular collisions and gas-surface interactions (GSI). The variable
+soft-sphere (VSS) model is used to calculate the collision cross-section σ for
+intermolecular collisions [5, 43]. The GSI is modeled using the Maxwell model,
+which describes the kinetic energy of reflected particles through the energy ac-
+commodation coefficient αϵ:
+αϵ = Tk,pre −Tk,post
+Tk,pre −Ts
+,
+(4)
+where Tk,pre and Tk,post represent the kinetic energy of a particle before and
+after the GSI, respectively, while Ts denotes the surface temperature. A specular
+reflection occurs when αϵ = 0, whereas a fully diffuse reflection takes place when
+αϵ = 1.
+10
+
+Preprint - Submitted to [Aerospace Science and Technology]
+3.3. Phase change model
+The phase change model for sublimation and condensation is incorporated
+into the DSMC method.
+Sublimation is described using the Hertz-Knudsen
+(HK) equation [5, 44]:
+J =
+p
+p
+2πmpkBTs
+,
+(5)
+where J is the sublimating particle flux, p is the gas pressure, and kB is the
+Boltzmann constant. The J at a given Ts is determined by substituting p with
+the empirical formula for the saturation pressure psat [5, 42]:
+ln psat = A0 + A1
+Ts
++ A2
+T 2s
++ A3
+T 3s
++ A4
+T 4s
+.
+(6)
+Here, psat is given in units of torr, and the coefficients A0 through A4 are
+empirically determined [5, 42]. Condensation is characterized by the sticking
+coefficient αs, which quantifies the probability of an incident gas particle con-
+densing upon a surface element. For the cryopanel surface, αs is assumed to be
+unity [45–48]. The DSMC code with the phase change model is adopted from
+Moon et al., whose code was developed based on the SPARTA open-source
+DSMC framework [5, 49].
+3.4. 0D analytical model for RIT
+The 0D analytical model for RIT calculates the exhaust ion beam current and
+corresponding thrust based on input parameters of thruster specifications, pro-
+pellant flow rate, and total input power. The model solves a set of simultaneous
+equations that govern the continuity, energy balance, ambipolarity, and charge
+quasi-neutrality of plasma constituents. This study adopts the 0D analytical
+model code developed by Ko et al. [13], which can calculate RIT performance
+using an N2-O2 mixture propellant.
+11
+
+Preprint - Submitted to [Aerospace Science and Technology]
+4. Result and Discussion
+4.1. Framework for the operational feasibility analysis of CRAID
+The feasible operation of CRAID requires identifying the system require-
+ments, including practical sequence durations and cryocooler specifications,
+along with an appropriate operable altitude range.
+The practical sequence
+durations t∗
+cond, t∗
+regen, and t∗
+cool are necessary to maintain a repeatable op-
+erational cycle. Determining the appropriate specifications of the cryocooler,
+including cooling capacity Qcool and input power Pcool, is crucial for executing
+the operational sequences. The flight envelope h∗represents the altitude range
+for complete drag compensation, demonstrating the operational feasibility of
+CRAID in orbit.
+A multi-step analytical framework is established to evaluate the operational
+feasibility of CRAID. The framework, depicted in Fig. 4, is structured around
+three operational sequences, comprehensive system requirement, and flight en-
+velope. As a prerequisite, a conceptual prototype model (CPM) of CRAID is
+developed as an object of the operational feasibility analysis detailed below:
+1. Condensation sequence
+• The gas flow during the condensation sequence is characterized using
+DSMC simulation over an arbitrary tcond range of 5 to 15 seconds.
+• The heat load on the cryopanel is calculated, and the required Qcool
+and Pcool are determined.
+2. Regeneration sequence
+• The transport of regenerated gas is simulated with tregen = 10 sec-
+onds for each case of tcond =5, 10, and 15 seconds. The saturated
+behavior of the regenerated gas is characterized using an additional
+case at an arbitrary Tpan = 35 K, in which tcond is extended to 30
+seconds and tregen to 90 seconds.
+12
+
+Preprint - Submitted to [Aerospace Science and Technology]
+• Based on the transport and saturation characteristics of the regener-
+ated gas, a practical t∗
+cond is determined to maximize intake perfor-
+mance.
+• The flow through the propellant injection tube is characterized using
+condensed particle densities at t∗
+cond, estimating the corresponding
+intake performance during tregen = 200 seconds.
+• A practical t∗
+regen is determined by incorporating an MFC for flow
+regulation.
+3. Cool-down sequence
+• A practical t∗
+cool is calculated based on Qcool and the heat capacity
+of the cryopanel.
+4. Comprehensive system requirement
+• By aggregating the practical sequence durations to obtain t∗
+total, the
+overall intake performance and the required total power budget ¯P for
+CPM are determined.
+• The variations in t∗
+total and ¯P at different altitudes h are investigated.
+5. Flight envelope
+• A satellite geometry is modeled to satisfy the system requirements
+at altitudes between 150 and 300 km.
+• The drag and thrust acting on the satellite are calculated using the
+DSMC method and a 0D analytical model for RIT, respectively.
+• The total impulses of thrust and drag during the operational cycle
+are compared.
+• The operable range of h∗for complete drag compensation is deter-
+mined.
+13
+
+Preprint - Submitted to [Aerospace Science and Technology]
+Figure 4: Framework for the operational feasibility analysis of CRAID.
+4.2. Conceptual prototype model of CRAID
+A conceptual prototype model of CRAID, referred to as CPM, is designed for
+the operational feasibility analysis. Fig. 5 illustrates the design configuration of
+CPM. A parabolic intake device with a diameter of 1 m is employed to enhance
+capture efficiency through the focusing effect [14, 20]. The outlet of the passive
+intake device is connected to a reservoir through an aperture with a diameter
+of 14 cm. At the interface between the passive intake device and the reservoir,
+the FGV and concentric baffles are positioned. Direct impingement of high-
+speed freestream particles on the cryopanel may lead to a high heat load and
+the detachment of condensed particles. Concentric baffles are used to enhance
+14
+
+Preprint - Submitted to [Aerospace Science and Technology]
+the thermalization of the captured gas and mitigate the direct impingement
+of freestream particles, while reducing external radiative heat transfer.
+The
+reservoir has a diameter of 40 cm and a length of 50 cm, providing an inner
+volume Vres of 0.12 m3. A disk-shaped cryopanel with a diameter of 20 cm
+and a thickness of 2 mm is installed inside the reservoir. The thin disk-shaped
+design can reduce the heat capacity of the cryopanel, allowing for a shorter
+cool-down sequence duration. Its wide frontal area covers the entire reservoir
+entrance in the ram direction, ensuring a high condensation probability for the
+incoming flow during the condensation sequence. Two propellant injection tubes
+are connected at the end of the reservoir to supply the regenerated propellant
+into twin RITs. Each propellant injection tube has a diameter of 2 cm and
+is equipped with an RGV. Correspondingly, the outlet-to-inlet diameter ratio
+is 2% in CPM, which is less than 1/10 that of the conventional passive intake
+devices [5, 15].
+4.3. Condensation sequence
+4.3.1. Gas transport characteristics
+The gas flow during the condensation sequence is simulated using the DSMC
+method incorporating a phase change model. The calculations are performed in
+the 3D domain shown in Fig.6a. The simulation domain is divided into cubic
+calculation grid cells using the 5-level octree adaptive mesh refinement (AMR)
+technique. CPM illustrated in Fig. 5 is implemented in the simulation domain.
+The propellant injection tubes are excluded from the calculation, as the RGV
+blocks gas flow during the condensation sequence. A fully specular GSI model is
+applied to the passive intake device to maximize capture efficiency [14, 15, 20].
+The baffles, reservoir, and cryopanel are assigned a diffuse GSI model with a
+surface temperature of 54.5 K. Additionally, a phase change model is applied
+to the cryopanel at 20 K. The boundaries of the computational domain are set
+as open, and atmospheric particles are generated at these boundaries according
+to the prescribed freestream conditions. The freestream conditions correspond
+to the orbital environment at an altitude of 200 km and are obtained using the
+15
+
+Preprint - Submitted to [Aerospace Science and Technology]
+Figure 5: Conceptual prototype model (CPM) of CRAID.
+NRLMSIS 2.0 model, assuming normal solar activity and a global average over
+equidistant points along latitude and longitude [29]. At an altitude of 200 km,
+more than 99% of the atmospheric constituents consist of N2, O2, and atomic
+oxygen (AO). Previous studies have reported that AO particles pressurized by
+the passive intake device can significantly recombine into O2 molecules and that
+AO adsorption-mediated surface chemistry can further enhance this recombina-
+tion [5, 50–53]. Since the current study focuses on the operational feasibility
+analysis of CRAID, the freestream conditions are simplified by assuming com-
+plete recombination of AO atoms in the atmosphere. The O2 number density
+16
+
+Preprint - Submitted to [Aerospace Science and Technology]
+(a) Condensation sequence.
+(b) Regeneration sequence.
+Figure 6: Simulation domain and surface configuration according to operating se-
+quences.
+listed in Table 1 accounts for the recombined molecules, satisfying stoichiomet-
+ric conditions. The condensation sequence simulation is conducted with a time
+step size of 5×10−6 seconds and a total of 3 million steps, corresponding to tcond
+17
+
+Preprint - Submitted to [Aerospace Science and Technology]
+of 15 seconds. The macroscopic properties of the flow field are tallied for every
+0.1 million steps. The condensed particle density on each cryopanel’s surface
+element is recorded every 1 million steps, corresponding to 5 seconds of physical
+time.
+Table 1: Freestream conditions.
+Species
+n∞[m−3]
+T∞[K]
+v∞[m/s]
+O2
+1.72 × 1015
+830
+7784
+N2
+3.04 × 1015
+During the condensation sequence, the flow field around CPM maintains a
+constant distribution regardless of the elapsed time. Fig. 7 shows the distri-
+bution of gas particle number density. The passive intake device directs the
+Figure 7: Number density contours during the condensation sequence.
+flow toward a focal point where the baffles are positioned to thermalize the gas
+particles. The compressed gas molecules near the baffles are observed, with a
+18
+
+Preprint - Submitted to [Aerospace Science and Technology]
+decrease in density near the cryopanel, indicating condensation. Fig. 8 shows
+the distribution of the condensed particle density ns,c on the cryopanel, in-
+creasing with tcond at 5 second intervals. Due to the axisymmetric and tapered
+Figure 8: Distribution of condensed particle density ns,c on the cryopanel.
+geometry of the passive intake device, ns,c is highest at the center of the cry-
+opanel. At tcond = 5 seconds, ns,c peaks at 7.0 × 1021 m−2 at the center and
+decreases to 3.5 × 1020 m−2 near the edge. As the condensation sequence pro-
+ceeds to tcond = 15 seconds, the local ns,c increases to 2.1 × 1022 at the center
+and 1.1 × 1021 near the edge. Due to the directional incidence of the gas, the
+particle flux impinging on the cryopanel’s rear surface is lower than that on the
+front surface. Very low condensation occurs on the rear side, with ns,c remaining
+below 5×1020 m−2 for 15 seconds of tcond. The total number of condensed par-
+ticles Ns,c at time t is obtained by integrating ns,c over the cryopanel’s surface
+area Apan:
+Ns,c(t) =
+I
+Apan
+ns,c(t) · dA,
+(7)
+as shown in Fig. 9. Both condensed N2 and O2 particles exhibit a linear in-
+crease with tcond. The chemical composition of the condensed particles remains
+constant over time, with 63% N2 and 37% O2, aligning with the freestream
+composition. The rate of increase of total Ns,c is 1.3×1019 particles per second.
+The effective condensing-capture efficiency ζcc is introduced to assess the parti-
+19
+
+Preprint - Submitted to [Aerospace Science and Technology]
+cle capture and storage capability of the passive intake device–baffles–cryopanel
+assembly. It is defined as the probability that a particle incident on the inlet
+area of CRAID will be condensed onto the cryopanel, expressed as:
+ζcc =
+˙Ns,c
+n∞u∞Ain
+.
+(8)
+Using the freestream conditions of 200 km VLEO provided in Table 1, ζcc is
+calculated to be 46.4% for CPM. This indicates that over 50% of the particles
+incident to CPM do not reach the cryopanel and are lost due to backflow. There-
+fore, optimizing the geometrical design to maximize the probability of captured
+particles impacting the cryopanel while minimizing backflow could enhance ζcc
+and improve the overall intake performance of CRAID.
+Figure 9: Number of condensed particles Ns,c according to tcond.
+4.3.2. System requirements: Qcool and Pcool
+During the condensation sequence, the cryocooler operates to maintain a
+constant cryopanel temperature. The required cooling capacity can be estimated
+from the heat transferred to the cryopanel. The heat load on the cryopanels
+originates from three sources: kinetic energy heat flux, phase change enthalpy,
+and radiative heat transfer. To determine the cryocooler capacity required for
+20
+
+Preprint - Submitted to [Aerospace Science and Technology]
+CPM, the kinetic energy heat flux and phase change enthalpy are obtained
+from DSMC calculations, while the radiative heat transfer is estimated using
+an analytic relation. First, the kinetic energy heat flux qk is steadily loaded
+(a) Kinetic energy heat flux qk.
+(b) Phase change enthalpy qph.
+Figure 10: Kinetic energy heat flux and phase change enthalpy on the cryopanel.
+by incident molecules over time and its local distribution reaches up to 1850
+W/m2. Fig. 10(a) shows the distribution of qk on the cryopanel. By integrating
+qk over Apan, the total kinetic energy heat Qk is calculated to be 13.79 W.
+Second, the phase change enthalpy qph is exerted up to 20 W/m2 at the center
+of the cryopanel’s frontal surface. The distribution of qph on the cryopanel is
+shown in Fig. 10(b). The total heat of phase change enthalpy Qph is calculated
+to be 0.19 W over Apan. Third, the total radiative heat Qrad exerted on the
+cryopanels can be calculated as [54]:
+Qrad =
+σSB(T 4
+res −T 4
+pan)
+1 −ϵpan
+ϵpanApan
++ 1 −ϵres
+ϵresAres
++
+1
+AresFres→pan
+,
+(9)
+where σSB is the Stefan-Boltzmann constant, ϵ is the emissivity, A is the sur-
+face area, and F is the view factor. The subscripts res and pan indicate the
+reservoir and the cryopanel, respectively. Since the cryopanel is enclosed by the
+reservoir, the reciprocity rule gives AresFres→pan = ApanFpan→res = Apan [54].
+Considering that both the reservoir and the cryopanel are gray bodies with an
+21
+
+Preprint - Submitted to [Aerospace Science and Technology]
+emissivity of ϵ = 0.03 for copper [55], Qrad is calculated to be 1.2 × 10−3 W. If
+the oxidized layer on the copper surface is considered, with ϵ increasing up to
+0.9, Qrad remains below 0.03 W [55]. In total, approximately 14 W of heat is
+applied to the cryopanels, corresponding to the Qcool required for CPM. Vari-
+ous active cryocooler mechanisms, including Joule-Thomson expanders, Stirling
+cycles, and pulse tubes, have been developed and utilized in space missions [56].
+Among these cryocooling mechanisms, the Reverse Turbo-Brayton (RTB) cycle
+cryocooler has demonstrated power-efficient cooling performance at 20 K [57–
+59]. Recent tests of the RTB cryocooler have demonstrated a cooling capacity
+of 20 W at 20 K with an input power of 1.7 kW, yielding a specific power of 85
+W/W [59]. Therefore, an RTB cryocooler with a power consumption Pcool of
+1.2 kW would be required to provide a Qcool of 14 W during the condensation
+sequence.
+4.4. Regeneration sequence
+4.4.1. Gas transport characteristics
+After the condensation sequence simulation is completed, the recorded con-
+densed particle density distribution on the cryopanel is transferred to a separate
+simulation for the regeneration sequence. The cryopanels’ temperature is raised
+to 54.5 K. The simulation domain is modified to include the double propellant
+injection tubes, while excluding the passive intake device. The domain size is
+reduced to align with the reservoir dimensions as shown in Fig. 6b. The domain
+is discretized into cubic calculation grid cells using a 5-level octree AMR tech-
+nique. The time step size is set to 10−6 seconds to resolve the mean collision
+time of the regenerated gas, and the macroscopic properties of the flow field are
+tallied every 100,000 steps.
+Gas transport during the regeneration sequence is investigated using the con-
+densed particle density recorded at tcond = 10 seconds, as obtained in Sec. 4.3.1.
+DSMC calculations are conducted for the same duration of tregen = 10 seconds,
+22
+
+Preprint - Submitted to [Aerospace Science and Technology]
+and the number density contours of regenerated gas molecules over time are
+presented in Fig. 11. The number density of the regenerated gas particles grad-
+Figure 11: Number density contours during the regeneration sequence.
+ually decreases over time as they flow through the propellant injection tubes.
+The transport properties of the regenerated gas are characterized by the instan-
+taneous capture efficiency ηI
+c and compression ratio CRI [5]:
+ηI
+c(t) =
+˙NT (t)
+˙N∞
+= ¯nT (t)¯vT (t)AT
+n∞v∞Ain
+,
+(10)
+CRI(t) = ¯nT (t)
+n∞
+,
+(11)
+which are analogous to the conventional ηc and CR, but account for the particle
+flow rate ˙NT (t) and number density nT (t) through the propellant injection tube
+at time t, relative to the freestream conditions. Here, ¯nT and ¯vT represent the
+mean number density and velocity at the entrance area AT of the propellant in-
+jection tube, respectively. The DSMC calculation for the regeneration sequence
+is additionally performed using condensed particles recorded at tcond = 5 and 15
+seconds to characterize the variation in instantaneous performance when tcond
+is reduced or extended. Fig. 12 illustrates the instantaneous intake performance
+with respect to tregen. In all cases, the regenerated gas rapidly fills the reservoir
+at the beginning of the regeneration sequence. Both ηI
+c and CRI exhibit expo-
+nential decay over time because the flow rate escaping the reservoir, −˙
+NT , is
+23
+
+Preprint - Submitted to [Aerospace Science and Technology]
+(a) ηI
+c.
+(b) CRI.
+Figure 12: Instantaneous intake performance for various tcond.
+proportional to the density of the transferring regenerated gas, ¯nT ≈NT /Vres.
+For the simulation case with tcond = 10 seconds, ηI
+c decays from 94% to 11%
+and CRI drops from 3.8 × 105 to 6.1 × 104 over a tregen of 10 seconds. When
+tcond is extended to 15 seconds, the maximum ηI
+c increases to 141%, whereas
+reducing tcond to 5 seconds decreases the maximum ηI
+c to 44%. The maximum
+CRI increases from 2.0 × 105 to 5.1 × 105 as tcond is extended from 5 to 15
+seconds. This suggests that extending tcond can improve instantaneous intake
+24
+
+Preprint - Submitted to [Aerospace Science and Technology]
+performance during the regeneration sequence.
+4.4.2. System requirements: t∗
+cond and t∗
+regen
+Extending tcond can be beneficial for instantaneous intake performance; how-
+ever, its upper limit is constrained by the saturation of regenerated gas. As tcond
+increases, the initial pressure of the regenerated gas increases and may reach the
+saturated vapor pressure. The CRAID operation with saturated gas regener-
+ation is termed a saturated operation, whereas the case without saturation is
+referred to as an under-saturated operation. If CRAID reaches saturated opera-
+tion, species-selective propellant transfer may occur due to differences in the sat-
+urated vapor pressures of each species. Given that N2 exhibits at least 10 times
+higher saturated vapor pressure than O2 over 20–54.5 K, the species-selective
+effect can be observed regardless of the cryopanel temperature during the regen-
+eration sequence [42]. An additional simulation is conducted to investigate the
+species-selective behavior of propellant transport during saturated operation,
+applying condensed particle density from an extended tcond of 30 seconds, with
+the cryopanel temperature lowered to 35 K to ensure saturation during gas re-
+generation. The simulation for saturated operation is performed for tregen = 90
+seconds, which provides sufficient duration to observe the species-selective effect.
+Fig. 13 shows the calculated partial pressure and the chemical composition of
+the regenerated gas inside the reservoir. Before tregen = 45 seconds in Fig. 13a,
+the regenerated N2 and O2 molecules maintain constant partial pressures, which
+correspond to their respective saturated vapor pressures at 35 K. Since the re-
+generated N2 gas exhibits approximately 87 times higher pressure than O2, N2
+gas escapes the reservoir much faster. This results in earlier depletion of N2
+gas, with a rapid decrease of its partial pressure by tregen = 45 seconds. The
+gas transferred through the propellant injection tube initially contains 99% N2,
+as shown in Fig. 13b. However, after a transition period between tcond = 45
+and 80 seconds, the composition shifts to 100% O2. A similar species-selective
+effect can be observed during saturated operation at various cryopanel temper-
+25
+
+Preprint - Submitted to [Aerospace Science and Technology]
+(a) Partial pressure.
+(b) Chemical composition.
+Figure 13: Partial pressure and chemical composition of regenerated gas in the reser-
+voir during the saturated operation at 35 K.
+atures, including the 54.5 K used in CPM. Due to the species-selective effect in
+saturated operation, limiting tcond to maintain under-saturated operation may
+be necessary for the stable operation of ABEP thrusters. The maximum tcond
+for under-saturated operation should be determined by the regenerated O2 gas
+pressure, as the saturated vapor pressure of O2 is approximately ten times lower
+than that of N2 at 54.5 K. Assuming a 50% under-saturated operation, tcond,50%
+26
+
+Preprint - Submitted to [Aerospace Science and Technology]
+is given by:
+tcond,50% = 0.5 ×
+nsat,O2Vres
+ζccn∞,O2u∞Ain
+.
+(12)
+Here, nsat,O2 represents the number density of O2 at saturation, given as 2.0 ×
+1023 m−3 at 54.5 K. Given that CPM has a Vres of 0.12 m3 and the freestream
+conditions listed in Table 1, tcond,50% is calculated to be 42.4 minutes. There-
+fore, a practical condensation sequence duration t∗
+cond is determined to be 42.4
+minutes at 200 km altitude, and it varies with altitude as the freestream particle
+flux changes.
+A practical t∗
+regen for utilizing the gas condensed during t∗
+cond is determined
+by analyzing the transport characteristics of the regenerated gas. As shown in
+Fig. 12, the condensed particles rapidly regenerate and fill the reservoir at the
+beginning of the regeneration sequence during under-saturated operation. The
+transport of the regenerated gas is driven by the pressure difference between the
+two ends of the propellant injection tube. Therefore, the gas transport during
+under-saturated operation can be approximated as circular channel flow. The
+transport of the regenerated gas inside CPM is analyzed across a wide range
+of pressure difference using DSMC calculations for circular channel flow. The
+circular channel has a radius rT of 1 cm and a length of 5 cm, corresponding to
+the dimensions of the propellant injection tubes in CPM. DSMC calculations
+are performed in a 2D axisymmetric domain, as illustrated in Fig. 14. In the
+simulation domain, the left side of the channel represents the region inside the
+reservoir, where N2 and O2 molecules are injected from the domain boundaries,
+except along the axis of symmetry. The flow rate through the circular channel
+is characterized as a function of the reservoir’s degree of rarefaction, by varying
+the injected O2 number density across 46 cases, ranging from 1018 to 1023 m−3
+at a constant temperature of 54.5 K. This range encompasses the O2 number
+densities achievable in the reservoir during 50% under-saturated operation. In
+proportion to the O2 number density, N2 molecules are also injected, to maintain
+a chemical composition consistent with the freestream conditions. The total
+27
+
+Preprint - Submitted to [Aerospace Science and Technology]
+number density of the generated gas ranges from 2.8 × 1018 to 2.8 × 1023. The
+circular channel walls are assigned a fully diffuse GSI model with a surface
+temperature of 54.5 K. A rectangular structured grid is employed with a 5-level
+quad-tree AMR technique to adjust cell sizes so that the molecular mean free
+path is resolved in each case. The time step is set to be shorter than the mean
+collision time. The particle flow rate through the circular channel is obtained
+once the simulations reach a steady state. The calculated flow rate through the
+Figure 14: Simulation domain and example number density contours from axisymmet-
+ric circular channel calculation.
+circular channel is correlated with the Kn of the transferred gas, as shown in
+Fig. 15. The Kn is evaluated at the channel entrance based on the gas mean free
+path, with the channel diameter as the characteristic length. The black symbolic
+line represents the profile obtained from the circular channel flow calculation.
+The dashed lines represent the profiles obtained from the regeneration sequence
+simulations of CPM with tcond =5, 10, and 15 seconds.
+The Kn–flow rate
+profile from the circular channel flow calculation agrees with CPM regeneration
+sequence simulations within 5%, indicating that the circular channel flow can
+accurately characterize the flow through the propellant injection tube of CPM.
+With the extensively characterized Kn–flow rate relation, the flow rate ˙NT (t)
+and number density ¯nT (t) during the regeneration sequence can be expressed
+as:
+˙NT (t) = −f(Kn(t)) = −g(¯nT (t)),
+(13)
+28
+
+Preprint - Submitted to [Aerospace Science and Technology]
+¯nT (t) = −
+Z tregen
+0
+1
+Vres
+˙NT (t)dt.
+(14)
+Here, f(Kn) is the interpolated function from Fig. 15. By integrating Eqs. (13)
+and (14), ˙NT (t) and ¯nT (t) are calculated as a function of elapsed time during the
+regeneration sequence. An initial condition of ¯nT (0) = 0.5×(nsat,O2+nsat,N2) =
+2.8 × 1023 is applied to the integration, representing the initial number density
+for 50% under-saturated operation.
+Normalizing
+˙NT (t) and ¯nT (t) with the
+freestream conditions defined in Eqs. (10) and (11), the instantaneous intake
+performances for 50% under-saturated operation are estimated over a tregen of
+200 seconds and shown in Fig. 16. At tregen =200 seconds, the gas transport be-
+comes negligible with ηI
+c of less than 0.3%. At the beginning of the regeneration
+sequence, ηI
+c and CRI reach 2 × 104% and 6 × 107, respectively, which are more
+than 100 times higher than the instantaneous intake performance observed in
+Fig. 12 for tcond = 15 seconds. However, the performance curves rapidly decay,
+falling below 1/1000 of its initial values within 50 seconds. This drastic change
+in propellant injection properties disrupts the discharge in EP thrusters. Conse-
+quently, a practical t∗
+regen cannot be determined unless the propellant flow rate
+is regulated to maintain steady thruster operation.
+The MFC is integrated into CRAID system to regulate the propellant flow
+rate. As a target flow rate
+˙NMF C is specified, the MFC actuates a propor-
+tional valve to mechanically adjust the cross-sectional area of the flow path to
+achieve the desired flow rate. Considering various ˙NMF C for the MFC, the in-
+stantaneous intake performance of CPM during 50% under-saturated operation
+is recalculated by modifying Eq. (13) as:
+˙NT (t) =
+
+
+
+
+
+−˙NMF C,
+if ˙NMF C ≤g(¯nT (t)),
+−g(¯nT (t)),
+if ˙NMF C > g(¯nT (t)).
+(15)
+This equation indicates that when the MFC is active, narrowing the proportional
+valve restricts the flow rate to ˙NMF C. However, if ˙NMF C cannot be achieved
+even when the valves are fully open, allowing flow through the entire propellant
+29
+
+Preprint - Submitted to [Aerospace Science and Technology]
+(a) Linear scale.
+(b) Log scale.
+Figure 15: Kn – flow rate characterization.
+injection tube, the flow rate is determined without MFC regulation. By inte-
+grating Eqs. (15) and (14), and normalizing the results following Eqs. (10) and
+(11), the instantaneous intake performances with MFC are obtained as shown in
+Fig. 17. Since ηI
+c represents the propellant flow rate relative to the freestream,
+it remains constant at the targeted
+˙NMF C as shown in Fig 17a. When most
+of the regenerated gas in the reservoir is depleted, the gas flow through the
+30
+
+Preprint - Submitted to [Aerospace Science and Technology]
+(a) Linear scale.
+(b) Log scale.
+Figure 16: Instantaneous intake performance for 50% under-saturated operation.
+entire cross-sectional area of the propellant injection tube can no longer sustain
+˙NMF C. This point is referred to as the purge trigger time. As ˙NMF C decreases
+from 80 sccm to 20 sccm, the purge trigger time is delayed from 940 seconds
+to 3810 seconds because of the slower depletion of regenerated gas. After the
+purge trigger time, the thrusters are assumed to cease operation, and the re-
+maining gas in the reservoir is rapidly exhausted within tens of seconds. The
+purge trigger time is considered the effective duration of the thruster operation,
+corresponding to t∗
+regen. Assuming a propellant flow rate of 20 sccm for two
+RITs, the practical t∗
+regen for CPM is estimated to be 31.7 minutes. In Fig. 17b,
+31
+
+Preprint - Submitted to [Aerospace Science and Technology]
+CRI gradually decreases from 5.9 × 107 but remains above 105 until the purge
+trigger time. This value surpasses the minimum CR threshold required for sus-
+taining discharge in conventional EP thrusters. Therefore, integrating the MFC
+with CRAID ensures a steady propellant supply to the thruster, allowing for
+stable thrust generation over an extended duration.
+(a) ηI
+c.
+(b) CRI.
+Figure 17:
+Instantaneous intake performance with MFC applied for 50% under-
+saturated operation.
+32
+
+Preprint - Submitted to [Aerospace Science and Technology]
+Table 2: Coefficients for the empirical specific heat of OFHC [60]
+a0
+a1
+a2
+a3
+a4
+a5
+a6
+a7
+-1.918
+-0.160
+8.610
+-18.996
+21.966
+-12.733
+3.543
+-0.380
+4.5. Cool-down sequence
+The practical t∗
+cool for the cool-down sequence can be estimated based on
+the heat capacity of the cryopanel and the cooling capacity of the cryocooler.
+The cryopanel of CPM is assumed to be made of oxygen-free high conductivity
+copper (OFHC) which exhibits a low heat capacity at cryogenic temperatures.
+Using the OFHC density of 0.0090 g/mm3, the cryopanel mass mpan in CPM is
+calculated as 0.56 kg. The specific heat hsp of OFHC at temperature T is given
+by the empirical equation [60]:
+log(hsp) = a0 + a1 log T + a2(log T)2 + a3(log T)3
++ a4(log T)4 + a5(log T)5 + a6(log T)6 + a7(log T)7,
+(16)
+where a0–a7 are the empirical coefficients listed in Table 2.
+The total heat
+Qcool required for the cool-down sequence to reduce Tpan from 54.5 K to 20 K
+is obtained by integrating Eq. (16):
+Ccool = −
+Z 20
+54.5
+mpanhspdT = 1.01 × 103
+[J].
+(17)
+Given that the cooling capacity of CPM is determined as Qcool = 14 W, the
+practical cool-down sequence duration t∗
+cool is estimated to be 1.2 minutes.
+4.6. Comprehensive system requirement
+4.6.1. Overall intake performance and system requirements
+The system requirements of CPM, including the practical duration of each
+sequence and cryocooler specifications, are summarized in Table 3, assuming
+50% under-saturated operation of CPM at an altitude of 200 km. The overall
+33
+
+Preprint - Submitted to [Aerospace Science and Technology]
+intake performance of CRAID is evaluated using the effective compression ratio
+CReff and the effective capture efficiency ηeff
+c
+[5]:
+ηeff
+c
+=
+1
+ttotal
+Z tregen
+0
+ηI
+c(t)dt,
+(18)
+CReff =
+1
+tregen
+Z tregen
+0
+CRI(t)dt.
+(19)
+Here, ηeff
+c
+represents the fraction of the freestream captured and utilized by
+CRAID over the entire ABEP operational cycle. It provides a comparable metric
+to the conventional ηc used for passive intake devices. On the other hand, CReff
+denotes the time-averaged compression ratio during the regeneration sequence,
+which corresponds to the net duration of the thruster operation. Based on the
+instantaneous intake performance results shown in Fig.17, ηeff
+c
+is determined
+to be 26.1% and CReff is 3.0 × 107 for CPM, as listed in Table 3. A previous
+study demonstrated that an RIT-based ABEP spacecraft can achieve complete
+drag compensation near 200 km altitude when ηc exceeds 20% [13]. The overall
+intake performance of CPM suggests that CRAID might achieve complete drag
+compensation.
+Furthermore, the significant increase in CReff compared to
+conventional passive intake devices offers advantages in maintaining sustained
+discharge in EP thrusters.
+4.6.2. Variation of system requirements at different altitudes
+The practical sequence durations for CRAID operation vary with altitude
+because the incident freestream flux depends on atmospheric density. The rela-
+tive allocation of each operational sequence within t∗
+total is crucial for assessing
+CRAID’s overall intake performance and drag compensation capability. Varia-
+tions in t∗
+cond, t∗
+regen, and t∗
+cool are investigated at altitudes ranging from 150 km
+to 300 km in 10 km intervals. At each altitude, t∗
+cond is determined using Eq. (12)
+to satisfy 50% under-saturated operation, and t∗
+regen is assigned to maintain a
+propellant flow rate of 20 sccm for each of the two RITs. Since the cool-down se-
+quence is independent of the environment, t∗
+cool remains constant at 1.2 minutes
+regardless of altitude. The freestream conditions are derived from the NRLM-
+SIS 2.0 model and are global-averaged under normal solar activity [29]. The
+34
+
+Preprint - Submitted to [Aerospace Science and Technology]
+Table 3: System requirements and overall intake performance for 50% under-saturated
+operation at 200 km altitude.
+Properties
+Values
+System requirements
+t∗
+total
+75.3 [min]
+t∗
+cond
+42.4 [min]
+t∗
+regen
+31.7 [min]
+t∗
+cool
+1.2 [min]
+Qcool
+14 [W]
+Pcool
+1200 [W]
+Overall intake performance
+ηeff
+c
+26.1%
+CReff
+3.0 × 107
+estimated sequence durations at different altitudes are depicted in Fig. 18 as
+symbolic solid lines. The estimated tcond exhibits a monotonic increase from
+8.2 to 279.5 minutes as altitude increases due to the decrease in atmospheric
+density. As altitude increases, the proportion of oxygen in the atmosphere in-
+creases, while that of nitrogen decreases. This reduces the total amount of gas
+condensed at a given level of oxygen saturation. As a result, the tregen for 50%
+under-saturated operation with a ˙NMF C = 20 sccm decreases from 47.4 to 18.5
+minutes as altitude increases. Since t∗
+cond accounts for more than 50% of the
+total operational cycle, t∗
+total increases from 56.7 to 299.1 minutes as altitude
+increases. Variations in the time allocation for each operational sequence with
+altitude indicate that the duration available for thrust production varies. To
+ensure the stable operation of satellites equipped with CRAID, it is essential to
+analyze orbital correction maneuver scenarios considering these variations.
+Proper power budgeting is also crucial for the design of a CRAID-integrated
+satellite. The average power consumption ¯P over the entire operational cycle is
+calculated to evaluate the power budget required for CPM. During the conden-
+35
+
+Preprint - Submitted to [Aerospace Science and Technology]
+Figure 18: Estimated sequence duration and average power consumption ¯P during an
+operational cycle of CRAID.
+sation and cool-down sequences, the thrusters remain inactive, while Pcool of
+1.2 kW is required to operate the cryocooler. Conversely, during the regenera-
+tion sequence, the cryocooler is inactive, while the thrusters operate. Assuming
+CRAID is equipped with 3.5 kW-class twin RITs, ¯P is calculated as:
+¯P = 1.2(t∗
+cond + t∗
+cool) + 7t∗
+regen
+t∗
+total
+[kW].
+(20)
+The red dashed symbolic line in Fig. 18 represents the calculated ¯P at various
+altitudes.
+At higher altitudes, the t∗
+regen for thrust generation constitutes a
+smaller fraction of the total operational cycle. Since the thrusters require high
+power, the power budget for CPM operation decreases from 6.0 kW to 1.6 kW
+as altitude increases.
+4.7. Flight envelope of CRAID-integrated ABEP
+4.7.1. Satellite modeling
+The satellite geometry in Fig. 19 is developed to investigate the feasibility
+of drag compensation. The satellite bus has a length of 3 m and a diameter of 1
+m, designed to accommodate the dimensions of CPM. A previous study demon-
+strated that drag calculations using a blocked inlet area can accurately estimate
+36
+
+Preprint - Submitted to [Aerospace Science and Technology]
+the drag on a satellite incorporating the detailed geometry of the passive intake
+device, with an error of less than 1% [13]. Hence, the inlet area of the satellite
+bus is simplified to a flat surface. The solar panels, measuring 3 m in length and
+2.5 m in width, are mounted on the exterior surface of the satellite bus. The
+target orbit is a dawn-dusk sun-synchronous orbit (DDSSO), which minimizes
+the time the satellite spends in Earth’s shadow. By aligning the solar panels’
+normal direction with the Sun vector in DDSSO, the effective power-generating
+area becomes 18 m2. With a specific power of 400 W/m2, the solar arrays can
+provide 6 kW for CRAID and the thrusters, leaving a margin of 1.2 kW for
+payloads and efficiency losses [61]. Since ¯P calculated in Fig. 18 is less than 6
+kW within the altitude range of 150–300 km, the satellite geometry can provide
+sufficient electric power for CRAID operation.
+Figure 19: Satellite geometry for a CRAID-integrated ABEP.
+4.7.2. Drag and thrust
+The drag force FD acting on the satellite is calculated using the DSMC
+method. Fig. 20 illustrates the calculation domain and the satellite surface. A
+diffuse GSI model is applied to the satellite surface, and the freestream is in-
+troduced perpendicular to the inlet area. The computational grid is structured
+using a 3-level octree AMR technique. The time step size is set to 2 × 10−6 sec-
+37
+
+Preprint - Submitted to [Aerospace Science and Technology]
+onds, and the total drag force acting on the satellite surface is tallied after the
+flow field reaches a steady state. The calculated drag force at altitudes ranging
+from 150 km to 300 km is shown as a black symbolic line in Fig. 21a.
+Figure 20: Simulation domain and example number density contours from satellite
+drag calculation.
+The thrust FT is calculated for twin RITs with a grid diameter of 10 cm.
+The specifications of the RIT are listed in Table 4. Here, Dg and Db represent
+the diameters of the grid and the back wall of the discharge chamber, while lc
+denotes its length; θi and θn indicate the grid transparency for ions and neutral
+particles; cf represents the Clausing factor; and VB, Nc, Rc, and ωRF correspond
+to the grid voltage, number of coil turns, coil resistance, and RF frequency.
+The total thruster power is set to 3.5 kW, including both RF power and beam
+38
+
+Preprint - Submitted to [Aerospace Science and Technology]
+power. The propellant flow rate is assigned as 20 sccm for each thruster, with its
+composition following the atmospheric conditions at each altitude. Based on the
+RIT operational conditions, the total thrust from the twin RITs is calculated
+using the 0D analytical model [13]. Here, it is crucial to verify whether the
+ion beam current density J contributing to thrust exceeds the Child-Langmuir
+limit JCL to ensure the validity of calculations and the feasibility of thruster
+operation [62]:
+JCL = 4
+9ϵ0
+ 2e
+Mi
+1/2 V 3/2
+B
+s2 ,
+(21)
+where ϵ0 is permittivity of free space, s is the grid spacing, and ¯
+M is the mass
+of the ions. Assuming s = 1 mm, JCL through the open area of the grid is
+calculated to be 561.3 A/m2. In the altitude range of 150–300 km, the J is
+calculated from the 0D analytical model ranges from 350 to 356 A/m2. The
+current thruster specifications satisfy the Child-Langmuir law for maximum ion
+beam current density. Based on the calculated J, the thrust FT is estimated as
+a red symbolic line in Fig. 21a. The estimated FT increases from 84.7 mN to
+87.1 mN as the chemical composition of the propellant changes with increasing
+altitude.
+4.7.3. Flight envelope determination
+Fig. 21a shows that thrust exceeds drag at altitudes above 170 km. How-
+ever, this does not represent the altitude range for complete drag compensation
+due to the separation of the capturing and propellant utilization processes in
+CRAID. During t∗
+total of CRAID operation, thrust is generated only during
+t∗
+regen, whereas drag acts on the satellite throughout the entire operational cy-
+cle. Therefore, the feasibility of drag compensation should be assessed based
+on the total impulse over the operational cycle. The total drag impulse ID and
+thrust impulse IT for an operational cycle are given by:
+ID = FDt∗
+total = FD(t∗
+cond + t∗
+regen + t∗
+cool),
+(22)
+IT = FT t∗
+regen.
+(23)
+39
+
+Preprint - Submitted to [Aerospace Science and Technology]
+Table 4: RIT specifications
+Dg
+Db
+lc
+θi
+θn
+cf
+VB
+Nc
+Rc
+ωRF
+10 [cm]
+5 [cm]
+5 [cm]
+0.85
+0.62
+0.6
+1500 [V]
+10
+0.2 [Ω]
+1 [MHz]
+Using the forces from Fig. 21a and sequence duration from Fig. 18, the total
+impulse is demonstrated in Fig. 21b. This indicates that the CRAID-RIT inte-
+grated system can compensate for the drag acting on the satellite at altitudes
+above 190 km, which can be defined as the flight envelope. The flight envelope
+of the CRAID-integrated satellite is not constrained at higher altitudes, unlike
+conventional passive intake devices [8, 13]. Passive intake devices may fail to
+meet the conditions required for thruster operation due to the high degree of
+atmospheric rarefaction at higher altitudes, which defines the upper boundary
+of the ABEP flight envelope. In contrast, CRAID decouples the propellant sup-
+ply process from the capture process, reducing its dependence on atmospheric
+conditions and enabling an expanded flight envelope for the ABEP system.
+5. Summary and Conclusion
+The intake device plays a crucial role in the operational feasibility of ABEP.
+CRAID has been proposed as a novel intake device that overcomes the chal-
+lenges of prevalent passive intake devices by adapting the working principles of
+a cryopump. This study extends the investigation of CRAID’s operability by
+demonstrating a feasible CPM by assessing system requirements and defining
+its flight envelope. Numerical methodologies, including the DSMC method with
+a phase change model and a 0D analytical model for RIT, are employed in this
+investigation. A significant improvement in intake performance is demonstrated
+yielding an ηeff
+c
+= 26.1% and a CReff = 3.0 × 107. A comparative analysis
+of drag and thrust for a model satellite verifies the potential for complete drag
+compensation.
+CPM is expected to be operable at altitudes above 190 km.
+40
+
+Preprint - Submitted to [Aerospace Science and Technology]
+(a) Forces.
+(b) Total impulses.
+Figure 21: Calculated drag and thrust during an operational cycle of CRAID.
+Furthermore, CRAID is capable of delivering a consistent and stable flow rate
+regardless of environmental conditions, providing an advantage in enhancing the
+orbital maneuverability of the satellite. However, several challenges remain to
+be addressed in future work to establish CRAID as a realizable technology. A
+comprehensive mission analysis and orbit maneuver planning are essential for
+practical satellite operation, considering that CRAID operates by decoupling
+atmospheric capture and propulsion processes. Incorporating detailed surface
+41
+
+Preprint - Submitted to [Aerospace Science and Technology]
+chemistry models for AO-mediated processes could improve the accuracy of
+CRAID operation simulations, as the current study relies on simplified assump-
+tions for AO recombination [63].
+6. Acknowledgements
+This work was supported by the Agency For Defense Development by the
+Korean Government (UG233092TD). This work was supported by the Na-
+tional Supercomputing Center with supercomputing resources including techni-
+cal support(KSC-2023-CRE-0462).
+References
+[1] N. H. Crisp, P. C. E. Roberts, S. Livadiotti, V. T. A. Oiko, S. Edmond-
+son, S. J. Haigh, C. Huyton, L. A. Sinpetru, K. L. Smith, S. D. Worrall,
+J. Becedas, R. M. Dom´ınguez, D. Gonz´alez, V. Hanessian, A. Mølgaard,
+J. Nielsen, M. Bisgaard, Y. A. Chan, S. Fasoulas, G. H. Herdrich, F. Ro-
+mano, C. Traub, D. Garc´ıa-Almi˜nana, S. Rodr´ıguez-Donaire, M. Sureda,
+D. Kataria, R. Outlaw, B. Belkouchi, A. Conte, J. S. Perez, R. Villain,
+B. Heißerer, A. Schwalber, The benefits of very low earth orbit for earth
+observation missions, Prog. Aerosp. Sci. 117 (2020) 100619.
+[2] T. Schonherr, K. Komurasaki, F. Romano, B. Massuti-Ballester, G. Her-
+drich, Analysis of atmosphere-breathing electric propulsion, IEEE Trans.
+Plasma Sci. 43 (1) (2015) 287–294. doi:10.1109/TPS.2014.2364053.
+[3] K. Nishiyama, Air breathing ion engine concept, Proc. 54th Int. Astronau-
+tical Congress (IAC paper) (Bremen, Germany) (2003) 2003–S.4.02doi:
+10.2514/6.iac-03-s.4.02.
+[4] A. S. Filatyev, A. A. Golikov, A. I. Erofeev, S. A. Khartov, A. S.
+Lovtsov, D. I. Padalitsa, V. V. Skvortsov, O. V. Yanova, Research and
+development of aerospace vehicles with air breathing electric propulsion:
+42
+
+Preprint - Submitted to [Aerospace Science and Technology]
+Yesterday, today, and tomorrow, Prog. Aerosp. Sci. 136 (2023) 100877.
+doi:10.1016/j.paerosci.2022.100877.
+[5] G. Moon, M. Yi, E. Jun, Design and operational concept of a cryogenic
+active intake device for atmosphere-breathing electric propulsion, Aerosp.
+Sci. Technol. 151 (2024) 109300. doi:10.1016/j.ast.2024.109300.
+[6] T. Andreussi, E. Ferrato, V. Giannetti, A review of air - breathing electric
+propulsion : from mission studies to technology verification, J. Electric
+Propuls. 1 (2022) 31. doi:10.1007/s44205-022-00024-9.
+[7] G. Cifali, T. Misuri, P. Rossetti, M. Andrenucci, D. Valentian, D. Feili,
+B. Lotz, Experimental characterization of HET and RIT with atmospheric
+propellants, 32nd Int. Electric Propuls. Conf. (IEPC paper 2011-224)
+(Wiesbaden, Germany) (2011). doi:10.2514/6.2011-6073.
+[8] M. Tisaev, E. Ferrato, V. Giannetti, C. Paissoni, N. Baresi, A. Lucca Fab-
+ris, T. Andreussi, Air-breathing electric propulsion: Flight envelope iden-
+tification and development of control for long-term orbital stability, Acta
+Astronaut. 191 (2022) 374–393. doi:10.1016/j.actaastro.2021.11.011.
+[9] J. Zorn, O. Forchheim, K. Holste, P. J. Klar, Measurement of the beam
+composition of a RIT-10 for ABEP systems, 38th Int. Electric Propuls.
+Conf. (IEPC paper 2024-280) (Toulouse, France) (2024).
+[10] K. Mr´ozek, T. Dytrych, P. Moliˇs, V. D´aniel, A. Obrusn´ık, Global plasma
+modeling of a magnetized high-frequency plasma source in low-pressure
+nitrogen and oxygen for air-breathing electric propulsion applications,
+Plasma Sources Sci. Technol. 30 (2021) 125007. doi:10.1088/1361-6595/
+ac36ac.
+[11] J. Lopez-Uricoechea, D. Lev, M. L. R. Walker, 0-D composition and perfor-
+mance analysis of an air-breathing radiofrequency ion thruster, J. Electric
+Propuls. 1 (2022) 11. doi:10.1007/s44205-022-00013-y.
+43
+
+Preprint - Submitted to [Aerospace Science and Technology]
+[12] G. Moon, W. Choe, E. Jun, Plasma plume simulation of an atomic oxygen-
+fed ion thruster in very-low-earth-orbit, Plasma Sources Sci. Technol.
+32 (12) (2023) 125012. doi:10.1088/1361-6595/ad15b0.
+[13] Y. Ko, S. Kim, G. Moon, M. Yi, K. Park, Y. Kim, E. Jun, Parametric study
+on the flight envelope of a radio-frequency ion thruster based atmosphere-
+breathing electric propulsion system, Acta Astronaut. 212 (2023) 198–212.
+doi:10.1016/j.actaastro.2023.07.043.
+[14] G. Moon, M. Yi, K. Park, Y. Kim, H. Yoon, E. Jun, Performance char-
+acterization and kinetic analysis of atmosphere-breathing electric propul-
+sion intake device, Vacuum 212 (2023) 112066. doi:https://doi.org/10.
+1016/j.vacuum.2023.112066.
+[15] J. Wu, P. Zheng, Y. Zhang, H. Tang, Recent development of intake devices
+for atmosphere-breathing electric propulsion system, Prog. Aerosp. Sci. 133
+(2022) 100848. doi:10.1016/j.paerosci.2022.100848.
+[16] K. Shoda, N. Kano, Y. Jotaki, K. Ezaki, K. Itatani, T. Ozawa, Y. Ya-
+mashita, K. Nishiyama, K. Yokota, M. Tagawa, Anisotropic molecu-
+lar scattering at microstructured surface for rarefied gas compression in-
+side air breathing ion engine, CEAS Space J. 15 (2023) 403–411.
+doi:
+10.1007/s12567-022-00430-7.
+[17] S. W. Jackson, R. Marshall, Conceptual design of an air-breathing electric
+thruster for CubeSat applications, J. Spacecr. Rockets 55 (2018) 632–639.
+doi:10.2514/1.A33993.
+[18] F. Romano, J. Espinosa-Orozco, M. Pfeiffer, G. Herdrich, N. H. Crisp,
+P. C. Roberts, B. E. Holmes, S. Edmondson, S. Haigh, S. Livadiotti,
+A. Macario-Rojas, V. T. Oiko, L. A. Sinpetru, K. Smith, J. Becedas,
+V. Sulliotti-Linner, M. Bisgaard, S. Christensen, V. Hanessian, T. K.
+Jensen, J. Nielsen, Y. A. Chan, S. Fasoulas, C. Traub, D. Garc´ıa-Almi˜nana,
+S. Rodr´ıguez-Donaire, M. Sureda, D. Kataria, B. Belkouchi, A. Conte,
+44
+
+Preprint - Submitted to [Aerospace Science and Technology]
+S. Seminari, R. Villain, Intake design for an Atmosphere-Breathing Elec-
+tric Propulsion System (ABEP), Acta Astronaut. 187 (2021) 225–235.
+doi:10.1016/j.actaastro.2021.06.033.
+[19] P. Zheng, J. Wu, B. wu, Y. Zhang, Design and numerical investigation
+on the intake of atmosphere-breathing electric propulsion, Acta Astronaut.
+188 (2021) 215–228. doi:10.1016/j.actaastro.2021.07.036.
+[20] P. Zheng, J. Wu, Y. Zhang, Y. Zhao, Design and Optimization of vac-
+uum Intake for Atmosphere-Breathing electric propulsion (ABEP) system,
+Vacuum 195 (2022) 110652. doi:10.1016/j.vacuum.2021.110652.
+[21] C. Rapisarda, P. C. Roberts, K. L. Smith, Design and optimisation of a
+passive Atmosphere-Breathing Electric Propulsion (ABEP) intake, Acta
+Astronaut. 202 (2023) 77–93. doi:10.1016/j.actaastro.2022.09.047.
+[22] I. Levchenko, S. Xu, S. Mazouffre, D. Lev, D. Pedrini, D. Goebel, L. Gar-
+rigues, F. Taccogna, K. Bazaka, Perspectives, frontiers, and new horizons
+for plasma-based space electric propulsion, Phys. Plasmas 27 (2020) 020601.
+doi:10.1063/1.5109141.
+[23] X. Jin, W. Miao, X. Cheng, Q. Wang, B. Wang, Monte Carlo Simulation of
+Inlet Flows in Atmosphere-Breathing Electric Propulsion, AIAA J. 62 (2)
+(2024) 518–529. doi:10.2514/1.J062718.
+[24] D. Fontanarosa, A. M. Toscano, A. Ficarella, M. G. D. Giorgi, Direct simu-
+lation Monte Carlo-driven optimization of vacuum intakes for air-breathing
+electric thrusters in very low earth orbits, Phys. Fluids 36 (2024) 107135.
+doi:10.1063/5.0227342.
+[25] A. Yakunchikov, V. Kosyanchuk, A. Filatyev, A. Golikov, Simulation of
+rarefied gas flow inside the satellite air intake in ultra-low earth orbit, Acta
+Astronaut. 226 (2025) 102–112. doi:10.1016/j.actaastro.2024.11.041.
+45
+
+Preprint - Submitted to [Aerospace Science and Technology]
+[26] Y. Li, X. Chen, D. Li, Y. Xiao, P. Dai, C. Gong, Design and analysis of
+vacuum air-intake device used in air-breathing electric propulsion, Vacuum
+120 (2015) 89–95. doi:10.1016/j.vacuum.2015.06.011.
+[27] M. Yi, H. Choi, K. Park, G. Moon, I. Park, S. Huh, E. Jun, Characteri-
+zation analysis of intake device for Atmosphere-Breathing Electric propul-
+sion, AIAA SciTech Forum (AIAA paper 2025-0510) (Orlando, FL) (2025).
+doi:10.2514/6.2025-0510.
+[28] G. Moon, E. Jun, Performance Study of Intake Device for Atmosphere-
+Breathing Electric Propulsion, AIP Conf. Proc. 32nd Int. Symposium Rar-
+efied Gas Dynamics (2022).
+[29] J. T. Emmert, D. P. Drob, J. M. Picone, D. E. Siskind, M. Jones, M. G.
+Mlynczak, P. F. Bernath, X. Chu, E. Doornbos, B. Funke, L. P. Gon-
+charenko, M. E. Hervig, M. J. Schwartz, P. E. Sheese, F. Vargas, B. P.
+Williams, T. Yuan, NRLMSIS 2.0: A Whole-Atmosphere Empirical Model
+of Temperature and Neutral Species Densities, Earth Space Sci. 7 (2020)
+e2020EA001321. doi:10.1029/2020EA001321.
+[30] Y. Nakayama, K. Narisawa, Neutral Density Measurement of Ion Thruster
+with Differential Pressure Gauge, Trans. Japan Soc. Aeronaut. Space Sci.
+12 (2014) Pb73–Pb78. doi:10.2322/tastj.12.pb_73.
+[31] R. Tsukizaki, Y. Yamashita, K. Kinefuchi, K. Nishiyama, Neutral atom
+density measurements of xenon plasma inside a µ10 microwave ion thruster
+using two-photon laser-induced fluorescence spectroscopy, Vacuum 190
+(2021) 110269. doi:10.1016/j.vacuum.2021.110269.
+[32] J. P. Boeuf, Tutorial: Physics and modeling of Hall thrusters, J. Appl.
+Phys. 121 (2017) 011101. doi:10.1063/1.4972269.
+[33] P. Chabert, J. Arancibia Monreal, J. Bredin, L. Popelier, A. Aanesland,
+Global model of a gridded-ion thruster powered by a radiofrequency induc-
+tive coil, Phys. Plasmas 19 (2012) 073512. doi:10.1063/1.4737114.
+46
+
+Preprint - Submitted to [Aerospace Science and Technology]
+[34] P. Grondein, T. Lafleur, P. Chabert, A. Aanesland, Global model of an
+iodine gridded plasma thruster, Phys. Plasmas 23 (2016) 033514.
+doi:
+10.1063/1.4944882.
+[35] F. Faraji, M. Reza, A. Knoll, Effects of the neutral dynamics model on the
+particle-in-cell simulations of a Hall thruster plasma discharge, J. Appl.
+Phys. 133 (21) (2023). doi:10.1063/5.0143292.
+[36] Y. Kim, S. Kang, Y. Jeong, S. Initiative, J. Seon, H. Yoon, S. Solutions,
+J. Lee, M. Seo, W. Choi, Development of xenon feed system for a 300 w
+hall-effect thruster, Proc. 31st Int. Electric Propuls. Conf. (IEPC paper
+2009-061) (Ann Arbor, MI) (2009).
+[37] G. Lenguito, K. Neff, J. Barbarits, Versatile Xenon Flow Controller for Ex-
+tended Hall- Effect Thruster Power Range, Proc. 36th Int. Electric Propuls.
+Conf. (IEPC paper 2019-303) (Vienna, Austria) (2019).
+[38] J. S. Snyder, T. M. Randolph, R. R. Hofer, D. M. Goebel, Simplified ion
+thruster xenon feed system for nasa science missions, Proc. 31st Int. Electric
+Propulsion Conf. (IEPC paper 2009-064) (Ann Arbor, MI) (2009).
+[39] P. Dietz, W. G¨artner, Q. Koch, P. E. K¨ohler, Y. Teng, P. R. Schreiner,
+K. Holste, P. J. Klar, Molecular propellants for ion thrusters, Plasma
+Sources Sci. Technol. 28 (2019) 084001. doi:10.1088/1361-6595/ab2c6c.
+[40] S. Langendorf, M. L. Walker, Characterization of Hall effect thruster pro-
+pellant distributors with flame visualization, Rev. Sci. Instrum. 84 (2013)
+013302. doi:10.1063/1.4774049.
+[41] C. Day, Basics and applications of cryopumps, CERN report (2007) 241–
+274doi:10.5170/CERN-2007-003.241.
+[42] G. Brown Jr, W. Ziegler, Vapor pressure and heats of vaporization and
+sublimation of liquids and solids of interest in cryogenics below 1-atm pres-
+sure, in: Advances in Cryogenic Engineering, Vol. 25, Springer, 1980, pp.
+662–670.
+47
+
+Preprint - Submitted to [Aerospace Science and Technology]
+[43] G. A. Bird, Molecular Gas Dynamics and the Direct Simulation of Gas
+Flows, Clarendon Press, 1994.
+[44] K. Kolasinski, Surface science: foundations of catalysis and nanoscience,
+3rd Edition, Wiley, 2012.
+[45] K. Welch, Capture pumping technology, 2nd Edition, Elsevier, 2001.
+[46] S. E. Bisschop, H. J. Fraser, K. I. ¨Oberg, E. F. Van Dishoeck, S. Schlem-
+mer, Desorption rates and sticking coefficients for CO and N2 interstellar
+ices, Astron. Astrophys. 449 (2006) 1297–1309. doi:10.1051/0004-6361:
+20054051.
+[47] M. M. Eisenstadt, Condensation of Gases during Cryopumping—The Effect
+of Surface Temperature on the Critical Energy for Trapping, J. Vac. Sci.
+Technol. 7 (1970) 479–484. doi:10.1116/1.1315370.
+[48] J. P. Dawson, J. D. Haygood, Cryopumping, Cryogenics 5 (1965) 57–67.
+[49] S. J. Plimpton, S. G. Moore, A. Borner, A. K. Stagg, T. P. Koehler, J. R.
+Torczynski, M. A. Gallis, Direct simulation Monte Carlo on petaflop su-
+percomputers and beyond, Phys. Fluids 31 (2019) 086101. doi:10.1063/
+1.5108534.
+[50] L. A. Singh, Very Low Earth Orbit Propellant Collection Feasibility As-
+sessment, Ph.D. dissertation, Georgia Institute of Technology (2014).
+[51] M. Tagawa, K. Yokota, K. Nishiyama, H. Kuninaka, Y. Yoshizawa, D. Ya-
+mamoto, T. Tsuboi, Experimental study of air breathing ion engine us-
+ing laser detonation beam source, J. Propuls. Power 29 (2013) 501–506.
+doi:10.2514/1.B34530.
+[52] G. Cartry, L. Magne, G. Cernogora, Atomic oxygen recombination on fused
+silica: modelling and comparison to low-temperature experiments (300 K),
+J. Phys. D: Appl. Phys. 33 (2000) 1303–1314. doi:10.1088/0022-3727/
+33/11/309.
+48
+
+Preprint - Submitted to [Aerospace Science and Technology]
+[53] Y. Ko, E. Jun, Mechanism-specific chemical energy accommodation with
+finite-rate surface chemistry in non-equilibrium flow, Physi. Fluids 36
+(2024) 096115. doi:10.1063/5.0222518.
+[54] N. S. Nandagopal,
+Fluid and Thermal Sciences:
+A Practical Ap-
+proach for Students and Professionals, Springer, 2022.
+doi:10.1007/
+978-3-030-93940-3.
+[55] M. Q. Brewster, Thermal radiative transfer and properties, John Wiley &
+Sons, 1992.
+[56] W. Chen, M. DiPirro, I. McKinley, C. Cho, H. Tseng, Active cryocooling
+needs for NASA space instruments and future technology development,
+Cryogenics 141 (2024) 103877. doi:10.1016/j.cryogenics.2024.103877.
+[57] D. Plachta, J. Stephens, W. Johnson, M. Zagarola, NASA cryocooler
+technology developments and goals to achieve zero boil-off and to liquefy
+cryogenic propellants for space exploration, Cryogenics 94 (2018) 95–102.
+doi:10.1016/j.cryogenics.2018.07.005.
+URL https://doi.org/10.1016/j.cryogenics.2018.07.005
+[58] B. T. Nugent, R. J. Grotenrath, W. L. Johnson, 20 Watt 20 Kelvin Re-
+verse Turbo-Brayton Cycle Cryocooler Testing and Applications, 2022 Int.
+Cryocooler Conf. (Cryocoolers 22) (Bethlehem PA) (2022).
+[59] B. T. Nugent, W. L. Johnson, R. J. Grotenrath, J. R. Stephens, S. M.
+Kenny, Cryocooler Technology Opportunities within Space Exploration,
+2024 International Cryocooler Conference (Cryocoolers 23), Boulder, CO
+(2024) 23–31.
+[60] E. Marquardt, J. Le, R. Radebaugh, Cryogenic material properties
+database, Cryocoolers 11 (2002) 681–687.
+[61] NASA Ames Research Center, State-of-the-Art Small Spacecraft Technol-
+ogy, NASA Technical Report (2024) NASA/TP–2024–0001462.
+URL https://www.nasa.gov/smallsat-institute/sst-soa/
+49
+
+Preprint - Submitted to [Aerospace Science and Technology]
+[62] P. Chabert, N. Braithwaite, Physics of Radio-Frequency Plasmas, Cam-
+bridge University Press, 2011.
+[63] S. Huh, G. Moon, E. Jun, Drag analysis incorporating atomic oxygen ad-
+sorption in very-low-earth-orbit, Aerosp. Sci. Technol. 158 (2025) 109900.
+doi:10.1016/j.ast.2024.109900.
+50

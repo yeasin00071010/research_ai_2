@@ -1,0 +1,17 @@
+{
+  "paper_title": "Quasi-satellite dynamics in formation flight",
+  "one_line": "Research explores using weak ion thrusters to make artificial satellites move together using a constant repulsive force.",
+  "problem": "Understanding the quasi-satellite phenomenon and finding ways to use it for tandem motion of artificial satellites.",
+  "method": "Numerical simulations and simple analytical considerations.",
+  "key_results": "Both a constant repulsive force or an attractive force that decreases with distance can preserve formation flight. Initial values are important but exact adjustment of orbital elements is not crucial.",
+  "limitations": "Not stated clearly",
+  "missing_info": [
+    "Data or experimental setup details are missing",
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 42,
+  "kid_explanation": "This study looks at how to make two satellites move together using a special force. They found that if the force is strong enough and the right distance, the satellites can stay close together. The researchers used numbers and simple thinking to figure this out.",
+  "status": "llm"
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "b4bddcf5f9",
+  "query_text": "brain tumor",
+  "arxiv_query": "(ti:\"brain tumor\" OR abs:\"brain tumor\")",
+  "created_at": "2026-02-07 15:08:13",
+  "wide_candidates": 0,
+  "top_k": 20,
+  "auto_parse_top_n": 0,
+  "results": []
+}

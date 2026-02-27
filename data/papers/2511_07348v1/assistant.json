@@ -1,0 +1,17 @@
+{
+  "paper_title": "Classical gravity cannot mediate entanglement",
+  "one_line": "The paper disputes a claim that classical gravity produces entanglement, arguing it's actually the quantized matter interaction doing so.",
+  "problem": "A previous study suggested that classical (unquantified) gravity could produce entanglement. The authors of this paper challenge this idea.",
+  "method": "The authors analyze and critique the model proposed by Aziz and Howl, which they claim does not produce entanglement.",
+  "key_results": "The authors argue that any entanglement produced in the Aziz and Howl model is actually due to quantized matter interaction, not gravity itself.",
+  "limitations": "Not stated clearly",
+  "missing_info": [
+    "Data or experimental setup details are missing",
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 43,
+  "kid_explanation": "This paper talks about a claim that classical gravity (the type of gravity we experience in our daily lives) can make two things become entangled. However, another group had suggested this before, and now this paper says that's not correct. Instead, they argue it's actually the interaction between tiny particles (called quantized matter) that makes them entangled, not gravity itself.",
+  "status": "llm"
+}

@@ -1,0 +1,509 @@
+{
+  "run_id": "8763ae0460",
+  "query_text": "gravity",
+  "arxiv_query": "(ti:\"gravity\" OR abs:\"gravity\") AND (cat:physics.plasm-ph OR cat:physics.app-ph OR cat:physics.flu-dyn OR cat:physics.acc-ph OR cat:physics.space-ph OR cat:astro-ph.IM OR cat:eess.SP OR cat:eess.SY OR cat:cs.RO OR cat:cs.AI)",
+  "created_at": "2026-02-06 23:33:34",
+  "wide_candidates": 1200,
+  "top_k": 20,
+  "auto_parse_top_n": 5,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.45999181270599365,
+      "paper_id": "2309_06225v2",
+      "title": "GRFolres: A code for modified gravity simulations in strong gravity",
+      "published": "2023-09-12T13:42:27Z",
+      "pdf_url": "https://arxiv.org/pdf/2309.06225v2",
+      "arxiv_id": "http://arxiv.org/abs/2309.06225v2",
+      "authors": [
+        "Llibert Aresté Saló",
+        "Sam E. Brady",
+        "Katy Clough",
+        "Daniela Doneva",
+        "Tamara Evstafyeva",
+        "Pau Figueras",
+        "Tiago França",
+        "Lorenzo Rossi",
+        "Shunhui Yao"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.IM"
+      ],
+      "summary": "GRFolres is an open-source code for performing simulations in modified theories of gravity, based on the publicly available 3+1D numerical relativity code GRChombo.\n  Note: Submitted for review in the Journal of Open Source Software; Comments welcome; The code can be found at https://github.com/GRChombo/GRFolres",
+      "parsed": true,
+      "saved_dir": "data/papers\\2309_06225v2",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 2,
+      "score": 0.4433667063713074,
+      "paper_id": "2507_08674v3",
+      "title": "Granular jamming and rheology in microgravity",
+      "published": "2025-07-11T15:14:17Z",
+      "pdf_url": "https://arxiv.org/pdf/2507.08674v3",
+      "arxiv_id": "http://arxiv.org/abs/2507.08674v3",
+      "authors": [
+        "Olfa D'Angelo",
+        "Qing Yu",
+        "Thorsten Pöschel"
+      ],
+      "categories": [
+        "cond-mat.soft",
+        "physics.space-ph"
+      ],
+      "summary": "Understanding how granular materials behave in low gravity is crucial for planetary science and space exploration. It can also help us understand granular phenomena usually hidden by gravity. On Earth, gravity dominates granular behavior, but disentangling its role from intrinsic particle interactions is challenging. We present a series of compression and shear experiments conducted in microgravity using the Center of Applied Space Technology and Microgravity (ZARM) drop tower and GraviTower Bremen (GTB). Our in-house developed experimental setup enables precise measurement of packing density and in-situ shear stress via a Taylor-Couette rheometer. We find that the jamming transition occurs at lower packing density in microgravity than on Earth, confirming that gravity promotes densification. Rheological measurements further reveal that in microgravity, the lack of a secondary force field and predominance of cohesive interparticle forces increase the stress needed for granular media to flow. These findings highlight gravity's dual role in enhancing both compaction and flow, and demonstrate the need for tailored granular models, valid in low- and microgravity environments.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2507_08674v3",
+      "parse_error": "",
+      "preview_text": "INTRODUCTION\nFrom celestial bodies to fine powders, a wide\narray of materials are granular: a collection of\nparticles, too large for thermal fluctuations, too\nloosely bound together to form a solid. Because\nof the weakness of the bonds that link the par-\nticles together, granular flows are defined by the\ninterplay between these bonds and external loads\n– among which is gravity. While granular media\nconstitute countless human-made and natural ma-\nterials, predicting and controlling their behavior\nremains a challenge. This increases hazards from\nnatural phenomena (avalanches, pyroclastic flows)\nand can be ecologically and economically damaging\n(e.g., sub-optimal efficiency of industrial powder\nhandling processes).\nWe study the packing and flowing behavior of\ngranular materials in microgravity. By understand-\ning how granular media behave when gravitational\nacceleration is reduced, we can isolate the effect of\nparticles’ weight from intrinsic granular properties.\nFreed from gravity, competing microscopic forces\nthat govern granular matter can be highlighted,\nproviding a ground-truth to model their flow be-\nhavior.\nPrimary activities of space exploration\n* Corresponding author:\nOlfa D’"
+    },
+    {
+      "rank": 3,
+      "score": 0.4431062936782837,
+      "paper_id": "2411_11571v1",
+      "title": "Measuring Regolith Strength in Reduced Gravity Environments in the Laboratory",
+      "published": "2024-11-18T13:48:26Z",
+      "pdf_url": "https://arxiv.org/pdf/2411.11571v1",
+      "arxiv_id": "http://arxiv.org/abs/2411.11571v1",
+      "authors": [
+        "Christopher Duffey",
+        "Michael Lea",
+        "Julie Brisset"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "summary": "This paper presents the design and development of a Shear and Compression Cell (SCC) for measuring the mechanical properties of granular materials in low-gravity environments. This research is motivated by the increasing interest in planetary exploration missions that involve surface interactions, such as those to asteroids and moons. The SCC is designed to measure key mechanical properties, including Young's modulus, angle of internal friction, bulk cohesion, and tensile strength, under both reduced gravity and microgravity conditions. By utilizing a drop tower with interchangeable configurations, we can simulate the gravitational environments of celestial bodies like the Moon and Titan. The SCC, coupled with the drop tower, provides a valuable tool for understanding the behavior of regolith materials and their implications for future space exploration missions.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2411_11571v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 4,
+      "score": 0.42635634541511536,
+      "paper_id": "2501_04333v1",
+      "title": "Gravitational physics in the context of Indian astronomy: A vision document",
+      "published": "2025-01-08T08:10:38Z",
+      "pdf_url": "https://arxiv.org/pdf/2501.04333v1",
+      "arxiv_id": "http://arxiv.org/abs/2501.04333v1",
+      "authors": [
+        "P. Ajith",
+        "K. G. Arun",
+        "Sukanta Bose",
+        "Sumanta Chakraborty",
+        "Shantanu Desai",
+        "A. Gopakumar",
+        "Sanved Kolekar",
+        "Rajesh Nayak",
+        "Archana Pai",
+        "Sudipta Sarkar",
+        "Jasjeet Singh Bagla",
+        "Patrick Das Gupta",
+        "Rahul Kashyap",
+        "Prashant Kocherlakota",
+        "Prayush Kumar",
+        "Banibrata Mukhopadhyay"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "summary": "Contributions from the Indian gravity community have played a significant role in shaping several branches of astronomy and astrophysics. This document reviews some of the most important contributions and presents a vision for gravity research in the context of astronomy \\& astrophysics in India. This is an expanded version of one of the chapters in the recently released Vision Document of the Astronomical Society of India.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2501_04333v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 5,
+      "score": 0.4247414171695709,
+      "paper_id": "2208_14016v1",
+      "title": "Gravity assist as a test of relativistic gravity",
+      "published": "2022-08-30T06:42:42Z",
+      "pdf_url": "https://arxiv.org/pdf/2208.14016v1",
+      "arxiv_id": "http://arxiv.org/abs/2208.14016v1",
+      "authors": [
+        "S. V. Bolokhov",
+        "K. A. Bronnikov",
+        "M. V. Skvortsova"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.EP",
+        "physics.space-ph"
+      ],
+      "summary": "We consider the gravity assist maneuver, that is, a correction of spacecraft motion at its passing near a planet, as a tool for evaluating the Eddington post-Newtonian parameters $β$ and $γ$, characterizing vacuum spherically symmetric gravitation fields in metric theories of gravity. We estimate the effect of variation in $β$ and $γ$ on a particular trajectory of a probe launched from the Earth's orbit and passing closely near Venus, where relativistic corrections slightly change the impact parameter of probe scattering in Venus's gravitational field. It is shown, in particular, that a change of $10^{-4}$ in $β$ or $γ$ leads to a shift of about 50 km in the probe's aphelion position.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2208_14016v1",
+      "parse_error": "",
+      "preview_text": "Introduction\nBy a gravity assist (GA) maneuver, we mean a way\nto adjust a spacecraft trajectory using the gravita-\ntional ﬁeld of a massive celestial body (a planet)\nwhen the spacecraft enters the sphere of gravita-\ntional inﬂuence of this planet (the Hill sphere). The\ngoal of this maneuver is to increase or decrease the\nspacecraft velocity in the Sun’s (quasi-inertial) ref-\nerence frame (RF), saving fuel by borrowing kinetic\nenergy from the planet’s orbital motion. In astro-\nnautics, GA has been successfully used for more\nthan 50 years in various space missions in the So-\nlar System. A good introduction to the GA prob-\nlems including many technical and computational\naspects can be found in [1], see also [2,3].\nBesides fuel economy and technical convenience\nfor tasks of a particular mission, one more impor-\ntant aspect of GA is a high sensitivity of the space-\ncraft trajectory to variations of its initial param-\neters of motion such as the impact parameter [4].\nDue to this, it was emphasized that GA can serve\nas one of possible tools for revealing the diﬀerence\nbetween Newtonian gravity and Einstein’s general\nrelativity (GR) [5].\nIn this paper, we develop this idea and demon-\nstrat"
+    },
+    {
+      "rank": 6,
+      "score": 0.4202505350112915,
+      "paper_id": "2205_11476v2",
+      "title": "An analogical model for the stationary black holes by the flow field of space-time fluid around a 3-dimensional point sink",
+      "published": "2022-05-23T17:25:00Z",
+      "pdf_url": "https://arxiv.org/pdf/2205.11476v2",
+      "arxiv_id": "http://arxiv.org/abs/2205.11476v2",
+      "authors": [
+        "Behzad Ataei",
+        "Ali Ayatollah Rafsanjani",
+        "Alireza Bahrampour",
+        "Mohammad Taeibi Rahni",
+        "Mohammadreza Salimi",
+        "Mehdi Golshani"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th",
+        "physics.flu-dyn"
+      ],
+      "summary": "Recent researches suggest an analogy between the theory of general relativity (GR) and fluid dynamics. As a result of this analogy, the Navier-Stokes equations and Einstein field equations are the same, and it is possible to study the properties of space-time by using fluid mechanics. In this paper, we present a new model to describe gravitational phenomena by an inviscid and compressible fluid called space-time fluid (STF). The analogy method is used to obtain the gravity field of both static and rotating masses from the flow field of STF around static and rotating point sinks. In addition, event horizons and the ergosphere of stationary black holes are defined based on our STF model. Then, we compare hydrodynamic forces exerted on a test particle with gravitational forces in the gravitoelectromagnetic approximation of the GR. As a natural consequence, it is shown that inertial and gravitational masses are equivalent in this analogy. Finally, using the aspect of fluid dynamics, Mach's principle, weak equivalence principle, and information discontinuity on the event horizon are discussed.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 7,
+      "score": 0.41810306906700134,
+      "paper_id": "2511_05536v1",
+      "title": "Gravity-Awareness: Deep Learning Models and LLM Simulation of Human Awareness in Altered Gravity",
+      "published": "2025-10-29T17:41:07Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.05536v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.05536v1",
+      "authors": [
+        "Bakytzhan Alibekov",
+        "Alina Gutoreva",
+        "Elisa Raffaella-Ferre"
+      ],
+      "categories": [
+        "q-bio.NC",
+        "cs.AI",
+        "cs.LG",
+        "eess.SP"
+      ],
+      "summary": "Earth's gravity has fundamentally shaped human development by guiding the brain's integration of vestibular, visual, and proprioceptive inputs into an internal model of gravity: a dynamic neural representation enabling prediction and interpretation of gravitational forces. This work presents a dual computational framework to quantitatively model these adaptations. The first component is a lightweight Multi-Layer Perceptron (MLP) that predicts g-load-dependent changes in key electroencephalographic (EEG) frequency bands, representing the brain's cortical state. The second component utilizes a suite of independent Gaussian Processes (GPs) to model the body's broader physiological state, including Heart Rate Variability (HRV), Electrodermal Activity (EDA), and motor behavior. Both models were trained on data derived from a comprehensive review of parabolic flight literature, using published findings as anchor points to construct robust, continuous functions. To complement this quantitative analysis, we simulated subjective human experience under different gravitational loads, ranging from microgravity (0g) and partial gravity (Moon 0.17g, Mars 0.38g) to hypergravity associated with spacecraft launch and re-entry (1.8g), using a large language model (Claude 3.5 Sonnet). The model was prompted with physiological parameters to generate introspective narratives of alertness and self-awareness, which closely aligned with the quantitative findings from both the EEG and physiological models. This combined framework integrates quantitative physiological modeling with generative cognitive simulation, offering a novel approach to understanding and predicting human performance in altered gravity",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 8,
+      "score": 0.4110167622566223,
+      "paper_id": "2506_18771v1",
+      "title": "To Flow or Not To Flow? The granular Bond number to predict clogging in low gravity",
+      "published": "2025-06-23T15:37:43Z",
+      "pdf_url": "https://arxiv.org/pdf/2506.18771v1",
+      "arxiv_id": "http://arxiv.org/abs/2506.18771v1",
+      "authors": [
+        "Oliver Gaida",
+        "Olfa D'Angelo",
+        "Jonathan E. Kollmer"
+      ],
+      "categories": [
+        "cond-mat.soft",
+        "physics.app-ph",
+        "physics.space-ph"
+      ],
+      "summary": "In granular hopper flow, is the clogging probability influenced by gravity? Clogging, the spontaneous arrest of granular flow through a constriction, is a fundamental and widespread phenomenon in granular processing. Accurately predicting clogging risk is essential for space-related activities. Yet, conflicting results leave us without a reliable way to extrapolate terrestrial data to low gravity. We introduce an in-bulk definition of the dimensionless granular Bond number, B, to scale clogging probability from Earth gravity to low gravity. By testing multiple lunar regolith simulants in Earth and Moon gravitational accelerations, using an active drop tower, we reveal that low gravity significantly increases clogging risk, challenging previous findings. We observe a gravity-induced shift in the critical orifice below which clogging occurs by up to one order of magnitude. Scaling data with the Bond number unifies scattered results into a state diagram predicting clogging across materials and gravitational accelerations. Our findings provide a practical tool for anticipating granular clogging in reduced gravity, informing future space missions.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 9,
+      "score": 0.40657830238342285,
+      "paper_id": "2308_12927v5",
+      "title": "Levitation and dynamics of bodies in supersaturated fluids",
+      "published": "2023-08-24T17:05:20Z",
+      "pdf_url": "https://arxiv.org/pdf/2308.12927v5",
+      "arxiv_id": "http://arxiv.org/abs/2308.12927v5",
+      "authors": [
+        "Saverio E. Spagnolie",
+        "Samuel Christianson",
+        "Carsen Grote"
+      ],
+      "categories": [
+        "physics.flu-dyn",
+        "physics.pop-ph"
+      ],
+      "summary": "A body immersed in a supersaturated fluid like carbonated water can accumulate a dynamic field of bubbles upon its surface. If the body is mobile, the attached bubbles can lift it upward against gravity, but a fluid-air interface can clean the surface of these lifting agents and the body may plummet. The process then begins anew, and continues for as long as the concentration of gas in the fluid supports it. In this work, experiments using fixed and free immersed bodies reveal fundamental features of force development and gas escape. A continuum model which incorporates the dynamics of a surface buoyancy field is used to predict the ranges of body mass and size, and fluid properties, for which the system is most dynamic, and those for which body excursions are suppressed. Simulations are then used to probe systems which are dominated by a small number of large bubbles. Body rotations at the surface are critical for driving periodic vertical motions of large bodies, which in turn can produce body wobbling, rolling, and damped surface 'bouncing' dynamics.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 10,
+      "score": 0.40556564927101135,
+      "paper_id": "2307_10998v1",
+      "title": "Froude number scaling unifies impact trajectories into granular media across gravitational conditions",
+      "published": "2023-07-20T16:27:39Z",
+      "pdf_url": "https://arxiv.org/pdf/2307.10998v1",
+      "arxiv_id": "http://arxiv.org/abs/2307.10998v1",
+      "authors": [
+        "Peter M. Miklavcic",
+        "Ethan Tokar",
+        "Esteban Wright",
+        "Paul Sanchez",
+        "Rachel Glade",
+        "Alice Quillen",
+        "Hesam Askari"
+      ],
+      "categories": [
+        "cond-mat.soft",
+        "physics.app-ph"
+      ],
+      "summary": "The interactions of solid objects with granular media is countered by a resistance force that stems from frictional forces between the grains and the media's resistance to inertia imposed by the intruder. Earlier theories of granular intrusion have suggested an additive contribution of these two families of forces and had tremendous success in predicting resistive forces on arbitrary shaped objects. However, it remains unclear how these forces are influenced by gravitational conditions. We examine the role of gravity on surface impact behavior into cohesionless granular media using hundreds of soft-sphere discrete element simulations, we demonstrate that the outcome of impacts remain qualitatively similar under varying gravitational conditions if initial velocities are scaled with the Froude number, suggesting an underlying law. Using theoretical arguments, we provide reasoning for the observed universality and show that there is a hidden dependency in resistive forces into granular media on Froude number. Following the theoretical framework, we show that Froude number scaling precisely collapses impact trajectories across gravitational conditions, setting the foundation for explorations in granular behavior beyond Earth.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 11,
+      "score": 0.4022989869117737,
+      "paper_id": "2411_12391v1",
+      "title": "Controlled Partial Gravity Platform for Milligravity in Drop Tower Experiments",
+      "published": "2024-11-19T10:22:46Z",
+      "pdf_url": "https://arxiv.org/pdf/2411.12391v1",
+      "arxiv_id": "http://arxiv.org/abs/2411.12391v1",
+      "authors": [
+        "Kolja Joeris",
+        "Matthias Keulen",
+        "Jonathan E. Kollmer"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.EP"
+      ],
+      "summary": "We detail a platform for partial g environment and an experiment for simulated impacts on asteroid surfaces based on it. The partial g environment is created by a two stage approach: First, create microgravity using the ZARM drop tower. Second, convert microgravity to partial gravity by steady acceleration of experiment volume on linear drive inside microgravity environment. The experiment we conducted on this platform simulates low-velocity impacts into a simulated asteroid surface. To recreate the asteroid environment, in addition to the partial gravity, a vacuum chamber is used. We explain requirements, setup and operation of partial gravity platform and experiment and discuss its performance. Finally, we are open for requests for external experiments which might benefit from our platform with $9.3\\,$s of controlled partial gravity down to the mm/s$^2$ range with low g-jitter.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 12,
+      "score": 0.3969572186470032,
+      "paper_id": "2410_17292v2",
+      "title": "Testing screened scalar-tensor theories of gravity with atomic clocks",
+      "published": "2024-10-21T18:00:01Z",
+      "pdf_url": "https://arxiv.org/pdf/2410.17292v2",
+      "arxiv_id": "http://arxiv.org/abs/2410.17292v2",
+      "authors": [
+        "Hugo Lévy",
+        "Jean-Philippe Uzan"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.IM"
+      ],
+      "summary": "In any scalar-tensor theory of gravity exhibiting a screening mechanism, the fifth force mediated by the scalar field is dynamically suppressed at sub-Solar system scales, allowing it to pass existing tests of gravity. As a result, a major research effort has been carried out over the past decades to `outsmart' screened scalars in this game of hide-and-seek. While most of such tests rely on fifth force effects, one should keep in mind that the latter are by no means the only physical feature of scalar-tensor gravity. In particular, this article investigates the possibility of testing screened scalar-tensor models by means of gravitational redshift measurements performed with atomic clocks. Upon deriving the expression for the redshift in this framework, we propose a thought experiment for testing the chameleon model by clock comparisons, which guides us towards more realistic experimental setups, in the laboratory and in space. We find that currently unconstrained regions of the chameleon parameter space could be ruled out by future redshift experiments.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 13,
+      "score": 0.395251989364624,
+      "paper_id": "2601_17628v1",
+      "title": "Higher-Order Gravitational Models: A Tutorial on Spherical Harmonics and the Newtonian Model",
+      "published": "2026-01-24T23:36:03Z",
+      "pdf_url": "https://arxiv.org/pdf/2601.17628v1",
+      "arxiv_id": "http://arxiv.org/abs/2601.17628v1",
+      "authors": [
+        "Felipe Arenas-Uribe"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "eess.SY"
+      ],
+      "summary": "Accurate modeling of gravitational interactions is fundamental to the analysis, prediction, and control of space systems. While the Newtonian point-mass approximation suffices for many preliminary studies, real celestial bodies exhibit deviations from spherical symmetry, including oblateness, localized mass concentrations, and higher-order shape irregularities. These features can significantly perturb spacecraft trajectories, especially in low-altitude or long-duration missions, leading to cumulative orbit prediction errors and increased control demands. This article presents a tutorial introduction to spherical harmonic gravity models, outlining their theoretical foundations and underlying assumptions. Higher-order gravitational fields are derived as solutions to the Laplace equation, providing a systematic framework to capture the effects of non-uniform mass distributions. The impact of these higher-order terms on orbital dynamics is illustrated through examples involving Low Earth Orbit satellites and spacecraft near irregularly shaped asteroids, highlighting the practical significance of moving beyond the point-mass approximation.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 14,
+      "score": 0.3882828950881958,
+      "paper_id": "2507_04379v1",
+      "title": "Spreading droplets of yield-stress fluids with and without gravity",
+      "published": "2025-07-06T12:53:38Z",
+      "pdf_url": "https://arxiv.org/pdf/2507.04379v1",
+      "arxiv_id": "http://arxiv.org/abs/2507.04379v1",
+      "authors": [
+        "Linnea Heitmeier",
+        "Olfa D'Angelo",
+        "Maziyar Jalaal",
+        "Thomas Voigtmann"
+      ],
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "summary": "We investigate the effect of gravity on the spreading of droplets of yield stress fluids, by performing both microgravity experiments (in a drop tower) and experiments under terrestrial gravity. We investigate the dependence of the final droplet shape on yield stress and gravity. Droplets are deposited on a thin film of the same material, allowing to directly test scaling laws derived from the thin-film equation for viscoplastic fluids. Microgravity conditions allow to vary independently the two relevant dimensionless numbers, the Bond number, B, and the plastocapillary number, J, and thus to disentangle the influence of surface tension from that of the yield stress on the droplet shapes. Simulations using a visco-elastic model with shear thinning complement the experiments and show good agreement regarding the droplet shapes. Possible deviations arising in the regime of non-negligible elastic effects and large plastocapillary numbers (large yield stress) are discussed.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 15,
+      "score": 0.38774573802948,
+      "paper_id": "2302_01895v2",
+      "title": "Simulating gravitational motion, gas dynamics, and structure in the cosmos",
+      "published": "2023-02-03T18:13:28Z",
+      "pdf_url": "https://arxiv.org/pdf/2302.01895v2",
+      "arxiv_id": "http://arxiv.org/abs/2302.01895v2",
+      "authors": [
+        "J. W. Powell",
+        "L. Caudill",
+        "O. Young"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.GA"
+      ],
+      "summary": "We provide introductory explanations and illustrations of the $N$-body hydrodynamics code Charm N-body GrAvity solver (ChaNGa). ChaNGa simulates the gravitational motion and gas dynamics of matter in space, with the goal of modeling galactic and/or cosmological structure and evolution. We discuss the algorithm for leapfrog integration and smoothed particle hydrodynamics and computer science concepts used by the program, including the binary data structure for the particle positions. Our presentation borrows from the doctoral dissertation of J.\\ G.\\ Stadel. Problems are provided in order to use ChaNGa to learn or solidify some cosmological concepts.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 16,
+      "score": 0.3866625428199768,
+      "paper_id": "2205_10288v1",
+      "title": "Viscoelastic levitation",
+      "published": "2022-05-20T16:39:59Z",
+      "pdf_url": "https://arxiv.org/pdf/2205.10288v1",
+      "arxiv_id": "http://arxiv.org/abs/2205.10288v1",
+      "authors": [
+        "Yunxing Su",
+        "Alfonso Castillo",
+        "On Shun Pak",
+        "Lailai Zhu",
+        "Roberto Zenit"
+      ],
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "summary": "The effects of viscoelasticity have been shown to manifest themselves via symmetry breaking. In this investigation, we show a novel phenomenon that arises from this idea. We observe that when a dense sphere is rotated near a wall (the rotation being aligned with the wall-normal direction and gravity), it levitates to a fixed distance away from the wall. Since the shear is larger in the gap (between the sphere and the wall) than in the open side of the sphere, the shear-induced elastic stresses are thus asymmetric, resulting in a net elastic vertical force that balances the weight of the sphere. We conduct experiments, theoretic models, and numerical simulations for rotating spheres of various sizes and densities in a Boger-type fluid. In the small Deborah number range, the results are collapsed into a universal trend by considering a dimensionless group of the ratio of elastic to gravitational forces.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 17,
+      "score": 0.38564974069595337,
+      "paper_id": "2412_06281v1",
+      "title": "Suspension Dynamics of Droplets in Acoustic and Gravitational Fields",
+      "published": "2024-12-09T08:01:34Z",
+      "pdf_url": "https://arxiv.org/pdf/2412.06281v1",
+      "arxiv_id": "http://arxiv.org/abs/2412.06281v1",
+      "authors": [
+        "Jeyapradhap Thirisangu",
+        "Anjan Mahapatra",
+        "Karthick Subramani"
+      ],
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "summary": "In the field of acoustic suspension or levitation of droplets against gravity, the application of Gorkov's acoustic radiation force for small particles (within the Rayleigh limit) or its extensions to larger ones (beyond the Rayleigh limit) is limited to predicting the suspension position of the droplet. Since this approach treats the droplet as a rigid particle, it fails to capture the fluid dynamics of the droplet and is also unsuitable for studying interfacial phenomena such as droplet deformation, splitting, or coalescence. In this work, we employ our recently developed acoustic body force in Eulerian form, which models the droplet as a fluid, to theoretically investigate the suspension dynamics of droplet subjected to standing waves through the interaction between acoustic, interfacial, and gravitational forces. Our theory predicts that when interfacial forces are dominant, the presence of positive and negative acoustic force regions within droplets exceeding the Rayleigh limit reduces the net acoustic force counteracting gravity. As a result, the suspension dynamics become highly dependent on droplet size, in contrast to droplets within the Rayleigh limit, where the dynamics remain size-independent. Thus, beyond the Rayleigh limit, as the droplet size to wavelength ratio increases, the critical acoustic energy density ($E_{cr}$) required to suspend the droplet initially rises sharply, which agrees with recent experimental results. After $E_{cr}$ reaches a local maximum at $d/λ\\approx 0.65$, it exhibits a pattern of alternating decreases and increases, with each successive peak surpassing the previous one. Remarkably, our study reveals a size-dependent shifting of the suspension position between nodes and antinodes for droplets beyond the Rayleigh limit, whereas droplets within this limit maintain a consistent suspension position regardless of size.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 18,
+      "score": 0.38195177912712097,
+      "paper_id": "2402_16136v1",
+      "title": "Analogue simulations of quantum gravity with fluids",
+      "published": "2024-02-25T16:21:43Z",
+      "pdf_url": "https://arxiv.org/pdf/2402.16136v1",
+      "arxiv_id": "http://arxiv.org/abs/2402.16136v1",
+      "authors": [
+        "Samuel L. Braunstein",
+        "Mir Faizal",
+        "Lawrence M. Krauss",
+        "Francesco Marino",
+        "Naveed A. Shah"
+      ],
+      "categories": [
+        "gr-qc",
+        "cond-mat.quant-gas",
+        "hep-th",
+        "physics.flu-dyn",
+        "quant-ph"
+      ],
+      "summary": "The recent technological advances in controlling and manipulating fluids have enabled the experimental realization of acoustic analogues of gravitational black holes. A flowing fluid provides an effective curved spacetime on which sound waves can propagate, allowing the simulation of gravitational geometries and related phenomena. The last decade has witnessed a variety of hydrodynamic experiments testing disparate aspects of black hole physics culminating in the recent experimental evidence of Hawking radiation and Penrose superradiance. In this Perspective, we discuss the potential use of analogue hydrodynamic systems beyond classical general relativity towards the exploration of quantum gravitational effects. These include possible insights into the information-loss paradox, black hole physics with Planck-scale quantum corrections, emergent gravity scenarios and the regularization of curvature singularities. We aim at bridging the gap between the non-overlapping communities of experimentalists working with classical and quantum fluids and quantum-gravity theorists, illustrating the opportunities made possible by the latest experimental and theoretical developments in these important areas of research",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 19,
+      "score": 0.3800853192806244,
+      "paper_id": "2506_10812v3",
+      "title": "Self-gravity in thin protoplanetary discs: 1. The smoothing-length approximation versus the exact self-gravity kernel",
+      "published": "2025-06-12T15:25:15Z",
+      "pdf_url": "https://arxiv.org/pdf/2506.10812v3",
+      "arxiv_id": "http://arxiv.org/abs/2506.10812v3",
+      "authors": [
+        "S. Rendon Restrepo",
+        "T. Rometsch",
+        "U. Ziegler",
+        "O. Gressel"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "physics.comp-ph"
+      ],
+      "summary": "Planet-forming discs often contain structures like spiral arms, typically linked to the disc's gravitational forces. In 2D models, an ad hoc softening prescription is commonly used for self-gravity, but this overlooks the vertical structure's impact, suppresses the Newtonian nature of gravity at short distances and doesn't respect Newton's third law.\n  To address these issues, associated with a Plummer potential approximation, we developed an exact self-gravity kernel for thin, hydrostatically supported discs, including a dust fluid component. Our analytical framework provides a precise 2D self-gravity prescription validated by benchmarks and 2D/3D numerical tests.\n  The derived kernel, based on modified Bessel functions, maintains Newtonian gravitation features, such as point-wise symmetry, a smooth transition from light to massive discs and a singularity at zero distance, among others. In contrast to other prescriptions found in the literature, it proves capable of leading to an additional, and previously unnoticed, source of gravitational runaway discernible only at infinitesimal distances.\n  We finally note that our new prescription remains compatible with methods based on the fast Fourier transform, affording superior computational efficiency. Our exact kernel formulation overcomes substantial limitations inherent in the smoothing-length approach. It permits a novel, fully consistent treatment of self-gravity in Gaussian-stratified thin discs. The approach, that makes the usage of the Plummer potential obsolete, will prove useful to studying all common planet formation scenarios, which are often backed by 2D-flat numerical simulations. Accordingly, in an accompanying paper, we will investigate how the occurence of the gravitational instability is affected.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 20,
+      "score": 0.3793694078922272,
+      "paper_id": "2503_08331v1",
+      "title": "Orbiting, colliding and merging droplets on a soap film: toward gravitational analogues",
+      "published": "2025-03-11T11:44:53Z",
+      "pdf_url": "https://arxiv.org/pdf/2503.08331v1",
+      "arxiv_id": "http://arxiv.org/abs/2503.08331v1",
+      "authors": [
+        "Jean-Paul Martischang",
+        "Benjamin Reichert",
+        "Germain Rousseaux",
+        "Alexis Duchesne",
+        "Michael Baudoin"
+      ],
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "summary": "Modern telescopes provide breathtaking images of nebulae, clouds and galaxies shaped by gravity-driven interactions between complex bodies. While such structures are prevalent on an astrophysical scale, they are rarely observed at the human scale. In this letter, we report the observations of the complex orbits, collision, and coalescence of droplets on a soap film, forming structures such as bridges and spiral arms, reminiscent of their astrophysical counterparts. These dynamics emerge from attractive forces caused by gravito-capillary-driven distortions of the supporting soap film. Long orbits and intricate coalescence mechanisms are enabled by the small dissipation in the soap film and the fluidic nature of the droplets and supporting film, respectively. The existence of stable droplets within the soap film featuring a universal radius, as well as the attractive potentials, are explained through a careful comparison of experimental data with models computing the distortions of the supporting soap film. This work opens perspectives to",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    }
+  ]
+}

@@ -1,0 +1,928 @@
+1 
+ 
+ 
+ACCEPTED MANUSCRIPT 
+Microwave Power Absorption to High Energy Electrons in 
+the ECR Ion Thruster 
+ 
+To cite this article: Giulio Coral et al 2018 Plasma Sources Sci. Technol. 27 095015 
+https://doi.org/10.1088/1361-6595/aadf04 
+ 
+ 
+Manuscript version: Accepted Manuscript 
+Accepted Manuscript is “the version of the article accepted for publication including all changes made as a result of the peer 
+review process, and which may also include the addition to the article by IOP Publishing of a header, an article ID, a cover 
+sheet and/or an ‘Accepted Manuscript’ watermark, but excluding any other editing, typesetting or other changes made by IOP 
+Publishing and/or its licensors” 
+ 
+This Accepted Manuscript is © 2018 IOP Publishing Ltd. 
+ 
+During the embargo period (the 12 month period from the publication of the Version of Record of this article), the Accepted 
+Manuscript is fully protected by copyright and cannot be reused or reposted elsewhere. 
+As the Version of Record of this article is going to be / has been published on a subscription basis, this Accepted Manuscript is 
+available for reuse under a CC BY-NC-ND 3.0 licence after the 12 month embargo period. 
+After the embargo period, everyone is permitted to use copy and redistribute this article for non-commercial purposes only, 
+provided that they adhere to all the terms of the licence https://creativecommons.org/licences/by-nc-nd/3.0 
+ 
+Although reasonable endeavours have been taken to obtain all necessary permissions from third parties to include their 
+copyrighted content within this article, their full citation and copyright line may not be present in this Accepted Manuscript 
+version. Before using any content from this article, please refer to the Version of Record on IOPscience once published for full 
+citation and copyright details, as permissions will likely be required. All third party content is fully copyright protected, unless 
+specifically stated otherwise in the figure caption in the Version of Record. 
+View the article online for updates and enhancements. 
+ 
+ 
+
+2 
+ 
+Microwave Power Absorption to High Energy 
+Electrons in the ECR Ion Thruster 
+Giulio Coral, Ryudo Tsukizaki, Kazutaka Nishiyama, and Hitoshi Kuninaka 
+Abstract 
+The microwave power absorption efficiency of the μ10 ECR ion thruster, utilized in  the Japanese 
+asteroid explorers Hayabusa and Hayabusa2, is investigated in order to allow performance 
+measurement and provide information for its improvement. A model detailing the local electron 
+behavior in a real ECR plasma discharge, based the magnetic field characteristics, is presented. Three 
+methods to evaluate the microwave power absorption efficiency are proposed: an estimation based 
+on the chamber geometry and magnetic field characteristics, a measuremen based on performance 
+parameters and a measurement performed with Langmuir probes. The equations used for each 
+method are analytically derived. The local electron behavior model is confirmed with a Langmuir 
+probe experiment. Measurement of the microwave power absorption efficiency is performed with the 
+two independent methods proposed. Results from the two experiments show good agreement with 
+each other and with the theory. Finally, a diffusion model explaining the different electron 
+temperature distributions observed in the chamber is proposed. The model and experiments clarify 
+the physics behind previously observed performance variations and give valuable hints for future 
+chamber improvement.
+1. Introduction 
+Electric propulsion is a general classification that includes all the space engines that utilize electricity 
+to increase the exhaust velocity (to increase the specific impulse). While their thrust is lower than 
+chemical rocket engines, they require a considerably lower amount of propellant to accomplish the 
+same space mission, allowing deep space exploration and prolonged satellite lifetime. 
+Among them, ion thrusters are those offering the highest specific impulse and reliability, making them 
+the most suitable for interplanetary robotic missions. These engines produce plasma in a discharge 
+chamber, and accelerate it through high-voltage grids. The discharge chamber layout has taken 
+different paths for the main ion thruster developing countries, with the US using DC discharges, 
+Europe using RF waves and Japan adopting microwave electron cyclotron resonance (ECR) heating.   
+The μ10 ECR ion thruster and its ECR neutralizer were developed to tackle the potential lifetime issues 
+of DC thrusters, especially the use of hollow cathodes used for primary electron generation and ion 
+beam neutralization [1-2]. Thanks to the high reliability achieved, μ10 was capable of powering 
+Hayabusa, the first asteroid sample return mission (towards the Itokawa asteroid), succesfully 
+completed in June 2010 [3]. An upgraded version of the thruster is presently utilized in the Hayabusa2 
+probe [4,13], launched in December 2014 and targeting the Ryugu asteroid, as it will be in the future 
+for the DESTINY+ mission. 
+The physics behind plasma formation in the thruster, especially with regard to performance 
+improvements achieved in the past [5], have not been fully understood yet. This paper will build upon 
+the 0-dimensional model for ECR thruster, based on our previous work [6], and develop a 2-
+dimensional (the thruster has rotational symmetry) theoretical framework that will prove useful in the 
+engineering process of μ10. The 0-dimensional model for ECR thruster includes several parameters, 
+such as the microwave transmission rate, the baseline plasma ion energy cost and the ion current ratio, 
+
+3 
+ 
+which are easily measured. The input microwave power will be distributed to the reflection power PR 
+from the discharge chamber, the wall loss Pw in the chamber, the heating to unconfined electrons and 
+the heating to confined electrons, of which only the final component contributes to generate ion. The 
+microwave power absorption efficiency α, which is defined as the ratio of microwave power 
+transferred to high energy electrons confined in the mirror magnetic field (which in turn ionize 
+neutrals) to the net microwave power input, hasn’t been investigated yet. This paper aims to develop 
+the theory about α and to quantify it. 
+2. Methods 
+2.1. The μ10 ECR Ion Thruster 
+μ10 is an ion thruster with 10cm diameter high-voltage grid system. It utilizes an ECR discharge to 
+ionize xenon gas. Propellant enters the chamber through multiple injectors, while 4.25GHz microwave 
+power input comes from an antenna located in the waveguide (far from the plasma discharge to 
+increase its lifetime). Permanent magnets, with 0.4T magnetic field strength at their surface, are 
+located in the discharge chamber, and form the magnetic mirror where the ECR discharge occurs.  
+Xenon ions produced in the discharge are extracted through a high-voltage ion acceleration grid 
+system, that ejects them at high velocities [14]. The thruster schematic is shown in Figure 1. 
+ 
+Figure 1: μ10 ECR Ion Thruster Schematic 
+The μ10 ino thruster and its neutralizer have already achieved, through a series of improvements, fully 
+satisfactory levels, surpassing the mark of 10,000h continuous operation. μ10 has been improved 
+since the first flight version, and its 40% total efficiency qualifies it as one of the best performing sub-
+500W electric propulsion systems. 
+However, the plasma physics behind its improvement have not been revealed yet. To understand 
+these processes, a 0-dimensional ion production model for ECR ion thrusters has been developed in 
+2007 [6], following the outline of its equivalent DC thruster model [7]. Equivalent models have been 
+
+4 
+ 
+developed for RF ion thrusters [12], and are supporting the development of such systems. The 0-
+dimensional ECR model pointed out the necessity of investigating the microwave power absorption 
+efficiency, especially focusing on the operational and design parameters affecting it. 
+2.2. 2-Dimensional Model for the ECR Discharge Chamber 
+ECR occurs when the cyclotron gyration frequency of an electron in a magnetic field corresponds to 
+the frequency of the microwave power input from a given source. In a real geometry, electrons will 
+go through an isomagnetic surface, gaining an energy εECR=eVECR, where the ECR voltage VECR is defined 
+as [8]: 
+𝑉𝐸𝐶𝑅=
+𝜋𝐸𝐸𝐶𝑅
+2
+𝑣// |𝜕𝐵
+𝜕𝑠|
+𝐸𝐶𝑅
+ 
+(1) 
+As a single passage is not sufficient to bring the electrons to the energies required for ionization, ECR 
+discharge chamber normally involve magnetic mirror confinement. In closed magnetic mirrors as in 
+Fig. 2, electrons will be trapped or lost to the magnets depending on the pitch angle θ between their 
+velocity and the magnetic lines. This will be represented by the loss cone factor (or mirror ratio) R: 
+𝑅=
+1
+(sin 𝜃𝑚𝑎𝑔)2 = 𝐵𝑚𝑎𝑔
+𝐵𝑚𝑖𝑛
+ 
+(2) 
+Where Bmag and Bmin are respectively the maximum (found on the magnet surface) and minimum 
+magnetic field on the magnetic tube. Similarly, we can define θECR as in equation 2 but using BECR /Bmin: 
+electrons with a pitch angle between these two are confined and pass through the ECR region multiple 
+times while mirrored in the magnetic mirror. It must be pointed out that this description is valid, for a 
+single electron, as long as it does not collide with other particles, since collisions will change its 
+momentum and pitch angle. However, considering the whole population of electrons, this effect will 
+be balanced by equal and opposite momentum transfers, meaning that our definition will remain valid 
+on average. A schematic representation of ECR heating in a magnetic mirror is shown in Figure 2. 
+ 
+Figure 2: Schematic of the ECR Heating in a Magnetic Mirror 
+Due to further constraints, such as electron drifts and beam extraction, the configuration chosen for 
+μ10 and other ECR ion thrusters involves two opposite polarity magnetic rings, forming a curved 
+
+5 
+ 
+magnetic mirror. It can be noticed how this configuration has magnetic lines not crossing the ECR and 
+open-ended magnetic bottles. We can separate the chamber in three regions, as shown in Figure 3, 
+which we will define as: 
+- 
+Region 1: closed magnetic mirrors crossing the ECR isomagnetic. Electrons cross it multiple 
+times gaining EECR at each passage. 
+- 
+Region 2: closed magnetic mirrors not crossing the ECR isomagnetic. No electron heating 
+occurs. 
+- 
+Region 3: open magnetic bottles crossing the ECR isomagnetic. Electron can gain up to 2EECR 
+before being lost to the system walls. 
+ 
+Figure 3: Regions Subdivision in the Ion Thruster Chamber 
+Following these considerations, it is clear that the plasma density in Region 1 is expected to exceed 
+those of Region 2 and 3. 
+2.3. The Microwave Power Absorption Efficiency Equations 
+2.3.1. Estimation of α from the Microwave Power Distribution Based on Chamber Geometry 
+The simplest method we propose to estimate the microwave power absorption efficiency is based on 
+the analysis of the discharge chamber geometry. 
+Microwave power coming from the antenna in the waveguide is absorbed at the ECR isomagnetic 
+surface, shown in Fig. 3, where microwave frequency and electron cyclotron frequency are equal [9]. 
+Based on the three regions model, this will lead to: 
+- 
+Region 1: power is effectively transferred to electrons. 
+- 
+Region 2: no power is absorbed, as electrons do not cross the ECR region. 
+
+6 
+ 
+- 
+Region 3: power is dissipated by the electrons. 
+Furthermore, electrons in Region 1 can be divided in three different groups, depending on their pitch 
+angle: 
+- 
+Region 1A: electrons with a pitch angle larger than θECR never reach the ECR region, hence 
+they are not associated with the energy transfer.  
+- 
+Region 1B: electrons with a pitch angle smaller than θECR and larger than θmag are effectively 
+heated by microwave due to multiple passes through the ECR region.  
+- 
+Region 1C: electrons with a pitch angle smaller than θmag absorb the microwave power and 
+dissipate it into the wall due to the open magnetic bottles.  
+θECR and θmag are calculated from equation 2 using BECR /Bmin and Bmag/Bmin respectively. The ECR 
+magnetic field intensity BECR is 0.15T associated with 4.25GHz microwave. In other words, the 
+microwave power is transferred to Regions 1B, 1C and 3, but the only Region 1B contribute to generate 
+ions.  The ratio of the microwave power transferred to Region 1B against those to Regions 1B, 1C and 
+3 is equivalent to α. Taking into account the power loss PW (direct wall heating) and the power 
+reflection PR from the chamber, we can formulate the microwave power absorption efficiency 
+equation as: 
+𝛼= (1 −𝑃𝑊+ 𝑃𝑅
+𝑃µ
+)
+𝐴𝑅1
+𝐴𝑅1 + 𝑟𝐴𝑅3
+(1 −1 −cos 𝜃𝑚𝑎𝑔
+1 −cos 𝜃𝐸𝐶𝑅
+) 
+(3) 
+In which AR1 and AR3 are the surface areas of the ECR isomagnetic plane in each region (AR2, based on 
+the considerations we made, is zero). The electrons in Region 1 must absorb microwave power more 
+effectively, as its density is much larger than that of Region 3 (as discussed in section 3), so we 
+introduce the density ratio r. 
+Using this equation, we can estimate the microwave power absorption efficiency exclusively from the 
+thruster design parameters. With θECR=54O, θmag=28O, AR1=74cm2, AR3=68cm2, r=0.14 and neglecting PW 
+and PR, this leads to α=0.52. This estimation, which doesn’t take into account losses and other features 
+of real operations, will be kept as a guideline upper limit. 
+2.3.2. Estimation of α from the Ion Production Performance 
+The second method we will use to measure the microwave power absorption efficiency, in order to 
+strengthen our considerations with experimental results, is based on the equation relating α with the 
+ion production cost Ci, for which the derivation can be found in the 0-dimensional ion production 
+model [6]: 
+𝛼=
+𝜀𝑃
+∗
+𝐶𝑖  𝑓𝑠 (1 −𝑒−𝐶0𝑚̇ (1−𝜂)) 
+(4) 
+In which εp* is the baseline plasma ion energy cost, fs is the ion current ratio (≈0.4) and C0 is the primary 
+electron utilization factor. Equation 4 is represented in Figure 4 with the α-Ci chart for selected values 
+of the propellant utilization efficiency η.  
+
+7 
+ 
+ 
+Figure 4: Predicted Values of Microwave Power Absorption Efficiency for Different Propellant Efficiencies 
+As C0ṁ≈10 [6], we can simplify (except for η→1) equation 4 as: 
+𝛼≈
+𝜀𝑃
+∗
+𝐶𝑖  𝑓𝑠
+ 
+(5) 
+This represent a horizontal asymptote in the η-Ci chart, as shown in Figure 5, for cases in which the 
+baseline plasma ion energy cost εp* is independent on the neutral density, such as DC ion thrusters 
+[7]. For ECR ion thrusters εp*, as electrons are heated progressively, a higher neutral density will lead 
+to a lower electron energy: hence, at high values of ṁ (low η), Ci is expected to increase. Taking εp* 
+dependent and α independent on η, we will be able to evaluate it without the disturbance caused by 
+probes (both η and Ci are calculated from input and performance parameters). 
+0,2
+0,3
+0,4
+0,5
+0,6
+0,7
+0,8
+0,9
+0
+100
+200
+300
+400
+500
+600
+α
+Ci [W/A]
+η=0.75
+η=0.8
+η=0.85
+η=0.9
+
+8 
+ 
+ 
+Figure 5: η-Ci Chart with Horizontal Asymptote for Constant εp* 
+ 
+2.3.3. Estimation of α from the Electron Heating Process 
+The microwave power absorption efficiency α is defined as [6]: 
+𝛼= 4𝑉𝐸𝐶𝑅𝐼𝑒
+𝑃µ
+ 
+(6) 
+Where Pµ is the microwave power input, Ie is the electron current across the ECR isomagnetic surface 
+and the 4 factor is introduced as an electron will cross the ECR 4 times in a single cycle.  
+We will seek now to obtain a more informative equation for α, showing which design parameters 
+affect it and allowing its measurement with Langmuir probes. We start by representing electrons at a 
+given temperature in the velocity space as spheres of radius v (dependent on the electron 
+temperature Te), as shown in Figure 6.  
+150
+200
+250
+300
+350
+400
+450
+500
+0,2
+0,3
+0,4
+0,5
+0,6
+0,7
+0,8
+0,9
+1
+Ci [W/A]
+η
+α=0.35
+α=0.4
+α=0.45
+α=0.5
+
+9 
+ 
+ 
+Figure 6: Sphere in the Velocity Space 
+Multiple spheres will define the distribution function F(v). In the surface of a sphere, we will find a 
+number of electrons as: 
+𝑑𝑛= 𝐹(𝑣)𝑑𝑣 
+(7) 
+Electrons in the truncated spherical sector dS will have a velocity parallel to B: 
+𝑣// = 𝑣 𝑐𝑜𝑠𝜃 
+(8) 
+The area of this sector will be: 
+𝑑𝑆= 2 𝜋 𝑣sin𝜃 𝑣𝑑𝜃 
+(9) 
+Hence, we will find here a number of electrons: 
+𝑑𝑛𝑑𝑆= 𝐹(𝑣)𝑑𝑣2 𝜋 𝑣sin 𝜃 𝑣𝑑𝜃
+4 𝜋 𝑣2
+ 
+(10) 
+From equations 7, 8 and 10 we can determine the current flowing from this sector to the ECR region: 
+𝑑𝐼= 𝑒 𝑣 𝑐𝑜𝑠 𝜃  𝐴𝑚𝑖𝑛 𝑑𝑛 𝑑𝑆= 1
+2  𝑒 𝑣 𝐹(𝑣) 𝐴𝑚𝑖𝑛 𝑐𝑜𝑠𝜃 𝑠𝑖𝑛𝜃 𝑑𝑣 𝑑𝜃 
+(11) 
+Where Amin is the area of the magnetic mirror at the minimum magnetic field. By substituting 
+equations 1 and 11 in equation 6, the microwave power absorption efficiency is rewritten as follows: 
+
+10 
+ 
+𝛼=
+2𝜋𝐸𝐸𝐶𝑅
+2
+𝑣 𝑐𝑜𝑠𝜃 𝑃µ |𝜕𝐵
+𝜕𝑠|
+𝐸𝐶𝑅
+∬𝑑𝐼= 2𝑒𝐴𝑚𝑖𝑛𝜋𝐸𝐸𝐶𝑅
+2
+𝑃µ |𝜕𝐵
+𝜕𝑠|
+𝐸𝐶𝑅
+∫
+𝐹(𝑣)𝑑𝑣
++∞
+0
+∫
+𝑠𝑖𝑛𝜃𝑑𝜃
+𝜃𝐸𝐶𝑅
+𝜃𝑚𝑎𝑔
+ 
+(12) 
+In which θmag and θECR are calculated from equation 2, using Bmag/Bmin and BECR/Bmin respectively. 
+The first integral is easily solved as: 
+∫
+𝐹(𝑣)𝑑𝑣
++∞
+0
+= 𝑛𝑒 
+(13) 
+While the integration boundaries of the second allow us to consider only the electrons crossing the 
+ECR and not being lost to the walls. Hence, we get: 
+𝛼= 2𝑒𝐴𝑚𝑖𝑛𝜋𝐸𝐸𝐶𝑅
+2
+𝑃µ |𝜕𝐵
+𝜕𝑠|
+𝐸𝐶𝑅
+𝑛𝑒|−𝑐𝑜𝑠𝜃|𝜃𝑚𝑎𝑔
+𝜃𝐸𝐶𝑅 
+(14) 
+This formulation, while less synthetic, offers valuable information about the operational and design 
+parameters affecting microwave power absorption. From an experimental point of view: 
+- 
+Amin, θECR, θmag and ∂B/∂s are determined by the ECR ion source geometry 
+- 
+Pμ is the microwave power input 
+- 
+EECR is measured by electro-optical probes [10] 
+- 
+ne is measured by Langmuir probes 
+3. Results 
+3.1. Measurement of the Plasma Properties 
+Our first experiment aims to observe the plasma properties of Regions 1, 2 and 3, as considerations 
+made in section 2.2 suggest there should be differences between them. Three Langmuir probes are 
+placed on the downstream magnet’s surface (to minimize the Langmuir probes disturbance to the 
+microwave electric field) in correspondence of the three regions. The setup is shown in Figure 7 and 
+8, with the experimental conditions reported in table 1. 
+
+11 
+ 
+ 
+Figure 7: Schematic of the Langmuir Probe Experiment Setup 
+ 
+Figure 8: Langmuir Probe Location in the Discharge Chamber (zoom on Fig.7, downstream magnet) 
+
+12 
+ 
+Table 1: Plasma Properties in the Discharge Chamber Experiment Operating Conditions 
+Mass Flow 
+2.4sccm 
+Input Power 
+34W 
+Reflected Power 
+0.4W 
+Screen Grid Voltage 
+1500V 
+Acceleration Grid Voltage 
+-350V 
+Probe Voltage (A-P-L) 
+±80V 
+Beam Current 
+148mA 
+ 
+A sample of the Langmuir probe raw data, collected under ion beam extraction, is shown in Figure 9. 
+From the direct analysis of the Langmuir probe curves we obtain the values for ne and Tel reported in 
+Table 2.  
+ 
+Figure 9: Sample of the Langmuir Probe Data for the Three Regions 
+Table 2: Electron Density and Temperature in the Three Regions 
+ 
+ne 
+Tel 
+Region 1 
+3.3*1016 particles/m3 
+4.0eV 
+Region 2 
+1.1*1015 particles/m3 
+7.7eV 
+Region 3 
+4.4*1015 particles/m3 
+7.8eV 
+ 
+Density in Region 1 is one order of magnitude larger than Region 2 and 3, as predicted in section 2.2. 
+On the other hand, an unexpected feature of these two is that they have a higher electron 
+temperature compared to Region 1. 
+To obtain a complete analysis of the electron temperature distribution, we apply the so called 
+“Medicus method” [11], which allows us to obtain it from the Langmuir probe curves. This is based on 
+the equation: 
+-0,2
+0
+0,2
+0,4
+0,6
+0,8
+1
+1,2
+-80
+-60
+-40
+-20
+0
+20
+40
+60
+80
+Iprobe [mA]
+Vprobe [V]
+Region 1
+Region 2
+Region 3
+
+13 
+ 
+𝐹(𝑉) = ( 4
+𝑛𝑒
+) √𝑚𝑒
+2 𝑒 𝑉
+∆𝐼𝑝𝑟𝑜𝑏𝑒
+∆𝑉
+ 
+(15) 
+The resulting electron energy distribution, shown in Figure 10, show that the temperature 
+distributions in Regions 2 and 3, while resembling the pattern of Region 1, are shifted towards higher 
+temperatures. All these three are non-Maxwellian, a known feature of ECR discharges. The slightly 
+higher temperature in Region 3 is plausibly due to the moderate ECR heating in the region. 
+ 
+Figure 10: Electron Energy Distribution Function in the Three Regions 
+3.2. Measurement of the Microwave Power Absorption Efficiency by Curve Fitting 
+As mentioned in the methods section, we choose to measure the microwave power absorption 
+efficiency with a non-invasive method as well as with Langmuir probes. The curve fitting approach we 
+propose has a lower resolution compared to the Langmuir probe technique as it requires the 
+assumption that α is independent on ṁ (its validity will be discussed in the next paragraph). Hence, 
+we will obtain one value for each microwave power input. 
+In this experiment, μ10 is operated in a wider range of conditions, reported in Table 4, in order to 
+visualize the different plasma modes occurrence. Errors within 3% might occur due to the beam 
+current data resolution. The results will be shown by plotting Ci as function of η, as from this plot the 
+value of α is obtained by interpolating the left asymptote. This approach is visually represented in 
+Figure 11. 
+Table 3: Microwave Power Absorption Efficiency Measurement by Curve Fitting Experiment Conditions 
+Mass Flow 
+1.35-3.3sccm (0.15sccm step) 
+Microwave Power 
+28-40W (3W step) 
+Screen Grid Voltage 
+1500V 
+0
+0,2
+0,4
+0,6
+0,8
+1
+1,2
+0
+5
+10
+15
+20
+25
+30
+35
+40
+F(Te) and 𝜞[normalized]
+Te [eV]
+Region 1
+Region 2
+Region 3
+
+14 
+ 
+Acceleration Grid Voltage 
+-350V 
+ 
+ 
+Figure 11: Measurement of the Microwave Power Absorption Efficiency by Curve Fitting Approach 
+We notice how, in agreement with the predictions of the 0-dimensional ion production model, the 
+asymptote is not horizontal. As our assumption states that α is independent on ṁ (hence on η), we 
+interpret this as a variation of εp* depending on η. To address this, we fit the asympthote linearly (with 
+the parameters a and b) and assume that the optimal value of εp*  (30eV) is reached at the optimal 
+operation point, in agreement with the model [6], and obtain α as: 
+𝐶𝑖= 𝑎−𝑏 𝜂 
+(16) 
+𝛼=
+𝜀𝑝𝑂𝑃𝑇
+∗
+𝐶𝑖𝑂𝑃𝑇 𝑓𝑠
+ 
+(17) 
+CiOPT is the ideal value of Ci along the asymptote, calculated using the highest value of η in equation 
+16. We plot the results for α as function of Ci in Figure 12: results are in good agreement with both the 
+theory [6]. In this case, errors within 3% might occur due to the beam current data resolution. 
+150
+200
+250
+300
+350
+400
+450
+500
+0,4
+0,5
+0,6
+0,7
+0,8
+0,9
+1
+Ci (W/A)
+η
+28W
+31W
+34W
+37W
+40W
+
+15 
+ 
+ 
+Figure 12: Microwave Power Absorption Efficiency as Function of the Ion Production Cost (with Curve Fitting) 
+3.3. Measurement of the Microwave Power Absorption Efficiency by Langmuir Probes 
+As pointed out by the three regions model, and confirmed by the largely different electron density 
+measurements in 3.1, measuring the microwave power absorption efficiency is meaningful only in 
+Region 1. 
+From a finite elements FEMM simulation of the magnetic field, we can obtain the geometrical 
+parameters as: Amin=27cm2, θmag=28O, θECR=54O and ∂B/∂s=0.1T/cm. Data regarding EECR is obtained 
+from a previous investigation of the electric field intensity inside the discharge chamber as 1kV/m [10]. 
+ne is measured with the central Langmuir probe (R1 probe in Figure 8). In this experiment, we measure 
+α in multiple operating conditions, as reported in Table 3. 
+Table 4: Microwave Power Absorption Efficiency Measurement by Langmuir Probes Experiment Conditions 
+Mass Flow 
+2.1-2.85sccm (0.15sccm step) 
+Microwave Power 
+28-40W (3W step) 
+Screen Grid Voltage 
+1500V 
+Acceleration Grid Voltage 
+-350V 
+Probe Voltage (A) 
+±80V 
+ 
+We start by observing the results for α as function of Pµ (Figure 13) and ṁ (Figure 14). 
+0,2
+0,25
+0,3
+0,35
+0,4
+0,45
+0,5
+0,55
+175
+200
+225
+250
+275
+300
+325
+350
+α
+Ci [W/A]
+η=0.75
+η=0.9
+31W
+34W
+37W
+40W
+
+16 
+ 
+ 
+Figure 13: Microwave Power Absorption Efficiency as Function of the Microwave Power 
+ 
+Figure 14: Microwave Power Absorption Efficiency as Function of the Mass Flow 
+We observe how, at 2.1sccm, the transition to high beam mode (more effective plasma generation) 
+still has not occurred, which considerably lowers performance compared to higher mass flows. For all 
+the other operating conditions, from the first graph we can observe a clear decreasing trend in α at 
+higher Pµ. On the other hand, no clear dependence is observable with ṁ, having small discrepancies 
+0,2
+0,25
+0,3
+0,35
+0,4
+0,45
+0,5
+0,55
+26
+28
+30
+32
+34
+36
+38
+40
+42
+α
+Pμ [W]
+2.1sccm
+2.25sccm
+2.4sccm
+2.55sccm
+2.7sccm
+2.85sccm
+0,2
+0,25
+0,3
+0,35
+0,4
+0,45
+0,5
+0,55
+2
+2,1
+2,2
+2,3
+2,4
+2,5
+2,6
+2,7
+2,8
+2,9
+α
+ṁ [sccm]
+28W
+31W
+34W
+37W
+40W
+
+17 
+ 
+that can be attributed to Langmuir probe disturbances and experimental error. Potential sources of 
+error are the measured values of EECR and ne (from the electron saturation current), within a range of 
+10%. The range of values observed for α has a good agreement with predictions coming from the 0-
+dimensional ion production model. We can observe this in Figure 15 by plotting the α as function of Ci 
+both for experimental values and theory predictions.  
+ 
+Figure 15: Microwave Power Absorption Efficiency as Function of the Ion Production Cost (with Lanmguir Probes) 
+4. Discussion 
+4.1. Interpretation of the Electron Temperature Results 
+The representation given in section 2.2, based on particle dynamics, would lead to presence of plasma 
+only in the Region 1. However, due to the plasma collective behavior (diffusion), plasma is found also 
+in the other two, as shown by the experiments in 3.1. Furthermore, the electron temperature 
+distribution of Regions 2 and 3 considreably differs from what is observed in Region 1.  
+We try to give an interpretation of the phenomenon observed by introducing a multi-temperature 
+diffusion model. 
+In diffusion theory, the particle flux is determined by [9]: 
+𝜞= n 𝒗= −𝐷 𝛁𝑛 
+(18) 
+Where D is the diffusion coefficient. A common assumption while analyzing ECR ion thrusters is weak 
+ionization: charged particles will interact prevalently with neutrals [9]. Building upon this, we make 
+the further consideration that no interaction with other charged particles implies no interaction with 
+other charged particles with a different energy. This allows us to treat electrons with a different 
+temperature as distinct species. Making this consideration, we can replace the density in equation 18 
+with an arbitrary electron distribution: 
+0,2
+0,25
+0,3
+0,35
+0,4
+0,45
+0,5
+0,55
+175
+200
+225
+250
+275
+300
+325
+350
+α
+Ci [W/A]
+η=0.75
+η=0.9
+2.1sccm
+2.25sccm
+2.4sccm
+2.55sccm
+2.7sccm
+2.85sccm
+
+18 
+ 
+𝜞(𝑣) = −𝐷 𝛁𝐹(𝑣) 
+(19) 
+We show the implications of this approach for a Maxwell-Boltzmann distribution of electrons (peaking 
+at 4eV, as in the case of μ10) in Region 1, and assuming nR2=nR3=0 in the other two, so that the gradient 
+can be simplified (we have seen from the experiments how densities of Region 2 and 3 are small 
+compared to Region 1). We disregard the actual value of nact and D by normalizing the results, in order 
+to observe the general case. As we can see in Figure 16, this model predicts that the temperature of 
+the electrons outflowing from Region 1 will have a peak at 10eV. The outcome will only depend on 
+the F(v) and diffusion model selected (classical or neo-classical), while the magnetic field intensity will 
+influence the actual value of Γ. 
+ 
+Figure 16: 4eV Maxwellian Distribution and Predicted Outwards Flux 
+Finally, we introduce the density and magnetic field parameters found in μ10 in the diffusion model 
+we have proposed. Results are shown in Table 5. 
+ 
+Γavg 
+Region 1-Region 2 
+6.8*1013 particles/m2 s 
+Region 1-Region 3 
+2.1*1014 particles/m2 s 
+Table 5: Predicted Electron Flux from Region 1 
+Based on this model, the average electron flux towards Region 3 is expected to be approximately three 
+times the flux towards Region 2. 
+The diffusion model proposed brings theoretical justification, both in terms of electron energy and 
+density, to the experiment results presented in 3.1. 
+4.2. Microwave Power Absorption Efficiency 
+This paper shows three methods to evaluate α. In the first, α is introduced from the point of view of 
+the microwave power distribution in the discharge chamber.  The second method is derived from the 
+0
+0,1
+0,2
+0,3
+0,4
+0,5
+0,6
+0,7
+0,8
+0,9
+1
+1
+2
+3
+4
+5
+6
+7
+8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+F(T) and 𝜞(scaled)
+Te (eV)
+F(T) scaled
+Γ scaled
+
+19 
+ 
+ion production characteristics. The third one is associated with the electron heating process. 
+Investigation of the microwave power absorption efficiency added valuable information to the 0-
+dimensional ion production model for ECR discharge ion thruster previously developed, while also 
+confirming the predicted values of 0.3-0.5. Based on these results, we can further calculate the 
+bidirectional current at the ECR surface with equation 6: results range from 8A to 12A. The theoretical 
+formulation of Eqs. 3 and 14 pointed out how α is affected by Bmag and BECR: large Bmag and small BECR 
+will improve α. Bmag is dependent on the permanent magnet characteristic: since the space-qualified 
+ion thrusters are operated at very high temperature, the Samarium-Cobalt magnets are utilized 
+instead of Neodymium, so that Bmag is around 3kG. BECR, on the other hand, is proportional to the 
+microwave frequency: lowering it would potentially improve α, but due to the plasma cut-off 
+phenomena this would lead to a lower plasma density, and hence thrust. The µ10 ion thruster utilizes 
+4GHz microwave as a tradeoff solution. On the other hand, Bmin has a relatively small influence on α, 
+and can in fact be simplified for small values of θmin and θECR. 
+Results from the Langmuir probe measurements and the curve fitting approach point out how α 
+decreases for increasing microwave power input. On the other hand, the first also shows how this 
+parameter is not affected by the mass flow. This cannot be verified with the curve fitting method, as 
+it requires the independence on ṁ as an assumption. We can finally compare the results from the two 
+different methods, as done in Fig. 17: averaging results for a certain Pµ, Langmuir probes register 
+regularly a 10% lower performance, compared to the curve fitting approach, both in terms of α and in 
+terms of Ci. This can be easily explained by the disturbance caused by the Langmuir probes to the ECR 
+discharge, which was observed during the experiments to decrease the beam current. Furthermore, 
+the good agreement between these methods points out how power losses at the discharge chamber 
+wall should be negligible. 
+ 
+Figure 17: Microwave Power Absorption Efficiency as Function of the Ion Production Cost (with Curve Fitting and Averaged 
+Lanmguir Probes) 
+0,2
+0,25
+0,3
+0,35
+0,4
+0,45
+0,5
+0,55
+175
+200
+225
+250
+275
+300
+325
+350
+α
+Ci [W/A]
+η=0.75
+η=0.9
+31W
+34W
+37W
+40W
+31W (L)
+34W (L)
+37W (L)
+40W (L)
+
+20 
+ 
+Both the curve fitting and the Langmuir probe approaches to measure the microwave power 
+absorption efficiency present sources of measurement uncertainty, that should be addressed in future 
+research. In the first, we assume most parameters of equation 4 as constants to simplify the curve 
+fitting. Further investigation on parameters such as εp* and C0 and their dependence on ṁ and Pμ 
+would improve the accuracy of these measurements and further improve our understanding of the 
+ECR ion thruster performance. As for the second method, other than the disturbance caused by the 
+Langmuir probes themselves, the main uncertainty is about EECR. The electro-optical measurement 
+technique utilized to measure this parameter [10] is complex to implement and has a relatively low 
+resolution, so in this research we utilized a standard value of EECR for the measurement of α. Improved 
+measurement techniques for electric fields in ECR plasma would make this method more accurate. 
+5. Conclusion 
+The research presented in this paper focused on the modeling of the microwave power absorption to 
+high energy electrons through ECR and its subsequent measurement. The results can be summarized 
+as follows: 
+1) A three regions subdivision of the ECR discharge chamber was proposed and verified. Experimental 
+results are consistent with the initial hypothesis that plasma ionization occurs virtually only in Region 
+1, where the magnetic mirror confine the high energy electrons gradually heated by passing multiple 
+times through the ECR region. Furthermore, from these findings, a model attempting to explain the 
+electron temperature distribution observed in Region 2 and 3 has been proposed. 
+2) An investigation of the microwave power absorption efficiency in the ECR ion thruster has been 
+performed. It involved the derivation of equations useful to measure this parameter and to 
+understand the physics behind the power absorption process. Three methods were proposed to 
+measure it: an analysis of the microwave power distribution to the discharge chamber, a global 
+measurement based on the ion production characteristics and a local measurement based on the 
+electron heating process and performed with Langmuir probes. These measurements pointed out the 
+dependence of the microwave power absorption efficiency with the power input, with values ranging 
+from 0.3 to 0.5. 
+These conclusions provide a justification for previously achieved performance improvements [4]: as 
+ionization occurs mostly in Region 1, injecting propellant from input ports close to it increases the 
+thruster efficiency. Moreover, they are presently supporting the development of upgraded discharge 
+chambers for the μ10 ion thruster. Further work in this field should involve a method to optimize the 
+magnetic field design of the chamber to maximize the microwave power absorption efficiency by 
+enlarging Region 1, increasing Bmag or reducing BECR. 
+6. References 
+1. Kuninaka, H. and Satori, S., 1998. Development and demonstration of a cathodeless electron 
+cyclotron resonance ion thruster. Journal of Propulsion and Power, 14(6), pp.1022-1026. 
+2. Kuninaka, H., Nishiyama, K., Funaki, I., Yamada, T., Shimizu, Y. and Kawaguchi, J.I., 2007. 
+Powered flight of electron cyclotron resonance ion engines on Hayabusa explorer. Journal of 
+Propulsion and Power, 23(3), pp.544-551. 
+3. Kawaguchi, J.I., Fujiwara, A. and Uesugi, T., 2008. Hayabusa—its technology and science 
+accomplishment summary and Hayabusa-2. Acta Astronautica, 62(10), pp.639-647. 
+4. Tsukizaki, R., Koizumi, H., Hosoda, S., Nishiyama, K. and Kuninaka, H., 2010. Improvement of 
+the Thrust Force of the ECR Ion Thruster μ10. TRANSACTIONS OF THE JAPAN SOCIETY 
+FOR 
+AERONAUTICAL 
+AND 
+SPACE 
+SCIENCES, 
+AEROSPACE 
+TECHNOLOGY 
+JAPAN, 8(ists27), pp.Pb_67-Pb_72. 
+
+21 
+ 
+5. Tsukizaki, R., Yamamoto, Y., Hosoda, S. Nishiyama, K. and Kuninaka, H., 2017. Effects of 
+Segmented Chamber Walls in a Microwave Ion Thruster on Thrust Performance. Journal of the 
+Japan Society for Aeronautical and Space Sciences. 65(1), pp.17-20. (in Japanese) 
+6. Usui, M., Nishiyama, K. and Kuninaka, H., 2007. Analytical Model on Ion Production in 
+Microwave Discharge Plasma Source. In 43rd AIAA/ASME/SAE/ASEE Joint Propulsion 
+Conference & Exhibit (p. 5291). 
+7. Brophy, J.R. and Wilbur, P.J., 1985. Simple performance model for ring and line cusp ion 
+thrusters. AIAA journal, 23(11), pp.1731-1736. 
+8. Lieberman, M.A. and Lichtenberg, A.J., 2005. Principles of plasma discharges and materials 
+processing. John Wiley & Sons. 
+9. Chen, F.F. and Smith, M.D., 1984. Plasma. John Wiley & Sons, Inc.. 
+10. Ise, T., Tsukizaki, R., Togo, H., Koizumi, H. and Kuninaka, H., 2012. Electric field measurement 
+in microwave discharge ion thruster with electro-optic probe. Review of Scientific 
+Instruments, 83(12), p.124702. 
+11. Medicus, G., 1956. Simple way to obtain the velocity distribution of the electrons in gas 
+discharge plasmas from probe curves. Journal of Applied Physics, 27(10), pp.1242-1248. 
+12. Goebel, D.M., 2008. Analytical discharge model for RF ion thrusters. IEEE transactions on 
+plasma science, 36(5), pp.2111-2121. 
+13. Nishiyama, K., Hosoda, S., Ueno, K., Tsukizaki, R., Kuninaka, H., 2016. Development and Testing 
+of the Hayabusa2 Ion Engine System. TRANSACTIONS OF THE JAPAN SOCIETY FOR 
+AERONAUTICAL AND SPACE SCIENCES, AEROSPACE TECHNOLOGY JAPAN, 14(ists30), 
+pp.Pb_131-Pb_140. 
+14. Goebel, D.M. and Katz, I., 2008. Fundamentals of electric propulsion: ion and Hall 
+thrusters (Vol. 1). John Wiley & Sons.

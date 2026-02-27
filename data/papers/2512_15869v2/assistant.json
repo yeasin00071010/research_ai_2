@@ -1,0 +1,12 @@
+{
+  "paper_title": "The AIDA-TNG project: dark matter profiles and concentrations in alternative dark matter models",
+  "one_line": "Investigates the impact of alternative dark matter physics on halo structure using the AIDA-TNG simulations.",
+  "problem": "Understanding how different types of dark matter affect the internal structure of haloes.",
+  "method": "Uses AIDA-TNG simulations to measure and compare dark matter density profiles in various mass ranges, from 109.5M⊙to 1014.5M⊙, using radial bins well-resolved above the simulation's spatial resolution.",
+  "key_results": "The Einasto profile best reproduces the inner flattening produced in Warm Dark Matter (WDM) models, both in collisionless and full-physics runs. Results also show differences in the concentration-mass relation between standard Cold Dark Matter (CDM), WDM, and Self-Interacting Dark Matter (SIDM).",
+  "limitations": "Not stated",
+  "missing_info": [],
+  "reliability_score": 87,
+  "kid_explanation": "This research studies how different types of dark matter affect the structure of galaxies. They use computer simulations to measure the density of dark matter in various galaxy masses and find that a certain mathematical model (Einasto) best fits the structure of galaxies with warm dark matter. The study also shows differences between standard, warm, and self-interacting dark matter.",
+  "status": "llm"
+}

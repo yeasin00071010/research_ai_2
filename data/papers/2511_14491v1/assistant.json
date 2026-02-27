@@ -1,0 +1,16 @@
+{
+  "paper_title": "Secondary electron topographical contrast formation in scanning transmission electron microscopy",
+  "one_line": "Secondary electron (SE) imaging offers a powerful complementary capabilities to conventional scanning transmission electron microscopy (STEM) by providing surfa",
+  "problem": "Secondary electron (SE) imaging offers a powerful complementary capabilities to conventional scanning transmission electron microscopy (STEM) by providing surface-sensitive, pseudo-3D topographic information. However, contrast interpretation of such images remains empirical due to complex interactions of emitted SE with the magnetic field in the objective field of TEM. Here, we propose an analytic",
+  "method": "Not clearly stated",
+  "key_results": "Secondary electron (SE) imaging offers a powerful complementary capabilities to conventional scanning transmission electron microscopy (STEM) by providing surface-sensitive, pseudo-3D topographic information. However, contrast interpretation of such images remains empirical due to complex interactions of emitted SE with the magnetic field in the objective field of TEM. Here, we propose an analytical physical model that takes into account the physics of SE emission and interaction of the emitted ",
+  "limitations": "Mentions limitations or future work",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 64,
+  "kid_explanation": "Secondary electron SE imaging offers a powerful complementary capabilities to conventional scanning transmission electron microscopy STEM by providing surface-sensitive, pseudo-3D topographic information. However, contrast interpretation of such images remains empirical due to complex interactions of emitted SE with the magnetic field in the objective field of TEM. Here, we propose an analytical physical model that takes into account the physics of SE emission and interaction of the emitted SEs with magnetic field. This enables more reliable image interpretation and potentially lay the foundation for novel 3D surface reconstruction algorithms.",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

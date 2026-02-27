@@ -1,0 +1,29 @@
+{
+  "rank": 16,
+  "score": 0.4121248126029968,
+  "paper_id": "2502_10643v1",
+  "title": "Revealing an unexpectedly low electron injection threshold via reinforced shock acceleration",
+  "published": "2025-02-15T02:44:57Z",
+  "pdf_url": "https://arxiv.org/pdf/2502.10643v1",
+  "arxiv_id": "http://arxiv.org/abs/2502.10643v1",
+  "authors": [
+    "Savvas Raptis",
+    "Ahmad Lalti",
+    "Martin Lindberg",
+    "Drew L. Turner",
+    "Damiano Caprioli",
+    "James L. Burch"
+  ],
+  "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA",
+    "astro-ph.SR",
+    "physics.plasm-ph",
+    "physics.space-ph"
+  ],
+  "summary": "Collisionless shock waves, found in supernova remnants, interstellar, stellar, and planetary environments, and laboratories, are one of nature's most powerful particle accelerators. This study combines in situ satellite measurements with recent theoretical developments to establish a reinforced shock acceleration model for relativistic electrons. Our model incorporates transient structures, wave-particle interactions, and variable stellar wind conditions, operating collectively in a multiscale set of processes. We show that the electron injection threshold is on the order of suprathermal range, obtainable through multiple different phenomena abundant in various plasma environments. Our analysis demonstrates that a typical shock can consistently accelerate electrons into very high (relativistic) energy ranges, refining our comprehension of shock acceleration while providing insight on the origin of electron cosmic rays.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

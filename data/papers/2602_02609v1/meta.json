@@ -1,0 +1,22 @@
+{
+  "rank": 1,
+  "score": 0.5319587588310242,
+  "paper_id": "2602_02609v1",
+  "title": "R{é}flexions sur la puissance motrice du Soleil",
+  "published": "2026-02-02T09:28:28Z",
+  "pdf_url": "https://arxiv.org/pdf/2602.02609v1",
+  "arxiv_id": "http://arxiv.org/abs/2602.02609v1",
+  "authors": [
+    "Daniel Suchet",
+    "Nathan Roubinowitz",
+    "Jean-François Guillemoles"
+  ],
+  "categories": [
+    "physics.pop-ph"
+  ],
+  "summary": "A quintessential source of heat, the Sun radiates toward the Earth a power ten thousand times greater than humanity's energy needs. Harnessing this energy bounty, however, requires capturing and converting sunlight. Today, this conversion can be achieved through several families of technologies at varying stages of maturity: photovoltaic solar, thermal, concentrated solar power, and more. While their applications differ, all these technologies must meet common fundamental constraints, and as Carnot proposed, one can 'consider in all its generality the principle of producing motion through heat' from the Sun. However, unlike traditional 'heat engines,' the coupling with the hot source here is radiative, introducing specific constraints that must be accounted for. In this presentation dedicated to radiative machines, you will encounter familiar terms as well as particular expressions that will provide the keys to understanding solar technologies",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

@@ -1,0 +1,22 @@
+{
+  "rank": 4,
+  "score": 0.5776469707489014,
+  "paper_id": "2303_07496v2",
+  "title": "Three-Dimensional Kinetic Simulation of an Ion Thruster Plume with Carbon Backsputtering in a Vacuum Chamber",
+  "published": "2023-03-13T22:11:49Z",
+  "pdf_url": "https://arxiv.org/pdf/2303.07496v2",
+  "arxiv_id": "http://arxiv.org/abs/2303.07496v2",
+  "authors": [
+    "Keita Nishii",
+    "Deborah A. Levin"
+  ],
+  "categories": [
+    "physics.plasm-ph",
+    "physics.comp-ph"
+  ],
+  "summary": "Gridded ion thrusters are tested in ground vacuum chambers to verify their performance when deployed in space. However, the presence of high background pressure and conductive walls in the chamber leads to facility effects that increase uncertainty in the performance of the thruster in space. To address this issue, this study utilizes a fully kinetic simulation to investigate the facility effects on the thruster plume. The in-chamber condition shows a downstream neutral particle density 100 times larger than the in-space case due to ion neutralization at the wall and limited vacuum pump capability, resulting in a significant difference in the density and distribution of charge-exchange ions. The flux, energy, and angle of charge-exchange ions incident on the chamber wall are found to be altered by the electron sheath, which can only be simulated by the fully kinetic approach, as opposed to the conventionally used quasi-neutral Boltzmann approach. We also examine the effect of backsputtering, another important facility effect, and find that it does not necessarily require a fully kinetic simulation as the incident flux and energy of the sampled charge-exchange ion are negligibly small. Finally, we demonstrate that the carbon deposition rate on the thruster is significantly influenced by the angular dependence of the sputtered carbon, with a nearly 50% effect.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

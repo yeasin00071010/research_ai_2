@@ -1,0 +1,16 @@
+{
+  "paper_title": "Gravitational physics in the context of Indian astronomy: A vision document",
+  "one_line": "This document reviews significant contributions of the Indian gravity community to astronomy and presents a vision for future research.",
+  "problem": "The paper does not explicitly state a specific problem, but it aims to address the need for a vision for gravity research in India's astronomy and astrophysics fields.",
+  "method": "Not stated",
+  "key_results": "Review of significant contributions from the Indian gravity community in shaping various branches of astronomy and astrophysics. Presentation of a vision for future gravity research in India.",
+  "limitations": "Limitations are not stated clearly.",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 55,
+  "kid_explanation": "This document talks about the important work done by Indian scientists in gravity and astronomy. It also suggests ideas for future research. However, it does not provide detailed information about the methods used, the exact results, or how to reproduce the work.",
+  "status": "llm"
+}

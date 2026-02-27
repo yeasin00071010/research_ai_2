@@ -1,0 +1,2386 @@
+Draft version April 11, 2019
+Typeset using LATEX preprint style in AASTeX62
+Astrophysical Tests of Dark Matter with Maunakea Spectroscopic Explorer
+Ting S. Li,1, 2 Manoj Kaplinghat,3 Keith Bechtol,4 Adam S. Bolton,5 Jo Bovy,6 Timothy Carleton,7
+Chihway Chang,8, 2 Alex Drlica-Wagner,1, 2, 8 Denis Erkal,9 Marla Geha,10 Johnny P. Greco,11
+Carl J. Grillmair,12 Stacy Y. Kim,13 Chervin F. P. Laporte,14 Geraint F. Lewis,15 Martin Makler,16
+Yao-Yuan Mao,17 Jennifer L. Marshall,18 Alan W. McConnachie,19 Lina Necib,20 A. M. Nierenberg,21
+Brian Nord,1, 2, 8 Andrew B. Pace,18 Marcel S. Pawlowski,3, 22 Annika H. G. Peter,23, 11, 13
+Robyn E. Sanderson,24, 25 Guillaume F. Thomas,19 Erik Tollerud,26 Simona Vegetti,27 and
+Matthew G. Walker28, 29
+1Fermi National Accelerator Laboratory
+2Kavli Institute of Cosmological Physics, University of Chicago
+3Department of Physics and Astronomy, University of California, Irvine, CA 92697, USA
+4Physics Department, University of Wisconsin-Madison
+5National Optical Astronomy Observatory, 950 N Cherry Ave, Tucson, AZ 85719 USA
+6Department of Astronomy & Astrophysics, University of Toronto, Canada
+7Department of Physics and Astronomy, University of Missouri, Columbia, MO 65211
+8Department of Astronomy & Astrophysics, University of Chicago
+9Department of Physics, University of Surrey, UK
+10Department of Astronomy, Yale University, New Haven, CT 06520, USA
+11Center for Cosmology and AstroParticle Physics, The Ohio State University
+12IPAC, California Institute of Technology, Pasadena, CA 91125
+13Department of Astronomy, The Ohio State University
+14CITA National Fellow, Department of Physics and Astornomy, University of Victoria, 3800 Finnerty Road, Victoria, BC, V8P
+5C2, Canada
+15Sydney Institute for Astronomy, School of Physics, A28, The University of Sydney, NSW 2006, Australia
+16Brazilian Center for Physics Research, Rio de Janeiro, RJ 22290-180, Brazil
+17Department of Physics and Astronomy and Pittsburgh Particle Physics, Astrophysics and Cosmology Center (PITT PACC),
+University of Pittsburgh
+18George P. and Cynthia Woods Mitchell Institute for Fundamental Physics and Astronomy, and Department of Physics and
+Astronomy, Texas A&M University, College Station, TX 77843, USA
+19NRC Herzberg Astronomy and Astrophysics, 5071 West Saanich Road, Victoria, BC V9E 2E7, Canada
+20Walter Burke Institute for Theoretical Physics, California Institute of Technology, Pasadena, CA 91125, USA
+21Jet Propulsion Laboratory, 4800 Oak Grove Dr., Pasadena CA 91109
+22Leibniz-Institut für Astrophysik Potsdam (AIP), An der Sternwarte 16, D-14482 Potsdam, Germany
+23Department of Physics, The Ohio State University
+24Department of Physics & Astronomy, University of Pennsylvania, 209 S 33rd St, Philadelphia, PA 19104 USA
+25Center for Computational Astrophysics, Flatiron Institute, 162 5th Ave, New York, NY 10010
+26Space Telescope Science Institute, Baltimore, MD 21211, USA
+27Max-Planck Institut für Astrophysik, Karl Schwarzschildstrasse 1, D-85748 Garching, Germany
+28McWilliams Center for Cosmology, Carnegie Mellon University
+29Department of Physics, Carnegie Mellon University
+Corresponding author: Ting S. Li, Manoj Kaplinghat
+tingli@fnal.gov, mkapling@uci.edu
+arXiv:1903.03155v2  [astro-ph.CO]  9 Apr 2019
+
+2
+ABSTRACT
+We discuss how astrophysical observations with the Maunakea Spectroscopic Explorer (MSE), a high-
+multiplexity (about 4300 ﬁbers), wide ﬁeld-of-view (1.5 square degree), large telescope aperture (11.25
+m) facility, can probe the particle nature of dark matter. MSE will conduct a suite of surveys that will
+provide critical input for determinations of the mass function, phase-space distribution, and internal density
+proﬁles of dark matter halos across all mass scales. N-body and hydrodynamical simulations of cold, warm,
+fuzzy and self-interacting dark matter suggest that non-trivial dynamics in the dark sector could have left an
+imprint on structure formation. Analysed within these frameworks, the extensive and unprecedented datasets
+produced by MSE will be used to search for deviations away from cold and collisionless dark matter model.
+MSE will provide an improved estimate of the local density of dark matter, critical for direct detection
+experiments, and will improve estimates of the J-factor for indirect searches through self-annihilation or
+decay into Standard Model particles. MSE will determine the impact of low mass substructures on the
+dynamics of Milky Way stellar streams in velocity space, and will allow for estimates of the density proﬁles
+of the dark matter halos of Milky Way dwarf galaxies using more than an order of magnitude more tracers.
+In the low redshift Universe, MSE will provide critical redshifts to pin down the luminosity functions of vast
+numbers of satellite systems, and MSE will be an essential component of future strong lensing measurements
+to constrain the halo mass function. Across nearly all mass scales, the improvements oﬀered by MSE, in
+comparison to other facilities, are such that the relevant analyses are limited by systematics rather than
+statistics.
+
+3
+Contents
+1. Motivation
+4
+2. How can astrophysics probe the particle nature of dark matter?
+5
+2.1. Dark matter physics
+5
+2.2. Observables
+7
+2.3. The impact of baryons
+9
+3. Stars and stellar streams in the Milky Way
+9
+3.1. Mapping the Milky Way’s gravitational potential with stars, dwarf galaxies, and stellar streams
+10
+3.2. Dark matter halo distortions from the LMC in the Milky Way halo
+12
+3.3. Identifying the dark sub-halo population with stellar streams
+15
+3.4. Local dark matter distribution and kinematics for direct detection
+17
+3.5. Dark matter distribution in the Galactic Center for indirect detection
+18
+4. Dwarf galaxies in the Milky Way and beyond with resolved stars
+19
+4.1. Luminosity function of Milky Way satellites in the era of LSST
+20
+4.2. Precise determination of the J-factor of nearby ultra-faint dwarf galaxies
+22
+4.3. Controlling systematics with spatial and temporal completeness at high resolution
+23
+5. Galaxies in the low redshift Universe
+24
+5.1. The faint end of the galaxy luminosity function
+25
+5.2. Satellite populations in Milky Way analogs
+26
+5.3. Local galaxies as gravitational lenses
+29
+5.4. Ultra diﬀuse galaxies
+30
+6. Galaxies beyond the low redshift Universe
+32
+6.1. Quasar lensing: ﬂux ratio anomalies due to low mass dark matter halos
+32
+6.2. Galaxy-galaxy lensing: image perturbations by low mass dark matter halos
+34
+6.3. Wobbling of the brightest cluster galaxies
+36
+
+4
+1. MOTIVATION
+Dark matter has been detected through its gravitational inﬂuence on galaxies and clusters of galaxies,
+the large-scale distribution of galaxies and the cosmic microwave background. A cosmological model with
+particle dark matter convincingly explains a vast array of observations stretching from kiloparsec scales to
+the horizon and from the present time to the time of last scattering (Davis et al. 1985).
+Dark matter density equivalent to about 0.3GeV/cc has been inferred in the solar neighborhood from the
+motions of disk stars (Kuijken & Gilmore 1991; Holmberg & Flynn 2004; Garbari et al. 2012; Bovy &
+Tremaine 2012). We know from the orbit of the Milky Way and Andromeda that the two combined have
+a mass of about 2 × 1012M⊙, far in excess of all the stars and gas (Kahn & Woltjer 1959; Peñarrubia et al.
+2014). The satellite galaxies orbiting the Milky Way provide strong evidence for dark matter, with inferences
+of 10 to 1000 times more mass in dark matter than stars (Mateo 1998; Simon & Geha 2007; Strigari et al.
+2008). Away from our Local Group, every galaxy for which we have dynamical information far enough out
+of the disk of stars has shown evidence for dark matter. Amazingly, all these measurements are consistent
+within a factor of two with the predictions of hierarchical structure formation models with dark matter.
+In larger systems like groups and clusters of galaxies, we see concrete evidence for dark matter through
+diﬀerent methods, with densities that scale in the way expected from dark matter models (Navarro et al.
+1997). The large-scale distribution of galaxies stretching over hundreds of Mpc is beautifully explained in
+the context of a model which includes dark matter (e.g. Davis et al. 1985; Springel et al. 2005). On even
+larger scales and from the time when the Universe was about four hundred thousand years old, we have clear
+evidence for non-baryonic (dark) matter in the cosmic microwave background (CMB) anisotropies (Komatsu
+et al. 2009; Planck Collaboration et al. 2018).
+While the model space of dark matter is large (Feng 2010), the dominant idea in the particle physics com-
+munity has been that the dark matter particle is the lightest supersymmetric (SUSY) particle (a “neutralino")
+or the axion. Both candidates have the virtue that they arose in models designed to solve deep problems in
+particle physics. However, the neutralino or the axion does not have to be the dominant component of dark
+matter.
+Despite enormous progress in mapping the distribution of dark matter in galaxies and a concerted eﬀort
+to look for certain kinds of dark matter particles in underground laboratories, at colliders and in space, there
+is no concrete evidence for the identity of the dark matter particle. The lack of detection has ruled out large
+parts of parameter space (e.g. Cohen et al. 2013; Aprile et al. 2018; Arcadi et al. 2018) and pushed theorists
+to explore more general models of dark matter (e.g. Schirber 2018). Many of the models can be broadly
+classiﬁed as dark sector models, i.e., models where the dark matter lives in a secluded sector that is very
+weakly coupled to the Standard Model of particle physics. Within this theory landscape, there are many
+ideas being currently explored (Battaglieri et al. 2017).
+In the dark sector, there is no compelling reason to expect the dark matter particle mass to be O(100 GeV/c2)
+(i.e., weak scale mass). Just like Standard Model particles can be light and have appreciable interactions
+via forces other than gravity, the dark matter in the hidden sector can also be light (sterile neutrino dark
+matter Dodelson & Widrow 1994; Shi & Fuller 1999; fuzzy dark matter, Hu et al. 2000; Hui et al. 2017) and
+have large interactions, including interactions with itself (for example, like Hydrogen atoms, Kaplan et al.
+2010). There may be ways for the dark matter particles to also cool via inelastic interactions (double disk
+dark matter, Fan & Reece 2013; atomic dark matter, Cyr-Racine & Sigurdson 2013; Foot 2014). Many of
+these exciting possibilities can only be tested by astrophysical probes (Boddy et al. 2016; Vogelsberger et al.
+2018).
+
+5
+Stepping away from the theoretical landscape, there are other reasons to look towards the dark sector. A
+long standing puzzle in the galaxy formation community has been the presence of spiral and dwarf galaxies
+with low dark matter densities in the center. This issue is often referred to as the cusp-core problem. Halos
+formed in N-body simulations with cold collisionless dark matter (CDM) have central “cusps” such that the
+density increases with decreasing radius (r) as 1/r, whereas rotation curves and stellar kinematics of many
+galaxies show evidence for “cores” of uniform density (Moore 1994; Flores & Primack 1994; de Blok 2010;
+Walker et al. 2011). However, there are also galaxies with similar total baryon content that have densities
+similar to the CDM predictions. Excitingly, this diversity seems to be consistent with predictions of models
+where dark matter has large self interactions (Kamada et al. 2017).
+At the faint end, it becomes harder to decipher cores and cusps but a similar problem, referred to as the
+“too big to fail" problem, exists (Boylan-Kolchin et al. 2012; Papastergis et al. 2015). Solutions to these
+problems in terms of dark matter physics are more varied and can include dark matter self interactions, warm
+dark matter or fuzzy dark matter.
+It is important to note that just the presence of low-density cores in galaxies is not evidence for deviations
+from the CDM model. It has become clear in recent years that large cores can be created in the context of
+CDM models with better feedback prescriptions. (e.g. Brooks et al. 2013; Wetzel et al. 2016; Tollet et al.
+2016). This progress underscores the point that we cannot talk about dark matter halo properties in isolation
+from star formation considerations. There is great diversity of dark matter cores across a wide range of
+galaxies (McGaugh 2005; Kuzio de Naray et al. 2010; Oman et al. 2015), and the cores are correlated
+with the stellar distribution (McGaugh 2005). The richness of the cusp-core issue, coupled with the rapid
+progress in hydrodynamical simulations, indicates that it should be possible to disentangle feedback physics
+from dark matter physics.
+The case for using astrophysical observables to constrain or measure particle physics models of dark
+matter is strong. The recent progress in N-body and hydrodynamical simulations of cold, warm, fuzzy and
+self-interacting dark matter have helped bolster this case, while a wealth of new observations from dwarf
+galaxies to galaxy cluster scales has opened up the exciting possibility that non-trivial dynamics in the hidden
+sector could have left an imprint on structure formation. MSE has critical roles to play in this unfolding
+story and we highlight these below.
+2. HOW CAN ASTROPHYSICS PROBE THE PARTICLE NATURE OF DARK MATTER?
+2.1. Dark matter physics
+One of the fundamental predictions of CDM model is that structure formation is hierarchical (White
+& Rees 1978), with the smallest structures collapsing ﬁrst and then merging into larger structures (Davis
+et al. 1985). Indeed, calculations of the matter power spectrum associated with popular “weakly interacting
+massive particle” (WIMP; e.g., super-symmetric neutralinos) candidates for the dark matter particle imply
+that the minimum mass of self-bound structures could be as small as an earth mass (Hofmann et al. 2001;
+Green et al. 2004; Diemand et al. 2005; Loeb & Zaldarriaga 2005; Bertschinger 2006). Halos formed in
+a hierarchical structure formation scenario are predicted to have subhalos, with subhalos hosting their own
+sub-subhalos down to the scale of the “minimum" mass set by the particle physics. To date, the smallest dark
+matter halos that have been inferred from observations have mass ∼105M⊙within their luminous regions
+(often extrapolated to virial masses Mvir ∼108M⊙). These observations thus allow for the possibility that
+additional physics in the dark sector may inhibit structure formation on smaller scales (Spergel & Steinhardt
+2000; Bode et al. 2001; Dalcanton & Hogan 2001; Kaplinghat 2005; Gilmore et al. 2007).
+
+6
+2
+0
+2
+4
+6
+8
+10
+log10(kfs/kd) (Mpc−1)
+35
+30
+25
+20
+15
+log10(Γ) (s−1)
+Age of the Universe
+FDM
+Thermal
+SUSY
+extra
+dim.
+ADM
+Sterile ν
+Gravitinos
+dark photons
+Axion
+droplets
+Axion
+(BEC)
+15
+10
+5
+0
+5
+10
+15
+Mhalo (M ⊙)
+Figure 1. Various dark matter candidates in a parameter space that directly inﬂuences structure formation. The
+horizontal axis is the characteristic free-streaming wavenumber of the model and the corresponding halo mass is
+shown on the top. These eﬀects are set in the early Universe, typically well before the epoch of matter-radiation
+equality. The vertical axis is the characteristic interaction or decay rate, which directly impacts the structure of the
+halos at late times. Figure from Buckley & Peter (2018).
+There are two generic ways in which the dark matter particle properties can change the abundance of dark
+matter halos or their internal density proﬁle. One is an early Universe eﬀect (typically set in place well
+before matter-radiation equality) and the other a late Universe eﬀect.
+In the early Universe, there are two quantities that turn out to be relevant for structure formation. One is the
+mean velocity of dark matter particles in the early Universe, which sets the free-streaming scale, below which
+ﬂuctuations are erased. If the dark matter particles have signiﬁcant interactions with relativistic particles
+(either dark radiation or interactions with Standard Model leptons or photons), this will lead to an additional
+suppression of ﬂuctuations through the same mechanism that leads to acoustic oscillations and damping of
+the cosmic microwave background. The larger of these two eﬀects will determine the suppression scale, λ .
+The suppression scale, processed through non-linear structure formation, results in lowered abundance for
+dark matter halos with mass comparable to or below (4πλ3/3)ρmatter, where ρmatter is the cosmic abundance
+of matter today. Halos are not just fewer in number, they also grow later because of the suppression in the
+power spectrum due to these early Universe eﬀects. The slower growth results in a less concentrated halo.
+In addition to the physics described above, one can have dark matter properties such as self-interactions
+and decay that only impact the halos after their formation (late Universe). Both the self interaction of dark
+matter particles (elastic or inelastic) and dark matter decay impact a wide range of galaxy masses.
+
+7
+It is not necessary to work out the structure formation of each particle physics model separately. For
+astrophysical purposes, dark matter particle candidates and associated cosmologies can generally be classiﬁed
+according to whether the dark matter particle’s properties (e.g., mass and corresponding free-streaming scale,
+non-gravitational interactions, etc.) play a role in galaxy formation (Vogelsberger et al. 2016). An example
+of such a classiﬁcation is shown in Figure 1.
+For the purposes of delineating the physics, we will use four generic classes of dark matter models, namely
+CDM, “warm dark matter" (WDM), “self-interacting dark matter" (SIDM) and “fuzzy dark matter" (FDM).
+WDM refers generically to candidates whose abundance is set in the early Universe when they are
+relativistic.
+These particles have a free-streaming scale that is essentially set by their mass (≳keV).
+Examples include low-mass gravitinos and sterile neutrinos, which are examples of dark matter candidates
+arising from minimal models of particle physics. The free-streaming scale introduces a cut-oﬀin the linear
+power spectrum. The lack of power on small scales implies structure grows later and the minimum halo
+mass can be as large as that allowed by the data (around 108M⊙). There is no concrete guidance from theory
+for why the WDM mass would be in the regime that impacts structure formation; the minimum halo mass
+could be much smaller and the model would be indistinguishable from CDM in terms of its gravitational
+imprints.
+SIDM refers to dark matter candidates that have appreciable non-gravitational self interactions (Spergel
+& Steinhardt 2000; Vogelsberger et al. 2012; Rocha et al. 2013). As an example, imagine a hidden sector
+with stable neutrons. In this case, the dark matter particles (hidden neutrons) have velocity-dependent self-
+interactions set by the mass of the hidden sector pion. If the hidden pion and neutron masses are similar to
+that in the Standard Model, then the self-interaction cross section over mass σ/m would of order 10 cm2/g.
+Cross sections over mass larger than about 0.1 cm2/g are detectable (Kaplinghat et al. 2016) because they
+change the density proﬁle of halos and subhalos. The reduced central densities of subhalos can also impact
+their survival in the tidal ﬁeld of the parent halos. Other examples of SIDM include hidden H-atoms. In
+this case, we have the additional process in the early Universe of dark matter particles scattering oﬀof
+massless hidden photons (Feng et al. 2009) and this will lead to dark acoustic oscillations and a cut-oﬀin the
+linear power spectrum (Cyr-Racine & Sigurdson 2013), mimicking WDM behavior but with the additional
+late-time phenomenology due to self scattering (Buckley et al. 2014; Boddy et al. 2016).
+FDM is another late time eﬀect that has recently been explored through simulations (Hu et al. 2000; Hui
+et al. 2016). In this scenario, dark matter particles have masses below about 10−22eV and the eﬀective de
+Broglie wavelength in galaxies is kpc-sized. Thus the wave nature of dark matter becomes important. The
+pressure due to the wave nature of dark matter leads to the creation of dense solitonic cores (denser than
+CDM). The wave nature of dark matter in fuzzy dark matter models also implies a lack of structure on scales
+below the Jeans length, which is set by the mass m of the (fuzzy) dark matter particle, and the corresponding
+Jeans mass is roughly 4 × 107M⊙(10−22eV/m)3/2 (Hui et al. 2017).
+2.2. Observables
+Broadly speaking, there are three aspects of dark matter halos that we would like to infer from observations
+to constrain or measure dark matter particle properties: the mass function of subhalos, the phase-space
+distribution of subhalos, and the internal density proﬁles of ﬁeld halos and subhalos. A particle physics
+model can be mapped on to these observables that are amenable to constraints from structure formation.
+The mass function of subhalos is set, after non-linear processing, by a variety of processes.
+The
+linear power spectrum has a direct impact, as discussed before, through the suppression of structure below
+a threshold halo mass. Processes such as dark matter decay and mass-loss due to self interactions, in
+
+8
+Halo property
+WDM
+SIDM
+(massive
+mediators)
+SIDM
+(massless
+mediators)
+FDM
+Slope of halo density proﬁle
+N
+Y
+Y
+Y
+Central density of subhalos and dwarf halos
+Y
+Y
+Y
+Y
+Central density of more massive halos
+N
+Y
+Y
+N
+Subhalo mass function
+Y
+N
+Y
+Y
+Table 1. A partial list of how diﬀerent models of dark matter can impact the halo and subhalo properties in comparison
+to the CDM predictions. For SIDM, two diﬀerent examples are included; one in which the dark matter particles interact
+with a massive O(MeV) mediator (e.g., hidden stable neutrons) and one in which the dark matter particles interact with
+a massless mediator (e.g., atomic dark matter).
+conjunction with tidal interactions with the disk and halo of the Milky Way will impact the number of
+subhalos that survive (D’Onghia et al. 2010; Errani et al. 2017). The survival probability will be a function
+of the orbital properties such as the pericenter distance and the number of pericenter passages. Thus, the
+phase space distribution of the subhalos (which includes the radial distribution) will be impacted by dark
+matter physics.
+The internal density proﬁle of ﬁeld halos and subhalos has been the other main avenue for constraining
+dark matter physics. Viable models of WDM do not create cores (the proﬁle retains the 1/r cusp) on
+observable scales (Kuzio de Naray et al. 2010; Villaescusa-Navarro & Dalal 2011; Macciò et al. 2012).
+However, the concentration of the halos (and hence the inner density) is lower due to the delayed structure
+formation (Lovell et al. 2014). In SIDM, the density proﬁle is shallower in the center due to heat transfer
+from the outer to inner parts of the halo (Davé et al. 2001), but this statement assumes that the core has not
+started contracting (which is the generic late-time behavior). In FDM, the outer proﬁle is expected to be
+similar to the CDM proﬁle but in the inner parts a dense solitonic core forms (Schive et al. 2014), a feature
+that is disfavored by rotation curve data (Bar et al. 2018; Robles et al. 2019).
+A few examples will help further elucidate the inﬂuence of particle physics on these observable quantities.
+Table 1 provides a concise summary of some of the major eﬀects.
+• FDM cuts oﬀhalo formation below a mass scale determined by the FDM mass. This could be tested
+with substructure detections using strong lensing or gaps in stellar streams;
+• SIDM transports kinetic energy in halos and subhalos and changes the density proﬁle from the CDM
+predictions. In halos with small M⋆/Mhalo (like the Local Group dwarf spheroidal galaxies) this leads
+to constant density cores (for moderate cross sections), which could be tested with resolved stellar
+velocities and rotation curves;
+• At the other extreme end, dark matter density proﬁle of the halos of clusters of galaxies provide a
+sensitive probe of the self interaction cross section at velocities of order 1000 km s−1 or larger;
+• SIDM interactions (if large enough) could also evaporate subhalos and change the number of subhalos.
+The survival of subhalos and their radial distribution in the halo is sensitive to self-interaction strength;
+• Both FDM and SIDM (when it forms constant density cores) change the strength of dynamical friction
+and this could be a testable prediction. For example, in SIDM models, it is expected that the BCG
+will slosh about the center of the halo on the scale of the constant density core size.
+
+9
+2.3. The impact of baryons
+The presence of baryons can change the above description in dramatic ways. Suﬃciently vigorous and
+bursty star formation, strong winds from massive stars and supernova-driven outﬂows that remove gas
+rapidly compared with local dynamical timescales can signiﬁcantly alter the structure of dark matter halos
+(Navarro et al. 1996; Read & Gilmore 2005; Governato et al. 2010; Pontzen & Governato 2012, 2014; Tollet
+et al. 2016; Fitts et al. 2017). As a result of these inﬂuences, the orbits of dark matter particles expand
+non-adiabatically, potentially transforming central cusps into cores and lowering masses within the half-light
+radii of dwarf galaxies. If the feedback processes are also important in satellite galaxies (for example, the
+Fornax dSph), this would lower the binding energies of subhalos, leaving them more vulnerable to tidal
+disruption analogous to eﬀect of self interactions.
+The impact of feedback on WDM and SIDM has been studied for dwarf galaxies (Fitts et al. 2018). For
+SIDM models in which the cross section is large – σ/m of few cm2/g – the drive to thermalization renders
+the ﬁnal dark matter density proﬁle insensitive to the star formation history (Robles et al. 2017), but it does
+depend sensitively on the ﬁnal distribution of stars and gas (Kaplinghat et al. 2014).
+The presence of a disk in the parent halo can have a marked eﬀect on the survival of the subhalos that
+venture close to the centers of galaxies (e.g., Brooks et al. 2013; Wetzel et al. 2016). At present, however,
+it is not clear if the disk leads to a divergence in the predictions of these models for the radial distribution
+of the subhalos or makes the models similar. The answer may depend on the observable of interest, for
+example, ultrafaint dwarf galaxies or stellar streams may be aﬀected quite diﬀerently.
+The promise of precision data across a wide range of scales, from ultrafaint dwarf galaxies deep within
+the galactic potential to low-surface brightness galaxies in the ﬁeld to galaxies in the cores of clusters, holds
+out hope that we can disentangle signatures of the particle nature of dark matter from signatures of feedback
+from star formation. For example, when feedback is eﬃcient at producing cores in isolated ﬁeld dwarfs,
+does it simultaneously also produce high-surface brightness galaxies? When self interactions are eﬃcient
+at creating cores in isolated low-surface brightness galaxies, do they also match the properties of the dwarf
+spheroidals of the Milky Way and Andromeda (Collins et al. 2014; Tollerud et al. 2014)?
+In the remainder of this chapter, we explore the possible ways in which MSE can help to reveal the nature
+of dark matter. We have grouped the science cases into four sections based on the distance of the stars being
+targeted: stars and streams in the Milky Way (Section 3); dwarf galaxies in the Milky Way and beyond
+(Section 4); galaxies in the low redshift (z < 0.05) Universe (Section 5); galaxies beyond the low redshift
+Universe (Section 6).
+3. STARS AND STELLAR STREAMS IN THE MILKY WAY
+The Milky Way is a great laboratory for studying the distribution of dark matter on small scales. The
+ability to measure 3D positions and 3D velocities for individual stars in the Milky Way implies that we can
+gravitationally map the dark matter distribution in great detail. The Milky Way’s mass distribution is already
+well constrained in its inner part (e.g., Bovy 2015; McMillan 2017) where much of the mass is baryonic, but
+constraints on the total mass, radial proﬁle, and shape of the smooth dark-matter distribution remain weak
+even though these are key observables when comparing against the predictions from diﬀerent dark matter
+models. Understanding the smooth dark matter density and velocity distribution better is also necessary
+for the interpretation of laboratory direct-detection experiments and for indirect-detection probes. Finally,
+tidal stellar streams in the Milky Way are one of a small number of methods known today for measuring the
+clustering of dark matter on very small scales (M ≲108 M⊙) by looking for the impact of small dark-matter
+
+10
+100
+20
+30
+40
+50
+60
+70
+80
+90
+200
+300
+RGC (kpc)
+10−5
+10−4
+10−3
+10−2
+10−1
+100
+101
+Density (Arbitrary units)
+Watkins et al., 2009 (RR Lyrae)
+De Propris et al., 2010 (BHB)
+Deason et al., 2014 (BHB)
+Xue et al., 2015 (K-giants)
+Slater et al., 2016 (Giants)
+Cohen et al., 2017 (RR Lyrae)
+Hernitschek et al., 2018 (RR Lyrae)
+Fukushima et al., 2018 (BHB)
+Wan et al., 2018 (BHB)
+Broken power law (BHB)
+Figure 2. Proﬁle of the outer stellar halo (R > 15kpc) using diﬀerent tracers. The typical power slope of the halo is in
+the range 3 −4. However, even for a similar population, such as the Blue Horizontal Branch (BHB) stars, the proﬁle
+beyond 80 kpc is still very uncertain. Figure from Thomas et al. (2018).
+subhalos on the structure of cold stellar streams. Detecting dark subhaloes that do not have any detectable
+gas or stars would be a stunning conﬁrmation of the dark matter paradigm. Detection or constraints on the
+presence of these subhalos would also provide information about the particle properties of dark matter.
+We now describe how, in conjunction with data from Gaia, LSST, and WFIRST, MSE has the ability to
+transform our knowledge of dark matter in the Milky Way. The essential contribution of MSE to this science
+is the measurement of line-of-sight velocities to a precision of 1 to 5 km s−1 for extremely large numbers of
+stellar tracers.
+3.1. Mapping the Milky Way’s gravitational potential with stars, dwarf galaxies, and stellar streams
+Our understanding of the mass, shape, and mass proﬁle of the Milky Way underlies every eﬀort to test
+theories of dark matter using the galaxy we know best. The mass of the Milky Way’s halo determines which
+simulated galaxies we should compare to when assessing consistency of our observations with predictions
+sensitive to the dark matter model, such as the number and structure of satellite galaxies. The concentration
+and radial proﬁle of the Galaxy’s dark matter set constraints on its accretion history and formation time
+(Wechsler et al. 2002), which are responsible for some of the remaining scatter in comparisons with
+simulations (Mao et al. 2015).
+The shape of the Galactic halo could potentially diﬀerentiate between
+diﬀerent dark matter models, for example between CDM and SIDM (Sameie et al. 2018; Tulin & Yu 2018)
+or superﬂuid dark matter (Khoury 2015). It can also help constrain the eﬀect of baryons on Galactic dark
+matter (e.g. Butsky et al. 2016), and at large distances can test predictions from simulations about the memory
+of the direction of ﬁlamentary dark matter accretion onto the halo (e.g. Vera-Ciro et al. 2011). Understanding
+the global Milky Way potential is also a necessary ﬁrst ingredient to setting limits on substructure through
+its interactions with e.g. tidal streams (Section 3.3) since it is needed to construct a model of the unperturbed
+stream, to understand the contribution of non-regular orbits to stream structure, and to determine whether
+
+11
+Figure 3. Left: Distances to which LSST will detect various stellar tracers in coadded ﬁelds (limiting magnitude
+r = 26.7), superimposed on an image from a cosmological-hydrodynamical simulation of a Local Group-like system
+(Garrison-Kimmel et al. 2018). Right: Distances to which planned 4-meter multiplexed spectroscopic instruments
+will be able to observe the same tracers, superimposed on a zoomed view of the Milky Way-like galaxy in the same
+simulation. To realize the promise of new, deep photometric surveys to map the Milky Way halo requires the deep,
+multiplexed spectroscopic capabilities of MSE.
+interaction rates are consistent with one dark matter theory or another (since the expected number of
+interactions varies with galactocentric distance; e.g. Yoon et al. 2011a; Carlberg 2012).
+Many of the possible tests of dark matter in the Milky Way thus require constraints on the halo’s properties
+on scales comparable to its virial radius, or at least to its scale length. However, the region where we have
+good dynamical constraints is set by where we have data: that is, where we can reliably measure distances
+and velocities to tracer populations. Satellite galaxies and globular clusters provide a good start, and many
+already have well-measured six-dimensional (6D) positions and velocities (Sohn et al. 2018; Fritz et al.
+2018), but are limited in number. It is also unclear if they represent an equilibrium population, given that in
+external galaxies many globular clusters appear to trace tidal features and thus could have been contributed
+by accreted galaxies (e.g. Veljanoski et al. 2013), and given that based on cosmological simulations, we
+expect at least some satellite galaxies to arrive in hierarchical groups (e.g. Wetzel et al. 2015). With less
+than 6D data, equilibrium analysis of tracers is also subject to the mass-anisotropy degeneracy.
+Thus, to build an accurate map of the dark matter halo we will also need to make use of more abundant
+stellar tracers, and to account for the fact that at large distances these tracers are often not in dynamical
+equilibrium (and thus not directly suitable for, e.g., Jeans analyses). Tidal streams, which are one example
+of a non-equilibrium population, should be more sensitive to the halo’s shape in particular (via, e.g., the
+precession of the orbital plane) and can extend to very large distances (the Sagittarius stream is now mapped
+to ≳200 kpc; Hernitschek et al. 2017). The large radial range explored by a single stream can also help
+break degeneracies between the scale radius and total mass of the Galaxy that arise from stream modeling
+
+12
+(e.g., Bovy et al. 2016; Sanderson 2016; Bonaca & Hogg 2018). Gaia is providing data that will allow us
+to construct maps of the Galactic potential with increased accuracy using various equilibrium stellar tracers
+in six-dimensional phase space, to about 20 −25 kpc so far (e.g., Wegg et al. 2018). For a dark matter halo
+of ∼1012 M⊙(estimates place the Milky Way’s mass in this range to within a factor of two to three), this is
+comparable to or a little larger than the scale radius, which is probably 1/10 – 1/20 of Rvir depending on
+the halo concentration. Indeed, the majority of known stellar tracers in the Galaxy are strongly concentrated
+near its center, with only a few exceptions (Figure 2). This is partially a function of their steep radial proﬁle
+compared to what we predict for the dark matter, but also of the limiting magnitudes of current photometric
+and spectroscopic surveys. Crucially, while future deep photometric surveys like LSST (coadded limiting
+magnitude of g = 26.7) will easily be able to identify stellar tracers all the way to Rvir (Figure 3 left), MSE
+is the only high multiplexed spectroscopic facility under development that is capable of matching LSST’s
+limiting photometric depth.
+Most new spectroscopic surveys with a signiﬁcant stellar halo component, planned for 4-meter-class
+telescopes, have a limiting magnitude matched to the depth of Gaia’s proper-motion survey, g ≃21 (Figure
+3 right), or even shallower. For comparison, to measure velocities for BHB stars (Mg ≃0.5) near the Milky
+Way’s estimated virial radius would require spectroscopy down to g ≃23. To obtain RVs near Rvir for the
+extremely valuable RR Lyrae standard candles, which by the LSST era will likely be calibrated to yield
+distances with 2% accuracy, will require reaching g ∼22 −23 in an integration time of ≲15 minutes,
+given their typical pulsation period of 6 −12 hours. To reach the main sequence turnoﬀ(MSTO), and the
+huge increase in tracer density that it oﬀers, would require a depth of g ∼25. Fortunately, the necessary
+velocity precision at these distances is not large; even at the virial radius stars should have orbital speeds of
+100 −150 km s−1, and their motion should be primarily radial since they are mostly expected to be in tidal
+tails from accreted satellites, so a precision of ∼5 km s−1 is suﬃcient for this application.
+Besides achieving suﬃcient depth, the other challenge in observing distant halo tracers is their extremely
+low density on the sky. We expect that LSST will discover hundreds of new satellites (we discuss other
+science with new dwarfs in Section 4.1, and see also Hargis et al. 2014; Kim et al. 2018; Nadler et al. 2018),
+as well as tens of thousands of bright stellar tracers in distant tidal streams (Sanderson et al. 2017). Therefore,
+multiplexing and multithreading (i.e. opportunistic scheduling of individual spare ﬁbers for distant stars in
+streams) will be a necessary component of these (and many other) science programs with MSE.
+3.2. Dark matter halo distortions from the LMC in the Milky Way halo
+The fundamental process through which galaxies merge in any dark matter model is through dynamical
+friction. Using linear perturbation theory in spherical systems, Tremaine & Weinberg (1984); Weinberg
+(1989) showed that dynamical friction is a resonant process between the orbit of a satellite galaxy and the
+host galaxy causing distortions of the underlying host dark matter density ﬁeld from the outer to the inner
+region of the halo. This leads to a shift in the center of mass of the system but also higher order distortion
+terms which can be quantiﬁed in terms of spherical harmonics. In the Milky Way, Weinberg (1998) used the
+Kalnaj matrix method (Kalnajs 1977) to demonstrated that these distortions can also lead to torques on the
+disc leading to warping in the case of the LMC-Milky Way interaction, for which the direct tides of the LMC
+are too weak otherwise to lead to a warp. This has not been appreciated in numerical N-body simulations for
+years leading to conﬂicting results, mainly due to the too poor resolution to resolve the resonant interactions
+at place (e.g. see Weinberg & Katz 2007, for a discussion). However, more recently this has been possible
+due to the recent advances in computing power and increase in particle numbers able to resolve appropriately
+
+13
+enough the phase-space structure of dark matter halos, and the eﬀect of halo distortions on the stability of
+discs has been investigated in full hydrodynamical N-body cosmological settings (Gómez et al. 2016).
+Since the recently revised proper motions of the LMC (Kallivayalil et al. 2013), which suggest that it is
+on a ﬁrst infall orbit (Besla et al. 2007), interest in the interaction of our most massive satellite with the
+Milky Way has been renewed. Firstly, this has led to the possibility that the LMC may be more massive than
+previously thought, putting it in halos ranging from 1010 M⊙to 3 × 1011 M⊙. There are various arguments
+suggesting for a more massive LMC, ranging from abundance matching arguments (e.g. Moster et al. 2013),
+its association with the SMC and other satellites (e.g. D’Onghia & Lake 2008; Jethwa et al. 2016; Kallivayalil
+et al. 2018) to timing argument constraints favouring a mass of MLMC = 2.5+0.9
+−0.8 × 1011 M⊙(Peñarrubia
+et al. 2016), to name a few.
+A large mass for the LMC would have dramatic consequences on the Galaxy and its subsequent modeling.
+In the stellar halo, this would lead to systematic biases in the modeling of tracers in the halo (globular clusters,
+streams, satellites, stellar halo) and as a result the inference of the orbits and associations of satellites bodies.
+A direct consequence of the tides from the LMC acting on stellar streams has been observed in a recent
+analysis of the southern part of the Orphan (Koposov et al. 2019) showing proper motions perpendicularly
+oﬀset from the stream track. Erkal et al. (2018b) demonstrated that in order to ﬁt the full stream a perturbation
+from the LMC needs to be invoked favouring a mass of 1.3+0.27
+−0.241011 M⊙. It is expected that other streams
+in the close vicinity of the LMC should also exhibit proper motions that are misaligned with their stream
+tracks, which should further help constrain the mass of the LMC (Erkal et al. 2018a).
+−300−150
+0
+150 300
+y[kpc]
+−300
+−150
+0
+150
+300
+z[kpc]
+Model 1
+−300−150
+0
+150 300
+y[kpc]
+Model 2
+−0.8
+−0.6
+−0.4
+−0.2
+0.0
+0.2
+0.4
+0.6
+0.8
+∆ρDM
+Figure 4. Milky Way’s dark matter density distortions, revealing the DM halo response induced by the LMC in the
+y-z plane (through a slab of 10 kpc thickness in the x-direction). The black line represents the LMC’s past orbit. The
+disc is conﬁned to the x-y plane and the Sun is at x = −8.3 kpc. The green circles delineate Galactocentric distances
+of 45, 70 and 100 kpc. Three features are deﬁned: 1) The local wake as the DM over-density trailing the LMC, tracing
+its past orbit, 2) The Global Wake as the over-density that appears in the North and 3) the Global Under-density, which
+are the regions that surround the Local Wake. One notices that the strength of the signal varies depending on the
+kinetic structure of the dark matter halo (isotropic for Model 1 and anisotropic for Model 2) which is expected due
+to the resonant nature of the interaction. However, the general shape of the signal is generic between models. Figure
+from Garavito-Camargo et al. (2019).
+
+14
+Figure 5. Mollweide projections in Galactocentric coordinates of radial motions of the stellar halo induced by the
+LMC. Relative changes to the average 1D radial velocity dispersion are presented in the top panels, while the bottom
+ones show the local mean radial velocity at r = 45 kpc. The contours denote the overdensities in the North and South.
+The past trajectory of the LMC are represented by the grey stars. σr increases by ∼25 km/s near the LMC in Octants
+1 and 2, while in Octants 4 and 5 it decreases by ∼14km/s to the North of the LMC, giving rise to a kinematically
+cold spot. The velocity dispersion in Octants 7 and 8, however remain largely unaﬀected. In the space of radial
+motions, vr, the region in Octant 2 closest to the LMC is moving away from the Galactic Center, while the Local Wake
+behind the LMC in Octants 3 and 4 follows the LMC’s the past orbital motion towards the Milky Way. Figure from
+Garavito-Camargo et al. (2019).
+In addition to tides, given its much larger inferred mass than typically assumed, it is expected that the
+whole halo of the Milky Way is also reacting. Gómez et al. (2015) predict a shift in the center of mass of
+the Milky Way due to the interaction with the Milky Way, which would result in an upward bulk motion of
+order v ∼40 km/s in the stellar halo beyond a radius of r ∼30 kpc (Erkal et al. 2018b). Indeed, Laporte
+et al. (2018) presented live N-body models of the interaction between the LMC and the Galaxy on a ﬁrst
+infall orbit, showing that the resulting warp followed the lines of node of the HI warp, producing similar
+asymmetric distortions. This N-body experiment showed that these could result in density perturbations in
+the Milky Way’s dark matter halo of order 40% around r ∼40 kpc thus conﬁrming earlier studies of the
+impact of halo distortions on the disc through linear perturbation theory pioneered by Weinberg (1998);
+Weinberg & Blitz (2006).
+In particular, the eﬀect of these distortions on the halo and stellar halo were studied in some depth in
+Garavito-Camargo et al. (2019) where they varied the internal kinematics of the Milky Way dark matter
+halo and observed generic trends between realizations. Figure 4 shows the resulting response of Milky Way
+
+15
+dark matter halo in those models. By generating a smooth stellar halo tracer population in the halo, they
+demonstrated how the signal from the halo distortions would be imprinted on the density and kinematics
+proﬁles of the stellar halo. As an example, the radial velocity signals at r = 45 kpc for the explored models
+are presented in ﬁgure 5. For a set of reasonable assumptions on the number K-giants as a function of radius
+in the halo, Garavito-Camargo et al. (2019) estimated that measuring an overdensity in the halo due to the
+response of the Milky Way halo to the LMC would require about 100 −1000 tracers in 20 square degree
+ﬁelds. Thus mapping such a signal will require a large number of tracers to probe density contrasts and
+bulk velocity motions making the well populated MSTO stars a prime and valuable tracer at intermediate
+distances in the stellar halo r < 50 kpc.
+Measuring the wake of the dark matter halo would allow us to directly study dynamical friction in 6-D
+phase space in the Milky Way. Such a measurement would set strong limits on the particle nature of the dark
+matter (its cross-section in particular) and use the Milky Way as a complementary probe to similar analyses
+in galaxy clusters that examine the “wobble” of the brightest cluster galaxy (see details in Section 6.6.3).
+Thus MSE could provide the necessary data for three-quarters of the entire sky to map the dark matter halo’s
+response to the LMC (e.g. Garavito-Camargo et al. 2019).
+3.3. Identifying the dark sub-halo population with stellar streams
+Tidal streams are a promising tool to detect the presence of the dark subhaloes predicted by a wide range
+of dark matter models as summarized in Figure 1 (Ibata et al. 2002; Johnston et al. 2002). These streams
+form as globular clusters or dwarf galaxies are disrupted by the tidal ﬁeld of the Milky Way (Bovy 2014,
+and references therein). To date, about 50 streams have been discovered in our Galaxy, with many recent
+discoveries aided by Gaia (Grillmair & Carlin 2016; Shipp et al. 2018; Malhan et al. 2018; Ibata et al. 2019).
+Although these streams appear as coherent bands on the sky (e.g. Belokurov et al. 2006), they are extremely
+fragile and the nearby passage of a subhalo can induce relative changes to the orbits of stream stars which
+causes gaps and wiggles to form (Siegal-Gaskins & Valluri 2008; Yoon et al. 2011b; Carlberg 2013; Erkal &
+Belokurov 2015a). Indeed, signatures consistent with such ﬂybys have already been claimed in the Palomar
+5 (Carlberg et al. 2012; Bovy et al. 2017; Erkal et al. 2017) and the GD-1 stream (Carlberg & Grillmair
+2013; de Boer et al. 2018; Price-Whelan & Bonaca 2018). In addition to dark matter subhaloes, baryonic
+substructure like giant molecular clouds (Amorisco et al. 2016; Banik & Bovy 2019), the Milky Way bar
+(Erkal et al. 2017; Pearson et al. 2017), spiral arms (Banik & Bovy 2019), as well as the disruption of the
+progenitor (Webb & Bovy 2018) can also produce perturbations in streams. Fortunately, most these eﬀects
+are mitigated for streams on retrograde orbits like GD-1 (Banik & Bovy 2019; Amorisco et al. 2016).
+Two independent techniques have been proposed for how to quantitatively extract the properties of the
+subhaloes which created these gaps, both of which rely on multiple dimensions of observables for each
+stream. First, Erkal & Belokurov (2015b) demonstrated that each subhalo ﬂyby produces a unique signature
+which can be used to almost uniquely determine the subhalo’s properties, i.e. its mass, scale radius, ﬂyby
+velocity, and point of impact. The inference is not quite unique since there is a one-dimensional degeneracy
+between the subhalo mass and its velocity relative to the stream. This degeneracy can be broken, in the
+ﬁrst instance, by placing a prior on the subhalo’s velocity, e.g. that it is bound to the Milky Way. This
+inference requires at least three observables of the stream, e.g. stream density, stream track, and radial
+velocities along the stream. This technique can be used to determine the properties of individual subhaloes
+and build up a catalogue of impacts. Since it determines the properties of the subhalo, it can also be used on
+compact baryonic substructure like giant molecular clouds. Second, Bovy et al. (2017) developed a statistical
+technique which determines the amount of substructure required to reproduce the statistical properties of
+
+16
+−0.1
+0.0
+0.1
+∆r (kpc)
+−0.4
+0.0
+0.4
+B(o)
+−2
+0
+2
+vr (km/s)
+−0.1
+0.0
+0.1
+µ∗
+L
+(mas/yr)
+−0.1
+0.0
+0.1
+µB
+(mas/yr)
+−20
+−15
+−10
+−5
+0
+5
+10
+15
+20
+L(o)
+0.00
+0.01
+0.02
+0.03
+0.04
+ρ
+0.0
+0.5
+B ( )
+2.5
+0.0
+2.5
+vr (km/s)
+0.025
+0.000
+0.025
+pmL (mas/yr)
+0.025
+0.000
+0.025
+pmB
+4
+2
+0
+2
+4
+L ( )
+0
+1000
+Density
+Figure 6. Left: Fit of a 107M⊙subhalo impact adapted from Erkal & Belokurov (2015b). The blue error bars show
+mock observations of an N-body stream impacted by a 107M⊙subhalo 450 Myr ago and the red line shows an analytic
+model which is ﬁt to the mock data. These mock observations are made with observational errors which will be
+available in the near future, e.g. Gaia proper motions, radial velocities from spectroscopic surveys like WEAVE, and
+DES-quality photometry. Even with these errors, the ﬁts at 107M⊙are accurate and precise. Right: Gap in a simulated
+GD-1 like stream from a 106M⊙subhalo. This signal would be readily detectable in the density (bottom panel), on
+the sky (top panel), and in the radial velocities (second panel). However, the proper motions (third and fourth panel)
+would be undetectable even with Gaia DR2.
+the stream, e.g. the power spectrum of its density. While this technique can be used with just the stream
+density, it is more powerful when used with multiple observables since the gaps have correlated features in
+all of the observables. This technique has already been used on the Palomar 5 stream, which was found to
+have density variations consistent with ΛCDM (Bovy et al. 2017). Both of these techniques would beneﬁt
+from radial velocities along the stream to faint magnitudes.
+In order to show how these gaps look in practice, Figure 6 shows two gaps produced from the nearby
+passage of a subhalo. The left panel shows an adapted ﬁgure from Erkal & Belokurov (2015b) showcasing
+how an individual gap can be ﬁt. The gap in this example is caused by a 107M⊙subhalo that impacted the
+stream 450 Myr ago and the properties of the subhalo can be ﬁt up to the degeneracy described above. The
+right panel shows a gap in a GD-1 like stream from a 106M⊙subhalo. As can be seen from both panels, the
+signatures in the diﬀerent observables are correlated which is what makes both techniques so powerful.
+In order to quantitatively assess what precision from MSE is needed to constrain these subhaloes, we use
+the results of Erkal et al. (2016) who derived the distribution of impact properties from a distribution of
+subhaloes. We model the GD-1 stream which is one of the best candidates for detecting the presence of
+dark matter. These impact properties can then be used to determine the distribution of velocity kicks on the
+stream. Figure 7 shows the maximum velocity kick imparted on a stream from the expected distribution of
+ΛCDM subhaloes over a period of 5 Gyr. This ﬁgure shows that if MSE can measure the radial velocity of
+stream stars down to 100 −300 m s−1, we will be able to probe subhaloes down to 105 −107M⊙. Note that at
+the distance of GD-1, ∼1 km s−1 would correspond to ∼0.02 mas/yr in proper motion which would only be
+measurable for the brightest stars in Gaia DR2. Thus, while Gaia is an excellent tool with which to measure
+the overall motion of the stream, spectroscopic surveys like MSE are crucial for measuring the eﬀect of low
+mass substructure in velocity space.
+
+17
+105
+106
+107
+108
+109
+Msub (M
+)
+0.0
+0.5
+1.0
+1.5
+2.0
+max( v) (km/s)
+100 m/s
+300 m/s
+Figure 7. Typical maximum velocity kick in a GD-1 like stream over a 5 Gyr duration. The black error bars show
+the scatter (median with 1 −σ spread) from 1000 realizations of ΛCDM subhaloes in 4 decades of subhalo mass from
+105 −106M⊙up to 108 −109M⊙. The red dotted and dashed lines show a 300 m/s and 100 m/s uncertainty. Given
+an expected systematic uncertainty in the high resolution mode of ∼100 m s−1, MSE should be sensitive to subhaloes
+down to 105 −107M⊙.
+Finally, we note that the eﬀectiveness of MSE will be even better than suggested in Figure 7 since the
+change in radial velocity occurs over a scale given by the size of the gap (see Figure 6). The typical size of a
+gap is related to the subhalo mass (Erkal et al. 2016; Bovy et al. 2017) with a size of a few degrees expected
+for a 106M⊙subhalo (although this gap size stretches and compresses along the orbit of the stream). Thus,
+instead of needing a precision of ∼100 m/s per star, we actually need this precision when averaging over
+roughly a degree. In this context, the Palomar 5 stream has ∼100 stars/degree brighter than r ∼23.5 (Erkal
+et al. 2017) and the GD-1 stream has ∼10 stars/degree brighter than r ∼23 (de Boer et al. 2018). A velocity
+precision per star of ∼1 km s−1 would allow measurements of stream perturbations at the ∼100 m s−1
+level for an average of 100 stars. The main limiting factor in the science described here will likely be the
+systematic uncertainty in MSE and not the statistical uncertainty for each star. Given an expected systematic
+uncertainty in the high resolution mode of ∼100 m s−1, MSE should be sensitive to subhaloes down to
+105 −106M⊙.
+3.4. Local dark matter distribution and kinematics for direct detection
+One of the possible detection mechanisms of dark matter is direct detection (Goodman & Witten 1985),
+the process in which dark matter scatters oﬀa heavy nucleus, where the recoil of the latter emits a detectable
+signal. Experiments have excluded large parts of parameter space of one of the most popular dark matter
+scenarios for WIMPs (the most constraining limits have been performed by the Xenon1T collaboration;
+Aprile et al. 2018). The rate R of this process depends on both the velocity distribution of dark matter as
+well as the local density of dark matter:
+R ∝ρDM ×
+∫∞
+vmin
+f (v)
+v
+dv,
+(1)
+
+18
+where ρDM is the local dark matter density, and f (v) is the local velocity distribution of dark matter. vmin
+is the minimum velocity for a particular dark matter mass that could produce a signal, and is related to the
+experimental threshold as
+vmin =
+s
+QmN
+2µ2 ,
+(2)
+where Q is the recoil energy, mN the mass of the nucleus (Xenon for example), and µ = mχmN/(mχ + mN)
+is the reduced mass of the dark matter mχ and the heavy nucleus.
+Astrophysical errors on the local density of dark matter can change current limits from ∼30% to a factor of
+two, depending on the method used (see Read 2014 for a review). Using local stars as tracers, it is possible
+to reduce the errors on the local measurement of dark matter local density (Bovy & Tremaine 2012; Piﬄ
+et al. 2014). A particular systematic in the measurement of the dark matter density is the uncertainty in the
+density and distribution of the baryonic component (stars and gas). With radial velocities from MSE for a
+large set of stars, we will be able to improve on the existing measurements. Coupled with the proper motions
+of Gaia, we expect to resolve smaller structures and improve our understanding of the baryonic components,
+leading to a more accurate measurement of the local density of dark matter.
+Another potential reducible systematic is the local velocity distribution. A new strategy to empirically
+obtain the velocity distribution of dark matter from metal poor stars has been introduced in Herzog-Arbeitman
+et al. (2018a) for the case of the metal-poor relaxed component, and in Necib et al. (2018) for the case of
+more recent mergers. These metal poor stars have mostly been accreted, like dark matter, and hence the
+most metal poor stars should trace the velocity distribution of the oldest dark matter component. Such a
+correlation has been used to determine the local velocity distribution from Gaia in Herzog-Arbeitman et al.
+(2018b) and Necib et al. (2018). Here, a new structure in velocity space called Gaia Enceleadus (Belokurov
+et al. 2018a,b; Helmi et al. 2018; Myeong et al. 2018) has been modeled for its dark matter content.
+In order to get the most detailed velocity distribution of dark matter locally, an accurate measurement of
+the metallicity as well as the 3D velocities of a large number of nearby stars is required. Gaia DR2 has
+already shown the capability of ﬁnding nearby velocity substructure (Myeong et al. 2018). MSE will be
+able to provide the missing radial velocity component of all Gaia stars across its full magnitude range, and
+will extend even further to 23rd magnitude to match with future space mission such as WFIRST. At the
+bright end, the estimated errors on the radial velocities from MSE stars will be of order hundreds of m s−1
+or better. When coupled with excellent distance measurements from Gaia, this will provide the best set of
+3D velocity measurements that exist. The dominating errors in that case will be systematics of the strength
+of the correlation between the dark matter and the stars (e.g., Bozorgnia et al. 2018).
+3.5. Dark matter distribution in the Galactic Center for indirect detection
+Dark matter could also be detected indirectly through its self-annihilation or decay into Standard Model
+particles, such as gamma rays, neutrinos, electrons and positrons. The likely sources for this search are
+places known to have a dense concentration of dark matter, including the Galactic Center and the satellites
+of the Milky Way. The self-annihilation or decay processes depend on the density of dark matter at the
+source, and the rate is therefore condensed into a parameter called the J-factor, deﬁned as
+J =
+∫
+l.o.s
+(ρ(l))pdl,
+(3)
+
+19
+where ρ is the density of dark matter, p is the number of dark matter particles participating in the interaction,
+p = 1 for decay and p = 2 for annihilation, and the integral is set along the line of sight from the object to
+the experiment.
+Getting accurate measurement of the velocities of stars closer to the center is crucial in obtaining the
+correct density proﬁle of the dark matter. Although the ﬁeld at the Galactic center is crowded, MSE will be
+able to get radial velocity measurements for a large number of stars (with better than 10 km s−1 precision)
+within a few kiloparsecs of the Galactic Center. We can couple radial velocity measurements of MSE with
+Gaia to ﬁnd the escape velocity at diﬀerent Galactocentric distances (similarly to the analysis in Monari
+et al. 2018), or work using the radial velocity alone but explore a larger range of distances surpassing Gaia
+measurements (e.g., Williams et al. 2017). This leads to a better determination of the slope of the density of
+dark matter, and therefore would constrain the J-factor for indirect detection.
+4. DWARF GALAXIES IN THE MILKY WAY AND BEYOND WITH RESOLVED STARS
+Galaxies like the Milky Way are expected to contain a plethora of dark matter subhaloes (Klypin et al.
+1999). The largest of these subhaloes, above ∼108M⊙, are large enough to have hosted star formation in the
+early Universe and are thus visible as satellite galaxies (Jethwa et al. 2018; Kim et al. 2018; Norman et al.
+2018; Wheeler et al. 2018).
+Local Group dwarf galaxies are attractive targets for investigating the nature of dark matter due to their
+proximity, large dynamical mass-to-light ratios, and early formation times.The standard cosmology model
+predicts the abundance and internal structure of the dark matter halos that host dwarf galaxies. The particle
+physics governing dark matter could lead to observable consequences including reducing the number of
+dwarf galaxies, ﬂattening the density proﬁles of their dark matter halos, or producing energetic Standard
+Model particles through annihilation or decay. MSE’s ability to gather large stellar-kinematic samples for
+faint dwarf galaxies, combined with data from X-ray and gamma-ray observatories, will be crucial for testing
+these predictions and illuminating the physical nature of dark matter.
+The theoretical landscape of dark matter models described in Section 2 clearly provides support for
+searches of deviations from the cold collisionless dark matter idea, using Local Group dwarf galaxies.
+Several apparent discrepancies between CDM-simulated and the observed Universe, particularly on the
+smallest galactic scales, also motivate such searches.
+Around galaxies with Mvir ∼1012M⊙, cosmological N-body simulations that consider only gravitational
+interactions among CDM particles typically form ∼10 times more subhalos with Mvir ∼108M⊙than have
+been detected as luminous dwarf-galactic satellites of either the Milky Way or M31. This has been dubbed
+the “missing satellites” problem (Klypin et al. 1999; Moore et al. 1999). However, the ultrafaint dwarfs
+discovered recently seem to bring the census of dwarf galaxies into agreement with predictions of the CDM
+model, after taking into account detectability and the impact of reionization (Kim et al. 2018).
+The dynamical masses of observed satellites (estimated within their half-light radii) are systematically
+smaller than the masses (evaluated at the same radii) of halos in simulations (Boylan-Kolchin et al. 2011,
+2012). This “too big to fail” problem is perhaps a symptom of a further discrepancy between the shapes
+of simulated and observationally-inferred mass-density proﬁles, ρ(r) – the “cusp-core" problem alluded to
+previously. This discrepancy could be pointing to a deviation from the CDM paradigm, but it could also be
+correlated with “baryonic physics" including feedback from star formation, as discussed in Section 2.
+Current N-body+hydro simulations agree with simple expectations that feedback processes become ineﬃ-
+cient in the least luminous, most dark-matter-dominated galaxies, such that dwarf galaxies with L < 106L⊙
+should retain their primordial CDM cusps (Peñarrubia et al. 2012; Garrison-Kimmel et al. 2013, Figure 8).
+
+20
+Figure 8. Density proﬁles for dark matter halos having virial masses in the range expected for dwarf galaxies. Black,
+blue and red curves correspond to the pure ‘NFW’ proﬁles that characterize standard cold dark matter halos. The
+purple curve shows how the halo with M200 ∼1010M⊙might evolve in response to energetic feedback from star
+formation, lowering its central density and ﬂattening the inner density gradient. Figure from Read et al. (2018a).
+This implies that dark matter physics can be separated from the astrophysics of galaxy formation, provided
+that observations can constrain the density proﬁle of ultrafaint dwarfs.
+The current census of Local Group dwarf galaxies includes ∼50 such systems, ∼10 of which host more
+than 103 stars brighter than V ∼23. For these galaxies, an MSE survey will deliver stellar-kinematic samples
+as large as those currently used to distinguish dark matter cores from cusps in dwarf galaxies with L > 106L⊙
+(Walker et al. 2011; Read et al. 2018a,b). Thus, MSE will have unprecedented power to constrain the nature
+of dark matter by measuring the density proﬁles of dwarf galaxies.
+4.1. Luminosity function of Milky Way satellites in the era of LSST
+If the dark matter distribution is well-described by numerical simulations of cold, collisionless dark
+matter, LSST is expected to discover another ∼200 dwarf galaxies out to the virial radius of the Milky Way
+(Tollerud et al. 2008; Hargis et al. 2014; Kim et al. 2018; Newton et al. 2018; Nadler et al. 2018; Kelley
+et al. 2018). Spectroscopic followup of these objects will require a large amount of telescope time on a
+10+ meter class telescope. Such observations are necessary to provide stellar chemo-dynamic samples with
+suﬃcient precision (∼1 km s−1 velocities, ∼0.1 dex metallicities) to distinguish dark-matter-dominated
+dwarf galaxies from outer halo star clusters, to estimate dynamical masses and metallicity distributions, and
+to measure systemic line-of-sight velocities.
+In order to quantify the contributions that MSE can make towards understanding the dark matter content
+of the Galactic satellite population, we ﬁrst consider the spectroscopic sample sizes that would be achievable
+
+21
+−15
+−10
+−5
+0
+MV
+100
+101
+102
+103
+104
+105
+106
+107
+108
+Number of stars
+V < 23 (MW)
+V < 23 (M31)
+V < 23 (solo)
+observed (MW)
+observed (M31)
+observed (solo)
+Figure 9. Spectroscopic sample sizes for known Local Group dwarf galaxies with MV ≳−16.5. Black points indicate
+number of stars stars brighter than a ﬁducial magnitude limit of V < 23 that would be observable with MSE. Connected
+red points indicate the current sample size available in the literature. Marker types specify whether the dwarf galaxy
+is a satellite of the Milky Way (circles), a satellite of M31 (squares), or an isolated system (triangles). Note that the
+sample size is displayed on a logarithmic scale.
+in an MSE survey of Local Group galaxies. For known systems less luminous than M32 (MV ≳16.5), we
+estimate the number of stars brighter than a ﬁducial magnitude limit of V ≤23 by integrating a log-normal
+stellar luminosity function Dotter et al. (2008) of a 10-Gyr-old stellar population with the metallicity reported
+by McConnachie (2012). Figure 9 compares these numbers to the largest spectroscopic sample sizes that
+are currently available in the literature for each observed galaxy. In most cases, an MSE survey would
+increase the available spectroscopic sample by more than an order of magnitude. For the ‘ultrafaints’ with
+MV ≳−5, this would imply stellar samples of several hundred to a thousand member stars. For the Milky
+Way’s ‘classical’ dwarf spheroidals (−7 ≳MV ≳−13) and more luminous distant objects (e.g., NGC 185,
+NGC 205 and NGC 6822), it means samples reaching into the tens of thousands of member stars. For each
+class of object, the precision with which we can infer dark matter densities from line-of-sight velocities
+alone increases by more than an order of magnitude. Used in combination with proper motion data, from
+the ﬁnal Gaia release, 30m-class telescopes, or future space missions (e.g., WFIRST, Theia), MSE data will
+provide deﬁnitive constraints on the inner density proﬁles that distinguish various particle physics models.
+To gauge the eﬀects of stellar sample size on inferences about dark matter, we compare results from
+dynamical analyses of three mock data sets consisting of N = 102, N = 103 and N = 104 stars. In each case,
+the artiﬁcial sample is drawn from a phase-space distribution function describing a stellar population that
+follows a Plummer surface brightness proﬁle and traces a gravitational potential dominated by a NFW dark
+matter halo. The analysis uses standard Bayesian procedures to ﬁt simultaneously for the velocity anisotropy,
+surface brightness and dark matter density proﬁles (a by-product is speciﬁcation of the line-of-sight velocity
+dispersion proﬁle), similar to the procedures described by Geringer-Sameth et al. (2015); Bonnivard et al.
+(2015).
+Figure 10 compares the resulting inferences for velocity dispersion and dark matter density proﬁles,
+displaying bands that enclose 95% credible intervals in each case. Given the samples that MSE can provide,
+inferences about kinematics and dark matter content of dwarf galaxies will become dramatically more
+precise. We will infer the dark matter densities of ultra-faint satellites with precision similar to what is
+
+22
+Figure 10. Recovery of intrinsic line-of-sight velocity dispersion (left) and inferred dark matter density (right) proﬁles
+as a function of spectroscopic sample size. Shaded regions represent 95% credible intervals from a standard analysis
+(based on the Jeans equation) of mock data sets consisting of line of sight (LOS) velocities for N = 102, 103 and
+104 stars (median velocity error 2 km −1), generated from an equilibrium dynamical model for which true proﬁles are
+known (thick black lines, which correspond to a model having a cuspy NFW halo with ρ(r) ∝r−1 at small radii).
+achieved today only for the most luminous classical dwarfs, for which we will infer density proﬁles with
+unprecedented precision from pc to kpc scales. This improvement will render dynamical analyses limited
+by systematics (e.g., triaxiality, non- equilibrium kinematics, unresolved binary stars) instead of statistics.
+Moreover, since the smallest ultra-faints have half-light radii of just a few tens of parsecs, large MSE samples
+for these objects will provide strong constraints on dark matter densities at these smallest galactic scales.
+4.2. Precise determination of the J-factor of nearby ultra-faint dwarf galaxies
+Due to the high dark matter densities and the lack of astrophysical backgrounds (e.g., pulsars, scattering of
+cosmic rays oﬀISM, etc.) that contaminate searches near the Galactic center (Section 3.5), dwarf galaxies
+represent the cleanest available targets in searches for annihilation and decay signals (Gunn et al. 1978; Lake
+et al. 1990).
+The ﬂux of photons received from annihilation and decay of dark matter is proportional to the J-factor
+given by Equation 3. Thus, given a measurement of photon ﬂux, or even a non-detection, one can use
+stellar-kinematic estimates of the dark matter density proﬁle to infer or constrain relevant particle physics
+properties. For example, Figure 11 shows constraints on the dark matter self-annihilation cross section as
+a function of particle mass (Ackermann et al. 2015; Geringer-Sameth et al. 2015). These upper limits are
+derived by combining non-detections of gamma-rays from the Fermi-LAT with density proﬁles estimated
+from stellar-kinematics of ﬁfteen of the Milky Way’s dwarf satellites.
+For particle masses Mχ < 100
+GeV, these limits begin to constrain the cross section that would naturally give the cosmologically-required
+ΩDM ∼0.2 in the case of thermally-produced WIMPs (Steigman et al. 2012). Stellar-kinematic data have
+also been used to evaluate the signiﬁcance of reported decay signals in X-ray observations of individual dwarf
+spheroidals (Loewenstein & Kusenko 2010; Boyarsky et al. 2010; Jeltema & Profumo 2015; Ruchayskiy
+et al. 2016).
+Regardless of whether an unambiguous photon signal is ultimately detected, the resulting inferences about
+particle properties are only as good as estimates of dark matter densities (via the J-factor) derived from
+
+23
+101
+102
+103
+104
+DM Mass (GeV/c2)
+10−27
+10−26
+10−25
+10−24
+10−23
+10−22
+10−21
+⟨σv⟩(cm3 s−1)
+b¯b
+4-year Pass 7 Limit
+6-year Pass 8 Limit
+Median Expected
+68% Containment
+95% Containment
+Thermal Relic Cross Section
+(Steigman et al. 2012)
+101
+102
+103
+104
+DM Mass (GeV/c2)
+10−27
+10−26
+10−25
+10−24
+10−23
+10−22
+10−21
+⟨σv⟩(cm3 s−1)
+τ +τ −
+4-year Pass 7 Limit
+6-year Pass 8 Limit
+Median Expected
+68% Containment
+95% Containment
+Thermal Relic Cross Section
+(Steigman et al. 2012)
+Figure 11. Upper limits on the cross section for dark matter annihilation into ﬁnal states of quarks (left) and leptons
+(right), derived from analysis of gamma-ray data and stellar spectroscopy of 15 Galactic satellites. Dashed lines show
+the median expected sensitivity, while bands indicate 68% and 95% quantiles. Dashed gray lines indicate the cross
+section expected for a thermally-produced weakly interacting massive particle (Steigman et al. 2012). Figure from
+Ackermann et al. (2015).
+stellar kinematics. As shown in Albert et al. (2017) decreasing the uncertainty in J-factor from 0.6 dex
+to 0.2 dex, can result a factor of 2 −3 improvement in the sensitivity of constraints on the annihilation
+cross-section. This dependence highlights the impact MSE will have on eﬀorts to determine dark matter’s
+particle nature. Among the known dwarf galaxies, the most attractive targets for annihilation/decay searches
+are also the least luminous (LV < 103L⊙), primarily because these happen also to be the nearest. However,
+while the dynamical masses of these ultrafaint systems are also consistent with extremely large dark matter
+densities (Martin et al. 2007; Simon & Geha 2007; Martinez et al. 2011; Simon et al. 2011), the small
+number of spectroscopic measurements and the possibility of binary orbital motion inﬂation the velocity
+dispersion (McConnachie & Côté 2010; Minor et al. 2010) have been serious hurdles. Improving upon
+existing samples by more than an order of magnitude, MSE will have a major impact in this area, which
+represents one of the best opportunities to resolve dark matter’s particle nature.
+4.3. Controlling systematics with spatial and temporal completeness at high resolution
+Nearly all methods for inferring the amount and distribution of dark matter within dwarf galaxies rest on
+the assumption that the observed stellar kinematics faithfully trace the underlying gravitational potential.
+However, the degree to which tidal eﬀects and orbital velocity of binary stars invalidate this assumption are
+poorly constrained. Moreover, the ability to resolve the internal velocity dispersion ≲4 km s−1 of the ultra-
+faint galaxies is limited by the spectral resolution of existing instrumentation. MSE will solve these problems
+by observing thousands of targets simultaneously over a wide ﬁeld at a resolution capable of measuring sub-
+km s−1 dispersion, enabling inexpensive repeat observations. As a result, MSE will deliver spectroscopic
+samples with unprecedented completeness in both the spatial and time domains at high resolution. These
+capabilities are crucial for obtaining accurate dynamical masses for the nearest ultrafaint dwarf galaxies,
+which are the most important targets for indirect detection searches.
+Nearly all published spectroscopic data sets for Galactic satellites suﬀer from spatial incompleteness; more
+speciﬁcally, selection biases that leave outer regions either under-sampled or neglected altogether. The outer
+regions of dwarf galaxies are important for investigating the outer structure of dark matter halos (Walker
+
+24
+et al. 2007), identifying kinematic signatures of tidal disruption (Muñoz et al. 2006), mapping the evolution
+of internal halo structure (El-Badry et al. 2016), measuring systemic proper motions (Kaplinghat & Strigari
+2008; Walker et al. 2009), and tracing stellar population gradients (Harbeck et al. 2001; McConnachie
+et al. 2007). To date, the relatively low fractions of bona ﬁde members at large radii has made thorough
+observations of these regions prohibitively expensive.
+Existing spectroscopic samples also suﬀer from temporal incompleteness.
+For the vast majority of
+measured stars, published velocities are based on a single observation. However, in cases where repeat
+observations exist, there is evidence for velocity variability of individual stars (Olszewski et al. 1996; Minor
+et al. 2010; Simon et al. 2011; Koposov et al. 2011; Spencer et al. 2017), most likely due to the internal
+motions of unresolved binary systems. Radial velocity surveys of the Galactic halo indicate that stellar
+multiplicity increases toward lower metallicity, suggesting that the binary fractions in dwarf galaxies may
+be large. Indeed, recent studies of the limited multi-epoch data sets available for dwarf galaxies estimate
+binary fractions in the range of 50 −75% (Minor 2013; Spencer et al. 2018). Since binary motions alone
+can contribute velocity dispersions of ∼2 −3 km s−1 (McConnachie & Côté 2010; Minor et al. 2010), such
+contamination can potentially dominate the dynamical masses estimated for the coldest ultra-faint systems,
+which typically have intrinsic dispersions estimated to be ≲3 km s−1 (Martin et al. 2007; Simon & Geha
+2007; Caldwell et al. 2017). The possible inﬂation of dynamical mass measurements of ultra-faint dwarfs
+presents a major caveat for conclusions about dark matter physics that rely on ultra-faint dwarfs, including
+constraints on indirect detections with gamma-rays (Section 4.2).
+The relatively low spectral resolution at which most of the coldest ultra-faint systems have been observed
+compounds the sampling problems described above. The multi-slit DEIMOS spectrograph at the Keck
+telescopes has resolution R ∼5000, with a systematic error ﬂoor estimated at ∼2 −3 km s−1 (Simon &
+Geha 2007). Thus, the variability introduced by existing instrumental eﬀects, as well as astrophysical eﬀects
+like binarism, is similar to the intrinsic velocity dispersions measured for the coldest systems. Using mock
+data sets, Figure 12 shows the eﬀects of both spectral resolution and unresolved binaries on measurements
+of velocity dispersion and dark matter density. Clearly we require velocity errors on single stars that are
+no larger than the intrinsic velocity dispersions to be resolved (top panels); the coldest known ultra-faint
+dwarfs exhibit dispersions near ∼2 km s−1 (Caldwell et al. 2017). Furthermore, for such cold systems,
+failure to identify (and/or to model) binary stars generally leads to overestimation of velocity dispersions
+and dynamical masses. Fortunately, given its unprecedented ability to observe faint targets across a wide
+ﬁeld with high resolution at multiple epochs, MSE will not only provide samples of unprecedented size, but
+also unprecedented constraints on the above sources of systematic error.
+5. GALAXIES IN THE LOW REDSHIFT UNIVERSE
+The CDM paradigm predicts the number, spatial distribution, and properties of galaxies over a wide range
+of masses. While CDM predictions are in remarkably good agreement with observations of high-mass
+galaxies (M⋆> 1010M⊙), studies of low-mass galaxies have raised several open questions (e.g., Weinberg
+et al. 2013). In particular, the low-mass end of the halo mass function and the proﬁles of low-mass dark matter
+halos are both especially sensitive to deviations from CDM. Current deep studies of dwarf galaxies either
+target the Local Group (a unique environment, see the previous section), or target relatively massive dwarf
+galaxies (M⋆≳109 M⊙). Spectroscopy is an essential ingredient to mapping the low-redshift (z < 0.05)
+dwarf galaxy population, linking galaxies to halos, and thus making inferences on the nature of dark matter.
+New imaging surveys focused on the low-surface-brightness Universe are identifying large populations of
+dwarf and ultradiﬀuse galaxies outside the Local Group (van Dokkum et al. 2015; Muñoz et al. 2015; Carlin
+
+25
+100
+101
+102
+103
+projected R [pc]
+1
+10
+20
+σlos [km/s]
+LOS velocity dispersion
+TRUE
+ϵv = 4 km/s
+ϵv = 2 km/s
+ϵv = 1 km/s
+100
+101
+102
+103
+r [pc]
+10−3
+10−2
+10−1
+100
+101
+102
+ρ [M⊙/pc3]
+DM density
+TRUE
+ϵv = 4 km/s
+ϵv = 2 km/s
+ϵv = 1 km/s
+100
+101
+102
+103
+projected R [pc]
+1
+10
+20
+σlos [km/s]
+LOS velocity dispersion
+TRUE
+fbin = 0.75
+fbin = 0.50
+fbin = 0.25
+100
+101
+102
+103
+r [pc]
+10−3
+10−2
+10−1
+100
+101
+102
+ρ [M⊙/pc3]
+DM density
+TRUE
+fbin = 0.75
+fbin = 0.50
+fbin = 0.25
+Figure 12. Recovery of intrinsic line-of-sight velocity dispersion (left) and inferred dark matter density (right) proﬁles
+as a function of individual-star velocity precision (top) and the fraction of stars that belong to unresolved binary systems
+(bottom, with orbital parameters drawn from Galactic distributions), for an input model representative of low-mass
+ultra-faint satellites (M200 = 108M⊙, Rhalf = 20 pc).
+et al. 2016; Yagi et al. 2016; Geha et al. 2017; Crnojević et al. 2018; Greco et al. 2018; Smercina et al. 2018),
+a discovery trend that will only accelerate with LSST. However, their interpretation is severely hampered by a
+lack of distance measurements (van Dokkum et al. 2018; Trujillo et al. 2018). Methods such as resolved stars
+and low surface brightness detections can identify dwarf galaxies out to ∼3 kpc and several tens of Mpc,
+respectively, with existing facilities (Danieli et al. 2018). Within z < 0.05, dwarf galaxies have photometric
+properties that are very similar to background galaxies, and photometric redshifts alone are uninformative
+in this regime (Figure 15). Spectroscopic redshifts or tip-of-the-red-giant-branch distance estimates are
+critical for establishing distances for faint dwarf and ultradiﬀuse galaxies. At a minimum, a subset of
+spectroscopic-conﬁrmed low-redshift galaxies are needed to calibrate photometric distance measures (e.g.,
+using surface brightness ﬂuctuations or training photometric redshifts).
+5.1. The faint end of the galaxy luminosity function
+
+26
+A key prediction of ΛCDM is the hierarchy of halos down to small halo masses. Because galaxies are
+similarly hierarchical (large galaxies live in large halos, and small galaxies live in small halos), a comparison
+of the predicted dark matter halo distribution to the luminosity function of galaxies is an important test
+of ΛCDM. Since there is some expected scatter in the galaxy – halo connection, this test requires a large
+observed volume. For brighter galaxies in the local Universe this has been possible with SDSS and GAMA
+(Driver et al. 2011), however, it is below these masses where uncertainties arise.
+For galaxies fainter than Mr ∼−14, the uncertainty in the global low-redshift luminosity function is large,
+due to the incompleteness in both available photometric and spectroscopic surveys. This uncertainty in return
+results in large uncertainty in the galaxy–halo connection for halo masses below 1010M⊙. Consequently,
+many inconsistencies between small-scale observations and model predictions (Bullock & Boylan-Kolchin
+2017) have not crystallized into concrete evidence for the need for non-cold dark matter due to the degeneracy
+between the galaxy – halo connection models and dark matter models. In addition, a more complete sample
+of low-z galaxies also opens up the possibility of utilizing galaxy clustering statistics to further constrain
+galaxy – halo connection models (Buckley & Peter 2018).
+Tightening the global low-redshift luminosity function is a critical, yet challenging, task. In a given patch
+of sky, low-redshift galaxies are scarce due to the limited volume. To obtain a luminosity function that is as
+complete as possible, we need to measure redshifts of as many galaxies as possible. Figure 13 demonstrates
+the areal density as a function of redshift and apparent magnitude limits. In the left panel, we see that for
+r < 20.5, the low resolution ﬁbers of MSE can obtain spectra for all galaxy targets in the ﬁeld of view with
+just a single pointing (ignoring ﬁber collision). For r < 24, there are about 20 times more galaxy targets
+than the available ﬁbers. In the right panel, we see that with an eﬃcient target selection, MSE will be able
+to obtain a complete sample of low-z galaxies up to z ∼0.1 at r < 24 (c.f., the SAGA survey, Geha et al.
+2017).
+5.2. Satellite populations in Milky Way analogs
+Populations of satellite galaxies are particularly important probes of hierarchical formation models. The
+Milky Way is the most well-studied galaxy, and so far we have identiﬁed its ∼50 dwarf galaxy satellites,
+including the Magellanic Clouds, the classical dwarf spheroidals, and more recently discovered ultra-faint
+dwarfs from SDSS and DES (Bechtol et al. 2015; Drlica-Wagner et al. 2015). These satellites provide a
+unique probe of galaxy and star formation at early times in low mass objects, and also a powerful tool for
+distinguish diﬀerent dark matter models.
+However, the Milky Way satellite population constitutes a small, and perhaps biased, sample from which
+it is diﬃcult to extrapolate. For example, do host galaxies with similar luminosity, morphology, and mass
+as the Milky Way harbor a similar population of satellites? Applying our detailed knowledge of the Milky
+Way satellites to broader questions of dark matter properties requires an improved understanding of satellite
+populations in the context of cosmology.
+In fact, we know little about dwarf satellite galaxies outside the Milky Way and M31: the faintest detectable
+satellite galaxies around Milky Way analogs in SDSS (spectra to r < 17.7) are similar to the Magellanic
+Clouds (MC). In SDSS, Milky Way analogs on average have only ∼0.3 MC-like satellites, v.s. two for
+the Milky Way (e.g., Busha et al. 2011). The recent SAGA Survey (Satellites Around Galactic Analogs,
+Geha et al. 2017) has taken on the exploration of ﬁnding satellite systems around Milky Way analogs. So
+far, the SAGA has constructed complete satellite luminosity function down to Mr ∼12 (corresponding to
+Leo I), around 8 Milky Way analogs. This helps to constrain the intrinsic distribution of satellites around
+Milky Way mass galaxies, of which the Milky Way itself is a single realization. However, a much larger
+
+27
+14
+16
+18
+20
+22
+24
+Apparent magnitude (r)
+100
+101
+102
+103
+104
+105
+ngal (<r) [deg 2]
+MSE LR/MR
+AAT 2dF
+Mr =
+17
+(
+ SMC)
+Mr =
+12
+(
+ Leo I)
+Target Area Density
+all galaxies
+z<0.3
+z<0.2
+z<0.1
+z<0.05
+z<0.02
+21
+22
+23
+24
+Apparent magnitude (r)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+Allowed FPR
+SAGA FPR range
+Allowed False Positive Rate (FPR)
+with 1 (solid)
+    or 2 (dashed)
+MSE pointing(s)
+to be complete to
+z=0.3
+z=0.2
+z=0.1
+z
+0.05
+Figure 13. Left: Target area density (number of galaxies per squared degree; y-axis) as a function of apparent
+magnitude (x-axis) and redshifts (diﬀerent solid color lines; redshift values shown in legend). The black dotted
+lines show the ﬁber area densities (horizontal) and magnitude limits (vertical) for AAT 2dF and MSE LR/HR. The
+grey dashed lines are isolines of equal absolute magnitudes (−17 and −12, roughly corresponding to the absolute
+magnitudes of SMC and Leo I, respectively). Right: Maximal allowed false positive rate (FPR) in target selection
+(the ratio of the number of targeted high-redshift galaxies to the number of ﬁbers) to complete all galaxies below
+certain redshifts (diﬀerent solid color lines; redshift values shown in legend) within only 1 (solid lines) or 2 (dashed
+lines) MSE pointing(s), as a function of the apparent magnitude of the galaxies. The eﬀect of ﬁber collision is not
+considered in this plot. FPR = 1 means that all high-redshift galaxies can be targeted and the low-redshift galaxy
+sample will still be complete; in other words, no extra photometric selection is needed in completing the low-redshift
+sample. FPR = 0.5 means that the photometric or morphological selection is needed so that only half of the ﬁbers are
+targeted at high-redshift galaxies in order to complete the low-redshift sample. FPR = 0 means that the area density
+of low-redshift galaxies is equal to or higher than the ﬁber area density; therefore even if all ﬁbers are used for the
+low-redshift galaxies, the sample is still not complete. The horizontal black dotted lines (at FPR = 0.5, 0.1) are the
+range of SAGA FPR, i.e. in SAGA the high-redshift galaxy contamination is about 10%-50% after photometric or
+morphological selection (note that SAGA targets only go down to r = 20.75).
+sample is needed to reach any concrete conclusions. SAGA aims to obtain the satellite luminosity function
+for Milky Way mass galaxies between 20–40 Mpc, which amounts to about 100–200 hosts (depending on
+image availability). MSE will be able to push the boundary much further beyond 40 Mpc, or to push the
+satellite luminosity function to a fainter limit. As Figure 13 demonstrates, MSE can easily obtain a satellite
+luminosity function down to Mr ∼−12 for any host galaxy within z ∼0.02, provided a good target selection
+strategy, i.e. a false positive rate in target selection similar to SAGA.
+Comprehensive analyses of the satellite systems of Milky Way analogues should provide particularly
+important insights into recent results suggesting that planes of satellites exist around the Milky Way and
+other galaxies, possibly in conﬂict with predictions of CDM+simple galaxy formation models (see Figure 14
+and references in Pawlowski 2018). Indeed, testing whether such structures exist using a larger sample of
+satellites than currently exists oﬀers a unique test of CDM. Satellite kinematics are less aﬀected by baryonic
+eﬀects: the positions and motions of satellite galaxies on scales of 100s of kpc is not strongly aﬀected by
+
+28
+their internal dynamics. While this makes the issue particularly challenging to address within the ΛCDM
+framework, it holds potential to provide clues on the formation of dwarf galaxies and their accretion patterns
+that are not strongly dependent on the implementation of baryonic physics in simulations, but dominated by
+the overall dynamics governed by the dark matter distribution and properties.
+Planes of Satellite Galaxies have two characteristic properties: (1) a spatial ﬂattening in the positions of
+satellites around their host, and (2) a kinematic coherence, either seen in a preferred orbital direction (for the
+Milky Way where proper motions are available) or in line-of-sight velocities that are indicative of a rotating
+plane (i.e. satellites on one side are blueshifted, those on the other side are redshifted relative to the host).
+Obtaining spectroscopic systemic velocities for potential satellite galaxies around a larger sample of hosts is
+necessary to study both characteristics:
+1. The spatial analysis is improved by rejecting fore- and background contamination which can be
+assumed to contribute an isotropic signal that dilutes any spatial ﬂattening. This is particular important
+since studying the spatial arrangement of satellite galaxies at distances beyond ∼5 Mpc loses one of
+three spatial dimensions; it is only possible in projection. This is because even small uncertainties
+of ∼5%, as achievable with the tip of the red-giant branch method, correspond to the whole virial
+volume of a Milky Way-like host;
+2. While full 3D velocities would be required to conﬁrm or refute a rotational support of found satellite
+planes, line-of-sight velocities alone can already give a statistical answer to the prevalence of kine-
+matically coherent structures. For random sight-lines, a plane of satellite galaxies is seen to higher
+than 60◦inclination in 50% of the cases, which implies that the line-of-sight velocity is dominated by
+the in-plane component if the satellite plane is indeed rotating.
+200
+100
+0
+−100
+−200
+x′ [kpc]
+−200
+−100
+0
+100
+200
+z [kpc]
+Vast Polar Structure (VPOS) of the Milky Way
+200
+100
+0
+−100
+−200
+xRA [kpc at M31]
+−200
+−100
+0
+100
+200
+yDec [kpc at M31]
+Great Plane of Andromeda (GPoA)
+800
+600
+400
+200
+0
+−200
+−400
+−600
+−800
+xRA [kpc at CenA]
+800
+600
+400
+200
+0
+−200
+−400
+−600
+−800
+yDec [kpc at CenA]
+Centaurus A Satellite Plane (CASP)
+Figure 14. Edge-on views of three planes of satellites around the Milky Way (left), M31 (middle) and Centaurus
+A (right). The orientation of the ﬂattened structures and their width are indicated with dashed and dotted lines,
+respectively. Satellites that are part of a planar structure and for which line-of-sight velocities are known (in the case
+of the 11 classical satellites of the Milky Way these are calculated from their proper motions) are shown as ﬁlled
+symbols, with upward red triangles indicating receding and downward blue triangles indicating approaching motion
+in these views. The two close pairs of satellites in the Milky Way and two in M31 identiﬁed by Fattahi et al. (2013) are
+highlighted with yellow outlines. Regions obscured by the Galactic disk, or outside of survey footprints, are indicated
+in grey. Figure from Pawlowski (2018).
+
+29
+More generally, a larger sample of satellite systems with spectroscopically conﬁrmed satellite galaxies
+allows studies of other, potentially related, phase-space correlations among satellites. One example is the
+apparent over-abundance of pairs of satellites in the Local Group compared to ΛCDM simulation (Fattahi
+et al. 2013), another is the abundance and properties of groups and associations of dwarf galaxies pre- and
+post-infall onto a host galaxy (e.g., Sales et al. 2011, 2017 and references therein). A third example is the
+alignment of satellite planes with their surrounding large scale structure, which could give clues on their
+origin. Current studies (Libeskind et al. 2015) give mixed results – the planes around M31 and Centaurus
+A appear to align with the ambient shear ﬁeld, that around the Milky Way does not – but these studies are
+severely limited by the small sample size of known satellite planes. MSE can provide a much larger sample
+to investigate these questions in a statistically meaningful way.
+5.3. Local galaxies as gravitational lenses
+Above halo masses of 1011M⊙(corresponding roughly to an LMC-mass galaxy), there is good agreement
+among various probes of the relationship between the stellar mass and halo mass (e.g., Wechsler & Tinker
+2018). Below this mass scale, measurements of the relation based on dynamical masses within the optical
+radius of galaxies (e.g., with rotation curves) and based on abundance matching diverge, with dynamical
+measurements preferring smaller halo masses (e.g., Klypin et al. 2015; Papastergis et al. 2015; Buckley
+& Peter 2018). This mismatched is sometimes called the “Too Big to Fail in the Field" problem. The
+fundamental problem is that neither of these measurements of halo mass is direct, but instead rely on
+extrapolations. In the case of dynamical measurements, the match between the stellar mass and halo mass
+depends on strong priors about the density proﬁle to connect the optical radius to the virial radius (a factor
+of ∼10 −100 in scale). In the case of abundance matching, the key assumptions are that the halo mass
+function is the CDM halo mass function, and that all halos at these masses should have galaxies inside of
+them. The ﬁeld needs a direct measurement of the halo mass of objects of Magellanic Cloud-mass or below
+in order to tell if the mismatch in the indirect measurements is a result of a density proﬁle problem, a halo
+count problem, or a star-formation stochasticity problem. To this end, weak (gravitational) lensing provides
+a direct unbiased measurement of the total mass, and of the density proﬁle of the halo outside the optical
+radius.
+Weak lensing refers to the subtle distortion of galaxy shapes due to light being deﬂected from the large-scale
+matter distribution in the line-of-sight (Bartelmann & Schneider 2001). The weak lensing signal is typically
+detected statistically as the average distortion of the galaxies are very weak (sub-percent compared to average
+intrinsic galaxy shapes at about 30 percent). Galaxy-galaxy lensing refers to a speciﬁc statistics used to
+extract this signal, speciﬁcally a correlation of the foreground (lens) galaxy position and the background
+(source) galaxy shape distortion, or shear. This eﬀectively gives a measure of the average mass distribution
+around the foreground galaxy sample. With suﬃcient signal-to-noise, one can use weak lensing to constrain
+the total mass of the low-mass galaxies described above. Sifón et al. (2018) showed a proof of concept using
+784 ultra-diﬀuse galaxies (UDGs, see more discussion in Section 5.4) around 18 clusters at z < 0.09 and
+obtained an upper bound for the average mass of the UDGs. Similar measurements can be done with dwarf
+galaxies or other speciﬁc low-mass lens samples.
+One further possibility is to use the full weak lensing proﬁle shape (in addition to the amplitude) to constrain
+diﬀerent dark matter models. Baryonic and dark matter physics can both alter density proﬁles from their
+NFW-like baryon-free CDM form (Dave et al. 2001; Colin et al. 2000; Governato et al. 2010; Fitts et al.
+2018). These eﬀects may be separable (although baryons lead to “convergent evolution" of halo properties
+relative to their baryon-free predictions), and so measuring deviation of the proﬁles from NFW could provide
+
+30
+Figure 15. (Left) Spectroscopic redshift plotted against the SDSS DR12 photometric redshifts from Beck et al.
+(2016). (Right) Apparent r-band magnitude versus the fractional diﬀerence between the spetroscopic and photometric
+redshifts. In both panels, we plot SAGA satellite galaxies as red circles and a larger number of ﬁeld galaxies over
+a similar redshift range (0.005 < z < 0.015) as blue squares. For the majority of galaxies with redshift z < 0.015,
+particularly for galaxies fainter than ro > 17.7, photometric redshifts are neither accurate nor precise. Figures from
+Geha et al. (2017).
+constraints on e.g. SIDM models (Ren et al. 2018). Moreover, a measurement of the density proﬁle can
+help determine the physical origin of the discrepancy between dynamics and abundance-matching-based
+inferences of the stellar-mass–halo-mass relation.
+The two main challenges of these measurements are (1) the number and average redshift of these galaxies
+are low, and so we expect the signal to be relatively weak; (2) contamination of high-redshift galaxies
+in the lens sample could introduce spurious signal and result in a bias in the weak lensing mass/proﬁle
+inferred from the data. Having accurate spectroscopic redshifts from MSE will help for both of these
+aspects compared to the case where only photometric redshift (photo-z) estimates are available. First, even
+assuming optimistically that the photo-z estimates are unbiased, the scatter would smear out the signal and
+lower the detection signiﬁcance. Second, having spectroscopic redshift ensures a much cleaner lens sample
+without catastrophic photo-z outliers that could bias the inferred weak lensing mass. Figure 15 demonstrates
+the potential problems of using photo-z estimates for the weak lensing measurements of the low-redshift
+galaxies. At low redshift (z < 0.015) and faint magnitudes (r > 17.7), where the population of interest lies,
+one can see a signiﬁcant fraction of outliers in the photo-z estimates and large scatter.
+5.4. Ultra diﬀuse galaxies
+The recent research focus on very low surface-brightness galaxies (so-called “Ultra-Diﬀuse Galaxies”
+or UDGs) in nearby galaxy clusters has opened a surprising new avenue to investigate the galaxy-halo
+connection. While such objects have been known to exist for decades (Sandage & Binggeli 1984; Dalcanton
+et al. 1997), their abundance in clusters was not fully appreciated; hundreds are now known to live in the most
+massive clusters (Koda et al. 2015; van der Burg et al. 2017). Notably, the few UDGs for which spectroscopic
+studies have been conducted exhibit unusual properties associated with their dark-matter halos, such as large
+globular cluster populations (van Dokkum et al. 2016) or very high (van Dokkum et al. 2016; Beasley
+
+31
+et al. 2016) or low velocity dispersions (van Dokkum et al. 2018). Although many explanations have been
+put forth to explain these unusual galaxies, none are able to completely reproduce the observed properties
+(e.g. Amorisco & Loeb 2016; Chan et al. 2018; Carleton et al. 2018). Further spectroscopic observations
+are necessary to both directly probe their dark-matter halos and develop a more complete understanding of
+their formation and evolution. As these unusual galaxies primarily live in group and cluster environments
+(van der Burg et al. 2017), they are natural targets for the high multiplex of MSE.
+Low-surface-brightness galaxies have long been understood as excellent laboratories for understanding
+the galaxy – halo connection, as their dynamics are governed by their dark matter halos both at small
+and large radii. However, current studies arrive at vastly divergent conclusions regarding the dark-matter
+content of UDGs, with reported halo masses spanning 4 orders of magnitude (van Dokkum et al. 2016;
+Sifón et al. 2018; van Dokkum et al. 2018). While indirect measurements suggest that UDGs typically live
+in dwarf halos (e.g. Amorisco et al. 2018), direct spectroscopic measurements persistently ﬁnd unusually
+high (van Dokkum et al. 2016; Beasley et al. 2016) or low (van Dokkum et al. 2018) halo masses. In
+the latter case, follow-up observations paint an even more complex picture; globular clusters and planetary
+nebulae are both consistent with a 10 km s−1 dispersion (Laporte et al. 2019; Martin et al. 2018; Emsellem
+et al. 2018), whereas the more concentrated stellar component has a slightly higher dispersion at 16 km s−1
+(Emsellem et al. 2018). A larger sample of UDGs with direct mass estimates from a variety of tracers is
+crucial to resolving this apparent discrepancy as only four galaxies have been spectroscopically followed-up
+(in terms of their globular cluster abundance or stellar velocity dispersion). Regardless, these unexpected
+results indicate that further study of the dark-matter content of UDGs will be particularly fruitful for our
+understanding of the physics of dark matter and the role it plays in galaxy evolution.
+These measurements will be possible with the large ﬁeld-of-view and multiplexing capabilities of MSE.
+While direct stellar velocity dispersion measurements will only be possible for a few UDGs with dozens of
+hours of observations, MSE will measure the velocity dispersion of the associated globular cluster population
+for all UDGs out to the distance of Virgo. Additionally, spectroscopic observations of UDGs in clusters as
+far out as Coma with MSE will provide spectroscopic distance measurements necessary to conﬁrm the large
+sizes and cluster membership of UDGs, paving the way for deeper follow up studies. Current samples of
+UDGs suﬀer from signiﬁcant foreground contamination (van der Burg et al. 2016), and simple spectroscopic
+redshifts obtained with MSE will greatly improve the sample of UDGs that are spectroscopically conﬁrmed.
+For example, this spectroscopic identiﬁcation will greatly improve weak lensing constraints on UDG masses
+(Sifón et al. 2018), in a similar way that it will improve weak lensing constraints on dwarf galaxies in general
+(see previous section). Furthermore, stellar metallicities and ages of both the UDGs and their globular
+clusters will provide valuable checks on theories for UDG formation and evolution (e.g. Gu et al. 2018). In
+particular, robust identiﬁcation and measurement of the rich UDG globular cluster population will allow for
+a better understanding of this least-understood aspect of UDGs.
+The capabilities of MSE place it in an excellent position to address these questions regarding UDGs.
+MSE’s large ﬁeld of view allow it to cover the ∼300 UDGs in Coma in less than 10 pointings. While
+the central surface brightness of UDGs, ranging from 23 −25 mag/arcsec2, push the limit of MSE, a
+spectroscopic census of UDGs down to 25 mag/arcsec2 is possible.
+Deeper observations will provide
+high-quality spectra necessary to measure metallicities and ages of the stellar populations of UDGs, as well
+as direct stellar dispersions for a sample of brighter UDGs. Given the wealth of data obtained through
+spectroscopic observations of individual UDGs, this type of survey will transform our understanding of the
+low surface brightness Universe. Additionally, MSE is a particularly powerful instrument to target globular
+
+32
+clusters around UDGs in Virgo, as it will be able to identify and the velocity dispersion of 10 −20 globular
+clusters (with r-band magnitudes spanning 20 −24) around the very extended (half light radii > 1 arcmin)
+UDGs in Virgo in a single pointing. Spectra of these objects with velocity resolution better than several
+km s−1 will provide a robust constraint on the dark-matter content of these galaxies, provided enough tracers
+are present (Laporte et al. 2019) or at least spectroscopically conﬁrm globular cluster candidates.
+6. GALAXIES BEYOND THE LOW REDSHIFT UNIVERSE
+MSE can measure the dark matter distribution and the halo mass function in galaxies beyond the low-
+redshift (z > 0.05) Universe. We consider three diﬀerent probes in the following sections that show promise
+for constraining the particle nature of dark matter. Two of these are based on gravitational lensing eﬀects of
+small halos and they will both measure the halo mass function to scales smaller than 108 M⊙. The third is
+based on kinematics of the bright cluster galaxies close to the center, with the power to constrain the smooth
+halo proﬁles of clusters of galaxies.
+One of the most robust predictions of the ΛCDM model is the ubiquity of hierarchical mass substructure
+at all scales down to the free-streaming cutoﬀlength of the dark matter particle (e.g. Springel et al. 2008,
+Figure 16, left). On the scale of individual massive galaxies, the absence of dwarf satellite galaxies in
+comparable abundance could be considered a challenge to the ΛCDM paradigm, or alternatively could
+just be a reﬂection of mass-dependent star-formation eﬃciency and observational selection processes (e.g.,
+Klypin et al. 1999). Strong gravitational lensing on the scale of individual galaxies provides a method to
+constrain substructure directly in the dark sector and beyond the local Universe, since lensing is sensitive to
+all gravitating mass independent of luminosity. For unresolved sources such as lensed quasars, this method
+operates through the detection of ﬂux-ratio anomalies: diﬀerences between the relative magniﬁcations of
+lensed images as compared to the predictions of smooth mass models (e.g., Dalal & Kochanek 2002).
+For resolved sources such as lensed normal galaxies, the method operates through the detection of surface
+brightness perturbations (e.g., Vegetti et al. 2010b) associated with the presence of gravitating substructure
+in the lens galaxy. The right panel of Figure 16 illustrates both these cases.
+The large number of new galaxy-scale strong lenses that will be delivered by MSE (both alone and in
+conjunction with imaging facilities) will enable strong-lensing tests of dark-matter substructure at high
+signiﬁcance, providing a fundamental test of the ΛCDM hypothesis through constraints on the parameters
+of the dark-matter halo and subhalo mass functions.
+We consider the prospects for these experiments
+through the ﬂux-ratio anomaly and surface-brightness perturbation channels in the following sections. We
+then discuss a novel technique to infer the dark matter distribution in the inner regions of clusters via the
+wobbling of the brightest central galaxies (BCGs).
+6.1. Quasar lensing: ﬂux ratio anomalies due to low mass dark matter halos
+In strong gravitational lensing, multiple images of a background source appear due to the distortions in
+space-time caused by one or more intervening massive objects along the line of sight to the observer. The
+positions and relative brightnesses of these multiple images depend on the ﬁrst and second derivatives of
+the gravitational potential of the deﬂector, respectively. Due to this dependency, the image positions provide
+a strong constraint on the smooth, larger-scale mass distribution of the deﬂector, while the relative image
+magniﬁcations are extremely sensitive to low-mass halos. The current limit is M200 ∼106.5M⊙with current
+technology (e.g. Nierenberg et al. 2014, 2017).
+This method was ﬁrst applied to strong lenses two decades ago (Mao & Schneider 1998), but it has not
+yet reached its full potential, because the number of suitable quasar lenses has been too small. In particular,
+
+33
+Figure 16. Left: subhalo abundance within simulated Milky Way-scale halos from Springel et al. (2008). Integrated
+abundances are of the order 1,000 subhalos in the decade between 107 and 108 M⊙, and of the order 100 subhalos in
+the decade between 108 and 109 M⊙. Gravitational lensing is sensitive to perturbations from these subhalos as well as
+all halos along the line-of-sight (e.g Despali et al. 2019; Gilman et al. 2018). Upper right: HST-NICMOS imaging and
+Keck-OSIRIS integral-ﬁeld data for the quadruply lensed quasar B1422+231 from Nierenberg et al. (2014), used to
+detect the presence of substructure in the lens galaxy through ﬂux-ratio anomalies. Lower right: Keck NIRC2 adaptive
+optics-assisted image of the lensed galaxy B1938+666 from Vegetti et al. (2012a), along with reconstructed density
+perturbation from a dark-matter dominated satellite to the lens galaxy detected via surface-brightness perturbations to
+the Einstein ring image.
+useful quasar lenses must have four images to provide an accurate constraint on the smooth mass distribution.
+Additionally, the source must be at least milli-arcseconds in size to avoid signiﬁcant perturbations by stars
+in the plane of the deﬂector. These two requirements have heretofore limited the ﬁeld to the small number of
+currently known radio-loud quasar lenses (Dalal & Kochanek 2002). New technologies have recently made
+it possible to extend this analysis to more systems by measuring strongly lensed quasar narrow-line emission,
+which is observed in virtually all quasars (unlike radio). This is extremely promising: nearly all optically
+selected quasars have signiﬁcant narrow-line emission, making it possible to extend the strong-lensing
+measurement of the dark matter mass function to many more systems (Moustakas & Metcalf 2003).
+Based on recent, state-of-the-art simulations Gilman et al. (2018), it is estimated that, with approximately
+100 lenses (depending on ﬂux precision), it will be possible to place a more stringent constraint on the
+‘warmth’ of dark matter — compared to the constraints provided by the Ly-α forest (Viel et al. 2013). With
+several hundreds of lenses it will be possible to rule out even lower-mass cutoﬀs in the power spectrum. Such
+a measurement will have completely independent systematic uncertainties and therefore provide a crucial
+probe of dark matter below the mass scale at which dark matter halos are currently known to reliably form
+galaxies.
+
+34
+LSST will contain ∼1000 four-image quasar lenses, in which three images will be brighter than the survey
+magnitude limit (Oguri & Marshall 2010). With current gravitational lensing techniques and IFU sensitivity
+alone, this number will be suﬃcient to provide stringent new constraints on a turnover in the dark matter
+power spectrum (Gilman et al. 2018). MSE will play two crucial roles in this constraint both by conﬁrming
+many of the quasar lenses, and by selecting ideal candidates for follow-up with the next generation of 30-meter
+class telescopes. MSE will provide an essential step in reaching this goal of measuring microlensing-free
+ﬂuxes for hundreds of quasar lenses.
+Deep, high-resolution imaging will enable morphological and color selection of quasar lens candidates.
+However, based on results from Agnello et al. (e.g. 2015) and Agnello & Spiniello (e.g. 2018), color and
+morphological information alone is insuﬃcient to separate quasar lenses from the “blue cloud” of galaxies.
+For example, lens searches in DES have relied on WISE infrared photometry to isolate objects with quasar-
+like colors. As is shown in Figure 17, the number of identiﬁed four-image lenses is incomplete relative to
+theoretical predictions at magnitudes fainter than an i-band magnitude of 18, which is far below the survey
+depth of i ∼24. This is due to the limit imposed by requiring WISE photometry, as shown in the right hand
+panel of Figure 17. In contrast, in SDSS, matching spectroscopy enabled the discovery of quasar lenses
+down to the limiting survey magnitude of i ∼21 (Inada et al. 2012). MSE can provide critical spectroscopy
+for this science in conjunction with current and future imaging surveys.
+For the goal of measuring a turnover in the low mass end of the halo mass function, we conservatively
+require approximately 200 lenses (Gilman et al. 2018).
+Over the area of LSST, this can be achieved
+by reaching a limiting spectroscopic depth of i ∼22 (Oguri & Marshall 2010). The number of quasar
+candidates can be estimated with a purely optical color selection using the results from Richards et al.
+(2002), which identiﬁed approximately 18 candidates per square degree to a limiting i-band magnitude of
+19 with SDSS photometry. Given a true number at this magnitude of approximately one quasar per square
+degree, and making the coarse assumption that the purity remains constant with magnitude, we therefore
+expect about 600 quasar candidates based on optical color selection for the 30 true quasars with i < 22 per
+MSE pointing. This is certainly feasible given the > 3000 low resolution ﬁbers for MSE. However, the
+number can likely be further reduced signiﬁcantly with the addition of morphological cuts.
+In addition to conﬁrming quasar lenses and to measuring their source redshifts, MSE will enable the
+measurement of spatially-blended, narrow-line ﬂuxes. Given the ﬁber size, spectra from all four images of
+a lensed quasar will be blended into a single measured spectrum. This narrow-line ﬂux measurement will
+enable accurate planning for follow-up observations with higher spatial resolution facilities such as TMT,
+and enable the elimination of targets with signiﬁcant spectral contamination from broad iron or hydrogen
+lines.
+6.2. Galaxy-galaxy lensing: image perturbations by low mass dark matter halos
+Galaxy redshift survey spectra have proven to be an unparalleled resource for the discovery of new strong
+galaxy-galaxy lensing systems in large numbers. Through analysis of multiple generations of the SDSS, it
+has been found that ∼0.1 −1% of galaxy spectra show evidence for another galaxy (or quasar) along the
+same line of sight. Follow-up imaging reveals a substantial fraction of these ‘lens candidates’ to be bona ﬁde
+strong gravitational lenses (e.g., Bolton et al. 2006, 2008; Brownstein et al. 2012; Shu et al. 2017, 2018).
+This technique is illustrated in Figure 18.
+The sensitivity and multiplexing capability of MSE, combined with its dedicated survey operations mission,
+can enable ﬂux-limited galaxy surveys ten times larger than the original SDSS. These surveys can be expected
+
+35
+Figure 17. Detection of quasar lenses in optical data relies heavily on ancillary data. In the case of DES it relies
+particularly on infrared data from WISE. Left: The number of quasar lenses from Oguri & Marshall (2010) predicted
+to be found in the DES footprint (dotted lines) compared with the observed numbers (solid histogram). Lens ﬁnding
+algorithms become incomplete well below the depth of the DES survey (∼24 i-band). Figure from Treu et al. (2018).
+Right: Distribution of WISE W1 magnitudes of quasar lenses and lens candidates. The candidate numbers peak at the
+limiting magnitude WISE W1 ﬁlter. In order for optical surveys to reach their full potential for gravitational lensing,
+deep ancillary data is crucial. Figure from Agnello (2017).
+to deliver signiﬁcant new samples of strong galaxy-galaxy lenses, which can in turn enable high precision
+lensing tests of the low mass end of the CDM halo mass function.
+In a strong galaxy-galaxy lens system, dark matter perturbations to the smooth mass distribution of the
+lensing galaxy can be detected via astrometric perturbations to lensed background sources, which appear as
+distortions in lensed arcs (Vegetti & Koopmans 2009; Vegetti et al. 2010a,c, 2012b; Hezaveh et al. 2016).
+Both the subhalos of the main lens halo and the halos along the line-of-sight lead to these distortions,
+with the latter dominating at higher redshifts (Despali et al. 2019). The mass sensitivity of this method
+depends on the depth and spatial resolution of the available imaging data, an accurate model of the intrinsic
+unperturbed source light distribution, and the redshifts of the lens and source galaxies. Currently, the method
+is not as sensitive to the small-scale power spectrum (Vegetti et al. 2018; Ritondale et al. 2019) as Ly-α
+forest measurements Viel et al. (2013) but it shows great promise for future applications given the expected
+sensitivity to dark matter halos of virial masses as low as ∼108M⊙(Vegetti et al. 2014).
+In order to improve the constraints on the small-scale dark matter power spectrum with ‘gravitational
+imaging’ of lensed galaxies at optical and IR wavelengths, a combination of improved imaging precision,
+larger sample sizes, and selection of a set of ‘ideal’ galaxy-galaxy lenses is required.
+While the ﬁrst
+requirement can only be met by deep, high-resolution imaging facilities such as HST, JWST, and AO-
+assisted instruments on large-aperture ground-based telescopes, the latter two requirements are directly
+addressed by the aperture and spectroscopic multiplex capacity of MSE. The third requirement is especially
+relevant in consideration of the depth that MSE will achieve relative to SDSS, since higher redshift sources
+probe a longer path through the Universe and thus provide a tighter constraint on CDM (Despali et al. 2019).
+The discovery of many new galaxy-galaxy lenses with MSE, so that the best possible subset can be studied
+in detail, is a key factor in pushing this ﬁeld forward.
+MSE will detect many lenses that are also identiﬁed in imaging surveys such as LSST. However, galaxy-
+scale strong gravitational lenses discovered by spectroscopic survey facilities such as MSE aﬀord signiﬁcant
+
+36
+Figure 18. Spectroscopic selection of strong galaxy-galaxy gravitational lenses in the Sloan Lens ACS (SLACS)
+survey. Left: [Oii], Hβ, and [Oiii] emission lines superimposed on the spectrum of a lower-redshift quiescent galaxy.
+Right: HST imaging of this same system, conﬁrming it to be a gravitational lens. Figure from Bolton et al. (2006).
+Equal-mass merger of cluster-scale halos
+During merger
+Coalescence time (cross-section-dependent)
+0
+2
+4
+6
+8
+time (Gyr)
+0
+100
+200
+300
+400
+offset (kpc)
+0 km/s
+CDM
+1 cm2 /g
+3 cm2 /g
+10 cm2 /g
+GAL, BCG vs. DM, 2D hist
+Figure 19. Left: Relative velocities of the two BCGs from an equal-mass merger of two Mh = 1015M⊙cluster halos.
+Simulations start at t = 0 when the virial radii of the two halos touch, and free-fall on a radial trajectory toward each
+other. Right: Separation of the BCGs with the center of the merged cluster. Clusters are simulated with cross sections
+σ/m = 0 (CDM), 1, 3, and 10 cm2/g. The time at which the clusters coalesce (the halo ﬁnder ﬁnds only one, not two,
+distinct halo centers) is marked with an arrow for each simulation. The equal-mass merger simulations come from
+Kim et al. (2017). Figure from Kim & Peter, in preparation.
+advantages over those identiﬁed in imaging surveys alone. First, the spectroscopic evidence of two objects
+along one line of sight eliminates the ambiguity of interpretation that can be associated with many imaging-
+selected lens candidates. Second, lenses that are selected through their spectra have known foreground and
+background redshifts immediately upon discovery, which is necessary to translate angular observables into
+mass measurements, and to quantify the integrated optical depth to low-mass CDM halos.
+6.3. Wobbling of the brightest cluster galaxies
+The hierarchical assembly of galaxy clusters leads to another probe of dark matter self-interactions,
+distinct from the density proﬁles illuminated by gravitational lensing. Excitingly, strong SIDM cross section
+
+37
+constraints may be obtained after the merger between two cluster-scale objects is complete, possibly stronger
+than those arising from phenomenology during the merger process. In both cases, spectroscopy is essential
+for assessing the dynamical state of the system, a key ingredient in mapping cluster observables to SIDM
+cross section measurements. Furthermore, in both cases, robust SIDM constraints will require a careful
+observational analysis of many systems matched with sophisticated, observationally-focuse, simulations.
+The era of “easy” SIDM constraints is over.
+Consider the case where we catch a cluster during an accretion event. Clusters consist of dark matter (halo
+of the host and subhalos containing galaxies), hot gas, and galaxies, in decreasing order of contribution to
+the total mass. Each of these three components behaves diﬀerently during a merger. Galaxies are eﬀectively
+collisionless particles. The hot gas is a highly collisional ﬂuid. In the CDM model, dark matter behaves
+like the galaxies, collisionlessly, although its dynamical evolution diﬀers from that of galaxies on account
+of its diﬀerent mass distribution throughout the object. If dark matter is collisional, it will behave neither as
+galaxies nor as gas. During the passage of a smaller halo (a cluster-, group- or galaxy-sized halo) through
+a cluster, the smaller halo will feel an extra force beyond gravitational if the self-scatter cross section is
+non-zero. Non-gravitational interactions between host and subhalo particles can lead to a loss of speciﬁc
+momentum of the subhalo, either because of a “drag"-like force (typical for small-angle scattering, but it can
+also happen for large-angle scattering for close to equal-mass mergers; Markevitch et al. 2004; Kahlhoefer
+et al. 2014; Kim et al. 2017; Kummer et al. 2018) or because the tail of particles ejected from the subhalo
+can pull gravitationally on the subhalo (Kim et al. 2017). The latter will aﬀect the stellar component of the
+subhalo as well. The former, though, is a force solely on the dark matter and not the baryonic components.
+This may lead to a separation (“oﬀset") between galaxies and dark-matter halos.
+Spectroscopy is required to measure the kinematics of the merger as well as to obtain high-ﬁdelity strong
+lensing maps. This is because oﬀsets are expected to be smaller than typical strong-lensing uncertainty on the
+peaks of the dark matter density ﬁeld and are velocity-dependent. Historically, the spectacular Bullet Cluster
+merger has been the focus of SIDM constraints (e.g., Markevitch et al. 2004; Clowe et al. 2006; Randall
+et al. 2008; Robertson et al. 2017b,a), although more merging clusters with a variety of conﬁgurations are
+also being discovered and analyzed in the context of SIDM (e.g., Bradač et al. 2008; Dawson et al. 2012;
+Golovich et al. 2017). Constraints based on simple analytic models of SIDM-induced oﬀsets were typically
+of order σ/m ≲5 cm2/g. However, recent simulations show that oﬀsets are much smaller than these simple
+analytic models suggest, are transient (largest oﬀset just after pericenter passage and approaching the next
+pericenter), and depend on both the dynamics of the merger and the microphysical scattering model (Kim
+et al. 2017; Robertson et al. 2017b,a). Oﬀsets are typically no greater than ∼20 kpc for a hard-sphere
+cross section of σ/m = 1 cm2/g, which is of order or smaller than typical uncertainties in the centroid of
+the subcluster galaxy distribution (a problem intrinsic to the small number of conﬁrmed galaxies even for
+relaxed clusters; Ng et al. 2017) and lensing peak positions. More spectroscopy of more member galaxies
+and background lensed galaxies are critical to better constraining the merger dynamics, the centroid of the
+galaxy distribution, and the dark matter mass map from lensing.
+A recent analysis highlighted the importance of spectroscopy for measurements of “bulleticity", the
+ensemble measurement of the oﬀsets of many galaxy-mass subhalos infalling on cluster-scale halos (Massey
+et al. 2011; Harvey et al. 2014, 2015). An initial detection of oﬀsets in Abell 3827 (and a measurement
+of a cross section around σ/m = 1 cm2g for large-angle scattering) was recently excluded on account of
+improved spectroscopy (both optical and mm; Massey et al. 2015; Kahlhoefer et al. 2015; Massey et al.
+2018).
+
+38
+Interestingly, competitive constraints on SIDM may arise from the positions and kinematics of galaxies in
+relaxed clusters. In staged simulations of equal-mass mergers of cluster-sized halos, Kim et al. (2017) found
+that the orbits of galaxies at the centers of halos—notably the central galaxy, typically but not always the
+Brightest Cluster Galaxy (BCG)—continue to “slosh" or “wobble" about the relaxed cluster center after the
+merger (Figure 19) for SIDM halos, but not CDM. The origin of this eﬀect is the ineﬃciency of dynamical
+friction for damping orbits in shallow gravitational potentials, and as such the amplitude and frequency of
+the oscillations about the relaxed cluster center (in position and velocity space) are expected to depend on
+the size of the SIDM core region. This in turn depends on the cross section. Harvey et al. (2017) claim a
+detection of BCG wobbling with respect to halo centers in position space. However, the oﬀsets have so far
+only been theoretically explored in detail in the context of equal-mass mergers (Kim et al. 2017), and are
+currently being investigated for more complex merger histories (Harvey et al. 2018).
+An interesting approach is to look for relaxed remnants of equal-mass mergers (where we expect the
+wobbling to be greatest) by looking for systems with two bright central galaxies, and comparing the ensemble
+of position and velocity diﬀerences between the two central galaxies against simulations. Observations of
+cluster gas and the kinematics of member galaxies can provide information on how relaxed the cluster is.
+Exploring the separations in space and velocity of systems with two bright central galaxies has the advantage
+of not requiring a ∼1 −10 kpc-scale measurement of the halo center (George et al. 2012; Ng et al. 2017).
+REFERENCES
+Ackermann, M., Albert, A., Anderson, B., et al. 2015,
+Physical Review Letters, 115, 231301
+Agnello, A. 2017, MNRAS, 471, 2013
+Agnello, A., Kelly, B. C., Treu, T., & Marshall, P. J.
+2015, MNRAS, 448, 1446
+Agnello, A., & Spiniello, C. 2018, ArXiv e-prints,
+arXiv:1805.11103
+Albert, A., Anderson, B., Bechtol, K., et al. 2017, ApJ,
+834, 110
+Amorisco, N. C., Gómez, F. A., Vegetti, S., & White,
+S. D. M. 2016, MNRAS, 463, L17
+Amorisco, N. C., & Loeb, A. 2016, MNRAS, 459, L51
+Amorisco, N. C., Monachesi, A., Agnello, A., &
+White, S. D. M. 2018, MNRAS, 475, 4235
+Aprile, E., et al. 2018, Phys. Rev. Lett., 121, 111302
+Arcadi, G., Dutra, M., Ghosh, P., et al. 2018, European
+Physical Journal C, 78, 203
+Banik, N., & Bovy, J. 2019, MNRAS, 484, 2009
+Bar, N., Blas, D., Blum, K., & Sibiryakov, S. 2018,
+PhRvD, 98, 083027
+Bartelmann, M., & Schneider, P. 2001, PhR, 340, 291
+Battaglieri, M., Belloni, A., Chou, A., et al. 2017,
+arXiv e-prints, arXiv:1707.04591
+Beasley, M. A., Romanowsky, A. J., Pota, V., et al.
+2016, ApJ, 819, L20
+Bechtol, K., Drlica-Wagner, A., Balbinot, E., & Pieres.
+2015, ApJ, 807, 50
+Beck, R., Dobos, L., Budavári, T., Szalay, A. S., &
+Csabai, I. 2016, MNRAS, 460, 1371
+Belokurov, V., Deason, A. J., Koposov, S. E., et al.
+2018a, MNRAS, 477, 1472
+Belokurov, V., Erkal, D., Evans, N. W., Koposov, S. E.,
+& Deason, A. J. 2018b, MNRAS, 478, 611
+Belokurov, V., Zucker, D. B., Evans, N. W., et al. 2006,
+ApJL, 642, L137
+Bertschinger, E. 2006, PhRvD, 74, 063509
+Besla, G., Kallivayalil, N., Hernquist, L., et al. 2007,
+ApJ, 668, 949
+Boddy, K. K., Kaplinghat, M., Kwa, A., & Peter, A.
+H. G. 2016, PhRvD, 94, 123017
+Bode, P., Ostriker, J. P., & Turok, N. 2001, ApJ, 556, 93
+Bolton, A. S., Burles, S., Koopmans, L. V. E., et al.
+2008, ApJ, 682, 964
+Bolton, A. S., Burles, S., Koopmans, L. V. E., Treu, T.,
+& Moustakas, L. A. 2006, ApJ, 638, 703
+Bonaca, A., & Hogg, D. W. 2018, ApJ, 867, 101
+Bonnivard, V., Combet, C., Daniel, M., et al. 2015,
+MNRAS, 453, 849
+Bovy, J. 2014, ApJ, 795, 95
+—. 2015, ApJS, 216, 29
+Bovy, J., Bahmanyar, A., Fritz, T. K., & Kallivayalil,
+N. 2016, ApJ, 833, 31
+Bovy, J., Erkal, D., & Sanders, J. L. 2017, MNRAS,
+466, 628
+
+39
+Bovy, J., & Tremaine, S. 2012, ApJ, 756, 89
+Boyarsky, A., Ruchayskiy, O., Iakubovskyi, D., et al.
+2010, MNRAS, 407, 1188
+Boylan-Kolchin, M., Bullock, J. S., & Kaplinghat, M.
+2011, MNRAS, 415, L40
+—. 2012, MNRAS, 422, 1203
+Bozorgnia, N., Fattahi, A., Cerdeno, D. G., et al. 2018,
+ArXiv e-prints, arXiv:1811.11763
+Bradač, M., Allen, S. W., Treu, T., et al. 2008, ApJ,
+687, 959
+Brooks, A. M., Kuhlen, M., Zolotov, A., & Hooper, D.
+2013, ApJ, 765, 22
+Brownstein, J. R., Bolton, A. S., Schlegel, D. J., et al.
+2012, ApJ, 744, 41
+Buckley, M. R., & Peter, A. H. G. 2018, PhR, 761, 1
+Buckley, M. R., Zavala, J., Cyr-Racine, F.-Y.,
+Sigurdson, K., & Vogelsberger, M. 2014, PhRvD,
+90, 043524
+Bullock, J. S., & Boylan-Kolchin, M. 2017, Annual
+Review of Astronomy and Astrophysics, 55, 343
+Busha, M. T., Wechsler, R. H., Behroozi, P. S., et al.
+2011, ApJ, 743, 117
+Butsky, I., Macciò, A. V., Dutton, A. A., et al. 2016,
+MNRAS, 462, 663
+Caldwell, N., Walker, M. G., Mateo, M., et al. 2017,
+ApJ, 839, 20
+Carlberg, R. G. 2012, ApJ, 748, 20
+Carlberg, R. G. 2013, ApJ, 775, 90
+Carlberg, R. G., & Grillmair, C. J. 2013, ApJ, 768, 171
+Carlberg, R. G., Grillmair, C. J., & Hetherington, N.
+2012, ApJ, 760, 75
+Carleton, T., Errani, R., Cooper, M., et al. 2018, arXiv
+e-prints, arXiv:1805.06896
+Carlin, J. L., Sand, D. J., Price, P., et al. 2016, ApJL,
+828, L5
+Chan, T. K., Kereš, D., Wetzel, A., et al. 2018,
+MNRAS, 478, 906
+Clowe, D., Bradač, M., Gonzalez, A. H., et al. 2006,
+Astrophys. J., 648, L109
+Cohen, T., Lisanti, M., Pierce, A., & Slatyer, T. R.
+2013, JCAP, 1310, 061
+Colin, P., Avila-Reese, V., & Valenzuela, O. 2000,
+Astrophys. J., 542, 622
+Collins, M. L. M., Chapman, S. C., Rich, R. M., et al.
+2014, ApJ, 783, 7
+Crnojević, D., Sand, D. J., Bennet, P. N., et al. 2018,
+arXiv e-prints, arXiv:1809.05103
+Cyr-Racine, F.-Y., & Sigurdson, K. 2013, PhRvD, 87,
+103515
+Dalal, N., & Kochanek, C. S. 2002, ApJ, 572, 25
+Dalcanton, J. J., & Hogan, C. J. 2001, ApJ, 561, 35
+Dalcanton, J. J., Spergel, D. N., & Summers, F. J. 1997,
+ApJ, 482, 659
+Danieli, S., van Dokkum, P., & Conroy, C. 2018, ApJ,
+856, 69
+Davé, R., Spergel, D. N., Steinhardt, P. J., & Wandelt,
+B. D. 2001, ApJ, 547, 574
+Dave, R., Spergel, D. N., Steinhardt, P. J., & Wandelt,
+B. D. 2001, Astrophys. J., 547, 574
+Davis, M., Efstathiou, G., Frenk, C. S., & White,
+S. D. M. 1985, ApJ, 292, 371
+Dawson, W. A., Wittman, D., Jee, M. J., et al. 2012,
+ApJL, 747, L42
+de Blok, W. J. G. 2010, Advances in Astronomy, 2010,
+789293
+de Boer, T. J. L., Belokurov, V., Koposov, S. E., et al.
+2018, MNRAS, 477, 1893
+Despali, G., Sparre, M., Vegetti, S., et al. 2019,
+MNRAS, 484, 4563
+Diemand, J., Moore, B., & Stadel, J. 2005, Nature, 433,
+389
+Dodelson, S., & Widrow, L. M. 1994, PhRvL, 72, 17
+D’Onghia, E., & Lake, G. 2008, ApJL, 686, L61
+D’Onghia, E., Springel, V., Hernquist, L., & Keres, D.
+2010, ApJ, 709, 1138
+Dotter, A., Chaboyer, B., Jevremović, D., et al. 2008,
+ApJS, 178, 89
+Driver, S. P., Hill, D. T., Kelvin, L. S., et al. 2011,
+MNRAS, 413, 971
+Drlica-Wagner, A., Bechtol, K., Rykoﬀ, E. S., et al.
+2015, ApJ, 813, 109
+El-Badry, K., Wetzel, A., Geha, M., et al. 2016, ApJ,
+820, 131
+Emsellem, E., van der Burg, R. F. J., Fensch, J., et al.
+2018, arXiv e-prints, arXiv:1812.07345
+Erkal, D., & Belokurov, V. 2015a, MNRAS, 450, 1136
+—. 2015b, MNRAS, 454, 3542
+Erkal, D., Belokurov, V., Bovy, J., & Sanders, J. L.
+2016, MNRAS, 463, 102
+Erkal, D., Koposov, S. E., & Belokurov, V. 2017,
+MNRAS, 470, 60
+Erkal, D., Li, T. S., Koposov, S. E., et al. 2018a, ArXiv
+e-prints, arXiv:1804.07762
+Erkal, D., Belokurov, V., Laporte, C. F. P., et al. 2018b,
+arXiv e-prints, arXiv:1812.08192
+Errani, R., Peñarrubia, J., Laporte, C. F. P., & Gómez,
+F. A. 2017, MNRAS, 465, L59
+Fan, J., & Reece, M. 2013, Journal of High Energy
+Physics, 2013, 124
+
+40
+Fattahi, A., Navarro, J. F., Starkenburg, E., Barber,
+C. R., & McConnachie, A. W. 2013, MNRAS, 431,
+L73
+Feng, J. L. 2010, Annual Review of Astronomy and
+Astrophysics, 48, 495
+Feng, J. L., Kaplinghat, M., Tu, H., & Yu, H.-B. 2009,
+Journal of Cosmology and Astro-Particle Physics,
+2009, 004
+Fitts, A., Boylan-Kolchin, M., Elbert, O. D., et al.
+2017, MNRAS, 471, 3547
+Fitts, A., Boylan-Kolchin, M., Bozek, B., et al. 2018,
+arXiv e-prints, arXiv:1811.11791
+Fitts, A., et al. 2018, arXiv:1811.11791 [astro-ph.GA]
+Flores, R. A., & Primack, J. R. 1994, ApJ, 427, L1
+Foot, R. 2014, International Journal of Modern Physics
+A, 29, 1430013
+Fritz, T. K., Battaglia, G., Pawlowski, M. S., et al.
+2018, A&A, 619, A103
+Garavito-Camargo, N., Besla, G., Laporte, C. F. P.,
+et al. 2019, arXiv e-prints, arXiv:1902.05089
+Garbari, S., Liu, C., Read, J. I., & Lake, G. 2012,
+MNRAS, 425, 1445
+Garrison-Kimmel, S., Rocha, M., Boylan-Kolchin, M.,
+Bullock, J. S., & Lally, J. 2013, MNRAS, 433, 3539
+Garrison-Kimmel, S., Hopkins, P. F., Wetzel, A., et al.
+2018, ArXiv e-prints, arXiv:1806.04143
+Geha, M., Wechsler, R. H., Mao, Y.-Y., et al. 2017,
+ApJ, 847, 4
+George, M. R., Leauthaud, A., Bundy, K., et al. 2012,
+ApJ, 757, 2
+Geringer-Sameth, A., Walker, M. G., Koushiappas,
+S. M., et al. 2015, Physical Review Letters, 115,
+081101
+Gilman, D., Birrer, S., Treu, T., Keeton, C. R., &
+Nierenberg, A. 2018, MNRAS, 481, 819
+Gilmore, G., Wilkinson, M. I., Wyse, R. F., et al. 2007,
+ApJ, 663, 948
+Golovich, N., van Weeren, R. J., Dawson, W. A., Jee,
+M. J., & Wittman, D. 2017, ApJ, 838, 110
+Gómez, F. A., Besla, G., Carpintero, D. D., et al. 2015,
+ApJ, 802, 128
+Gómez, F. A., White, S. D. M., Marinacci, F., et al.
+2016, MNRAS, 456, 2779
+Goodman, M. W., & Witten, E. 1985, Phys. Rev., D31,
+3059, [,325(1984)]
+Governato, F., et al. 2010, Nature, 463, 203
+Governato, F., Brook, C., Mayer, L., et al. 2010,
+Nature, 463, 203
+Greco, J. P., Greene, J. E., Strauss, M. A., et al. 2018,
+ApJ, 857, 104
+Green, A. M., Hofmann, S., & Schwarz, D. J. 2004,
+MNRAS, 353, L23
+Grillmair, C. J., & Carlin, J. L. 2016, in Astrophysics
+and Space Science Library, Vol. 420, Tidal Streams
+in the Local Group and Beyond, ed. H. J. Newberg &
+J. L. Carlin, 87
+Gu, M., Conroy, C., Law, D., et al. 2018, ApJ, 859, 37
+Gunn, J. E., Lee, B. W., Lerche, I., Schramm, D. N., &
+Steigman, G. 1978, ApJ, 223, 1015
+Harbeck, D., Grebel, E. K., Holtzman, J., et al. 2001,
+AJ, 122, 3092
+Hargis, J. R., Willman, B., & Peter, A. H. G. 2014,
+ApJL, 795, L13
+Hargis, J. R., Willman, B., & Peter, A. H. G. 2014,
+ApJ, 795, L13
+Harvey, D., Courbin, F., Kneib, J. P., & McCarthy,
+I. G. 2017, MNRAS, 472, 1972
+Harvey, D., Massey, R., Kitching, T., Taylor, A., &
+Tittley, E. 2015, Science, 347, 1462
+Harvey, D., Robertson, A., Massey, R., & McCarthy,
+I. G. 2018, arXiv e-prints, arXiv:1812.06981
+Harvey, D., Tittley, E., Massey, R., et al. 2014,
+MNRAS, 441, 404
+Helmi, A., Babusiaux, C., Koppelman, H. H., et al.
+2018, Nature, 563, 85
+Hernitschek, N., Sesar, B., Rix, H.-W., et al. 2017, ApJ,
+850, 96
+Herzog-Arbeitman, J., Lisanti, M., Madau, P., & Necib,
+L. 2018a, Phys. Rev. Lett., 120, 041102
+Herzog-Arbeitman, J., Lisanti, M., & Necib, L. 2018b,
+JCAP, 1804, 052
+Hezaveh, Y. D., Dalal, N., Marrone, D. P., et al. 2016,
+ApJ, 823, 37
+Hofmann, S., Schwarz, D. J., & Stoecker, H. 2001,
+PhRvD, 64, 083507
+Holmberg, J., & Flynn, C. 2004, MNRAS, 352, 440
+Hu, W., Barkana, R., & Gruzinov, A. 2000, PhRvL, 85,
+1158
+Hui, C. Y., Yeung, P. K. H., Ng, C. W., et al. 2016,
+MNRAS, 457, 4262
+Hui, L., Ostriker, J. P., Tremaine, S., & Witten, E.
+2017, PhRvD, 95, 043541
+Ibata, R., Malhan, K., & Martin, N. 2019, arXiv
+e-prints, arXiv:1901.07566
+Ibata, R. A., Lewis, G. F., Irwin, M. J., & Quinn, T.
+2002, MNRAS, 332, 915
+Inada, N., Oguri, M., Shin, M.-S., et al. 2012, AJ, 143,
+119
+Jeltema, T., & Profumo, S. 2015, MNRAS, 450, 2143
+
+41
+Jethwa, P., Erkal, D., & Belokurov, V. 2016, MNRAS,
+461, 2212
+Jethwa, P., Erkal, D., & Belokurov, V. 2018, Mon. Not.
+Roy. Astron. Soc., 473, 2060
+Johnston, K. V., Spergel, D. N., & Haydn, C. 2002,
+ApJ, 570, 656
+Kahlhoefer, F., Schmidt-Hoberg, K., Frandsen, M. T.,
+& Sarkar, S. 2014, MNRAS, 437, 2865
+Kahlhoefer, F., Schmidt-Hoberg, K., Kummer, J., &
+Sarkar, S. 2015, MNRAS, 452, L54
+Kahn, F. D., & Woltjer, L. 1959, ApJ, 130, 705
+Kallivayalil, N., van der Marel, R. P., Besla, G.,
+Anderson, J., & Alcock, C. 2013, ApJ, 764, 161
+Kallivayalil, N., Sales, L. V., Zivick, P., et al. 2018,
+ApJ, 867, 19
+Kalnajs, A. J. 1977, ApJ, 212, 637
+Kamada, A., Kaplinghat, M., Pace, A. B., & Yu, H.-B.
+2017, PhRvL, 119, 111102
+Kaplan, D. E., Krnjaic, G. Z., Rehermann, K. R., &
+Wells, C. M. 2010, Journal of Cosmology and
+Astro-Particle Physics, 2010, 021
+Kaplinghat, M. 2005, PhRvD, 72, 063510
+Kaplinghat, M., Keeley, R. E., Linden, T., & Yu, H.-B.
+2014, PhRvL, 113, 021302
+Kaplinghat, M., & Strigari, L. E. 2008, ApJ, 682, L93
+Kaplinghat, M., Tulin, S., & Yu, H.-B. 2016, PhRvL,
+116, 041302
+Kelley, T., Bullock, J. S., Garrison-Kimmel, S., et al.
+2018, arXiv e-prints, arXiv:1811.12413
+Khoury, J. 2015, PhRvD, 91, 024022
+Kim, S. Y., Peter, A. H. G., & Hargis, J. R. 2018, Phys.
+Rev. Lett., 121, 211302
+Kim, S. Y., Peter, A. H. G., & Hargis, J. R. 2018,
+Physical Review Letters, 121, 211302
+Kim, S. Y., Peter, A. H. G., & Wittman, D. 2017, Mon.
+Not. Roy. Astron. Soc., 469, 1414
+Klypin, A., Karachentsev, I., Makarov, D., &
+Nasonova, O. 2015, MNRAS, 454, 1798
+Klypin, A., Kravtsov, A. V., Valenzuela, O., & Prada,
+F. 1999, ApJ, 522, 82
+Koda, J., Yagi, M., Yamanoi, H., & Komiyama, Y.
+2015, ApJ, 807, L2
+Komatsu, E., Dunkley, J., Nolta, M. R., et al. 2009,
+ApJS, 180, 330
+Koposov, S. E., Gilmore, G., Walker, M. G., et al.
+2011, ApJ, 736, 146
+Koposov, S. E., Belokurov, V., Li, T. S., et al. 2019,
+MNRAS, arXiv:1812.08172
+Kuijken, K., & Gilmore, G. 1991, ApJL, 367, L9
+Kummer, J., Kahlhoefer, F., & Schmidt-Hoberg, K.
+2018, MNRAS, 474, 388
+Kuzio de Naray, R., Martinez, G. D., Bullock, J. S., &
+Kaplinghat, M. 2010, ApJ, 710, L161
+Lake, G., Schommer, R. A., & van Gorkom, J. H. 1990,
+AJ, 99, 547
+Laporte, C. F. P., Agnello, A., & Navarro, J. F. 2019,
+MNRAS, 484, 245
+Laporte, C. F. P., Gómez, F. A., Besla, G., Johnston,
+K. V., & Garavito-Camargo, N. 2018, MNRAS, 473,
+1218
+Libeskind, N. I., Hoﬀman, Y., Tully, R. B., et al. 2015,
+MNRAS, 452, 1052
+Loeb, A., & Zaldarriaga, M. 2005, PhRvD, 71, 103520
+Loewenstein, M., & Kusenko, A. 2010, ApJ, 714, 652
+Lovell, M. R., Frenk, C. S., Eke, V. R., et al. 2014,
+MNRAS, 439, 300
+Macciò, A. V., Paduroiu, S., Anderhalden, D.,
+Schneider, A., & Moore, B. 2012, MNRAS, 424,
+1105
+Malhan, K., Ibata, R. A., & Martin, N. F. 2018,
+MNRAS, 481, 3442
+Mao, S., & Schneider, P. 1998, MNRAS, 295, 587
+Mao, Y.-Y., Williamson, M., & Wechsler, R. H. 2015,
+ApJ, 810, 21
+Markevitch, M., Gonzalez, A. H., Clowe, D., et al.
+2004, ApJ, 606, 819
+Martin, N., Ibata, R., Chapman, S., Irwin, M., & Lewis,
+G. 2007, MNRAS, 380, 281
+Martin, N. F., Collins, M. L. M., Longeard, N., &
+Tollerud, E. 2018, ApJL, 859, L5
+Martinez, G. D., Minor, Q. E., Bullock, J., et al. 2011,
+ApJ, 738, 55
+Massey, R., Kitching, T., & Nagai, D. 2011, MNRAS,
+413, 1709
+Massey, R., Williams, L., Smit, R., et al. 2015,
+MNRAS, 449, 3393
+Massey, R., Harvey, D., Liesenborgs, J., et al. 2018,
+MNRAS, 477, 669
+Mateo, M. L. 1998, ARA&A, 36, 435
+McConnachie, A. W. 2012, AJ, 144, 4
+McConnachie, A. W., & Côté, P. 2010, ApJ, 722, L209
+McConnachie, A. W., Peñarrubia, J., & Navarro, J. F.
+2007, MNRAS, 380, L75
+McGaugh, S. S. 2005, PhRvL, 95, 171302
+McMillan, P. J. 2017, MNRAS, 465, 76
+Minor, Q. E. 2013, ApJ, 779, 116
+Minor, Q. E., Martinez, G., Bullock, J., Kaplinghat,
+M., & Trainor, R. 2010, ApJ, 721, 1142
+
+42
+Monari, G., Famaey, B., Carrillo, I., et al. 2018, A&A,
+616, L9
+Moore, B. 1994, Nature, 370, 629
+Moore, B., Ghigna, S., Governato, F., et al. 1999, ApJ,
+524, L19
+Moster, B. P., Naab, T., & White, S. D. M. 2013,
+MNRAS, 428, 3121
+Moustakas, L. A., & Metcalf, R. B. 2003, MNRAS,
+339, 607
+Muñoz, R. P., Eigenthaler, P., Puzia, T. H., et al. 2015,
+ApJL, 813, L15
+Muñoz, R. R., Majewski, S. R., Zaggia, S., et al. 2006,
+ApJ, 649, 201
+Myeong, G. C., Evans, N. W., Belokurov, V.,
+Amorisco, N. C., & Koposov, S. E. 2018, MNRAS,
+475, 1537
+Nadler, E. O., Mao, Y.-Y., Green, G. M., & Wechsler,
+R. H. 2018, arXiv e-prints, arXiv:1809.05542
+Navarro, J. F., Frenk, C. S., & White, S. D. M. 1996,
+ApJ, 462, 563
+—. 1997, ApJ, 490, 493
+Necib, L., Lisanti, M., & Belokurov, V. 2018,
+Submitted to ApJ, arXiv:1807.02519 [astro-ph.GA]
+Necib, L., Lisanti, M., Garrison-Kimmel, S., et al.
+2018, ArXiv e-prints, arXiv:1810.12301
+Newton, O., Cautun, M., Jenkins, A., Frenk, C. S., &
+Helly, J. C. 2018, MNRAS, 479, 2853
+Ng, K. Y., Pillepich, A., Wittman, D., et al. 2017,
+ArXiv e-prints, arXiv:1703.00010
+Nierenberg, A. M., Treu, T., Wright, S. A., Fassnacht,
+C. D., & Auger, M. W. 2014, MNRAS, 442, 2434
+Nierenberg, A. M., Treu, T., Brammer, G., et al. 2017,
+MNRAS, 471, 2224
+Norman, M. L., Chen, P., Wise, J. H., & Xu, H. 2018,
+ApJ, 867, 27
+Oguri, M., & Marshall, P. J. 2010, MNRAS, 405, 2579
+Olszewski, E. W., Suntzeﬀ, N. B., & Mateo, M. 1996,
+Annual Review of Astronomy and Astrophysics, 34,
+511
+Oman, K. A., Navarro, J. F., Fattahi, A., et al. 2015,
+MNRAS, 452, 3650
+Papastergis, E., Giovanelli, R., Haynes, M. P., &
+Shankar, F. 2015, A&A, 574, A113
+Pawlowski, M. S. 2018, Modern Physics Letters A, 33,
+1830004
+Peñarrubia, J., Gómez, F. A., Besla, G., Erkal, D., &
+Ma, Y.-Z. 2016, MNRAS, 456, L54
+Peñarrubia, J., Ma, Y.-Z., Walker, M. G., &
+McConnachie, A. 2014, MNRAS, 443, 2204
+Peñarrubia, J., Pontzen, A., Walker, M. G., & Koposov,
+S. E. 2012, ApJ, 759, L42
+Pearson, S., Price-Whelan, A. M., & Johnston, K. V.
+2017, Nature Astronomy, 1, 633
+Piﬄ, T., Binney, J., McMillan, P. J., et al. 2014,
+MNRAS, 445, 3133
+Planck Collaboration, Aghanim, N., Akrami, Y., et al.
+2018, arXiv e-prints, arXiv:1807.06209
+Pontzen, A., & Governato, F. 2012, MNRAS, 421,
+3464
+—. 2014, Nature, 506, 171
+Price-Whelan, A. M., & Bonaca, A. 2018, ApJL, 863,
+L20
+Randall, S. W., Markevitch, M., Clowe, D., Gonzalez,
+A. H., & Bradač, M. 2008, ApJ, 679, 1173
+Read, J. I. 2014, J. Phys., G41, 063101
+Read, J. I., & Gilmore, G. 2005, MNRAS, 356, 107
+Read, J. I., Walker, M. G., & Steger, P. 2018a, arXiv
+e-prints, arXiv:1808.06634
+—. 2018b, MNRAS, 481, 860
+Ren, T., Kwa, A., Kaplinghat, M., & Yu, H.-B. 2018,
+arXiv:1808.05695 [astro-ph.GA]
+Richards, G. T., Fan, X., Newberg, H. J., et al. 2002,
+AJ, 123, 2945
+Ritondale, E., Vegetti, S., Despali, G., et al. 2019,
+MNRAS, 485, 2179
+Robertson, A., Massey, R., & Eke, V. 2017a, MNRAS,
+467, 4719
+—. 2017b, MNRAS, 465, 569
+Robles, V. H., Bullock, J. S., & Boylan-Kolchin, M.
+2019, MNRAS, 483, 289
+Robles, V. H., Bullock, J. S., Elbert, O. D., et al. 2017,
+MNRAS, 472, 2945
+Rocha, M., Peter, A. H. G., Bullock, J. S., et al. 2013,
+MNRAS, 430, 81
+Ruchayskiy, O., Boyarsky, A., Iakubovskyi, D., et al.
+2016, MNRAS, 460, 1390
+Sales, L. V., Navarro, J. F., Cooper, A. P., et al. 2011,
+MNRAS, 418, 648
+Sales, L. V., Navarro, J. F., Kallivayalil, N., & Frenk,
+C. S. 2017, MNRAS, 465, 1879
+Sameie, O., Creasey, P., Yu, H.-B., et al. 2018,
+MNRAS, 479, 359
+Sandage, A., & Binggeli, B. 1984, AJ, 89, 919
+Sanderson, R. E. 2016, ApJ, 818, 41
+Sanderson, R. E., Secunda, A., Johnston, K. V., &
+Bochanski, J. J. 2017, MNRAS, 470, 5014
+Schirber, M. 2018, Meetings: WIMP Alternatives
+Come Out of the Shadows,
+https://physics.aps.org/articles/v11/48
+
+43
+Schive, H.-Y., Chiueh, T., & Broadhurst, T. 2014,
+Nature Physics, 10, 496
+Shi, X., & Fuller, G. M. 1999, PhRvL, 82, 2832
+Shipp, N., Drlica-Wagner, A., Balbinot, E., et al. 2018,
+ApJ, 862, 114
+Shu, Y., Brownstein, J. R., Bolton, A. S., et al. 2017,
+ApJ, 851, 48
+Shu, Y., Bolton, A. S., Kochanek, C. S., et al. 2018,
+VizieR Online Data Catalog
+Siegal-Gaskins, J. M., & Valluri, M. 2008, ApJ, 681, 40
+Sifón, C., van der Burg, R. F. J., Hoekstra, H., Muzzin,
+A., & Herbonnet, R. 2018, MNRAS, 473, 3747
+Simon, J. D., & Geha, M. 2007, ApJ, 670, 313
+Simon, J. D., Geha, M., Minor, Q. E., et al. 2011, ApJ,
+733, 46
+Smercina, A., Bell, E. F., Price, P. A., et al. 2018, ApJ,
+863, 152
+Sohn, S. T., Watkins, L. L., Fardal, M. A., et al. 2018,
+ApJ, 862, 52
+Spencer, M. E., Mateo, M., Olszewski, E. W., et al.
+2018, AJ, 156, 257
+Spencer, M. E., Mateo, M., Walker, M. G., &
+Olszewski, E. W. 2017, ApJ, 836, 202
+Spergel, D. N., & Steinhardt, P. J. 2000, PhRvL, 84,
+3760
+Springel, V., White, S. D. M., Jenkins, A., et al. 2005,
+Nature, 435, 629
+Springel, V., Wang, J., Vogelsberger, M., et al. 2008,
+MNRAS, 391, 1685
+Steigman, G., Dasgupta, B., & Beacom, J. F. 2012,
+PhRvD, 86, 023506
+Strigari, L. E., Bullock, J. S., Kaplinghat, M., et al.
+2008, Nature, 454, 1096
+Thomas, G. F., McConnachie, A. W., Ibata, R. A., et al.
+2018, MNRAS, 481, 5223
+Tollerud, E. J., Boylan-Kolchin, M., & Bullock, J. S.
+2014, MNRAS, 440, 3511
+Tollerud, E. J., Bullock, J. S., Strigari, L. E., &
+Willman, B. 2008, ApJ, 688, 277
+Tollet, E., Macciò, A. V., Dutton, A. A., et al. 2016,
+MNRAS, 456, 3542
+Tremaine, S., & Weinberg, M. D. 1984, MNRAS, 209,
+729
+Treu, T., Agnello, A., Baumer, M. A., et al. 2018,
+MNRAS, 481, 1041
+Trujillo, I., Beasley, M. A., Borlaﬀ, A., et al. 2018,
+arXiv e-prints, arXiv:1806.10141
+Tulin, S., & Yu, H.-B. 2018, PhR, 730, 1
+van der Burg, R. F. J., Muzzin, A., & Hoekstra, H.
+2016, A&A, 590, A20
+van der Burg, R. F. J., Hoekstra, H., Muzzin, A., et al.
+2017, A&A, 607, A79
+van Dokkum, P., Abraham, R., Merritt, A., et al. 2015,
+Astrophys. J., 798, L45
+van Dokkum, P., Abraham, R., Brodie, J., et al. 2016,
+ApJ, 828, L6
+van Dokkum, P., et al. 2018, Nature, 555, 629
+van Dokkum, P., Danieli, S., Cohen, Y., et al. 2018,
+Nature, 555, 629
+Vegetti, S., Czoske, O., & Koopmans, L. V. E. 2010a,
+MNRAS, 407, 225
+Vegetti, S., Despali, G., Lovell, M. R., & Enzi, W.
+2018, MNRAS, 481, 3661
+Vegetti, S., & Koopmans, L. V. E. 2009, MNRAS, 392,
+945
+Vegetti, S., Koopmans, L. V. E., Auger, M. W., Treu,
+T., & Bolton, A. S. 2014, MNRAS, 442, 2017
+Vegetti, S., Koopmans, L. V. E., Bolton, A., Treu, T., &
+Gavazzi, R. 2010b, MNRAS, 408, 1969
+—. 2010c, MNRAS, 408, 1969
+Vegetti, S., Lagattuta, D. J., McKean, J. P., et al. 2012a,
+Nature, 481, 341
+—. 2012b, Nature, 481, 341
+Veljanoski, J., Ferguson, A. M. N., Mackey, A. D.,
+et al. 2013, ApJ, 768, L33
+Vera-Ciro, C. A., Sales, L. V., Helmi, A., et al. 2011,
+MNRAS, 416, 1377
+Viel, M., Becker, G. D., Bolton, J. S., & Haehnelt,
+M. G. 2013, PhRvD, 88, 043502
+Villaescusa-Navarro, F., & Dalal, N. 2011, Journal of
+Cosmology and Astro-Particle Physics, 2011, 024
+Vogelsberger, M., Zavala, J., Cyr-Racine, F.-Y., et al.
+2016, MNRAS, 460, 1399
+Vogelsberger, M., Zavala, J., & Loeb, A. 2012,
+MNRAS, 423, 3740
+Vogelsberger, M., Marinacci, F., Torrey, P., et al. 2018,
+MNRAS, 474, 2073
+Walker, A. R., Kunder, A. M., Andreuzzi, G., et al.
+2011, MNRAS, 415, 643
+Walker, M. G., Mateo, M., & Olszewski, E. W. 2009,
+AJ, 137, 3100
+Walker, M. G., Mateo, M., Olszewski, E. W., et al.
+2007, ApJ, 667, L53
+Webb, J. J., & Bovy, J. 2018, ArXiv e-prints,
+arXiv:1811.07022
+Wechsler, R. H., Bullock, J. S., Primack, J. R.,
+Kravtsov, A. V., & Dekel, A. 2002, ApJ, 568, 52
+Wechsler, R. H., & Tinker, J. L. 2018, Ann. Rev.
+Astron. Astrophys., 56, 435
+
+44
+Wegg, C., Gerhard, O., & Bieth, M. 2018, ArXiv
+e-prints, arXiv:1806.09635
+Weinberg, D. H., Mortonson, M. J., Eisenstein, D. J.,
+et al. 2013, PhR, 530, 87
+Weinberg, M. D. 1989, MNRAS, 239, 549
+—. 1998, MNRAS, 299, 499
+Weinberg, M. D., & Blitz, L. 2006, ApJL, 641, L33
+Weinberg, M. D., & Katz, N. 2007, MNRAS, 375, 425
+Wetzel, A. R., Deason, A. J., & Garrison-Kimmel, S.
+2015, ApJ, 807, 49
+Wetzel, A. R., Hopkins, P. F., Kim, J.-h., et al. 2016,
+ApJ, 827, L23
+Wheeler, C., Hopkins, P. F., Pace, A. B., et al. 2018,
+arXiv e-prints, arXiv:1812.02749
+White, S. D. M., & Rees, M. J. 1978, MNRAS, 183,
+341
+Williams, A. A., Belokurov, V., Casey, A. R., & Evans,
+N. W. 2017, MNRAS, 468, 2359
+Yagi, M., Koda, J., Komiyama, Y., & Yamanoi, H.
+2016, ApJS, 225, 11
+Yoon, J. H., Johnston, K. V., & Hogg, D. W. 2011a,
+ApJ, 731, 58
+—. 2011b, ApJ, 731, 58

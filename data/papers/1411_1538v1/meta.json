@@ -1,0 +1,24 @@
+{
+  "rank": 2,
+  "score": 0.6925534605979919,
+  "paper_id": "1411_1538v1",
+  "title": "Direction for the Future - Successive Acceleration of Positive and Negative Ions Applied to Space Propulsion",
+  "published": "2014-11-06T09:21:24Z",
+  "pdf_url": "https://arxiv.org/pdf/1411.1538v1",
+  "arxiv_id": "http://arxiv.org/abs/1411.1538v1",
+  "authors": [
+    "A. Aanesland",
+    "J. Bredin",
+    "L. Popelier",
+    "P. Chabert"
+  ],
+  "categories": [
+    "physics.acc-ph",
+    "physics.plasm-ph"
+  ],
+  "summary": "Electrical space thrusters show important advantages for applications in outer space compared to chemical thrusters, as they allow a longer mission lifetime with lower weight and propellant consumption. Mature technologies on the market today accelerate positive ions to generate thrust. The ion beam is neutralized by electrons downstream, and this need for an additional neutralization system has some drawbacks related to stability, lifetime and total weight and power consumption. Many new concepts, to get rid of the neutralizer, have been proposed, and the PEGASES ion-ion thruster is one of them. This new thruster concept aims at accelerating both positive and negative ions to generate thrust, such that additional neutralization is redundant. This chapter gives an overview of the concept of electric propulsion and the state of the development of this new ion-ion thruster.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

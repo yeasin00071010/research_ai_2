@@ -1,0 +1,16 @@
+{
+  "paper_title": "Self consistent kinetic simulations of SPT and HEMP thrusters including the near-field plume region",
+  "one_line": "A study using Particle-in-Cell method to simulate two ion thruster concepts, SPT and HEMP, focusing on plasma properties and energy efficiency.",
+  "problem": "Understanding the plasma behavior, energy dissipation, and acceleration efficiency in Stationary Plasma Thrusters (SPT) and High Efficiency Multistage Plasma Thrusters (HEMP-T).",
+  "method": [
+    "Particle-in-Cell (PIC) method"
+  ],
+  "key_results": "HEMP thruster allows for high thermal efficiency due to minimal energy dissipation and high acceleration efficiency. SPT observed an erosion rate of 1 mm of sputtered material per hour.",
+  "limitations": "No specific limitations mentioned in the abstract.",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing"
+  ],
+  "reliability_score": 72,
+  "kid_explanation": "This paper uses a computer method called Particle-in-Cell to study two types of spacecraft engines (SPT and HEMP). The study shows that one type (HEMP) uses less energy and causes less wear on the engine. However, more information about how sure we are of these findings is missing.",
+  "status": "llm"
+}

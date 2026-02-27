@@ -1,0 +1,25 @@
+{
+  "rank": 2,
+  "score": 0.4730296730995178,
+  "paper_id": "2510_04743v1",
+  "title": "Low-energy single-electron detector with sub-micron resolution",
+  "published": "2025-10-06T12:16:43Z",
+  "pdf_url": "https://arxiv.org/pdf/2510.04743v1",
+  "arxiv_id": "http://arxiv.org/abs/2510.04743v1",
+  "authors": [
+    "Luis Alfredo Ixquiac Méndez",
+    "Martino Zanetti",
+    "Tilman Kraeft",
+    "Thomas Juffmann"
+  ],
+  "categories": [
+    "physics.ins-det",
+    "physics.app-ph",
+    "physics.optics"
+  ],
+  "summary": "Single-electron detectors are a key component of electron microscopes and advanced electron optics experiments. We present a YAG:Ce scintillator-based single-electron detector with a spatial resolution of 1 micrometer at an electron energy of 17 keV. Single-electron detection events are identified with an efficiency and purity larger than 0.8 at an electron energy of 17 keV, reaching 0.96 at 30 keV. We show that the detector enables electron diffraction studies with a sample-detector distance comparable to the mean free path of electrons at atmospheric pressure, potentially enabling atmospheric electron diffraction studies.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

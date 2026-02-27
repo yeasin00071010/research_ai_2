@@ -1,0 +1,26 @@
+{
+  "paper_title": "Pros and Cons of relativistic interstellar flight",
+  "one_line": "Explores the challenges and potential solutions for achieving interstellar travel using antimatter fuel and high-energy ion thrusters.",
+  "problem": [
+    "Fuel and propulsion issues in interstellar flight",
+    "Thermodynamics and radiation hazard"
+  ],
+  "method": "Not stated",
+  "key_results": [
+    "Antimatter as the highest energy-density fuel for multi-ton relativistic rockets",
+    "High-energy ion thruster powered by annihilation reactor offers superior performance",
+    "Power generator on board can increase rocket dry mass, limiting achievable speed"
+  ],
+  "limitations": [
+    "Heat-disposing radiator increases the rocket dry mass",
+    "Interstellar gas turns into hard ionizing radiation at relativistic speeds",
+    "Oncoming relativistic interstellar dust grains can cause mechanical damage"
+  ],
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 65,
+  "kid_explanation": "This paper talks about going to the stars. It needs special fuel (antimatter) and a powerful engine. But these make the spaceship heavy. There are also problems with heat and radiation. The paper suggests solutions but doesn't give all the details or proofs.",
+  "status": "llm"
+}

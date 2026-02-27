@@ -1,0 +1,464 @@
+{
+  "run_id": "ae8058b5bd",
+  "query_text": "gravity",
+  "arxiv_query": "(ti:\"gravity\" OR abs:\"gravity\")",
+  "created_at": "2026-02-07 22:59:41",
+  "wide_candidates": 1200,
+  "top_k": 20,
+  "auto_parse_top_n": 3,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.47637006640434265,
+      "paper_id": "2511_21362v1",
+      "title": "Weak gravity at micron scales from dark bubble cosmology and its cosmological consequences",
+      "published": "2025-11-26T13:10:41Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.21362v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.21362v1",
+      "authors": [
+        "Ulf Danielsson",
+        "Suvendu Giri"
+      ],
+      "categories": [
+        "hep-th",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "summary": "The dark bubble model makes a positive cosmological constant natural in string theory, and predicts several new physical phenomena within reach in the near future. In this paper we study the experimental consequences of the model for the strength of gravity at scales of order $10^{-5}$m. Contrary to other models of gravity involving extra dimensions, the dark bubble model predicts gravity to become weaker rather than stronger at small scales, compared to Newtonian gravity. In particular, we provide explicit predictions of measurable deviations using table top experiments. We also show how the same effect reduces the effective force of gravity at high energy densities in cosmology, leading to a period of early inflation without the need for anything beyond radiation. We also discuss the quantum origin of the universe with a 5D black hole acting as a catalyst for the nucleation of the dark bubble and how it accounts for the present matter content in the universe. This leads to a prediction of $Ω_c \\approx 5\\times 10^{-4}$ for a positive curvature of the universe, suggesting an explanation of the why-now-problem of the cosmological constant. We end by speculating on how to incorporate AdS black shells as black hole mimickers within the dark bubble model.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2511_21362v1",
+      "parse_error": "",
+      "preview_text": "INTRODUCTION\nThe dark bubble model [1] proposes that our universe\nis an expanding bubble embedded into 5D AdS space.\n∗ulf.danielsson@physics.uu.se\n† suvendu.giri@physics.uu.se\nIts presence is a consequence of a phase transition in 5D\nwhere a bubble of true vacuum nucleates. Its accelerated\nexpansion is understood as the consequence of a positive\ncosmological constant from the point of view of 4D. Many\ndifferent aspects of the dark bubble model have been inves-\ntigated over the last several years (see [2–6] and references\ntherein for a partial list). In this paper, we will focus on\na particular prediction with dramatic experimental and\nobservational consequences—an effective reduction in the\nstrength of gravity at small scales.\nIn [7], it was argued that the dark bubble hypothesis\nleads to a natural hierarchy involving the AdS-scale L,\nthe string scale ls, the 4D Planck scale l4, and the 5D\nPlanck scale l5. This is based on dimensional reductions\nfrom 10D to 5D, as well as the way in which 4D gravity\nappears on the brane through the junction conditions.\nIn [7], a connection was also made with the positive\ncosmological constant induced in 4D such that all scales\ncan be determined by "
+    },
+    {
+      "rank": 2,
+      "score": 0.46500420570373535,
+      "paper_id": "2601_17848v1",
+      "title": "Three dimensional black bounces in $f(R)$ gravity",
+      "published": "2026-01-25T14:10:38Z",
+      "pdf_url": "https://arxiv.org/pdf/2601.17848v1",
+      "arxiv_id": "http://arxiv.org/abs/2601.17848v1",
+      "authors": [
+        "Marcos V. de S. Silva",
+        "Manuel E. Rodrigues",
+        "C. F. S. Pereira"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "summary": "We investigate the existence of black bounce solutions in $2+1$ dimensions within the framework of $f(R)$ gravity. We analyze whether black bounce geometries originally obtained in general relativity can be consistently generalized to $f(R)$ theories and identify the matter sources capable of supporting such solutions. We also construct a new class of solutions by imposing a vanishing curvature scalar. In the matter sector, we consider models involving a coupling between a scalar field and nonlinear electrodynamics, while in the gravitational sector we analyze both the Starobinsky model and more general forms of $f(R)$. We further examine the viability conditions of the $f(R)$ models that give rise to these spacetimes, including the behavior of the scalaron mass. Finally, we study the associated energy conditions, in order to assess the degree of exoticity of the matter content required to sustain these black bounce solutions and how the $f(R)$ theory modifies the energy conditions.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2601_17848v1",
+      "parse_error": "",
+      "preview_text": "INTRODUCTION\nThere is broad consensus in the literature that the theory of general relativity (GR), proposed by Albert Einstein,\nadmits a variety of models that exhibit issues related to geodesic singularities, thereby motivating the search for\nmore general theories of gravity [1–10]. From this perspective, conceptually, the singularities present in black holes\n(BHs) naturally emerge within the context of the of GR through the so-called gravitational collapse that occurs as a\npossibility for the final stage of a supermassive star. The simplest possible model proposed to describe a compact,\nspherically symmetric, and static object with such characteristics was presented by Karl Schwarzschild in 1916, as\nthe geometric representation for a vacuum region [11–14]. Subsequently, other solutions were proposed, such as the\nelectrically charged Reissner-Nordström spacetime model representing the electrovacuum, models with a cosmological\nconstant, and rotation scenarios such as the Kerr and Kerr-Newman geometries [13, 14]. From the perspective of\nmodels whose purpose is to remove singularities inside the BH, there are a variety of solutions for regular BHs that\nemerged around the 1970s. The "
+    },
+    {
+      "rank": 3,
+      "score": 0.45428863167762756,
+      "paper_id": "2511_07348v1",
+      "title": "Classical gravity cannot mediate entanglement",
+      "published": "2025-11-10T17:51:36Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.07348v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.07348v1",
+      "authors": [
+        "Chiara Marletto",
+        "Jonathan Oppenheim",
+        "Vlatko Vedral",
+        "Elizabeth Wilson"
+      ],
+      "categories": [
+        "quant-ph",
+        "gr-qc"
+      ],
+      "summary": "In Nature, 646, 813 (2025), Aziz and Howl claim that classical (unquantised) gravity produces entanglement. We show that their model does not produce entanglement. Even if the model produced entanglement, it would be mediated by the quantised matter interaction, and not gravity. Hence entanglement mediated by gravity remains an unambiguous witness of gravity's quantum features.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2511_07348v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 4,
+      "score": 0.43762099742889404,
+      "paper_id": "2512_02871v1",
+      "title": "Limiting Reduction and Modified Gravity",
+      "published": "2025-12-02T15:33:42Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.02871v1",
+      "arxiv_id": "http://arxiv.org/abs/2512.02871v1",
+      "authors": [
+        "Antonis Antoniou",
+        "Lorenzo Lorenzetti"
+      ],
+      "categories": [
+        "physics.hist-ph",
+        "astro-ph.GA",
+        "gr-qc"
+      ],
+      "summary": "Modified Newtonian Dynamics (MOND) is a framework of theories that adjust Newton's laws of gravity to explain effects such as galactic rotation anomalies, offering an alternative to dark matter. This essay examines the justification of MOND by assessing its inter-theoretical relationship to established theories across relevant scales, in particular its connection to Newtonian gravitation. We argue that MOND fails a key condition for a theory's justification--what we call 'reduction-wise justification'--since it does not adequately reduce to Newtonian gravity in a fully non-arbitrary way. More precisely, despite satisfying the standard formal criteria for successful limiting reduction, MOND does not properly reduce to Newtonian gravitation because of (i) the absence of a fundamental theoretical framework to justify the interpolating function introduced in MOND and (ii) the lack of a unified mathematical structure working across all scales, independent of Newtonian theory. Hence, the case study of MOND provides crucial results for the general debate on inter-theoretic reduction in science: MOND's failure as a case of reduction highlights important limitations in standard accounts of limiting reduction. We respond by proposing a more refined framework for limiting reduction that introduces two additional criteria to better distinguish successful from pathological reductions. More broadly, this case illustrates how analysing reduction-wise justification can serve as a powerful tool for evaluating the validity of novel theories that are not yet empirically established.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 5,
+      "score": 0.43685704469680786,
+      "paper_id": "2512_06050v1",
+      "title": "A formalism of Gravitation based on a Physical Field Strength",
+      "published": "2025-12-05T10:39:10Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.06050v1",
+      "arxiv_id": "http://arxiv.org/abs/2512.06050v1",
+      "authors": [
+        "L. Horoto",
+        "F. G. Scholtz"
+      ],
+      "categories": [
+        "physics.gen-ph"
+      ],
+      "summary": "We propose a reformulation of gravitation in which the gravitational interaction is treated as a genuine force rather than an inertial effect arising from spacetime geometry. Within this framework, the difference between the affine connection and a flat reference connection defines a tensor $\\mathrm{K}^μ_{αβ}$, identified as the gravitational field strength. This object cannot be eliminated by coordinate transformations, demonstrating that gravity possesses true physical degrees of freedom. The formalism introduces vector fields $ξ_a{}^μ$ that extend the notion of infinitesimal translations to curved spacetime and naturally yield a gauge-invariant field strength $\\mathfrak{F}^{ξa}{}_{μν}$. The dynamics of the gravitational field are governed by a Lagrangian of Yang--Mills type with an additional scalar degree of freedom $φ^{2}$, corresponding to the Newtonian potential. In the limit of vanishing gravitational coupling $\\mathfrak{g}\\to0$, the theory reduces to General Relativity, while for nonzero $\\mathfrak{g}$ it constitutes an $\\mathrm{SU(2)\\times U(1)}$ gauge theory of gravity. The framework provides a unified description in which dark energy emerges as the self-interaction energy of the $φ$ field, and dark-matter-like effects arise from the extended gravitational degrees of freedom. This formulation offers a consistent bridge between classical and quantum descriptions of gravity and clarifies the conceptual foundations of the gravitational interaction.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 6,
+      "score": 0.4313950538635254,
+      "paper_id": "2512_13531v1",
+      "title": "Quantum Correlations and Gravity: From the Emergence of a Cosmological Constant to the Gravitation of Particles in Superposition",
+      "published": "2025-12-15T17:00:06Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.13531v1",
+      "arxiv_id": "http://arxiv.org/abs/2512.13531v1",
+      "authors": [
+        "Johas Morales",
+        "Yuri Bonder"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "summary": "One of the main technical obstacles in constructing a consistent theory of quantum gravity is that the metric itself defines the causal structure required for quantization. This motivates implementing quantum aspects of gravity through an independent connection. Moreover, the experimentally confirmed violation of Bell inequalities, together with the natural structure of the energy--momentum tensor in semiclassical gravity, suggests that nonlocality should be incorporated into the gravitational formalism. Motivated by these considerations, we propose a model in which the connection is treated as an independent bitensorial field, leading to a bitensorial generalization of the Einstein equations. The model reduces to General Relativity when the matter source is classical. We apply it in two regimes: the late-time universe and the Newtonian limit. In the cosmological case, the model naturally gives rise to a positive effective cosmological constant. In the Newtonian regime, we analyze a situation in which the gravitational source is in a quantum superposition and find that the model predicts a novel, nonconservative effective force that depends on the velocity of the test particle.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 7,
+      "score": 0.43036189675331116,
+      "paper_id": "2512_12607v1",
+      "title": "Unification of Gravities with GUTs",
+      "published": "2025-12-14T09:06:07Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.12607v1",
+      "arxiv_id": "http://arxiv.org/abs/2512.12607v1",
+      "authors": [
+        "Danai Roumelioti",
+        "Stelios Stefas",
+        "George Zoupanos"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "summary": "Within the gauge-theoretic approach of gravity, the gauging of an enlarged symmetry of the tangent space in four dimensions allows gravity to be unified with internal interactions. We study the unification of the conformal and noncommutative (fuzzy) gravities with internal interactions based on the SO(10) GUT.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 8,
+      "score": 0.42873772978782654,
+      "paper_id": "2511_13803v1",
+      "title": "Unification of Conformal and Fuzzy Gravities with Internal Interactions - study of their behaviour in low energies and possible signals in the detection of Gravitational Waves",
+      "published": "2025-11-17T13:04:04Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.13803v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.13803v1",
+      "authors": [
+        "Gregory Patellis",
+        "Danai Roumelioti",
+        "Stelios Stefas",
+        "George Zoupanos"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "summary": "The Unification of Conformal and Fuzzy gravities with Internal Interactions is based on the following two facts. The first is that the tangent group of a curved manifold and the manifold itself do not necessarily have the same dimensions. The second is that both gravitational theories considered here have been formulated in a gauge theoretic way. Here we would like to start by reviewing the gauge theoretic approach of gravities commenting in particular their diffeomorphism invariance. Then we will review the construction of the Conformal Gravity and the Noncommutative (Fuzzy) Gravity using the gauge theoretic framework. Finally based on an extension of the four-dimensional tangent group we will present the Unification of both Gravities with the Internal Interactions. Both unified schemes will be examined further concerning their behaviour in low energies after suitable spontaneous symmetry breakings as well as the possible signals of the related cosmic strings in the gravitational waves.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 9,
+      "score": 0.4283970594406128,
+      "paper_id": "2512_02016v1",
+      "title": "Objects in Generated Videos Are Slower Than They Appear: Models Suffer Sub-Earth Gravity and Don't Know Galileo's Principle...for now",
+      "published": "2025-12-01T18:59:56Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.02016v1",
+      "arxiv_id": "http://arxiv.org/abs/2512.02016v1",
+      "authors": [
+        "Varun Varma Thozhiyoor",
+        "Shivam Tripathi",
+        "Venkatesh Babu Radhakrishnan",
+        "Anand Bhattad"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Video generators are increasingly evaluated as potential world models, which requires them to encode and understand physical laws. We investigate their representation of a fundamental law: gravity. Out-of-the-box video generators consistently generate objects falling at an effectively slower acceleration. However, these physical tests are often confounded by ambiguous metric scale. We first investigate if observed physical errors are artifacts of these ambiguities (e.g., incorrect frame rate assumptions). We find that even temporal rescaling cannot correct the high-variance gravity artifacts. To rigorously isolate the underlying physical representation from these confounds, we introduce a unit-free, two-object protocol that tests the timing ratio $t_1^2/t_2^2 = h_1/h_2$, a relationship independent of $g$, focal length, and scale. This relative test reveals violations of Galileo's equivalence principle. We then demonstrate that this physical gap can be partially mitigated with targeted specialization. A lightweight low-rank adaptor fine-tuned on only 100 single-ball clips raises $g_{\\mathrm{eff}}$ from $1.81\\,\\mathrm{m/s^2}$ to $6.43\\,\\mathrm{m/s^2}$ (reaching $65\\%$ of terrestrial gravity). This specialist adaptor also generalizes zero-shot to two-ball drops and inclined planes, offering initial evidence that specific physical laws can be corrected with minimal data.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 10,
+      "score": 0.4277403950691223,
+      "paper_id": "2601_07929v1",
+      "title": "On the Jeans criterion for hydrostatic and infalling gas",
+      "published": "2026-01-12T19:00:48Z",
+      "pdf_url": "https://arxiv.org/pdf/2601.07929v1",
+      "arxiv_id": "http://arxiv.org/abs/2601.07929v1",
+      "authors": [
+        "Carlo Nipoti"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "summary": "We study the local gravitational instability of non-rotating astrophysical fluids allowing for the presence of an external gravitational potential in addition to the fluid self-gravity. We present a self-consistent linear-perturbation analysis taking into account pressure and density gradients in the background medium. We explore two different steady-state configurations for the unperturbed gas: hydrostatic equilibrium and infall into a gravitational potential well. We show that in both cases the instability criterion is the classical Jeans criterion, which, contrary to previous claims, is not modified by the presence of the external gravitational field. While in the case of hydrostatic equilibrium linear local perturbations are always gravitationally stable, the conditions for gravitational instability can be met in the case of infalling gas, also in the presence of additional non-gravitational forces such as that due to a wind. We conclude that the Jeans criterion can have a role in regulating the formation of clumps and star clusters in streams or shells of gas infalling into galactic gravitational potential wells, as well as, on smaller scales, the fragmentation of gas in collapsing molecular clouds.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 11,
+      "score": 0.42544400691986084,
+      "paper_id": "2601_17398v1",
+      "title": "Revisiting induced gravity in scalar-tensor thermodynamics",
+      "published": "2026-01-24T09:56:18Z",
+      "pdf_url": "https://arxiv.org/pdf/2601.17398v1",
+      "arxiv_id": "http://arxiv.org/abs/2601.17398v1",
+      "authors": [
+        "Andrea Giusti"
+      ],
+      "categories": [
+        "gr-qc",
+        "math-ph"
+      ],
+      "summary": "Induced gravity, defined as a globally scale-invariant ``first-generation'' scalar-tensor theory, is investigated within the framework of the thermodynamics of modified gravity theories. The ``temperature of gravity'' and its evolution equation are derived for this model, and the resulting expressions are used to analyse General-Relativity equilibrium states and to investigate the possible existence of an attractor mechanism toward Einstein's theory with a cosmological constant.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 12,
+      "score": 0.42180734872817993,
+      "paper_id": "2511_12902v1",
+      "title": "Modified Gravity and Regular Black Hole Models",
+      "published": "2025-11-17T02:48:24Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.12902v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.12902v1",
+      "authors": [
+        "Jose Pinedo Soto"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th",
+        "math-ph"
+      ],
+      "summary": "The prediction of spacetime singularities, regions of infinite curvature where classical physics breaks down, is one of the most profound challenges in General Relativity (GR). In particular, black hole solutions such as the Schwarzschild and Kerr metrics feature central singularities that signal the incompleteness of the theory in high curvature regimes. This thesis is devoted to the study of modified theories of gravity that aim to resolve these singularities and construct physically viable models of regular black holes: black holes that retain an event horizon but exhibit no curvature divergence anywhere in the spacetime ... Throughout the thesis, particular care is taken to ensure that the proposed models are physically sensible: they reduce to GR in the appropriate limits and lead to well behaved curvature scalars. Collectively, these results highlight the viability of regular black hole models in modified gravity theories, providing a promising path toward a consistent semiclassical description of black holes that avoids the need for quantum gravitational resolution of singularities. (Full abstract can be found in document).",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 13,
+      "score": 0.42120131850242615,
+      "paper_id": "2511_12244v1",
+      "title": "Quintessence: Quadratic potentials",
+      "published": "2025-11-15T14:54:38Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.12244v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.12244v1",
+      "authors": [
+        "Artur Alho",
+        "Claes Uggla"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.CO"
+      ],
+      "summary": "Arguably one can use a canonical scalar field $\\varphi$, minimally coupled to gravity, with quadratic potentials $V = Λ\\pm \\frac12 m^2\\varphi^2$ to explore some general features of slow-roll and hilltop thawing quintessence, respectively. For each of these two potentials, and pressure-free matter, we introduce a regular unconstrained dynamical system on a compact state space, where the formulation for the hilltop case is new. Together with a derivation of monotonic functions in the two global state space settings, this enables us to obtain global results and to introduce figures that illustrate the global solution spaces of these models, in which we situate the observationally viable quintessence solutions.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 14,
+      "score": 0.4201377034187317,
+      "paper_id": "2512_00154v1",
+      "title": "Cosmology of Gravi-Axions",
+      "published": "2025-11-28T19:00:02Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.00154v1",
+      "arxiv_id": "http://arxiv.org/abs/2512.00154v1",
+      "authors": [
+        "Stephon Alexander",
+        "Gregory Gabadadze",
+        "Leah Jenks",
+        "Nicolás Yunes"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-th"
+      ],
+      "summary": "We show how a mass term for gravitational axions (''gravi-axions'') with a Chern-Simons coupling to gravity can naturally arise due to non-perturbative contributions from Euclidean wormholes, breaking the continuous shift symmetry of the standard theory. The induced mass can be generated in a cosmologically relevant range to be the dark matter or dark energy of the universe for a reasonable and well-motivated range of the symmetry breaking scale. Upon generating the gravi-axion mass term, we discuss the cosmology of the theory. We find that the gravi-axion can be produced to be the dominant dark matter component via misalignment or gravitational particle production, and that in a different regime, the gravi-axion can act as dynamical dark energy. We discuss gravi-axion decay into gravitons as a potential observational window for this theory. Finally, we find that, for late-time, astrophysical compact objects, cosmologically relevant gravi-axions behave as minimally-coupled, massive scalar fields.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 15,
+      "score": 0.4200332760810852,
+      "paper_id": "2511_20393v2",
+      "title": "Multiscalar-metric gravity: merging gravity, dark energy and dark matter",
+      "published": "2025-11-25T15:17:34Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.20393v2",
+      "arxiv_id": "http://arxiv.org/abs/2511.20393v2",
+      "authors": [
+        "Yu. F. Pirogov",
+        "O. V. Zenin"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "summary": "The status of a modification of General Relativity (GR) -- Spontaneously Broken Relativity (SBR) -- for merging gravity, dark energy (DE) and dark matter (DM) is presented. The modification is principally grounded on a multiscalar-metric concept of spacetime endowed with two dynamical structures: a basic metric and a set of the reversible multiscalar fields. The latter ones serve geometrically as exceptional dynamical coordinates among arbitrary kinematical/observer's ones and physically as a kind of gravitational Higgs fields producing possible spontaneous breaking of the symmetry (SSB) of relativity. The effective field theory (EFT) of the extended gravity based on the multiscalar-metric spacetime -- the metagravity -- is discussed and some of its particular realizations beyond GR as SBR are explicated. Physically, SBR results in appearance of massive tensor and scalar gravitons. Some of the emerging consequences, problems and prospects for SBR for future deeper unification of gravity with matter in the context of the relativity and internal symmetries breaking are shortly discussed.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 16,
+      "score": 0.41810306906700134,
+      "paper_id": "2511_05536v1",
+      "title": "Gravity-Awareness: Deep Learning Models and LLM Simulation of Human Awareness in Altered Gravity",
+      "published": "2025-10-29T17:41:07Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.05536v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.05536v1",
+      "authors": [
+        "Bakytzhan Alibekov",
+        "Alina Gutoreva",
+        "Elisa Raffaella-Ferre"
+      ],
+      "categories": [
+        "q-bio.NC",
+        "cs.AI",
+        "cs.LG",
+        "eess.SP"
+      ],
+      "summary": "Earth's gravity has fundamentally shaped human development by guiding the brain's integration of vestibular, visual, and proprioceptive inputs into an internal model of gravity: a dynamic neural representation enabling prediction and interpretation of gravitational forces. This work presents a dual computational framework to quantitatively model these adaptations. The first component is a lightweight Multi-Layer Perceptron (MLP) that predicts g-load-dependent changes in key electroencephalographic (EEG) frequency bands, representing the brain's cortical state. The second component utilizes a suite of independent Gaussian Processes (GPs) to model the body's broader physiological state, including Heart Rate Variability (HRV), Electrodermal Activity (EDA), and motor behavior. Both models were trained on data derived from a comprehensive review of parabolic flight literature, using published findings as anchor points to construct robust, continuous functions. To complement this quantitative analysis, we simulated subjective human experience under different gravitational loads, ranging from microgravity (0g) and partial gravity (Moon 0.17g, Mars 0.38g) to hypergravity associated with spacecraft launch and re-entry (1.8g), using a large language model (Claude 3.5 Sonnet). The model was prompted with physiological parameters to generate introspective narratives of alertness and self-awareness, which closely aligned with the quantitative findings from both the EEG and physiological models. This combined framework integrates quantitative physiological modeling with generative cognitive simulation, offering a novel approach to understanding and predicting human performance in altered gravity",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 17,
+      "score": 0.41809725761413574,
+      "paper_id": "2511_05994v1",
+      "title": "Cosmologically Viable Solutions in Geometric Modified Gravity",
+      "published": "2025-11-08T12:52:08Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.05994v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.05994v1",
+      "authors": [
+        "P. A. G. Monteiro",
+        "C. J. A. P. Martins"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.CO"
+      ],
+      "summary": "The discovery of the accelerated expansion of the universe highlighted General Relativity's inability to naturally account for dark energy without invoking a finely tuned cosmological constant. In response, a wide range of alternative paradigms have been proposed. Among these, Teleparallel Gravity and Symmetric Teleparallel Gravity, which depart from the Riemannian framework of General Relativity and instead rely on torsion or non-metricity to describe gravitational interactions, have gained increasing attention in recent years. We explore extensions of these non-Riemannian approaches, aiming to replicate the observed late-time acceleration of the universe by emulating the cosmological constant's role. We also evaluate the consistency of these theories with local gravity constraints by studying their static, spherically symmetric solutions. We show that although some models can reproduce the desired cosmological behavior, they often fail to meet Solar System observational bounds, particularly through deviations in the predicted Eddington parameter. Our findings underscore the need for a unified approach that tests modified gravity theories across both cosmological and local scales.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 18,
+      "score": 0.4179752469062805,
+      "paper_id": "2512_00425v1",
+      "title": "What about gravity in video generation? Post-Training Newton's Laws with Verifiable Rewards",
+      "published": "2025-11-29T10:04:50Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.00425v1",
+      "arxiv_id": "http://arxiv.org/abs/2512.00425v1",
+      "authors": [
+        "Minh-Quan Le",
+        "Yuanzhi Zhu",
+        "Vicky Kalogeiton",
+        "Dimitris Samaras"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Recent video diffusion models can synthesize visually compelling clips, yet often violate basic physical laws-objects float, accelerations drift, and collisions behave inconsistently-revealing a persistent gap between visual realism and physical realism. We propose $\\texttt{NewtonRewards}$, the first physics-grounded post-training framework for video generation based on $\\textit{verifiable rewards}$. Instead of relying on human or VLM feedback, $\\texttt{NewtonRewards}$ extracts $\\textit{measurable proxies}$ from generated videos using frozen utility models: optical flow serves as a proxy for velocity, while high-level appearance features serve as a proxy for mass. These proxies enable explicit enforcement of Newtonian structure through two complementary rewards: a Newtonian kinematic constraint enforcing constant-acceleration dynamics, and a mass conservation reward preventing trivial, degenerate solutions. We evaluate $\\texttt{NewtonRewards}$ on five Newtonian Motion Primitives (free fall, horizontal/parabolic throw, and ramp sliding down/up) using our newly constructed large-scale benchmark, $\\texttt{NewtonBench-60K}$. Across all primitives in visual and physics metrics, $\\texttt{NewtonRewards}$ consistently improves physical plausibility, motion smoothness, and temporal coherence over prior post-training methods. It further maintains strong performance under out-of-distribution shifts in height, speed, and friction. Our results show that physics-grounded verifiable rewards offer a scalable path toward physics-aware video generation.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 19,
+      "score": 0.41738414764404297,
+      "paper_id": "2512_15704v2",
+      "title": "Physical Effects of Gravitational Waves at Second Order",
+      "published": "2025-12-17T18:55:42Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.15704v2",
+      "arxiv_id": "http://arxiv.org/abs/2512.15704v2",
+      "authors": [
+        "Guillem Domènech",
+        "Shi Pi",
+        "Ao Wang"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.CO",
+        "hep-ph",
+        "hep-th"
+      ],
+      "summary": "There is currently no rigorous definition of gravitational wave strain at second order in cosmological perturbation theory. The usual association of gravitational waves with transverse and traceless fluctuations of the metric on spatial hypersurfaces becomes ambiguous at second order, as it inherently depends on the spacetime slicing. While this poses no practical issues in linearized gravity, it presents a fundamental problem for secondary gravitational waves, especially notorious for gravitational waves induced by primordial fluctuations. We compute, for the first time, the physical effects of gravitational waves at second order, as measured by geodesic observers that emit and receive electromagnetic signals, thereby settling the debate on gauge ambiguities. We find that the measured gravitational wave strain coincides with the transverse-traceless components in the Newton gauge.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 20,
+      "score": 0.4158242344856262,
+      "paper_id": "2601_16325v1",
+      "title": "Does Gravity Care About Electric Charge? A Minimalist Model and Experimental Test",
+      "published": "2026-01-22T21:19:57Z",
+      "pdf_url": "https://arxiv.org/pdf/2601.16325v1",
+      "arxiv_id": "http://arxiv.org/abs/2601.16325v1",
+      "authors": [
+        "Renato Vieira dos Santos"
+      ],
+      "categories": [
+        "gr-qc",
+        "cond-mat.other",
+        "physics.class-ph"
+      ],
+      "summary": "Does gravity care about electric charge? Precision tests of the weak equivalence principle achieve remarkable sensitivity but deliberately minimize electric charge on test masses, leaving this fundamental question experimentally open. We present a minimalist framework coupling electromagnetism to linearized gravity through conservation of a complex charge-mass current, predicting charge-dependent violations $Δa/g = κ(q/m)$. Remarkably, this prediction occupies unexplored experimental territory precisely because precision gravity tests avoid charge variation. We identify this as a significant gap and propose a modified torsion balance experiment where $q/m$ is treated as a controlled variable. Such an experiment could test whether gravitational acceleration depends on electric charge, probing physics in genuinely new parameter space. This work exemplifies how theoretical minimalism can reveal overlooked opportunities in fundamental physics.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    }
+  ]
+}

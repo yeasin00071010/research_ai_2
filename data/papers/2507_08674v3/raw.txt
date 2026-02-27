@@ -1,0 +1,1902 @@
+Granular jamming and rheology in microgravity
+Olfa D’Angelo∗1,2, Qing Yu2,3,4, and Thorsten P¨oschel1
+1Institut Sup´erieur de l’A´eronautique et de l’Espace (ISAE-SUPAERO), Universit´e de Toulouse, Toulouse, France
+2Institute for Multiscale Simulation, Universit¨at Erlangen-N¨urnberg, Cauerstraße 3, 91058 Erlangen, Germany
+3Technical University of Munich (TUM), TUM School of Natural Sciences, Department of Chemistry, 85748 Garching, Germany
+4Research Group Electromobility and Learning Systems, Technische Hochschule Ingolstadt, 85049, Germany
+Understanding how granular materials behave in low gravity is crucial for planetary science and space
+exploration. It can also help us understand granular phenomena usually hidden by gravity. On Earth, gravity
+dominates granular behavior, but disentangling its role from intrinsic particle interactions is challenging.
+We present a series of compression and shear experiments conducted in microgravity using the Center of
+Applied Space Technology and Microgravity (ZARM) drop tower and GraviTower Bremen (GTB). Our
+in-house developed experimental setup enables precise measurement of packing density and in-situ shear
+stress via a Taylor-Couette rheometer. We find that the jamming transition occurs at lower packing density
+in microgravity than on Earth, confirming that gravity promotes densification. Rheological measurements
+further reveal that in microgravity, the lack of a secondary force field and predominance of cohesive
+interparticle forces increase the stress needed for granular media to flow. These findings highlight gravity’s
+dual role in enhancing both compaction and flow, and demonstrate the need for tailored granular models,
+valid in low- and microgravity environments.
+I.
+INTRODUCTION
+From celestial bodies to fine powders, a wide
+array of materials are granular: a collection of
+particles, too large for thermal fluctuations, too
+loosely bound together to form a solid. Because
+of the weakness of the bonds that link the par-
+ticles together, granular flows are defined by the
+interplay between these bonds and external loads
+– among which is gravity. While granular media
+constitute countless human-made and natural ma-
+terials, predicting and controlling their behavior
+remains a challenge. This increases hazards from
+natural phenomena (avalanches, pyroclastic flows)
+and can be ecologically and economically damaging
+(e.g., sub-optimal efficiency of industrial powder
+handling processes).
+We study the packing and flowing behavior of
+granular materials in microgravity. By understand-
+ing how granular media behave when gravitational
+acceleration is reduced, we can isolate the effect of
+particles’ weight from intrinsic granular properties.
+Freed from gravity, competing microscopic forces
+that govern granular matter can be highlighted,
+providing a ground-truth to model their flow be-
+havior.
+Primary activities of space exploration
+* Corresponding author:
+Olfa D’Angelo, olfa.dangelo@fau.de
+missions also rely on identifying the transition at
+which a granular material shifts behavior from
+solid-like to fluid-like (its un-jamming transition),
+and once flowing, on predicting its rheology. Typ-
+ical applications in space include building large
+structures and habitats, processing regolith for in-
+situ oxygen and metals production, or motorized
+exploration of asteroids and planetary surface.
+Jamming describes the transition between the
+flowing state, in which the granular fabric under-
+goes plastic deformation, and the jammed state,
+where a stable contact network can withstand a
+certain amount of stress without large-scale re-
+organization, akin to a solid [1]. The jamming
+transition happens at a finite packing density, φJ.
+It is indicated by a sudden rise in the number
+of contacts per particle, and macroscopically, a
+sudden rise of the material’s effective viscosity.
+The packing density at jamming has been shown
+to vary with the gravitational acceleration, both
+in 2D [2] and 3D [3]. For the latter, experiments
+consisting of a piston rising through a granular
+medium, conducted on parabolic flights, showed
+that the jamming transition happens at lower den-
+sity in microgravity than on-ground under Earth
+gravitational acceleration, gE: φJ(gµ) < φJ(gE).
+Granular rheology experiments have also been
+conducted in microgravity. Murdoch et al. [4, 5],
+using a Taylor-Couette geometry on parabolic flight
+1
+arXiv:2507.08674v3  [cond-mat.soft]  26 Nov 2025
+
+(without stress measurement), found that the sec-
+ondary radial displacement field is driven by a
+gravity-induced gradient, hence disappearing in
+microgravity. A similar setup including stress mea-
+surement was used by Bossis et al. [6] to study
+dilute to dense systems of iron beads (1 mm and
+2 mm), confirming the classical scaling argument
+by Bagnold [7], σ ∝˙γ2, but finding prefactors
+largely exceeding expectations. Generally, rheolog-
+ical studies in microgravity have reported increased
+peak shear strength [8] and friction angles [9–11]
+compared to terrestrial conditions. Classical soil
+mechanics experiments adapted to partial- and mi-
+crogravity also find increased dilation as gravity
+decreases [10, 11].
+Smaller-scale experiments employing devices like
+hourglasses [12–19], rotating drums [13, 20–22],
+fluidized bed [23], or avalanche setups [13], consis-
+tently report lower packing densities and increased
+prominence of cohesive forces: powders that flow
+readily under Earth gravity exhibit cohesive be-
+havior in low gravity, leading to aggregation and
+cluster formation which hinder flow [23–25].
+An antagonist effect has also been reported.
+Lower gravitational acceleration reduces the con-
+fining pressure applied to a granular bed. On a
+sandy soil, it means that at shallow depth, the
+uppermost layer of soil is a dust-like, easily de-
+formable material: the strength and soil’s bearing
+capacity are reduced [26, 27]; the first centime-
+ters of penetration test require low effort [28, 29],
+and in avalanche flows, the fluid-like state can be
+prolonged [30], giving the impression of an easily
+flowing, fluid-like material.
+This twofold effect complicates predictions of
+granular behavior outside of Earth gravitational
+field, which had severe consequences in the past.
+During the Apollo 15 Moon mission, astronauts
+lost hours of extravehicular activity (EVA) strug-
+gling to insert a core sampling penetrator into
+the lunar soil [31]. In 2009, the Mars rover Spirit
+was abandoned after six years of loyal services
+because it got embedded in soft granular soil, af-
+ter all attempts at rescuing maneuvers failed [32].
+More recently, the HP3 Mole penetrator of NASA’s
+InSight Mars lander failed to penetrate the Mar-
+tian soil below 37 cm [33], a much shallower depth
+than planned. In future crewed missions, such mis-
+prediction could have catastrophic effects, notably
+risking astronauts’ safety.
+We present a series of experiments in micrograv-
+ity, where the effective gravitational acceleration, g,
+tends to zero, gµ := g →0. We investigate experi-
+mentally the influence of gravitational acceleration
+on:
+(i) the packing fraction at which the granular
+jamming transition occurs;
+(ii) the rheology of the granular media under
+shear.
+We use a simple experimental setup to first flu-
+idize, then compress a granular packing until jam-
+ming.
+The packing density at jamming, φJ, is
+measured at a given gravitational acceleration, g.
+Then, the granular material is subjected to shear,
+also under the given g, while measuring shear stress,
+τ, and variations in normal stress, ∆σ. The same
+experiments are reproduced in microgravity and on-
+ground (gE). We access microgravity using the two
+types of drop towers available at the Center of Ap-
+plied Space Technology and Microgravity (ZARM)
+(Bremen, Germany), namely, free fall with cata-
+pult system [34] and active (guided) [35–37] drop
+towers.
+We first describe the methods, notably focus-
+ing on the in-house developed experimental setup
+and the platforms used to conduct microgravity
+experiments. We then present our results on the
+packing density at jamming. Using fluidization to
+reinitialize our packing, we also observe the effect
+of gravity on the fluidization behavior. We then
+present our results on the rheology of granular ma-
+terials in microgravity. Finally, we discuss how
+both changes in φJ and granular rheology observed
+in microgravity can be understood in a common
+framework.
+II.
+METHODS
+A.
+Experimental procedure
+The experimental procedure consists of the follow-
+ing (cf. Figure 1):
+(0) Before the start of the experiment, the mate-
+rial is fluidized to reinitialize a reproducible,
+low density packing.
+(1) The material is compressed by a piston until
+the pressure reaches the value pJ. The exact
+position of the piston is measured by an opti-
+cal distance sensor, and used to calculate the
+volume occupied by the material, and in turn
+the packing fraction at jamming, φJ(g).
+(2) Once compressed, the mechanical (rheological)
+properties of the jammed material are probed
+by imposing shear through rotation of the
+inner cylinder.
+The piston is not at fixed
+2
+
+position but can move slightly up and down
+to accommodate for packing reorganization,
+while imposing a normal stress.
+h
+(0)
+(1)
+(2)
+porous substrate
+fluidization air flow
+granular material
+piston
+(porous media)
+load sensor
+(normal pressure, σ)
+rotary torque sensor
+optical distance sensor
+Figure 1: Schematic of experimental setup. The basic
+experiments conducted consist of (1) compression and
+(2) shear of a granular material. Data recording devices are:
+an optical distance sensor (orange) to measure the piston’s
+height, h; a rotary torque sensor (green) to measure shear
+stress, τ; a normal load sensor (red) to estimate normal
+pressure changes, ∆σ, due to the material’s expansion or
+densification.
+The experimental setup is shown in Figure 2. It
+comprises three main components: a fluidization
+system, a ring-shaped piston for compression, and
+a Taylor-Couette geometry rheometer (two coaxial
+cylinders with the inner cylinder rotating). The
+setup can slide opened to be divided into two parts,
+allowing for easy change of the granular material.
+The piston is controlled by a linear actuator
+(BE069-3 from Befenybay), and connected to a
+normal load sensor. Values from the load cell (in
+kg) are converted into normal pressures, σ.
+Once in contact with the powder bed, the pis-
+ton position, h, gives the volume occupied by the
+material, from which we calculate its global pack-
+ing fraction. The piston position is recorded by
+a triangulation laser distance sensor (OMom30-
+L0100.HV.TXN, Baumer), which has a precision
+of 1 µm. This sensor is selected based on the previ-
+ously identified difference between φJ on Earth and
+in microgravity [3], which, applied to our setup’s
+scale, is expected to be approximately 0.1 mm.
+During the compression test (measurement (1)),
+the jamming point is indicated by the halt of the
+piston and sudden rise of pressure. The vertical
+pressure at which the piston is stopped is empir-
+(a)
+stepper motor
+(imposes rotation)
+torque sensor
+distance sensor
+(b)
+inner cylinder
+load sensor
+(connected to piston)
+outer cylinder
+(container)
+piston
+fluidization system
+fluidization air inlet
+Figure 2: Picture of experimental setup. (a) Upper
+and (b) bottom part of the setup. The full setup is placed
+inside a capsule to undergo microgravity experiments, in
+the drop tower or in the GraviTower Bremen (GTB).
+ically fixed at pJ = 888 Pa.
+Note that for our
+purpose – comparing the packing fraction at which
+jamming occurs under Earth and microgravity con-
+ditions – the exact pressure value is less critical
+than ensuring consistency in the experimental pro-
+cedure across both environments. To account for
+the piston assembly’s own weight, the measured
+load at time t = 0 is used as an offset (correspond-
+ing to the start of descending of the piston, at the
+same g as the experiment will take place).
+To ensure quasi-static compression, the piston
+speed is fast at first (2.5 mm s−1), then becomes
+slower as the pressure increases. It slows down
+to 0.75 mm s−1 once the normal pressure reaches
+674 Pa. These values are determined empirically.
+During the subsequent shear test (measurement
+(2)), the piston has the freedom to slightly move
+up and down to give space to the granular material
+to reorganize. This is implemented by a spring
+linking the piston to the linear actuator (see Fig. 6).
+A load cell is placed between the actuator (fixed
+during measurement (2)) and the spring, to capture
+compaction or dilation of the granular medium
+3
+
+during shear. Variations in normal pressure, ∆σ,
+are given in regard to the normal pressure at the
+onset of shear.
+B.
+Microgravity platforms
+Microgravity conditions (gµ) – that is, effective
+weightlessness obtained by free fall under Earth
+gravity – are provided by the ZARM drop towers
+in Bremen (Germany). Two different systems are
+used:
+• The GraviTower Bremen (GTB), a relatively
+short active drop tower [35, 36]. In the GTB,
+the experimental capsule is actively guided
+to match the speed variations of free fall. It
+provides 2.3 s of microgravity.
+• The (passive) drop tower with catapult system,
+where the experiment describes a parabola in
+vacuum, providing 9.3 s of effective micrograv-
+ity [34].
+Typical acceleration profiles measured on either
+of the platforms are provided in Figure 3.
+We
+also provide the nominal timing for all types of
+experiment conducted.
+Data collection in microgravity is constrained by
+the limited availability of experimental platforms.
+For reference, each experiment is also performed
+under Earth gravity (gE); ground repetitions follow
+a microgravity run as closely as possible, to ensure
+the same conditions.
+C.
+Materials
+Two granular materials are used in our exper-
+iments, the first one constituted of monodis-
+persed polystyrene spherical particles of diame-
+ter d = 1 mm (polystyrene bulk density ρPS =
+1.05 g cm−3), with relatively smooth surface. Sim-
+ilar particles (polystyrene, monodispersed, spher-
+ical) form the second material, but with much
+smaller diameter, d = 80 µm. They also have a rel-
+atively smooth surface. Both materials are manu-
+factured by Dynoseeds under the commercial name
+Microbeads; their surface state and flow-behavior
+are characterized in Refs. [38, 39].
+By using two different particle sizes, we vary
+the interparticle cohesion. Cohesion arises from at-
+tractive forces between particles, originating from
+mechanisms such as van der Waals (vdW) inter-
+actions, electrostatic forces, or capillary bridges,
+among others. These cohesive forces add a new
+force scale – hence a new time scale – to granu-
+lar flows [40]. Both materials are considered dry:
+fluidization
+gµ
+−2
+0
+2
+4
+0
+20
+40
+4.5gE
+t/s
+start
+signal
+-2.74
+launch
+-0.87
+start gµ
+0
+reached
+φJ
+tJ
+end gµ
+tend
+shear
+fluidization
+compression
+(a) GraviTower Bremen (GTB)
+g /m s−2
+fluid.
+gµ
+0
+2
+4
+6
+8
+10
+0
+100
+200
+300
+400
+30gE
+t/s
+start
+signal
+-1.75
+catapult
+launch
+-0.34
+start
+stable gµ
+0
+1
+reached φJ
+tJ
+end of gµ
+tend
+shear
+fluid. compression
+g /m s−2
+(b) drop tower with catapult
+Figure 3:
+Acceleration in the experimental capsule
+and corresponding experiment timeline. (a) Acceler-
+ation versus time during a GTB experiment. Shear and
+compression experiments are conducted independently:
+either one or the other is conducted during each experi-
+ment. (b) Acceleration during a drop tower experiment
+with catapult. Compression, then shear are conducted
+consecutively. Note that the instant at which the jamming
+point is reached, tJ, is not time-controlled but controlled
+by the pressure imposed by the piston.
+polystyrene particles are hydrophobic, and besides
+standard precautions (storage under dry conditions,
+anti-humidity agents inside storage containers, lim-
+iting exposure outside containment), dry air is
+used for fluidization. For dry, uncharged particles,
+vdW forces dominate [41]. Here, we exploit the
+size-dependence of vdW interactions to compare
+granular materials that might exhibit different co-
+hesion, albeit being otherwise identical.
+To estimate the vdW force, FvdW, we consider
+two spherical particles of equal radius r, whose
+4
+
+10−5
+10−4
+10−3
+10−2
+10−1
+10−3
+10−2
+10−1
+100
+101
+102
+103
+104
+B = 1
+B(gE)
+B(gµ)
+ℓ= 1 · 10−8 m
+particle radius r /m
+granular Bond number B
+10−4
+10−2
+10−7
+10−3
+101
+r /m
+F /µN
+FvdW
+FgE
+Fgµ
+Figure 4:
+Granular Bond number, B, for increasing
+particle size.
+B is calculated, as defined in Eq. 2, for
+gE = 9.81 m s−2 and for gµ = 10−3gE. Vertical grey lines
+indicate the tested particle diameters (dashed: d = 80 µm;
+dash-dotted: d = 1 mm); a horizontal line at B = 1 marks
+the transition to cohesive behavior (above). The inset
+shows the vdW force FvdW(r), and Fg(r) for both gE
+and gµ. The main panel and inset have the same x-axis
+boundaries.
+surfaces are separated by a distance ℓ:
+FvdW = H
+12
+r
+ℓ2 ,
+(1)
+where H = 10−19 J is the Hamaker coefficient, a
+material-dependent constant [42, 43] (value for for
+polystyrene). We assume ℓ= O(10 nm) [41, 44],
+noting that while numerical values are sensitive to
+ℓ, the overall scaling behavior remains the same.
+From Eq. 1, FvdW scales linearly with particle
+size, FvdW ∝r. By contrast, inertial forces such
+as particle weight scale with volume, Fg ∝r3.
+Consequently, vdW forces dominate for very fine
+powders, even though their absolute magnitude
+is smaller than for larger particles of the same
+material.
+This competition is quantified by the granular
+Bond number, B, which measures the ratio of co-
+hesion to inertia [18, 41]. Approximating B as the
+ratio of vdW forces to particle weight, we obtain:
+B = FvdW
+Fg
+=
+H
+16gρπ
+1
+ℓ2 r2
+(2)
+for particles of density ρ under gravitational accel-
+eration g. Figure 4 shows B(r), as defined above,
+for gE and gµ = 10−3gE.
+The inset compares
+directly FvdW(r) and Fg(r) for both gE and gµ.
+The transition to cohesive behavior, which
+should happen at B = 1, is hence expected to
+occur around our smaller particle size under Earth
+gravity, and around our larger particle size in mi-
+crogravity.
+D.
+Air-fluidization
+An air-fluidization system is installed to erase the
+stress history of the granular media before each
+experiment. Figure 5 shows a section view of the
+fluidization system.
+porous filter
+sealing ring
+pocket for
+inner cylinder
+Figure 5:
+Section view of the fluidization system.
+This assembly is placed at the bottom the experimental
+setup, as indicated in Fig. 2.
+A sealing ring is held in place by two metal pieces
+screwed together, holding the container cylinder
+and a porous filter with 35 µm pore size; it creates a
+homogeneous gas flow in the container for uniform
+fluidization.
+To ensure proper centering of the
+inner cylinder, a cylindrical pocket is carved into
+the filter, fitted to the inner cylinder diameter.
+E.
+Piston and packing fraction at jamming
+The piston assembly, as shown in Figure 6, fulfills
+three functions: compressing the granular mate-
+rial into a jammed state; ensuring reliable particle
+containment during fluidization and launch, while
+letting the air-flow out; protecting the load cell
+from overload during hypergravity phases. A T-
+shaped component, mounted on the linear actuator,
+shields the load cell from excessive force by main-
+taining a ∼0.1 mm gap below the load cell, where
+it is attached to the spring (see “protective gap”
+in Fig. 6). A U-shaped component connects the
+piston to the load cell via a spring. To prevent
+particle leakage, the piston itself features a sand-
+wich structure: a sintered copper filter at the base
+permits airflow during fluidization, while a flannel
+ring, enclosed by a plastic ring, enhances sealing
+efficiency.
+The packing fraction is calculated via
+φJ =
+4m
+ρbπ(d2c −d2
+i )h
+(3)
+5
+
+load cell
+protective gap
+spring
+pillar
+linear actuator
+track
+sintered filter
+T-shaped part
+U-shaped part
+plastic ring
+flannel ring
+Figure 6:
+Piston assembly. The T-shaped structure
+protects the load cell from hypergravity-induced overload.
+The U-shaped connector transmits force between the load
+cell and the piston through a spring. The piston features
+a layered sealing system: a sintered copper filter allows
+airflow, a flannel ring prevents particle leakage, and a
+plastic ring maintains alignment.
+where m is the mass of the granular sample; ρb
+is the bulk density of the material composing the
+granular particles; dc = 84 mm is the diameter of
+the container (outer) cylinder, and di = 30 mm is
+the diameter of the inner cylinder. h is the piston
+position; it is calculated taking as reference the
+bottom of the container, such that it represents
+the height occupied by the granular material.
+F.
+Rheology
+The second phase of the experiment consists of
+probing the mechanical (rheological) properties of
+the material. This is achieved by applying shear
+through the rotation of the inner cylinder (see
+Figs. 1 and 2). The piston is not moved up before
+the onset of shear, but the setup is designed such
+that the piston, connected to the structure via
+two springs, can move slightly up and down (cf.
+Sec. II.E and Fig. 6).
+The inner cylinder rotation is controlled indepen-
+dently by a stepper motor (17HS19-1684S-PG100
+from Stepper-Online) of maximum torque 4 N m.
+The rotational stepper motor features a 100:1 gear-
+box to ensure ample torque provision.
+The inner cylinder is rotated at constant speed
+of 4.3 rpm in every rheology experiment presented.
+Translated to shear rate (assuming Newtonian be-
+havior), the material is sheared at ˙γ = 10−1 s−1.
+The rotational torque sensor (ATO-TQS-DYN-
+200 from ATO) used to measure torque, M, has a
+capacity range of −0.1 N m to 0.1 N m, with a pre-
+cision of 100 µN m and accuracy of 30 µN m. Sand-
+paper is used at the bottom of the inner cylinder
+to avoid slippage (coarse grit 60, typical rugosity
+∼250 µm); it covers a height L = 35 mm.
+The shear stress, τ, is calculated from the
+recorded torque, M, as
+τ =
+M
+2π h ri
+.
+(4)
+The variations in normal pressure from that at
+the onset of shear, ∆σ, are recorded throughout
+each shear test.
+G.
+Experimental uncertainty
+The experimental uncertainty of the packing frac-
+tion determines whether the conclusions from our
+experiments are statistically relevant. Each vari-
+able in Eq. 3 is measured independently; absolute
+uncertainties are given in Table 1.
+The global
+experimental uncertainty of φJ is calculated ac-
+cording to the simplified propagation of uncertainty
+[45]. The maximum absolute uncertainty is found
+to be 0.0061, corresponding to a relative uncer-
+tainty of 1%.
+Table 1:
+Absolute uncertainty on each experimental
+variable. The values recorded here are used in the calcu-
+lation of the experimental uncertainty.
+variable
+unit
+absolute
+uncertainty
+ρb
+material
+bulk density
+kg m−3
+10
+dc
+container
+outer diameter
+m
+10−4
+di
+inner cylinder
+diameter
+m
+10−4
+h
+piston position
+m
+10−6
+m
+material
+sample mass
+kg
+7 · 10−6
+III.
+RESULTS
+A.
+Jamming transition density
+The compression experiment was conducted three
+times in microgravity using the GTB, with the
+1 mm diameter particles.
+6
+
+Snapshots from a representative experiment are
+shown in Figure 7 (see video in online multime-
+dia). Three independent repetitions are presented
+in Figure 8(a-c). Fluidization ceases as gravity
+approaches gµ, at which point the piston starts its
+downward motion for compression.
+A short waiting time is introduced after fluidiza-
+tion to allow the packing to relax. At the onset
+of microgravity, a brief negative acceleration typ-
+ically occurs, causing expansion of the granular
+packing and upward motion of some particles (vis-
+ible in multimedia video available online; see also
+Fig. 7(b)).
+(a) fluidization
+(b) compression
+(c) jammed
+Figure 7:
+Screenshots from the control video during
+GTB experiment on 1 mm diameter polystyrene par-
+ticles. After (a) fluidization, (b) the piston is lowered to
+compress the material until measuring a steep increase in
+normal pressure up to pJ, at which point (c) the piston is
+stopped as the material is considered jammed. Multimedia
+available online.
+For the sake of comparison, three exemple
+datasets in Earth gravity, gE, are provided in Fig. 9.
+A total of ten independent repetitions of the exper-
+iment were conducted, as reported in Fig. 10(b).
+In Figures 8 and 9, the piston’s vertical position
+is normalized by its initial and final position, so
+that ∆z = 0 is its starting position and ∆z = 1
+the position at which the packing jams; i.e., let
+h0 be the starting height of the piston and hJ
+the height at which the packing jams, ∆z(h) =
+(h −h0)/(hJ −h0). Time is expressed either from
+the start of microgravity (Fig. 8), or from the onset
+of piston’s motion for ground experiments (Fig. 9).
+A summary of the packing fractions measured
+in all experiments is presented in Fig. 10(a,b),
+corresponding to microgravity and ground-based
+conditions, respectively. Error bars indicate the
+experimental uncertainty associated with the mea-
+surement.
+From Figure 10, we see that the jamming pack-
+ing fraction, φJ, is lower in microgravity than in
+terrestrial gravity on every repetition, with average
+values of ⟨φgµ
+J ⟩= 0.587 and ⟨φgE
+J ⟩= 0.606.
+To quantify variability within each dataset de-
+spite differing sample sizes, we calculate the coef-
+ficient of variation, cv, defined as the ratio of the
+standard deviation to the mean (also known as
+relative standard deviation). We find cgµ
+v = 0.1%
+and cgE
+v
+= 0.4%, indicating a larger dispersion in
+the measurements conducted under Earth grav-
+ity compared to microgravity, notwithstanding the
+unequal sample size and generally low variability.
+B.
+Fluidization behavior
+We use fluidization to reinitialize the granular pack-
+ing before each repetition, erasing its stress history
+to ensure consistent initial conditions. Previous
+work by Born et al. [46] demonstrated that fluidiza-
+tion in microgravity leads to a homogeneous, fully
+mobilized state, in contrast to behavior observed
+under Earth gravity.
+In the experiment described above (1 mm
+polystyrene beads fluidized during a GTB experi-
+ment, cf. Fig. 8; multimedia available online), the
+launch phase induces an acceleration of approxi-
+mately 4.5gE. Fluidization is maintained through-
+out hypergravity and ceases at the onset of micro-
+gravity. Under hypergravity, the increased weight
+of the granular bed prevents full fluidization, result-
+ing in an expanded but not fully agitated state. A
+slight negative acceleration immediately following
+the hypergravity phase further aids the granular
+bed expansion before the start of the experiment.
+Here, we focus on the second experiment, which
+uses much smaller 80 µm polystyrene beads, in the
+drop tower with catapult. This exposes the cap-
+sule to an initial acceleration of almost 300 m s−2
+(∼30gE, cf. Fig. 3(b)), compacting the granular
+bed significantly under its own weight.
+Before,
+during and for one second after this initial acceler-
+ation peak, the granular media is subjected to a
+fluidizing airflow at constant pressure p = 0.1 bar –
+identical to that used in ground-based fluidization.
+Screenshots of the key phases, captured by the
+control camera, are shown in Figure 11.
+Note that in both experiments (GTB and drop
+tower), the same fluidization pressure is applied
+across all gravity regimes (Earth, hypergravity, mi-
+crogravity). The purpose of fluidization in these
+experiments is not to investigate reduced-gravity
+fluidization per se, but to prevent packing com-
+pression by reinitializing the bed as acceleration
+decreased following the launch hypergravity phase.
+As seen in Fig. 11(c), just after hypergravity and
+while the airflow persists in microgravity, the granu-
+lar material does not exhibit individual particle agi-
+tation. Instead, the entire granular bed is displaced
+7
+
+fluid.
+gµ
+−0.5
+0
+0.5
+1
+(a)
+∆z
+−2
+0
+2
+4
+0
+20
+40
+g /m s−2
+fluid.
+gµ
+(b)
+normalized piston position ∆z
+fluidization
+effective gravitational acceleration
+microgravity
+piston compression stops (p = pJ)
+−2
+0
+2
+4
+time t /s
+fluid.
+gµ
+(c)
+−2
+0
+2
+4
+Figure 8:
+Normalized piston position variation up to the jamming point and effective gravitational
+acceleration during three GTB tests. The piston position, ∆z, is normalized by its initial and final positions; g is
+the effective gravitational acceleration throughout a GTB test. All experiments shown here are conducted on the
+GTB with d = 1 mm spherical polystyrene particles. The piston stops when reaching pJ, indicated by a dashed line.
+Fluidization and microgravity and marked by shaded background (blue and grey, respectively). Multimedia available
+online.
+0
+5
+0
+0.5
+1
+(a)
+∆z
+0
+5
+(b)
+time t /s
+normalized piston position ∆z
+piston compression stops (p = pJ)
+fluidization
+0
+5
+(c)
+Figure 9:
+Normalized piston position variation up to
+the jamming point during tests in Earth gravity. The
+piston position, ∆z, is normalized by its initial and final
+positions. All experiments shown here are conducted with
+d = 1 mm spherical polystyrene particles (note that three
+out of ten repetitions are shown here). The piston stops
+when reaching pJ, indicated by a dashed line. Fluidization
+is marked by blue shaded background.
+as a cohesive block, behaving more like a porous
+solid than a fluidized discrete medium. When com-
+pression starts, this block is pushed downward
+uniformly, without visible signs of particle motion.
+Packing fraction data from this experiment are
+excluded from further analysis, as the observed
+compaction could not be attributed to the con-
+trolled piston compression alone, but rather to
+the substantial pre-compaction induced by launch
+acceleration.
+Nonetheless, this experiment illustrates the chal-
+lenge of fluidizing highly cohesive powders in micro-
+gravity. Under Earth gravity, a balance between
+particle weight and upward airflow drag allows for
+a fluid-like, agitated state [46, 47]. In microgravity,
+however, the particles’ weight being eliminated and
+cohesive forces dominating can reduce the effective-
+ness of air-fluidization in agitating the granular ma-
+terial, pointing to the need for further investigation
+into mechanisms of granular bed reinitialization in
+low- and microgravity.
+These findings point to the need for further in-
+vestigation into mechanisms of granular bed reini-
+tialization in low- and microgravity environments.
+For long-duration experiments on orbital platforms
+(e.g., the international space station (ISS) and its
+successors), if air-fluidization is used for packing
+reinitialization, it should be supplemented with me-
+chanical agitation to ensure effective disordering
+and reproducibility of the initial state.
+8
+
+exp.1
+exp.2
+exp.3
+0.57
+0.59
+0.61
+0.63
+0.588
+0.586
+0.586
+⟨φgµ
+J ⟩= 0.587 ± 0.0058
+(a)
+jamming packing fraction φJ
+φgµ
+J
+(microgravity)
+exp.1
+exp.2
+exp.3
+exp.4
+exp.5
+exp.6
+exp.7
+exp.8
+exp.9
+exp.10
+0.61
+0.609
+0.605
+0.606
+0.605
+0.609
+0.604
+0.605
+0.605
+0.604
+⟨φgE
+J ⟩= 0.606 ± 0.0060
+(b)
+φgE
+J
+(terrestrial gravity)
+Figure 10:
+Global packing fraction at jamming, φJ, for all microgravity and Earth gravity compression tests
+conducted. All experiments shown here are conducted with d = 1 mm spherical polystyrene particles; all microgravity
+experiments were conducted in the GTB. Error bars are the experimental uncertainty on the measurement. ⟨φJ⟩are
+averages over each repetitions, given with the variance over all repetitions per g.
+fluidization
+(a)
+hypergravity
+(b)
+microgravity
+(c)
+jammed
+(d)
+Figure 11:
+Screenshots from the catapult drop tower experiment. This experiment used 80 µm polystyrene
+particles. The granular bed is first fluidized (a), then it experiences an initial compaction due to launch-induced
+hypergravity (∼30gE) (b); the fluidization is continued throughout hypergravity and for one second in microgravity.
+Once in microgravity, the entire bed is shifted upward as a block by the airflow (c). The piston then starts descending
+to compress the granular packing (d).
+C.
+Rheology
+Two types of shear tests were conducted. First,
+four repetitions of shear experiments using fine
+polystyrene powder (d = 80 µm), performed in the
+GTB. The results are shown in Figures 12 for micro-
+gravity and 13 for the corresponding ground-based
+experiments. Second, an additional shear test was
+conducted in the drop tower with a catapult sys-
+tem with large polystyrene beads (d = 1 mm) (Fig-
+ure 15(a)), and was subsequently reproduced on-
+ground (Figures 15(b-d)).
+In both experimental configurations, the dura-
+tion of microgravity – limited to seconds – does
+not allow the system to reach a steady state. In
+sheared granular materials, the relaxation times
+can be long, with steady state sometimes requir-
+ing hours to establish, notably in Taylor-Couette
+shear geometry [47]. The microgravity platforms
+used here inherently constrain the duration of ex-
+periments, and are thus not suited for long-term
+behavior.
+Figure 12 shows the results of the four shear
+tests conducted in the GTB. Each panel shows the
+shear stress, τ (upper plot) and the correspond-
+ing change in normal pressure, ∆σ (lower plot),
+relative to the baseline measured immediately be-
+fore the start of the shear experiment (typically
+at t = −1 s).
+The normal pressure is not con-
+trolled but only measured; it provides information
+on wether the granular bed expands or compacts
+during shear (remember that the piston is mounted
+on a spring, cf. Figure 6). The onset of inner cylin-
+der rotation happens at t = −1 s; microgravity
+starts at t = 0. The material is sheared through-
+out the hypergravity phase, such that the shear
+stress recorded corresponds to the stress needed
+to maintain and not initiate shear in microgravity.
+9
+
+gµ
+0
+5
+10
+15
+⟨τ⟩= 5.25 ± 1.43
+(a)
+shear stress τ /Pa
+gµ
+0
+1
+2
+3
+4
+−100
+−50
+0
+50
+⟨φ⟩= 0.5863
+∆σ /Pa
+gµ
+(b)
+⟨τ⟩= 7.50 ± 1.37
+gµ
+0
+1
+2
+3
+4
+⟨φ⟩= 0.5871
+time t /s
+shear stress τ
+hypergravity
+normal pressure on the piston
+microgravity
+microgravity shear stress average ⟨τ⟩
+gµ
+⟨τ⟩= 6.89 ± 0.94
+(c)
+gµ
+0
+1
+2
+3
+4
+⟨φ⟩= 0.5871
+gµ
+⟨τ⟩= 9.44 ± 1.05
+(d)
+gµ
+0
+1
+2
+3
+4
+⟨φ⟩= 0.5869
+Figure 12:
+Shear stress τ and variations in normal pressure ∆σ for microgravity experiments conducted
+in the GTB. All experiments shown here are conducted with 80 µm diameter polystyrene particles. Microgravity
+is marked by grey and hypergravity by red shaded background. Dashed lines mark the average shear stress ⟨τ⟩in
+microgravity (numerical value and standard deviation for each measurement given in panel). The average packing
+density during the test, ⟨ϕ⟩, are given in the bottom panels (also compiled on the microgravity period).
+The shaded grey area denotes microgravity; shaded
+red, hypergravity.
+Shear stress measurements across the four mi-
+crogravity experiments are relatively consistent,
+with an average shear stress over all repetitions
+of ⟨τ⟩gµ = 7.27 Pa (cgµ
+v = 24%). Temporal fluctu-
+ations within individual experiments account for
+coefficients of variations between 11% and 27%,
+with no systematic trend of increase or decrease.
+The normal pressure variations, ∆σ, exhibits a
+sharp drop during the hypergravity phase prior
+to microgravity onset, reflecting the strong com-
+paction of the granular bed under the combined
+influence of downward acceleration and shear. This
+is followed by a sudden expansion upon entering
+microgravity, leading to a consistent increase in
+normal pressure of approximately +20 Pa across
+all repetitions.
+These results can be compared to the correspond-
+ing experiments in terrestrial gravity (Figure 13).
+In microgravity, we initiated shearing before the on-
+set of microgravity, to minimise start-up transients
+and obtain values closer to steady state, despite
+the short duration at gµ (i.e., shearing starts at
+t < 0, while we compute ⟨τ⟩only during micro-
+gravity; see Fig. 12). To avoid biasing the ground
+data toward lower values, we compute the ground
+averages starting at t = 0.5 s, and for a dura-
+tion of 2.5 s (equivalent to microgravity duration).
+The values given in Fig. 13 (and used throughout
+the remainder of the article) are averages of τ for
+t ∈[0.5 s to 3 s].
+Even with this precaution, the shear stress val-
+ues are on average lower on ground those measured
+in microgravity (although not consistently), with
+⟨τ⟩gE = 5.67 Pa. Stress fluctuations are signifi-
+cantly larger within individual tests (cv ranging
+from 23% to 48%), but comparing the three repe-
+titions, repeatability is higher than in micrograv-
+ity (cgE
+v
+= 12%).
+The normal pressure under
+Earth gravity (Fig. 13, lower panels) remains ei-
+ther roughly constant or decreases (up to −40 Pa),
+indicating progressive densification of the packing
+under shear in Earth gravity.
+Figure 14 shows the statistics of shear stress in
+both microgravity and Earth gravity, using box-
+plots (where statistics are computed from the en-
+tire dataset). It confirms that we measure gen-
+erally higher shear stress in microgravity than in
+Earth gravity, while stress fluctuations are higher
+when terrestrial gravity is present. To assess the
+statistical significance of this difference, we com-
+pare the two samples using a t-test (specifically,
+Welch’s t-test, avoiding the equal variances as-
+sumption), where the null hypothesis is that the
+two distributions have equal means within statis-
+10
+
+0
+5
+10
+15
+(a)
+⟨τ⟩= 4.91 ± 1.11
+shear stress τ /Pa
+0
+1
+2
+3
+4
+−40
+−20
+0
+⟨φ⟩= 0.586
+∆σ /Pa
+⟨τ⟩= 5.78 ± 1.68
+(b)
+0
+1
+2
+3
+4
+⟨φ⟩= 0.587
+time t /s
+shear stress τ
+normal pressure on the piston
+shear stress average ⟨τ⟩
+⟨τ⟩= 6.31 ± 3.05
+(c)
+0
+1
+2
+3
+4
+⟨φ⟩= 0.588
+Figure 13:
+Shear tests conducted under Earth gravity with 80 µm diameter polystyrene powder. Graphs (a),
+(b) and (c) represent three repetitions of the same experiment. The upper panels show the shear stress versus time,
+as well as the average shear stress over the test, ⟨τ⟩(plotted as dashed line). The lower panels show the changes in
+normal pressure, ∆σ, from the onset of shear (at t = 0). ⟨φ⟩is the average packing fraction over the test.
+microgravity
+Earth gravity
+0
+5
+10
+15
+shear stress τ /Pa
+Figure 14:
+Statistics over multiple shear tests con-
+ducted comparing microgravity to terrestrial gravity,
+with 80 µm diameter polystyrene powder. Boxplots use
+the data shown in Figs. 12 and 13 (statistics are computed
+from all datasets combined, selected to be in microgravity
+and for a similar duration in Earth gravity – see text for
+details). Averages ⟨τ⟩gµ and ⟨τ⟩gE are shown as diamond
+mark on each boxplot.
+tical variability, and the alternative hypothesis
+is that the shear stress is higher in microgravity,
+⟨τ⟩gµ > ⟨τ⟩gE. We find the difference between the
+datasets to be statistically significant at a 5% sig-
+nificance level (t(5.89) = 2.04, corresponding to a
+p-value = .0441), although the result is only just
+significant.
+The second set of shear experiments uses larger
+particles (d = 1 mm), and is conducted in the drop
+tower with catapult (Figure 15(a)). In this config-
+uration, shear is initiated only after the onset of
+microgravity. The average shear stress in micro-
+gravity reaches a notably high value of 42.15 Pa.
+After the initial increase, the standard deviation
+remains around 1 Pa, similar to the ones found in
+previous microgravity experiments (Fig. 12).
+Three independent repetitions are reproduced in
+terrestrial gravity (Figure 15(b–d)). We find the av-
+erage shear stress recorded on-ground to be lower
+than that in microgravity, with ⟨τ⟩gµ ≈4⟨τ⟩gE.
+This increase in measured stress in microgravity
+follows the same trend as previously observed, but
+is quantitatively much more pronounced. It con-
+firms that granular materials subjected to shear
+in microgravity can exhibit markedly higher resis-
+tance to flow than under Earth gravity, and that
+we measure a significantly higher difference for
+large, relatively lower-cohesion particles, compared
+to particles small enough to already be considered
+cohesive under Earth gravity.
+IV.
+DISCUSSION
+A.
+Jamming transition density
+Our compression experiment show that jamming
+transition appears at lower density in microgravity
+than on-ground: φJ(gµ) < φJ(gE), in agreement
+with previous work [3] conducted on parabolic
+11
+
+gµ
+4
+6
+8
+10
+0
+20
+40
+⟨τ⟩= 42.51 ± 1.63
+(a)
+shear stress τ /Pa
+shear stress τgµ
+τgE
+shear stress average ⟨τ⟩
+microgravity
+hypergravity
+4
+6
+8
+10
+(b)
+⟨τ⟩= 7.81 ± 0.86
+time t /s
+4
+6
+8
+10
+⟨τ⟩= 11.66 ± 1.32
+(c)
+4
+6
+8
+10
+⟨τ⟩= 14.5 ± 1.40
+(d)
+Figure 15:
+Shear stress versus time for drop tower shear test and corresponding individual ground test, for
+polystyrene particles of diameter d = 1 mm. Panel (a) shows drop tower test data; the light grey shading indicates
+microgravity, light red shading hypergravity. Panels (b), (c) and (d) show the corresponding data for terrestrial gravity.
+The dashed lines show the time averaged data, ⟨τ⟩.
+flights. In these previous experiments, jamming
+was induced by a piston rising in a granular pack-
+ing; we reproduce this result in compression, using
+larger particles (diameter 1 mm against 80 µm in
+Ref. [3]), and reinitializing the granular packing
+by fluidization between each test. Here, we find
+a deviation of approximately 3% between φJ(gµ)
+and φJ(gE) (against 2% in Ref. [3]). These devi-
+ations are small but statistically significant – as
+confirmed below – and hold practical relevance in
+the context of granular material processing, where
+slight changes in packing can markedly influence
+granular behavior.
+Given the limited number of experimental data
+points available under microgravity, each measure-
+ment is particularly valuable. To evaluate the re-
+lation between φJ and g, we perform an unpaired
+t-test comparing the microgravity and terrestrial
+datasets (all φJ values used are reported in Fig-
+ure 10). We find t(11) = 14.17, corresponding to
+p < .00001; this indicates that the difference is
+extremely statistically significant, supporting the
+conclusion that the packing fraction at jamming,
+φJ, depends on gravitational acceleration.
+B.
+Rheology
+Let us now consider the behavior of the materials
+under shear. All experiments shown previously are
+summarized in Figure 16, where the average shear
+stress, ⟨τ⟩, is plotted as a function of the Bond
+number, B, for all materials and gravity levels
+tested. Across both materials and microgravity
+platforms, we consistently observe that a higher
+shear stress is required to deform the granular
+material under microgravity compared to Earth
+gravity.
+We rationalize these findings using results from
+Murdoch et al. [4], who showed that in micrograv-
+ity, Taylor-Couette shear flow does not exhibit the
+secondary (radial) flow field typically present un-
+der gravity. In other words, under microgravity,
+particle rearrangement is restricted to the primary
+shear direction, with no aid from gravity to facili-
+tate reorganization.
+On Earth, gravity acts as a supplementary load,
+normal to the shear direction. This provides addi-
+tional confinement, but not only: it also introduces
+motion perpendicular to the shear direction, which
+can help particles reorganize. The absence of this
+mechanism in microgravity may therefore lead to
+enhanced resistance to shear, reflected in the in-
+creased stress measurements.
+Besides, as discussed in Sec. II.C, in micrograv-
+ity, the absence of significant gravitational loading
+fundamentally alters the balance of forces acting
+on each particle. On Earth, the weight of individ-
+ual particles contributes to the overall confining
+pressure, effectively overcoming weak interparticle
+cohesive forces in most dry granular systems [40].
+However, in microgravity, the gravitational load is
+minimized or eliminated, allowing cohesive forces
+to dominate particle interactions, as highlighted
+by the shift in granular Bond number between gE
+and gµ (cf. Fig. 4). As a result, the granular as-
+sembly behaves more like a weakly bound solid
+than a loosely packed fluid [18, 25]. This shift in
+force balance partially explains the consistently
+higher shear stresses observed in microgravity ex-
+periments: the system behaves more like a cohesive
+medium, requiring greater stress to initiate and
+sustain shear. Furthermore, the predominance of
+cohesion over weight reduces particle sliding and
+rearrangement.
+12
+
+10−3 10−2 10−1
+100
+101
+102
+103
+104
+0
+20
+40
+small particles,
+GTB experiments
+large particles,
+drop tower
+granular Bond number B
+shear stress ⟨τ⟩/Pa
+large particles, Earth gravity
+large particles, microgravity (drop tower)
+small particles, Earth gravity
+small particles, microgravity (GTB)
+0
+1
+2
+3
+4
+BL
+gE BL
+gµ BS
+gE BS
+gµ
+sd(τ)
+Figure 16:
+Summary of all rheology experiments.
+Average shear stress, ⟨τ⟩, as a function of the Bond num-
+ber, B, for all tested materials (large particles, “L”, and
+small particles, “S”) and gravitational conditions (gE and
+gµ). Inset: bar plot of standard deviation of τ, for each
+repetition of the experiment.
+Now comparing the two particle species, we find
+a fourfold increase in ⟨τ⟩for large particles in the
+drop tower microgravity experiments, but only
+a 22% increase for small particles in the GTB
+microgravity experiments, both compared to ⟨τ⟩gE.
+We propose two explanations.
+The first one
+is technical, arising from the use of different low
+gravity platforms. In the GTB, active “drops” gen-
+erate stronger vibrations and thus higher g-jitters,
+yielding microgravity of lower quality than in the
+passive higher drop tower, by roughly two orders
+of magnitude [37]. These vibrations facilitate parti-
+cle reorganization, reducing resistance to flow and
+thereby decreasing the measured shear stress.
+The second explanation concerns the nature of
+the granular materials themselves. Comparing the
+two spices’ Bond numbers to quantify the balance
+of cohesive to inertial forces, for small particles,
+cohesion is already relevant under Earth gravity
+(BS
+gE ≈1). The material becomes even more co-
+hesive in reduced gravity (BS
+gµ ≈103). For large
+particles, by contrast, BL
+gE ≈10−2 ≪1, so iner-
+tial forces predominate on Earth. In microgravity,
+however, BL
+gµ > 1: the material effectively becomes
+cohesive – which may explain the much larger in-
+crease in ⟨τ⟩.
+C.
+Stress fluctuations
+After comparing variations across repetitions of
+the same experiment (cf. Fig. 14), we now examine
+stress fluctuations within each dataset, for all ex-
+periments. The inset of Fig. 16 shows a bar plot of
+the standard deviation for each shear test, sd(τ).
+For the large particles, sd(τ) is nearly identical
+at both gravity levels, albeit slightly higher in
+gµ, but having only one microgravity repetition
+prevents firm conclusions.
+For the small particles, sd(τ) is generally larger
+in Earth gravity than in microgravity. Stress fluc-
+tuations can also be characterized by the peak
+frequency, fp. Consistent with sd(τ), we find a sig-
+nificantly higher frequency of fluctuations for mea-
+surements conducted on ground: ⟨fp⟩gE = 2.08 Hz,
+against ⟨fp⟩gµ = 1.52 Hz for our microgravity ex-
+periments.
+Our observations align with findings by Feather-
+stone et al. [29], who report more frequent stick-
+slip events at higher gravity. In contrast, granular
+media in microgravity were described as more fluid-
+like, with smoother and more continuous deforma-
+tion of the granular fabric. This reduced variability
+in our microgravity data supports such interpre-
+tation: without the gravity-induced normal stress,
+the contact network might be less prone to inter-
+mittent locking and sudden release (i.e., stick-slip).
+At the microscopic scale, the particles can be
+described as cohesively bound with limited fric-
+tion, allowing them to remain in contact while still
+sliding and/or rolling on each other. As in our
+experiments, contacts are already established at
+the onset of shear, the flow remains relatively con-
+tinuous. In Earth gravity, however, the additional
+load direction can promote denser regions opposing
+shear, amplifying local heterogeneities and stick-
+slip behavior, hence stronger fluctuations.
+Note, however, that in this study we used only
+relatively smooth, spherical particles; increasing
+surface friction, roughness, and/or introducing an-
+gular or interlocking shapes might reveal additional
+features of granular flow behavior in microgravity.
+D.
+Granular bed expansion
+A closer look at the evolution of the normal pres-
+sure during shear (Fig. 17) also shows that in
+microgravity, the granular packing expands over
+time, whereas on Earth, it densifies. This contrast
+is again consistent with the absence of gravity-
+induced settling in microgravity: once particles
+are agitated by shear, there is no preferential di-
+rection to fall into interstitial voids and compact
+the granular packing. On Earth, however, gravity
+forces particles to rearrange into denser configura-
+tions during shear (as well as during compression),
+13
+
+0
+1
+2
+3
+4
+−40
+−20
+0
+20
+densifies
+expands
+microgravity
+/ / /
+Earth gravity
+/ /
+time /s
+∆σ /Pa
+Figure 17:
+Evolution of relative normal pressure in
+Earth- and microgravity. The normal pressure change,
+∆σ, applied by the granular media to the piston, is plotted
+as a function of time for all experiments with small particles
+(d = 80 µm). Microgravity experiments were conducted
+in the GTB. Different symbols represent the different
+repetitions of the experiment (data shown in Figs. 12 and
+13).
+promoting densification. This markedly different
+response suggests that granular rheology is gravity-
+dependent; for instance, applying a rheological law
+such as µ(I) [48], would yield very different effec-
+tive friction coefficients, even for the same material,
+in different g.
+E.
+Summary: granular flows vs. gravity
+To summarize, we propose the following hypotheses
+to rationalize our results:
+• Minimization of potential energy: In a
+gravitational field, particles tend to move to
+lower positions to minimize their potential
+energy, provided the packing geometry allows
+for it. This leads to a net densification of the
+granular medium, as gravity drives downward
+reorganization of particles.
+• Gravity as a supplementary load and
+loading direction: Gravity provides a sec-
+ondary force field, adding a normal stress com-
+ponent to the applied stress tensor [3, 4]. This
+might promote plastic rearrangement by help-
+ing particles overcome friction and escape local
+jamming. On Earth, such gravity-induced sec-
+ondary force field assists reorganization; its
+absence in microgravity might results in in-
+creased resistance to shear.
+• Reduced variability and stick-slip dy-
+namics in microgravity: Gravity enhances
+local heterogeneities and promotes intermit-
+tent stick-slip behavior [29]. In contrast, gran-
+ular media in microgravity behave more fluid-
+like, with smoother, more continuous deforma-
+tion, possibly due to reduced frictional locking
+in the absence of gravity-induced normal load-
+ing.
+• Enhanced role of cohesive forces in mi-
+crogravity: Interparticle cohesive forces (e.g.,
+van der Waals, electrostatic, capillary) are
+typically much weaker than gravity; in mi-
+crogravity, they are no longer dominated by
+particles’ weight and thus become predom-
+inant [18, 25].
+These cohesive interactions
+resist particle separation, which might result
+in granular materials requiring higher stress
+to shear.
+V.
+CONCLUSION
+In this study, we investigated the influence of grav-
+ity on granular density at jamming and shear re-
+sponse, through a series of experiments conducted
+in microgravity and terrestrial gravity conditions.
+We used an in-house developed setup combining
+compression and shear (Taylor-Couette shear ge-
+ometry), on two microgravity platforms: the GTB
+(smaller active drop tower) and the drop tower with
+catapult at the ZARM in Bremen, Germany. For
+materials, spherical, monodispersed polystyrene
+particles of two sizes were employed (d = 80 µm
+and d = 1 mm).
+Across all tests, we consistently found that the
+packing fraction at jamming, φJ, depends on the
+gravitational acceleration, with granular packing
+jamming at lower packing density in micrograv-
+ity than in Earth gravity: ⟨φJ⟩gµ = 0.587 and
+⟨φJ⟩gE = 0.606, respectively. This result is statis-
+tically significant, as evidenced by a an unpaired
+T-test (p-value below .00001).
+Regarding granular rheology in microgravity, we
+find that higher shear stress is required in micro-
+gravity than in terrestrial gravity, with ⟨τ⟩gµ =
+7.27 Pa in GTB experiments and ⟨τ⟩gE = 5.67 Pa
+in terrestrial gravity. We find the difference to be
+statistically significant (although weaky), with a
+p-value of .0441. We also find reduced variability in
+microgravity measurements, indicating smoother,
+more continuous flow.
+We propose different hypothesis of gravity-
+dependent mechanisms to explain our results. On
+14
+
+Earth, gravity not only imposes an additional load
+normal to the shear plane, but also enables particle
+rearrangement through a secondary force field. In
+contrast, in microgravity, its absence might lead
+to reduced plastic reorganization and increased
+resistance to shear. Furthermore, cohesive forces –
+sometimes negligible compared to particles’ weight
+– become predominant in microgravity, further im-
+peding particle rearrangement and enhancing shear
+resistance. This effect appears to be strongest when
+the change in gravitational environment shifts the
+granular Bond number from below to above 1, but
+the limited dataset available warrants further in-
+vestigation.
+Together, our results reveal how gravity affects
+not only the magnitude of stresses required to
+shear granular media, but also the underlying par-
+ticle dynamics. These insights are important for
+predicting and controlling granular behavior in
+low gravity environments, with direct implications
+for planetary exploration, in-situ resource utilisa-
+tion (ISRU), and spacecraft operations involving
+regolith or granular flows.
+Future work should aim to build on these find-
+ings through more systematic and comprehensive
+experiments (as proposed for example by Duffey
+et al. [49]), including longer-duration experiments,
+and using a broader variety of granular materials;
+this includes varying particle shape, size distribu-
+tion, surface roughness, and cohesive properties,
+to better isolate and quantify the influence of each
+factor. Low- and microgravity experiments provide
+an opportunity to expose microscopic interactions
+typically masked by Earth’s dominant gravitational
+force. Ultimately, such efforts aim to develop a
+general granular rheology model that remains valid
+under reduced gravity.
+REFERENCES
+[1]
+R. P. Behringer and B. Chakraborty, “The
+physics of jamming for granular materials: a
+review”, Reports on Progress in Physics 82,
+012601 (2018).
+[2]
+S. Dorbolo, T. Scheller, F. Ludewig, G.
+Lumay, and N. Vandewalle, “Influence of a
+reduced gravity on the volume fraction of a
+monolayer of spherical grains”, Phys. Rev. E
+84, 041305 (2011).
+[3]
+O. D’Angelo, A. Horb, A. Cowley, M. Sperl,
+and W. T. Kranz, “Granular piston-probing
+in microgravity: powder compression, from
+densification to jamming”, npj Microgravity
+8, 48 (2022).
+[4]
+N. Murdoch, B. Rozitis, K. Nordstrom, S. F.
+Green, P. Michel, T.-L. de Lophem, and W.
+Losert, “Granular convection in micrograv-
+ity”, Phys. Rev. Lett. 110, 018307 (2013).
+[5]
+N. Murdoch, B. Rozitis, S. F. Green, T.-L. de
+Lophem, P. Michel, and W. Losert, “Granular
+shear flow in varying gravitational environ-
+ments”, Gran. Matter 15, 129–137 (2013).
+[6]
+G. Bossis, Y. Grasselli, and O. Volkova,
+“Granular rheology in zero gravity”, Jour-
+nal of Physics: Condensed Matter 16, 3279
+(2004).
+[7]
+R. A. Bagnold, “Experiments on a gravity-
+free dispersion of large solid spheres in a
+newtonian fluid under shear”, Proceedings
+of the Royal Society of London. Series A,
+Mathematical and Physical Sciences 225, 49–
+63 (1954).
+[8]
+S. Sture, N. C. Costes, S. N. Batiste, M. R.
+Lankton, K. A. AlShibli, B. Jeremic, R. A.
+Swanson, and M. Frank, “Mechanics of gran-
+ular materials at low effective stresses”, Jour-
+nal of Aerospace Engineering 11, 67–72
+(1998).
+[9]
+K. A. Alshibli, S. Sture, and N. C. Costes,
+“Constitutive and stability behavior of soils in
+microgravity environment”, AIP Conference
+Proceedings 504, 246–252 (2000).
+[10]
+J. P. Marshall, R. C. Hurley, D. Arthur,
+I. Vlahimic, C. Senatore, K. Iagnemma,
+B. Trease, and J. E. Andrade, “Failures
+in sand in reduced gravity environments”,
+J. Mech. Phys. Solids 113, 1–12 (2018).
+[11]
+K. Karapiperis, J. P. Marshall, and J. E.
+Andrade, “Reduced gravity effects on the
+strength of granular matter: dem simulations
+versus experiments”, Journal of Geotechni-
+cal and Geoenvironmental Engineering 146,
+06020005 (2020).
+[12]
+S. Dorbolo, L. Maquet, M. Brandenbourger,
+F. Ludewig, G. Lumay, H. Caps, N. Vande-
+walle, S. Rondia, M. M´elard, J. van Loon,
+A. Dowson, and S. Vincent-Bonnieu, “Influ-
+ence of the gravity on the discharge of a silo”,
+Granular Matter 15, 263–273 (2013).
+[13]
+A. Brucks, L. Richter, J.-B. Vincent, and
+J. Blum, “Effect of reduced-gravity condi-
+tions on the flowability of granular media”,
+in Earth & Space 2008 (2008), pp. 1–8.
+15
+
+[14]
+P. Reiss, P. Hager, A. Hoehn, M. Rott, and
+U. Walter, “Flowability of lunar regolith sim-
+ulants under reduced gravity and vacuum in
+hopper-based conveying devices”, Journal of
+Terramechanics 55, 61–72 (2014).
+[15]
+P. G. Hofmeister, J. Blum, and D. Heißel-
+mann, “The flow of granular matter under
+reduced-gravity conditions”, AIP Conference
+Proceedings 1145, 71–74 (2009).
+[16]
+S.
+Ozaki,
+G.
+Ishigami,
+M.
+Otsuki,
+H.
+Miyamoto, K. Wada, Y. Watanabe, T.
+Nishino, H. Kojima, K. Soda, Y. Nakao, M.
+Sutoh, T. Maeda, and T. Kobayashi, “Gran-
+ular flow experiment using artificial gravity
+generator at international space station”, npj
+Microgravity 9, 61 (2023).
+[17]
+I. P. Madden, S. Muruganandam, A. Mis-
+saoui, O. Gries, J. Kollmer, O. D’Angelo,
+and S. Sinha-Ray, “Behaviors of lunar re-
+golith simulants under varying gravitational
+conditions”, npj Microgravity 11, 10.1038/
+s41526-025-00501-z (2025).
+[18]
+O. Gaida, O. D’Angelo, and J. E. Kollmer,
+“To flow or not to flow? The granular Bond
+number to predict clogging in low gravity”,
+[preprint] ArXiv: 2506.18771, 10 . 48550 /
+arXiv.2506.18771 (2025).
+[19]
+O. D’Angelo, O. Gaida, J. Teiser, and J.
+Kollmer, “Granular flows in low gravity: silo
+discharge and clogging”, in Proceedings of
+Powders & Grains 2025 (2025), p. 250850.
+[20]
+S. P. Klein and B. R. White, “Dynamic shear
+of granular material under variable gravity
+conditions”, AIAA Journal 28, 1701 (1990).
+[21]
+A. Brucks, T. Arndt, J. M. Ottino, and R. M.
+Lueptow, “Behavior of flowing granular ma-
+terials under variable g”, Phys. Rev. E 75,
+032301 (2007).
+[22]
+M. G. Kleinhans, H. Markies, S. J. de Vet,
+A. C. int Veld, and F. N. Postema, “Static
+and dynamic angles of repose in loose granu-
+lar materials under reduced gravity”, Jour-
+nal of Geophysical Research: Planets 116,
+10.1029/2011JE003865 (2011).
+[23]
+R. Williams, R. Shao, and R. A. Overfelt,
+“The flowability of fine powders in reduced
+gravity conditions”, Granular Matter 10,
+139–144 (2008).
+[24]
+F. Elekes and E. J. R. Parteli, “An expres-
+sion for the angle of repose of dry cohesive
+granular materials on earth and in plane-
+tary environments”, Proceedings of the Na-
+tional Academy of Sciences 118, e2107965118
+(2021).
+[25]
+S. G. Love, D. R. Petit, and S. R. Messenger,
+“Particle aggregation in microgravity: infor-
+mal experiments on the international space
+station”, Meteoritics & Planetary Science 49,
+732–739 (2014).
+[26]
+A. Singh, V. Magnanimo, K. Saitoh, and S.
+Luding, “The role of gravity or pressure and
+contact stiffness in granular rheology”, New
+Journal of Physics 17, 043028 (2015).
+[27]
+P.-Q. Mo, G. Zhou, F. Gao, and R. Li, “Bear-
+ing capacity of surface circular footings on
+granular material under low gravity fields”,
+Journal of Rock Mechanics and Geotechnical
+Engineering 13, 612–625 (2021).
+[28]
+E. N. Slyuta, “Physical and mechanical prop-
+erties of the lunar soil (a review)”, Solar Sys-
+tem Research 48, 330–353 (2014).
+[29]
+J. Featherstone, R. Bullard, T. Emm, A.
+Jackson, R. Reid, S. Shefferman, A. Dove,
+J. Colwell, J. E. Kollmer, and K. E. Daniels,
+“Stick-slip dynamics in penetration experi-
+ments on simulated regolith”, The Planetary
+Science Journal 2, 243 (2021).
+[30]
+T. Shinbrot, N.-H. Duong, L. Kwan, and
+M. M. Alvarez, “Dry granular flows can gen-
+erate surface features resembling those seen
+in martian gullies”, Proceedings of the Na-
+tional Academy of Sciences 23, 8542–8546
+(2004).
+[31]
+National Aeronautics and Space Administra-
+tion (NASA), Apollo 15 mission report, Tech-
+nical Report 19720021182 (NASA, 1971).
+[32]
+R. A. Kerr, “Mars rover trapped in sand, but
+what can end a mission?”, Science 324, 998
+(2009).
+[33]
+T. Spohn, T. L. Hudson, L. Witte, T. Wip-
+permann, L. Wisniewski, B. Kedziora, C.
+Vrettos, R. D. Lorenz, M. Golombek, R.
+Lichtenheldt, M. Grott, J. Knollenberg, C.
+Krause, C. Fantinati, S. Nagihara, and J. Gry-
+gorczuk, “The InSight-HP3 mole on Mars:
+lessons learned from attempts to penetrate
+to depth in the Martian soil”, Advances in
+Space Research 69, 3140–3163 (2022).
+16
+
+[34]
+P. von Kampen, U. Kaczmarczik, and H. J.
+Rath, “The new drop tower catapult system”,
+Acta Astronautica 59, 278–283 (2006).
+[35]
+T. K¨onemann, U. Kaczmarczik, A. Gierse, A.
+Greif, T. Lutz, S. Mawn, J. Siemer, C. Eigen-
+brod, P. von Kampen, and C. L¨ammerzahl,
+“Concept for a next-generation drop tower
+system”, Advances in Space Research 55,
+1728–1733 (2015).
+[36]
+A. Gierse, U. Kaczmarczik, A. Greif, H.
+Selig, P. von Kampen, T. K¨onemann, and C.
+L¨ammerzahl, “A fast and self-acting release-
+caging-mechanism for actively driven drop
+tower systems”, Microgravity Science and
+Technology 29, 403–414 (2017).
+[37]
+A. Gierse, T. K¨onemann, P. von Kampen,
+and M. Avila, “The gravitower bremen pro
+– experiences with a next-generation drop
+tower system”, in 73rd international astro-
+nautical congress (iac) (International Astro-
+nautical Federation (IAF), Sept. 2022), pp. 1–
+5.
+[38]
+O. D’Angelo, F. Kuthe, S.-J. Liu, R. Wiedey,
+J. M. Bennett, M. Meisnar, A. Barnes, W. T.
+Kranz, T. Voigtmann, and A. Meyer, “A
+gravity-independent powder-based additive
+manufacturing process tailored for space
+applications”, Additive Manufacturing 47,
+102349 (2021).
+[39]
+O. D’Angelo, “Influence of cohesion and
+friction on dynamic granular characteriza-
+tion methods”, [preprint], 10.5281/zenodo.
+17673585 (2025).
+[40]
+O. Pouliquen, “Powders and cohesive granu-
+lar media: a rheological perspective”, Rheo-
+logica Acta 64, 195–207 (2025).
+[41]
+S. Affleck, A. Thomas, A. Routh, and N.
+Vriend, “Novel protocol for quantifying pow-
+der cohesivity through fluidisation tests”,
+Powder Technology 415, 118147 (2023).
+[42]
+H. Hamaker, “The London–van der Waals
+attraction between spherical particles”, Phys-
+ica 4, 1058–1072 (1937).
+[43]
+J. N. Israelachvili, Van der Waals forces be-
+tween particles and surfaces, 3rd ed. (Elsevier,
+2011).
+[44]
+H. Krupp and G. Sperling, “Theory of adhe-
+sion of small particles”, Journal of Applied
+Physics 37, 4176–4180 (1966).
+[45]
+H. H. Ku, “Notes on the use of propagation
+of error formulas”, Journal of Research of
+the National Bureau of Standards 70C, 262
+(1966).
+[46]
+P. Born, J. Schmitz, and M. Sperl, “Dense
+fluidized granular media in microgravity”,
+npj Microgravity 3, 27 (2017).
+[47]
+O. D’Angelo, M. Sperl, and W. T. Kranz,
+“Rheological regimes in agitated granular
+media under shear”, Phys. Rev. Lett. 134,
+148202 (2025).
+[48]
+P. Jop, Y. Forterre, and O. Pouliquen, “A
+constitutive law for dense granular flows”,
+Nature 441, 727–730 (2006).
+[49]
+C. Duffey, M. Lea, and J. Brisset, “Measuring
+regolith strength in reduced gravity environ-
+ments in the laboratory”, Review of Scientific
+Instruments 96, 065201 (2025).
+[50]
+Q. Yu, T. P¨oschel, and O. D’Angelo, Gran-
+ular jamming and rheology in microgravity
+[dataset], Zenodo repository 17250245, 2025.
+ACKNOWLEDGEMENTS
+We would like to extend gratitude to Achim Sack
+and Walter Pucheanu for their help in creating the
+experimental setup, as well as the ZARM personnel,
+in particular Dieter Bischoff.
+This work was supported by the German
+Aerospace Center (DLR) Space Administration
+with funds provided by the German Federal Min-
+istry for Economic Affairs and Climate Action
+(BMWK) under grant number 50WM2342A and
+through DLR-granted access to the ZARM drop
+tower facilities and engineering support under the
+project name “J versus g”.
+O. D’A. acknowledges financial support from
+the Emerging Talents Initiative (ETI) program
+2023 by the Friedrich-Alexander-Universit¨at (FAU)
+Erlangen-N¨urnberg, and from the French National
+Centre for Space Studies (CNES) under the CNES
+fellowship 24-357 and APR ID 10678 (2025).
+DATA AVAILABILITY STATEMENT
+Data supporting this study are openly avail-
+able from the Zenodo repository 17250245 (DOI:
+10.5281/zenodo.17250245) [50].
+17

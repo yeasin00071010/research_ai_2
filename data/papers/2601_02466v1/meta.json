@@ -1,0 +1,27 @@
+{
+  "rank": 3,
+  "score": 0.6825503706932068,
+  "paper_id": "2601_02466v1",
+  "title": "A possible challenge for Cold and Warm Dark Matter",
+  "published": "2026-01-05T19:00:00Z",
+  "pdf_url": "https://arxiv.org/pdf/2601.02466v1",
+  "arxiv_id": "http://arxiv.org/abs/2601.02466v1",
+  "authors": [
+    "S. Vegetti",
+    "S. D. M. White",
+    "J. P. McKean",
+    "D. M. Powell",
+    "C. Spingola",
+    "D. Massari",
+    "G. Despali",
+    "C. D. Fassnacht"
+  ],
+  "categories": [
+    "astro-ph.CO"
+  ],
+  "summary": "Measuring the density profile and mass concentration of dark-matter haloes is a key test of the standard cold dark matter paradigm. Such objects are dark and thus challenging to characterise, but they can be studied via gravitational lensing. Recently, a million-solar-mass object was discovered superposed on an extended and extremely thin gravitational arc. Here we report on extensive tests of various assumptions for the mass density profile and redshift of this object. We find models that best describe the data have two components: an unresolved point-mass of radius $\\leq10$ pc centred on an extended mass distribution with an almost constant surface density out to a truncation radius of 139 pc. These properties do not resemble any known astronomical object. However, if the object is dark matter-dominated, its structure is incompatible with cold dark matter models, but may be compatible with a self-interacting dark matter halo where the central region has collapsed to form a black hole. This detection could thus carry substantial implications for our current understanding of dark matter.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

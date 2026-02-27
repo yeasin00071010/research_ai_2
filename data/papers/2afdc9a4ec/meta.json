@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "http://arxiv.org/abs/2412.03426v1",
+  "title": "CT-imaging in Electrostatic Thruster Ion-Optics",
+  "summary": "The ion-optic grid-system is the essential part of electrostatic ion thrusters governing performance and lifetime. Therefore reliable measurements of the grid and aperture geometry over the lifetime are necessary to understand and predict the behavior of the system. Many different methods of measurement were introduced over the years to tackle the challenges encountered when diagnosing single electrodes or the whole assembly at once.\n  Modern industrial X-ray micro-computer-tomographs (uCT) offer the possibility to obtain a three-dimensional density map of a grid-system or it's components down to microscopic scales of precision. This information allows a spectrum of new diagnostic opportunities, like complete verification of the manufactured parts against CAD models, detecting internal defects or density-changes or the inspection of the assembled ion-optics and its internal alignment, which is normally prohibited by the lack of optical access to all parts at once. Hence uCT imaging is a promising tool to complement established methods and open up new experimental possibilities, however it also has its own weaknesses and pitfalls. The methods developed for grid-erosion and -geometry measurement of a small state-of-the-art radio-frequency-ion-thruster, the obstacles encountered along the route will be discussed and possible solutions demonstrated.",
+  "authors": [
+    "Jörn Krenzer",
+    "Felix Reichenbach",
+    "Jochen Schein"
+  ],
+  "published": "2024-12-04T16:15:54Z",
+  "updated": "2024-12-04T16:15:54Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2412.03426v1"
+}

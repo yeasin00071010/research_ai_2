@@ -1,0 +1,601 @@
+Measuring Regolith Strength in Reduced Gravity Environments in the Laboratory
+Measuring Regolith Strength in Reduced Gravity Environments in the
+Laboratory
+C. Duffey
+,1 M. Lea,1 and J. Brisset2
+1)Florida Space Institute, University of Central Florida, 12354 Research Parkway, Orlando FL-32826,
+USA.
+2)Florida Space Institute, University of Central Florida.
+(*Electronic mail: Christopher.Duffey@ucf.edu)
+(Dated: 19 November 2024)
+This paper presents the design and development of a Shear and Compression Cell (SCC) for measuring the mechanical
+properties of granular materials in low-gravity environments. This research is motivated by the increasing interest in
+planetary exploration missions that involve surface interactions, such as those to asteroids and moons. The SCC is
+designed to measure key mechanical properties, including Young’s modulus, angle of internal friction, bulk cohesion,
+and tensile strength, under both reduced gravity and microgravity conditions. By utilizing a drop tower with inter-
+changeable configurations, we can simulate the gravitational environments of celestial bodies like the Moon and Titan.
+The SCC, coupled with the drop tower, provides a valuable tool for understanding the behavior of regolith materials
+and their implications for future space exploration missions.
+I.
+INTRODUCTION AND BACKGROUND
+Five decades of solar system exploration have taught us that
+most planetary surfaces are covered in various types of gran-
+ular materials, so called regolith1,2. Ever since the first land-
+ings on the Moon in the 60s, we have also learned that inter-
+acting with this regolith is no easy task. Indeed, astronauts
+identified lunar dust as a key issue in the safe operation of
+hardware and manned activities at the surface of the Moon3.
+On other bodies, dust is also a constant challenge for robotic
+exploration. Not only is dust interfering with nominal oper-
+ations, like experienced by the InSight rover4 where covered
+solar panels were a recurring issue, but the sometimes surpris-
+ing properties of regolith in these exotic environments also
+interferes with science activities, such as drilling. The Heat
+Flow and Physical Properties Package probe (mole) on the In-
+Sight rover on Mars required all the ingenuity of the ground
+operations team to be able to be placed underground: initially
+foreseen as a drill, the granular properties of the martian soil
+did not provide necessary friction for the mole to penetrate
+it, causing the mole to bounce around and form a wide pit
+around itself rather than dig deeper. Even after implement-
+ing a workaround and achieving an underground placement of
+the instrument, the regolith ended up pushing the mole back
+out after a few days5. Such issues are a clear indication that
+regolith behaves differently than soil on Earth.
+Now that the Artemis program plans a long-term return of
+robotic and human activities at the surface of the Moon6, there
+is an increased interest in understanding the properties of re-
+golith in relevant environments. The scientific community is
+responding by providing new tools for advancing our under-
+standing of granular material, such as simulants for various
+types of regoliths7,8 as well as ground facilities for testing in-
+strumentation and rover hardware in relevant environments9.
+While the intensified lunar exploration is driving a lot of activ-
+ity, understanding regolith behavior is also of great relevance
+for the exploration of other solar system bodies, such as Ti-
+tan with the upcoming Dragonfly mission10; small rubble pile
+asteroids with the recent Hayabusa211, OSIRIS-REx12, and
+DART missions13; and the recently-launched Hera mission14,
+which will study how the DART impact affected the Didymos
+system15. All of these spacecraft have, or will, interact with
+the surface regolith of their target, which makes pursuing a
+better understanding of regolith of key relevance to space ex-
+ploration.
+With this in mind, we have focused some of our efforts on
+measuring the strength of granular materials in low-gravity
+environments. We targeted both microgravity for the study of
+small rubble pile asteroids, such as Ryugu16 and Bennu17, and
+partial gravity, for simulating the surfaces of the Moon (0.16g,
+g being the acceleration at the surface of the Earth) and Ti-
+tan (0.14g) among others. We were particularly interested in
+FIG. 1: Strength parameters on the Mohr-Coulomb diagram.
+The shear yield is recorded for varying normal stresses and a
+linear fit to the data (black line) allows to determine the
+material’s bulk cohesion, angle of internal friction, and
+tensile strength.
+arXiv:2411.11571v1  [astro-ph.EP]  18 Nov 2024
+
+Measuring Regolith Strength in Reduced Gravity Environments in the Laboratory
+2
+FIG. 2: Isometric CAD Model of the SCC unit, showing: S-
+Shear Actuator, C- Compression Actuator, U- Upper Shear
+Box, L- Lower Shear Box, Electronics Unit not shown
+shear and compression strengths of regolith simulant materi-
+als in these extraterrestrial acceleration environments, as this
+allows for the study of various granular phenomena in the so-
+lar system. Examples include the resistance to deformation
+and disruption in rotating rubble pile asteroids18; the response
+to impacts and seismic shaking on small bodies and moons19;
+the local rheology and thus topography of asteroid and moon
+surfaces20; the challenges and possibilities for construction on
+the Moon21; and more.
+The Shear and Compression Cell (SCC) design presented in
+this paper allows for the following measurements:
+• Young’s modulus of the material. By inserting a top
+plate into the sample, we are measuring its force re-
+sponse.
+We are thus producing a stress-strain curve
+that allows for the extraction of the material’s Young
+modulus22.
+• Angle of internal friction (AIF). Using the cell’s com-
+pression feature, we are able to apply a specific nor-
+mal stress to the sample. By repeatedly measuring the
+shear yield of the sample for various normal stresses,
+we can produce a Mohr-Coulomb diagram and its asso-
+ciated linear fit23. The slope of this linear fit provides
+the material’s AIF (Figure 1).
+• Bulk cohesion. In the Mohr-Coulomb diagram, the in-
+tersection of the linear fit with the zero normal stress
+axis provides the bulk cohesion of the material23.
+• Tensile strength. In the Mohr-Coulomb diagram, the in-
+tersection of the linear fit with the zero shear yield stress
+axis provides the tensile strength of the material23.
+In order to perform our measurements in reduced or micro-
+gravity, we built a drop tower with two interchangeable con-
+figurations. The tower top plate for the reduced gravity con-
+figuration included a breaking motor, which spooled a string
+FIG. 3: Picture of the completed SCC, showing S- Shear
+Actuator, C- Compression Actuator, E- Electronics Unit, M-
+Electromagnet Plate.
+attached to the SCC. This motor introduced a chosen acceler-
+ation on the dropping SCC, for example 1.35 m/s2 or 0.14g to
+simulate Titan’s surface. For accommodating the SCC to this
+tower configuration, the cell’s top plate was outfitted with a
+hook where the string was attached. In the microgravity tower
+configuration, the top plate had an electromagnet attached to
+its lower side, which, when turned on, retained a steel plate
+affixed to the top plate of the SCC. Upon release of the elec-
+tromagnet, the SCC entered free-fall, thus microgravity. For
+studying the behavior of the regolith in a gas-free environ-
+ment, and in particular in order to reduce the influence of air
+humidity on grain interactions, the microgravity drop tower
+was designed to be fitted into a vacuum chamber.
+In Section II and III, we describe the details of the SCC and
+the drop tower configurations, respectively. In Section IV,
+we provide details on how we calibrate our setup and pro-
+cess data. In Section V, we describe the measurements we
+obtained with this setup. Finally, we summarize and conclude
+in Section VI.
+II.
+INSTRUMENT DESCRIPTION
+A.
+Shear and Compression Cell (SCC)
+The SCC Test unit is composed of three major moving parts
+in a test cell consisting of the upper and lower shear boxes
+and the compression plate (Figures 2, 3. A vertically oriented
+linear actuator is used to compress regolith material loaded in
+the cell and a horizontally oriented linear actuator moves the
+lower shear box with respect to the upper shear box, apply-
+ing a shear force to the loaded regolith material. Two strain
+gauge type of load cells are installed on each actuator to mea-
+sure the vertical compression force and the horizontal shear
+force.
+The load cells include onboard signal conditioning
+and temperature compensation, and output their data in en-
+
+Measuring Regolith Strength in Reduced Gravity Environments in the Laboratory
+3
+FIG. 4: SCC electronics system block diagram.
+gineering units. The load cells are installed in floating mounts
+that preclude load paths that are not in the shear or compres-
+sion planes. The shear boxes are connected via a low friction
+bearing which allows close tolerances between the upper and
+lower shear boxes to help mitigate leakage of regolith during
+compression/shear events. The spacing between the upper and
+lower shear boxes is adjustable.
+The bottom and top of the shear cell are easily removable to
+load and unload the material under test and to reset the ma-
+terial state following a compression/shear cycle. The test cell
+holds approximately 800 cm3 of material, however spacers
+were designed to allow shearing with less material if desired.
+The test cell is compatible with several different drop tower
+configurations which are discussed in detail below.
+B.
+SCC Controller Electronics
+The test cell controller is based on a high speed microcon-
+troller that orchestrates the various input/output parameters
+including: the shear and compression actuator commands, the
+load cells, an inertial measurement unit (IMU), actuator abso-
+lute positions and time (Figure 4). The processor formats the
+data for transmission over a wireless 2.4 GHz Bluetooth link.
+The microcontroller runs at a 600 MHz clock speed and is de-
+signed to process all of the sensor data: the load cell serial
+data, analog actuator position A/D channels and the IMU at
+50 samples per second, and then stream the data over a wire-
+less link to the data acquisition computer (usually a laptop).
+A 2600 mAh lithium ion battery can provide up to 20 h of
+operation using the test cell low power mode. Thanks to the
+wireless data link and battery power, the test cell is totally self
+contained and has no external wiring requirements, such as
+not to introduce any torques on the dropping SCC and pre-
+serve the quality of the acceleration environment. The soft-
+ware interface is designed to allow remote calibration and op-
+eration and support such features as realignment of the IMU
+just prior to a drop, reboot of the control processor, entering
+and leaving low power mode, and independent control of the
+shear and compression actuators.
+The compression and shear load cells utilize a Wheatstone
+FIG. 5: Screen shot of the SCC control interface.
+bridge sensor element and integrated processing to calculate
+the force normal to the sensor in grams - these sensors have in-
+tegrated calibration and temperature compensation. The data
+is transmitted out of the sensor on a synchronous serial in-
+terface and read by the microcontroller. The actuator control
+is accomplished in a separate circuit board that implements
+a typical PID controller, where the PID gains are adjusted to
+provided a critically damped response with minimal overshoot
+when the actuator is commanded. A linear, resistive poten-
+tiometer outputs an analog voltage that provides feedback to
+the PID controller as well as an indication of the achieved ac-
+tuator position and this signal is read by A/D converters and
+converted to measurements in millimeters. The IMU provides
+sensing of XYZ acceleration in units of g, and the test cell
+orientation pitch, roll, and yaw rotation angles in units of de-
+grees. A real-time clock can be remotely set from the data ac-
+quisition computer and provides highly accurate time tags for
+the streaming 50 Hz data elements. The test cell has the ability
+to be put into a lower power "standby" mode to allow for the
+several hours necessary to pump down the vacuum chamber.
+When the vacuum chamber has reached its target pressure the
+test cell is brought out of lower power mode and ready for a
+drop.
+C.
+Data Collection
+Data Collection is handled by a GUI based controller devel-
+oped exclusively in Python (Figure 5). The controller receives
+shear cell data via the 2.4 GHz Bluetooth connection, raw data
+is then parsed and formatted, and primary cell metrics such as
+compression/shear forces, as well as IMU data are displayed
+in real-time through a graphical display. A key point for each
+shear measurement is to ensure the shear yield occurs dur-
+ing reduced gravity/freefall. Therefore there are several ad-
+justable parameters to ensure the correct timing of the mea-
+surement. The primary of these parameters is a timing factor
+within the drop logic loop, which communicates to the con-
+troller when to begin shearing. Due to the shorter nature of the
+microgravity drop tower, this moment timing is slightly before
+the moment when the electromagnet relay is triggered to re-
+
+Measuring Regolith Strength in Reduced Gravity Environments in the Laboratory
+4
+lease the drop. We have also experimented with utilizing the
+IMU’s accelerometer to sense when a fall is initiated. How-
+ever, this method does not allow enough time for the sample
+to have a complete shear within the height of the micrograv-
+ity tower. For the reduced gravity drop tower, this moment
+timing can be comfortably after the electromagnetic relay is
+triggered. In both cases, the instant a drop is triggered, the
+program splices into the Bluetooth stream and routes it to a
+separate list. This setup does not require physically retrieving
+data from the SCC, since all data is wirelessly transferred to
+the acquisition computer. Once the drop routine is complete,
+the final calculations are performed and the data is exported
+into a spreadsheet.
+III.
+DROP TOWER CONFIGURATIONS
+In the following, we describe the drop tower configurations we
+designed for micro- and reduced gravity measurements with
+our SCC. The microgravity setup is outfitted with telescopic
+legs, extending it from 0.6 m to 0.9 m and allowing it to be
+installed into a vacuum chamber. The reduced gravity setup is
+1.8 m high. It went through a design iteration for providing the
+desired acceleration environment, first using a counterweight,
+then a breaking motor.
+A.
+Reduced Gravity Tower
+The first design tested for our reduced gravity tower was based
+on a classic Atwood machine with counterweight on a pulley
+calculated to simulate gravity on the Saturn’s moon Titan. An
+electromagnet was used to hold the counterweight and elec-
+tronically release the test cell drop under command of the soft-
+ware. Putting the drop event under software control enables
+optimization of the shear and compression events timing rela-
+tive to the desired test g-forces.
+The second tower design replaced the counterweight with an
+adjustable DC motor which enables precise digital control of
+the drop g-forces. The motor can be adjusted to freewheel
+during the drop or selectively add a torque to slow the test cell
+down, this is done by a closed loop using the inertial measure-
+ment unit (IMU) to provide a real time measurement of the
+g forces being experienced by the test cell. The other benefit
+of this method is that it is invariant to the amount and mass
+density of the regolith simulant loaded into the test cell. In the
+Atwood tower design the mass of the samples under test in
+the cell had to be accounted for when calculating the required
+counterweight mass needed to achieve the target gravity dur-
+ing the drop.
+With a total height of 1.8 m, this reduced gravity drop tower
+provides 0.48 s at 0.14g (Titan), and 0.49 s at 0.16g (Moon).
+Since this tower’s intent is currently mostly for studies of Ti-
+tan regolith, it was not designed to fit into our vacuum cham-
+ber.
+Future uses for studies on lunar regolith will require
+vacuum conditions. This can be achieved by replacing the
+FIG. 6: Picture of the SCC at the bottom of the microgravity
+drop tower outside of the vacuum chamber. There, the
+telescopic tower legs are retracted all the way.
+tower’s legs with telescopic ones, as done for the micrograv-
+ity tower.
+B.
+Microgravity Tower
+The microgravity tower employs a more compact design (Fig-
+ure 6). It fits into a vacuum chamber, which allows the elim-
+ination of air flow and humidity effects on the simulant be-
+havior. The tower integrates the same electromagnetic release
+system as the reduced gravity system, but forgoing any grav-
+ity mitigation systems. The tower itself consists of four linear
+actuators which allow for precise control of the towers height.
+This primarily ensures the tower can both fit within the di-
+mensions of a vacuum chamber, while also maximizing the
+height and therefore drop distance. An aluminum plate acts
+as a hub for the actuators and the 3D printed electromagnet
+housing. The electromagnet is actuated via a micro-controlled
+relay exterior of the vacuum chamber, wired to its control box
+via feedthrough flanges.
+With a total height of 0.9 m, this tower allows for 0.28 s drops
+in microgravity.
+IV.
+DATA PROCESSING AND CALIBRATION
+A.
+Data Processing
+Data Processing is handled both in the back-end of the GUI
+controller (see Section II C, and manually via separate python
+scripts. While these back-end calculations provide the initial
+shear stress and compression values, additional python scripts
+
+Measuring Regolith Strength in Reduced Gravity Environments in the Laboratory
+5
+are responsible for shear yield identification and data visual-
+ization. For shear yield identification, two methods are em-
+ployed. The first method attempts to use the second deriva-
+tive of the slope to find the point with the most negative
+rate of change.
+This method is completely automated but
+does not always accurately identify the location of the sam-
+ple yield on the shear stress-time curve. After each attempt,
+the shear stress-time curve is shown to the user for verifica-
+tion of the correct identification of the sample yield. In the
+cases where this method fails to accurately detect the yield,
+the second method provides a way of manually selecting the
+yield via user input. On the graph of the shear stress-time pro-
+file, the user can interactively select the yield point (Figure 7).
+The yield points identified by either method are stored into a
+spreadsheet along with the normal force applied.
+This spreadsheet is used to produce a cumulative "Shear Yield
+vs Normal Force" scatter plot using a separate script. This
+script then allows for the extraction of the material’s angle of
+internal friction, bulk cohesion, and tensile strength by fitting
+a linear regression to the yield points.
+B.
+Calibration
+During installation of the SCC onto the drop tower, the load
+cell calibration is verified by using mass standards to apply a
+static load to both the compression and shear sensors. If re-
+quired, a linear correction can be applied (slope and offset)
+to refine the the load cell calibration accuracy, and these pa-
+rameters saved in the controller’s non-volatile memory. The
+actuator travel sensors are also checked using a micrometer
+to validate the accuracy of the displacement data. The IMU,
+that measures the XYZ acceleration and pitch, roll, yaw atti-
+tude, automatically calibrates itself to the local gravity vector
+at SCC power up and can be commanded to re-calibrate by the
+operator at any time, for instance, just prior to a drop event.
+The IMU utilized in the SCC will exhibit sensor drift over time
+(typical behavior for a stationary IMU) and calibrating it just
+prior to a drop will zero out the drift - this is absolutely nec-
+essary for vacuum chamber operations where the drop event
+will happen several hours after power up while the chamber is
+being pumped down to a vacuum.
+V.
+MEASUREMENTS OF SIMULATED REGOLITH
+A.
+Operational Procedure
+The SCC is designed for simple, reliable, and efficient opera-
+tion and collection of data. The regolith under test is loaded
+into the cell with the removal of four fasteners, and while the
+cell can hold up to 800 cm3 of material, we also manufactured
+spacers which can be installed as needed to lower the quantity
+of material required (useful for expensive or hard to obtain
+simulated regoliths). Once the cell is loaded with material
+a single switch powers the SCC up and the control computer
+connects up through the wireless data link. The SCC stores no
+FIG. 7: Logical flow diagram of the sample shear yield
+identification procedure within the data processing software.
+data internally which eliminates the need to access the elec-
+tronics for pulling memory cards/flash storage media. Once
+the cell is loaded with material, the device can be attached to
+the drop tower and prepared for a drop. If the drop is occur-
+ring in a vacuum chamber, the SCC is turned on and put into
+low power mode during the evacuation of the chamber. Once
+a drop is commanded and shear/compression data has been
+collected, the cell needs to be reset for the next measurement.
+Resetting the cell requires commanding the compression and
+shear actuators back to their zero starting positions. The cell
+is then opened using the four top fasteners and the material
+is mechanically reset. This is done by either stirring it thor-
+oughly or pouring it out and back into the cell in order to break
+
+Measuring Regolith Strength in Reduced Gravity Environments in the Laboratory
+6
+up any residual stresses or compaction induced by the previ-
+ous measurement. Once this is done, the cell is closed again
+and ready for another measurement.
+A typical, non-vacuum chamber, reset cycle time is 5 minutes,
+enabling collection of 12 events in an hour or almost 100 data
+points in 8 hours. There is some small amount of leakage
+of material that occurs during a shear measurement, which
+is related to the material grain size. Very fine materials will
+exhibit a higher leakage rate than larger grained materials. If
+a large number of trials is being run, more material can be
+added during a cell reset if needed.
+A measurement in vacuum is limited by the duration of the
+pumping, typically 1.5 h to reach pressures < 50 mTorr.
+This allows us to collect approximately 4 data points per
+day.
+B.
+Shear Measurement
+The primary measurements of interest are shear stress over
+time, which will display the shear yield of the sample (Fig-
+ure 8), as well as the associated compressive strain. These
+quantities are calculated from the raw force and displacement
+data upon drop completion. The stress (σ) is defined as the
+force per unit area.
+σ = Force
+Area
+(1)
+The force measurements are provided by the SCC’s load cells,
+with the area being the measured cross-sectional area of the
+shear cell. For shear measurements, the user enters the de-
+sired normal force to be applied to the sample during shearing
+into the system. The compression actuator then applies the
+specified normal force to the sample, and after a brief delay
+to allow the force to normalize, the shear actuator shears the
+sample. Both actuators then go back to their initial position,
+and the data is exported.
+FIG. 8: Example of a shear stress-time curve recorded with
+the SCC in ambient pressure. The sample was composed of
+Fine grained simulant. Sample yield is marked by a red cross
+and detected at 3499.15 Pa.
+C.
+Compression Measurement
+The strain (ϵ) is defined as the amount of deformation (δl)
+experienced by the body in the direction of force applied, di-
+vided by the initial dimensions of the body (L):
+ϵ = δl
+L
+(2)
+The initial length L is taken as the actuator displacement the
+the very moment the pressure plate contacts the simulant or
+where the compression force starts building. The amount of
+deformation δl is taken to be the actuator displacement at peak
+compression. The stress-strain curve during insertion of the
+top plate into the sample allows to calculate the Young modu-
+lus of the sample material (Figure 9).
+For these measurements, a specific normal compression force,
+or range of forces can be entered into the controller. Data
+recording begins briefly before the compression actuator ini-
+tiates, after which, logic within the controller analyzes the
+instantaneous compression force and increments the actuator
+position until the specified force is achieved.
+FIG. 9: Example of a compression stress-strain curve mea-
+sured with the SCC in ambient pressure. The sample was
+composed of Fine Grained simulant. A fit to this curve pro-
+vides a Young Modulus of 0.258 MPa.
+VI.
+SUMMARY AND CONCLUSION
+In this paper, we have presented a measurement device that
+allows us to determine the shear and compression strength of
+granular material samples at various levels of ambient gravity.
+This device is composed of a classical shear cell, which has
+been automated for remotely imposing a specific normal stress
+and shear rate, and which has been adapted for use in low-g
+and micro-g drop towers in the laboratory.
+
+Measuring Regolith Strength in Reduced Gravity Environments in the Laboratory
+7
+We find that this shear and compression cell was able to de-
+tect material yield in shear, as well as compression response
+profiles, during drop tower falls. This will allow us to study
+granular material strength in acceleration environments rele-
+vant to the surfaces of various planetary bodies in the solar
+system, such as the Moon, Titan, but also small rubble pile
+asteroids, such as Ryugu and Bennu.
+Ideas for future improvements include increasing the speed
+of the compression and shear actuators to enable using
+shorter drop towers and further miniaturization of the elec-
+tronics/battery into an assembly that could be easily removed
+to facilitate cryogenic cool down of the SCC without potential
+damage to the lithium battery and stressing the commercial
+electronic components.
+VII.
+CONFLICT OF INTEREST STATEMENT
+The authors have no conflicts to disclose.
+VIII.
+AUTHORS CONTRIBUTIONS
+• C. Duffey: Methodology, Investigation, Software, For-
+mal Analysis, Visualization, Writing - Original Draft,
+Writing - Review & Editing
+• M. Lea: Methodology, Investigation, Software, Data
+Curation, Formal Analysis, Visualization, Writing - Re-
+view & Editing
+• J. Brisset:
+Conceptualization, Methodology, Formal
+Analysis, Supervision, Funding Acquisition, Project
+Administration, Writing - Review & Editing
+IX.
+DATA AVAILABILITY STATEMENT
+The data that supports the findings in this paper is available
+from the authors upon reasonable request
+X.
+ACKNOWLEDGMENTS
+This
+work
+acknowledges
+funding
+from
+the
+NSF
+AAG grant 1830609 and by the NASA CDAP grant
+80NSSC21K0528.
+1K. R. Housen and L. L. Wilkening, “Regoliths on small bodies in the so-
+lar system,” In: Annual review of earth and planetary sciences. Volume
+10.(A82-35776 17-88) Palo Alto, CA, Annual Reviews, Inc., 1982, p. 355-
+376. 10, 355–376 (1982).
+2D. S. McKay, G. Heiken, A. Basu, G. Blanford, S. Simon, R. Reedy, B. M.
+French, and J. Papike, “The lunar regolith,” Lunar sourcebook 567, 285–
+356 (1991).
+3J. R. Gaier, “The effects of lunar dust on eva systems during the apollo
+missions,” Tech. Rep. (2007).
+4R. D. Lorenz, M. T. Lemmon, and J. Maki, “First mars year of observa-
+tions with the insight solar arrays: Winds, dust devil shadows, and dust
+accumulation,” Icarus 364, 114468 (2021).
+5T. Spohn, T. L. Hudson, L. Witte, T. Wippermann, L. Wisniewski,
+B. Kedziora, C. Vrettos, R. D. Lorenz, M. Golombek, R. Lichtenheldt,
+et al., “The insight-hp3 mole on mars: Lessons learned from attempts to
+penetrate to depth in the martian soil,” Advances in Space Research 69,
+3140–3163 (2022).
+6B. Bailey, J. Bleacher, S. Lawrence, E. Mahoney, and J. A. Robinson, “The
+artemis program: Enabling human exploration of the moon,” The Impact of
+Lunar Dust on Human Exploration (2020).
+7L. A. Taylor, C. M. Pieters, and D. Britt, “Evaluations of lunar regolith
+simulants,” Planetary and Space Science 126, 1–7 (2016).
+8J. M. Long-Fox and D. T. Britt, “Characterization of planetary regolith sim-
+ulants for the research and development of space resource technologies,”
+Frontiers in Space Technologies 4, 1255535 (2023).
+9L. Weber, P. Easter, M. Conroy, A. Metke, and D. Britt, “Developing a
+large-scale lunar regolith test bin with gravity offload capabilities,” LPI
+Contributions 2806, 1217 (2023).
+10J. W. Barnes, E. P. Turtle, M. G. Trainer, R. D. Lorenz, S. M. MacKenzie,
+W. B. Brinckerhoff, M. L. Cable, C. M. Ernst, C. Freissinet, K. P. Hand,
+et al., “Science goals and objectives for the dragonfly titan rotorcraft relo-
+catable lander,” The Planetary Science Journal 2, 130 (2021).
+11S.-i. Watanabe, Y. Tsuda, M. Yoshikawa, S. Tanaka, T. Saiki,
+and
+S. Nakazawa, “Hayabusa2 mission overview,” Space Science Reviews 208,
+3–16 (2017).
+12D.
+Lauretta,
+S.
+Balram-Knutson,
+E.
+Beshore,
+W.
+Boynton,
+C. Drouet d’Aubigny, D. DellaGiustina, H. Enos, D. Golish, C. Her-
+genrother, E. Howell, et al., “Osiris-rex: sample return from asteroid
+(101955) bennu,” Space Science Reviews 212, 925–984 (2017).
+13A. S. Rivkin, N. L. Chabot, A. M. Stickle, C. A. Thomas, D. C. Richard-
+son, O. Barnouin, E. G. Fahnestock, C. M. Ernst, A. F. Cheng, S. Chesley,
+et al., “The double asteroid redirection test (dart): planetary defense inves-
+tigations and requirements,” The Planetary Science Journal 2, 173 (2021).
+14P. Michel, M. Küppers, A. C. Bagatin, B. Carry, S. Charnoz, J. De Leon,
+A. Fitzsimmons, P. Gordo, S. F. Green, A. Hérique, et al., “The esa hera
+mission: detailed characterization of the dart impact outcome and of the
+binary asteroid (65803) didymos,” The planetary science journal 3, 160
+(2022).
+15Z.-Y. Lin, J.-B. Vincent, and W.-H. Ip, “Physical properties of the didymos
+system before and after the dart impact,” Astronomy & Astrophysics 676,
+A116 (2023).
+16T. Michikami, C. Honda, H. Miyamoto, M. Hirabayashi, A. Hagermann,
+T. Irie, K. Nomura, C. M. Ernst, M. Kawamura, K. Sugimoto, et al., “Boul-
+der size and shape distributions on asteroid ryugu,” Icarus 331, 179–191
+(2019).
+17K. Walsh, E. Jawin, R.-L. Ballouz, O. Barnouin, E. Bierhaus, H. Con-
+nolly Jr, J. Molaro, T. J. McCoy, M. Delbo’, C. Hartzell, et al., “Craters,
+boulders and regolith of (101955) bennu indicative of an old and dynamic
+surface,” Nature Geoscience 12, 242–246 (2019).
+18K. J. Walsh, “Rubble pile asteroids,” Annual Review of Astronomy and
+Astrophysics 56, 593–624 (2018).
+19S.-D. Raducan, M. Jutzi, Y. Zhang, J. Ormö, and P. Michel, “Reshaping
+and ejection processes on rubble-pile asteroids from impacts,” Astronomy
+& Astrophysics 665, L10 (2022).
+20D. Polishook and O. Aharonson, “Surface slopes of asteroid pairs as indi-
+cators of mechanical properties and cohesion,” Icarus 336, 113415 (2020).
+21S. Lim, V. L. Prabhu, M. Anand,
+and L. A. Taylor, “Extra-terrestrial
+construction processes–advancements, opportunities and challenges,” Ad-
+vances in Space Research 60, 1413–1429 (2017).
+22J.-L. Briaud, Geotechnical engineering: unsaturated and saturated soils
+(John Wiley & Sons, 2023).
+23N. W. McLeod, “The mohr diagram and coulomb equation,” in Highway
+Research Board Proceedings, Vol. 30 (1951).

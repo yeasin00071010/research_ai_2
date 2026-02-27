@@ -1,0 +1,231 @@
+Classical gravity cannot mediate entanglement
+Chiara Marletto1, Jonathan Oppenheim2, Vlatko Vedral1, and Elizabeth
+Wilson2
+1Clarendon Laboratory, University of Oxford, Parks Road, Oxford OX1 3PU,
+United Kingdom
+2Department of Physics and Astronomy, University College London, Gower
+Street, London WC1E 6BT, United Kingdom
+In Nature, 646, 813 (2025), Aziz and Howl claim that classical (un-
+quantised) gravity produces entanglement. We show that their model
+does not produce entanglement. Even if the model produced entan-
+glement, it would be mediated by the quantised matter interaction,
+and not gravity. Hence entanglement mediated by gravity remains an
+unambiguous witness of gravity’s quantum features.
+Two recent proposals to detect quantum effects in gravity1;2 use the so-
+called Gravitationally Mediated Entanglement (GME) between two massive
+probes to witness non-classical features in gravity. The proposals are based
+on the fact that if gravity can mediate entanglement between two quantum
+systems then it must itself have non-classical features,2–4. The paper by Aziz
+and Howl (AH)5 presents a supposed counterexample – a Hamiltonian Hint
+(Eq. 4 in the AH paper5) which is claimed to be capable of ‘producing’ en-
+tanglement between two masses in superposition. The claim is incorrect and
+arises from an inconsistent coupling of the matter propagator, as well as from
+a necessary but insufficient criterion for what constitutes being “responsible”
+for entanglement.
+The interaction Hamiltonian between the classical Newtonian potential
+Φ and the quantum scalar field ˆϕ cannot generate entanglement as predicted
+in the article, because in the non-relativistic limit it acts as the sum of terms
+Hint ≈V1 +V2 on particle one and two, while in the subspace spanned by the
+states which form the initial superposition, the authors require the matter
+Hamiltonian to act as the sum ˆH0 ≈ˆH1 + ˆH2 and therefore, the two taken
+together can only generate product unitaries which don’t entangle.
+1
+arXiv:2511.07348v1  [quant-ph]  10 Nov 2025
+
+That Hint ≈V1 + V2, follows because the interaction term which leads
+to a direct coupling of the two masses
+Φ
+c2(∇ˆϕ)2 is too small in the non-
+relativistic limit and is dropped in the actual calculation, leaving the ultra-
+local Hamiltonian, Eq. 41 of the Supplementary Information5. Recall that
+an ultra-local Hamiltonian is one whose density depends only on local field
+operators and not derivatives and therefore can be written as Hint ≈V1 +V2.
+The authors acknowledge this in the Discussion section of the Supplementary
+Information, but claim that it is the propagator in the quantum field ˆH0 that
+contributes to the entanglement generating amplitude.
+But adding the quantum Hamiltonian will not result in entanglement
+being produced either, because ˆH0 ≈ˆH1 + ˆH2. This follows because the
+initial state of the separated particles is required to be in a product eigenstate
+of ˆH0 (even though ˆH0’s eigenstates are delocalised momentum states). As
+the authors emphasise in the Supplementary Discussion, they require that
+ˆH0 by itself produce only a global phase when acting on any of the states in
+the initial superposition |N⟩1i⊗|N⟩2j, (their Eq. 24) and therefore the initial
+product state |ψ(0)⟩= (|N⟩1L+|N⟩1R)⊗(|N⟩2L+|N⟩2R)/2 is an approximate
+eigenstate of ˆH0. So in the subspace spanned by the states that form the
+superposition, over the lifetime of the experiment ˆH0 must also be a sum of
+terms ˆH0 ≈ˆH1+ ˆH2 acting on each particle. This is crucial for AH’s argument
+that gravity is “responsible” for the entanglement, because their criterion is
+that ˆH0 alone cannot create it. However, either ˆH0 does not directly couple
+the two particles when acting on the initial state, in which case it gives rise
+to a product unitary; or it directly couples the two particles, in which case
+it alone will generate the entanglement, and no product eigenstate exists. It
+is not possible to have it both ways. Since ˆH0 and Hint are ultra-local in the
+subspace of the initial superposition, they lead to a product unitary when
+exponentiated and cannot produce entanglement.
+How is the entanglement then obtained? By inconsistently dropping the
+momentum term (∇ˆϕ)2 in ˆH0 which propagates quantum information from
+particle 1 to particle 2. In Eq. 23, they drop the term, to obtain a time-
+dependent phase which only depends on the particle’s mass, and not on x
+and k. This is required in order that ˆH0 not directly couple the two particles
+via the quantum field. But then when computing the propagator between
+the two particles, Eq. 63, it re-appears as k2 in the denominator. Then when
+computing the amplitude via Eq. 66, they mix both the full propagator of
+Eq 63 and the ultra-local term from Eq. 23, and then integrate over all time
+(rather than just the time of the experiment) to obtain a 1/|x −y| interac-
+2
+
+tion. That this is unphysical, can be seen from the fact that the propagator
+acquires a momentum given by the mass, but in the non-relativistic limit,
+this cannot come from either the particles (which are at rest), or the grav-
+itational potential (which is stationary). Using the correct non-relativistic
+propagator instead gives a term proportional to δ(x −y) and the amplitude
+for the process is zero whenever the wavepackets of the two particles are not
+overlapping.
+We can now speculate about what the effect sought by AH could be.
+The propagator that AH hoped to trigger was that corresponding to the
+quantum matter field ˆϕ of ˆH0.
+In this case, gravity would, at best be a
+classical parameter modulating a direct interaction between matter terms.
+Direct matter-matter interactions are screened or suppressed in the original
+GME protocols1;2. Indeed one can always engineer models where a classi-
+cal field manipulates interacting quantum systems into becoming entangled.
+This happens whenever an experimentalist — modelled classically — turns
+on a laser to generate entanglement, or when a classical clock triggers an
+interaction that harvests entanglement from the vacuum6. In such cases, the
+classical system does not mediate the entanglement.
+Even if the mechanism proposed by AH had worked, it would have been
+of this type: entanglement mediated by quantum matter triggered by a clas-
+sical perturbation, not gravitationally mediated entanglement. Indeed AH
+are essentially doing quantum field theory in a fixed external classical field.
+The criterion AH use to claim that gravity is “responsible” — that ˆH0 alone
+does not produce entanglement until Hint is “switched on” — is therefore
+clearly insufficient as it fails to distinguish their mechanism from any stan-
+dard quantum interaction that is merely initiated by a classical system. We
+rectify their criterion in7.
+There, we also correct some misconceptions which have been amplified by
+the debate generated by this article. For example, the question of whether the
+“classical Newtonian interaction” can generate entanglement is an ambiguous
+one, which explains why it is so contested. When it arises from a classical
+theory of gravity it cannot generate entanglement. (See also8;9). Note also
+that a truncation in the perturbative expansion can lead to the appearance
+of entanglement when there is none. While this is not the same interaction
+found by AH, a simple example will illustrate the point. Consider a product
+unitary U = U1 ⊗U2, where Ui acts on qubit i. As a product unitary, U
+cannot generate entanglement, as it maps product states to product states:
+U|00⟩= (c|0⟩+ s|1⟩)(c|0⟩+ s|1⟩), with c = cos η and s = sin η. For small
+3
+
+η, we can expand c and s in Taylor series. At the second order in η, the
+state is still a product state; while at the fourth order it is entangled. So if
+we consider only specific terms of the expansion U appears as an entangling
+operation, while overall it is not.
+Finally, AH often state that the theorems about non-classicality GME
+witnesses rely on assumptions rooted in ‘standard quantum mechanics’, rather
+than the field theory calculations they perform. This too is false, in that the
+theorems do not need to assume quantum theory’s formalism or structure,
+only general information-theoretic axioms that are satisfied by all funda-
+mental theories. In fact, the most general consistent form of quantum fields
+interacting with classical fields has been derived10–12, and explicitly shown to
+not generate entanglement via the classical field13. The mean field approach
+used in AH, while not mathematically consistent in the regime under consid-
+eration, has also been explicitly shown by Di´osi to not generate entanglement
+when exactly solved14.
+In conclusion: the model proposed by AH, under their assumptions, can-
+not create entanglement. Models where quantum matter degrees of freedom
+interact directly can (obviously) lead to entanglement.
+Moreover, any c-
+numbered field (including classical gravity) that modulates the interaction
+does not mediate the entanglement. Detecting GME therefore remains an
+unambiguous witness of quantum effects in gravity.
+Nonetheless, Aziz and Howl, and Weller-Davies in his commentary15, are
+right to stress the importance of understanding all possible routes by which
+two masses could become entangled. Because, as emphasised in the original
+experimental proposals1;2, the fact that classical fields do not mediate en-
+tanglement does not preclude the generation of entanglement through other
+quantum mechanisms, including exotic ones such as via correlated environ-
+mental noise which appear in decoherence models16;17. However, such effects,
+while interesting, are expected to be quantitatively different, in comparison
+to the entanglement predicted in quantum theories of gravity. In either case,
+superpositions of massive particles remain as powerful quantum sensors to
+probe the quantum nature of spacetime.
+Acknowledgments: This research was made possible by the generous
+support of the Gordon and Betty Moore Foundation, the Eutopia Founda-
+tion, and the Conjecture Institute. We thank Zach Weller-Davies, Richard
+Howl, Aditya Iyer, Lajos Di´osi and Dan Carney for helpful discussions.
+4
+
+References
+[1] Bose, S. et al. Spin entanglement witness for quantum gravity. Phys.
+Rev. Lett. 119, 240401 (2017). URL https://link.aps.org/doi/10.
+1103/PhysRevLett.119.240401.
+[2] Marletto, C. & Vedral, V. Gravitationally induced entanglement be-
+tween two massive particles is sufficient evidence of quantum effects in
+gravity. Phys. Rev. Lett. 119, 240402 (2017). URL https://link.aps.
+org/doi/10.1103/PhysRevLett.119.240402.
+[3] Marletto, C. & Vedral, V. Quantum-information methods for quantum
+gravity laboratory-based tests. Rev. Mod. Phys. 97, 015006 (2025). URL
+https://link.aps.org/doi/10.1103/RevModPhys.97.015006.
+[4] Marletto, C. & Vedral, V. Witnessing nonclassicality beyond quantum
+theory. Phys. Rev. D 102, 086012 (2020). URL https://link.aps.
+org/doi/10.1103/PhysRevD.102.086012.
+[5] Aziz, J. & Howl, R.
+Classical theories of gravity produce entangle-
+ment.
+Nature 646, 813–817 (2025).
+URL http://dx.doi.org/10.
+1038/s41586-025-09595-7.
+[6] Reznik,
+B.
+Entanglement from the vacuum.
+Foundations of
+Physics 33, 167–176 (2003).
+URL http://dx.doi.org/10.1023/A:
+1022875910744.
+[7] Marletto, C., Oppenheim, J., Vedral, V. & Wilson, E. Classical gravity
+cannot mediate entanglement. Manuscript in preparation, 2025.
+[8] Marletto, C. & Vedral, V.
+Classical gravity cannot mediate entan-
+glement by local means (2025). URL https://arxiv.org/abs/2510.
+19969. 2510.19969.
+[9] Oppenheim,
+J.
+No,
+classical
+spacetime
+can’t
+produce
+en-
+tanglement (2025).
+URL https://superposer.substack.com/p/
+no-classical-spacetime-cant-produce. Accessed: 2025-11-06.
+[10] Oppenheim, J. A postquantum theory of classical gravity? Phys. Rev.
+X 13, 041040 (2023).
+URL https://link.aps.org/doi/10.1103/
+PhysRevX.13.041040.
+5
+
+[11] Oppenheim, J., Sparaciari, C., ˇSoda, B. & Weller-Davies, Z. The two
+classes of hybrid classical-quantum dynamics (2022). URL https://
+arxiv.org/abs/2203.01332. 2203.01332.
+[12] Layton, I., Oppenheim, J. & Weller-Davies, Z. A healthier semi-classical
+dynamics. Quantum 8, 1565 (2024). URL https://doi.org/10.22331/
+q-2024-12-16-1565. ArXiv:2208.11722v3.
+[13] Oppenheim, J. & Weller-Davies, Z. Covariant path integrals for quan-
+tum fields back-reacting on classical space-time (2025). URL https:
+//arxiv.org/abs/2302.07283. 2302.07283.
+[14] Di´osi, L. No, classical gravity does not entangle quantized matter fields
+(2025). URL https://arxiv.org/abs/2511.00852. 2511.00852.
+[15] Weller-Davies, Z.
+Is there a ‘smoking gun’ test for quantum grav-
+ity?
+Nature 646, 809–811 (2025). URL https://doi.org/10.1038/
+d41586-025-03132-2. News and Views.
+[16] Oppenheim, J. & Reznik, B. Fundamental destruction of information
+and conservation laws (2009).
+URL https://arxiv.org/abs/0902.
+2361. 0902.2361.
+[17] Trillo, D. & Navascu´es, M.
+Di´osi-penrose model of classical gravity
+predicts gravitationally induced entanglement. Physical Review D 111
+(2025). URL http://dx.doi.org/10.1103/PhysRevD.111.L121101.
+6

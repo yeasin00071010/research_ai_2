@@ -1,0 +1,15 @@
+{
+  "paper_title": "The role of double ionization on the generation of doubly charged ions in copper vacuum arcs",
+  "one_line": "A study investigates the impact of double ionization on copper vacuum arcs using a combined particle-in-cell/direct simulation Monte Carlo method.",
+  "problem": "Understanding the role of double ionization in the breakdown initiation of copper vacuum arcs.",
+  "method": "Proposed a direct simulation Monte Carlo (DSMC) scheme for double ionization, incorporated into a 2D particle-in-cell (PIC) method.",
+  "key_results": "Cathode erosion rate is about 40μg/C in arc burning regime, agreeing with experiments. Additional Cu2+ ions are generated near the cathode during breakdown initiation from the double ionization channel.",
+  "limitations": "Limitations not stated clearly",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly"
+  ],
+  "reliability_score": 62,
+  "kid_explanation": "This paper uses a computer model to study how copper vacuum arcs work. They found that an extra type of ion (Cu2+) forms near the cathode when double ionization happens during the arc's start-up. The amount of material eroded from the cathode in normal operation matches what has been measured in experiments.",
+  "status": "llm"
+}

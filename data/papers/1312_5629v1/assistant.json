@@ -1,0 +1,18 @@
+{
+  "paper_title": "On the microscopic mechanism of ion-extraction of a gridded ion propulsion thruster",
+  "one_line": "This paper provides a theoretical description of the microscopic mechanisms involved in ion extraction for ion thrusters, focusing on the Radio-frequency Ion Thruster (RIT).",
+  "problem": "Understanding the microscopic mechanisms behind ion extraction and thrust generation in ion propulsion thrusters.",
+  "method": "Theoretical analysis of particle behavior under electrical fields.",
+  "key_results": "A model for ion extraction and thrust generation in ion thrusters, applicable to all types using electrostatic fields.",
+  "limitations": "Not stated clearly",
+  "missing_info": [
+    "Data or experimental setup details are missing",
+    "Baselines or comparisons are missing",
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 30,
+  "kid_explanation": "This paper explains how a special kind of engine called an ion thruster works. It tells us about the tiny particles and electric fields that make the engine move. The information can help scientists understand more about these engines.",
+  "status": "llm"
+}

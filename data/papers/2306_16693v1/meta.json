@@ -1,0 +1,21 @@
+{
+  "rank": 5,
+  "score": 0.5737495422363281,
+  "paper_id": "2306_16693v1",
+  "title": "Kinetic Simulation of Ion Thruster Plume Neutralization in a Vacuum Chamber",
+  "published": "2023-06-29T05:31:08Z",
+  "pdf_url": "https://arxiv.org/pdf/2306.16693v1",
+  "arxiv_id": "http://arxiv.org/abs/2306.16693v1",
+  "authors": [
+    "Keita Nishii",
+    "Deborah Levin"
+  ],
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "summary": "The electrical environment of a ground vacuum testing chamber creates facility effects for gridded ion thrusters. For example, it is well known that the plume from the thruster generates current paths that are very different from what occurs in space, and the neutralization of this plume is also different. For reasons such as this, it is important to clarify how the experimental testing environment affects plasma flows, but understanding this effect solely through ground experiments is difficult. To that end, this study utilizes particle-in-cell and direct simulation Monte Carlo methods to simulate xenon beam ions and electrons emitted from a neutralizer. First, we compare simulations conducted within the chamber to those conducted in space, demonstrating that grounded chamber walls increase the electric potential and electron temperature. Next, we investigate the impact of the neutralizer's position and the background pressure on the plume in the vacuum chamber. We find that as the neutralizer position moves closer to the location of maximum potential, more electrons are extracted, resulting in increased neutralization of the plume. We also observe that high background pressure generates slow charge-exchange ions, creating ion sheaths on the side walls that alter ion current paths. Finally, we discuss how the potential at the thruster and neutralizer exits affects the plume. The relative potential of the neutralizer to the vacuum chamber wall is observed to significantly influence the behavior of the electrons, thereby altering the degree of plume neutralization. These findings are shown to be consistent with experimental results in the literature and demonstrate the promise of high-performance simulation.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

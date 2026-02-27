@@ -1,0 +1,667 @@
+Ionization potential depression model with the influence of neighboring ions for
+warm/hot and dense plasma
+Chensheng Wu1,2,a, Jiao Sun2,a, Qinghe Song1, Chunhua Zeng1, Xiang Gao2,⁎ , and Jun
+Yan2,†
+1 Faculty of Science, Kunming University of Science and Technology, Kunming
+650500, China and
+2 Institute for Applied Physics and Computational Mathematics, Beijing 100088,
+China
+aThese authors contributed equally to this work.
+⁎ gao_xiang@iapcm.ac.cn
+† yan_jun@iapcm.ac.cn
+Abstract
+For warm/hot and dense plasma (WDP), ionization potential depression (IPD)
+plays a crucial role in determining the ionization balance and understanding the
+resulting microscopic plasma properties. However, the applicability of the widely
+used IPD models is currently limited under WDP conditions, where the influence of
+neighboring ions on ionization potential depression (IPD) becomes nonnegligible.
+Neighboring ions can directly influence the screening potential around the target ion,
+which then changes the ionization potential. Furthermore, similar to solid-state
+systems, outer atomic orbitals expand into continuous energy bands due to the
+existence of neighboring ions, and electrons in these continuous bands can travel from
+target ion into neighboring ions and become delocalized. As a result, even for their
+total energy E<0, electrons excited into these continuous bands can be considered
+ionized, and the ionization conditions differ from those in isolated situations. In our
+previous work with an atomic-state-dependent screening model, we included the
+influence of temporarily recombined electron distributions due to inelastic collision
+processes between plasma electrons and ions, and evident contributions from these
+
+electrons to the screening potential were found under WDP conditions. We now
+further incorporate the direct contributions of neighboring ions to both screening
+potentials and ionization conditions. This extended framework reveals that the
+contribution from neighboring ions substantially influences IPD in WDP. The
+developed model demonstrates good agreement with experiments for Al, Mg, and Si
+plasmas with a wide range of 70–700 eV temperatures and 1–3 times the solid density
+as well as the hollow Al ions measured in the experiment. With lower computational
+costs and wider application range of plasma conditions, the developed model is
+expected to provide a promising tool to study the ionization balance and the atomic
+processes as well as the related radiation and particle transport properties for a wide
+range of WDP.
+Keywords: ionization potential depression; Warm and dense plasma; neighbouring ions effects;
+electron delocalization
+
+Introduction
+Warm/hot and dense plasma (WDP) widely exists in stars or giant planets[1, 2]
+and can be created in experiments with high-power lasers and Z pinches[3-11]. For
+atoms embedded in a dense plasma, the atomic parameters are significantly influenced
+by the plasma screening due to the complicated many-body interactions with the
+surrounding plasma[12-21]. Ionization potential depression (IPD) is one of the most
+important phenomena of plasma screening. In dense plasma, IPD can significantly
+alter the ionization balance[22-24] and further impact several important optical and
+thermodynamic properties of the plasma, such as opacity and equation of state
+(EOS)[25, 26]. Therefore, IPD is of fundamental importance for related studies of
+astrophysics, inertial confinement fusion and matter under extreme conditions.
+Owing to the quantum many-body correlations between electrons and ions, an
+accurate description of IPD in dense plasma is extremely complicated. For
+convenience of application, semiempirical models such as the Stewart‒Pyatt (SP)[4, 5,
+27] and Ecker‒Kröll (EK)[6, 28] models have been proposed and widely applied in
+the numerical modeling and analysis of plasma since the 1960s. Recently, the
+development of X-ray free-electron lasers (XFELs) has made it possible to measure
+IPD precisely in laboratories[4-6]. However, a recent XFEL experiment in solid
+density Al plasma revealed that the SP model underestimates the IPD, whereas the
+earlier Ecker–Kröll model is consistent with the measurements[4, 5]. Moreover, in
+later measurements of IPD with more element species and plasma conditions, both the
+EK model and the SP model clearly deviated from the experimental results[6]. Owing
+to
+the
+discrepancy
+between
+experiments
+and
+theory,
+a
+more
+fundamental
+understanding of warm and dense plasma is urgently needed. Therefore, to address the
+complexity of quantum many-body interactions in plasmas, a series of sophisticated
+models have been developed. These models aim to capture essential plasma
+characteristics within specific parameter ranges while maintaining a balance between
+computational feasibility and physical accuracy.
+Models such as finite-temperature density functional (DFT) simulations[29, 30],
+
+atomic‒solid‒plasma models[31], classical molecular dynamics simulations[32, 33]
+and quantum statistical models[34-37] are based mainly on quantum statistical theory
+from an ensemble perspective, with their core focus on the dielectric function that
+characterizes the system response and its closely related dynamic structure factor.
+However, interactions in plasma are often treated through substantial approximations
+to manage computational complexity, and most models are restricted to local
+thermodynamic equilibrium (LTE) conditions, limiting their applicability to non-LTE
+plasma regimes. However, these models are restricted by high computational costs,
+and accurate treatment of ions in highly excited states remains difficult.
+In contrast to ensemble-based approaches, a distinct class of plasma models
+employs single-atom approximations, including the Debye–Hückel (DH) model[38],
+two-step Hartree–Fock (HF) model[39], self-consistent ion sphere (IS) model[23, 40]
+and our recently established atomic-state-dependent screening model[41, 42]. In these
+models, detailed atomic configurations and complicated many-body correlations and
+dynamic atomic processes in ions can be included; thus, the influence of plasma
+electrons that deviate from LTE conditions can be discussed. Compared with models
+based on quantum statistical theory, single-atom approximation models have lower
+computational costs and are more flexible in application. Notably, the theoretical
+connection between these approaches is established through quantum statistical theory.
+Specifically, the Debye–Hückel model emerges as a limiting case within the random
+phase approximation (RPA) framework under static conditions[34], thereby bridging
+single-atom models with more fundamental quantum statistical treatments.
+Despite their computational efficiency, single-atom approximation models
+exhibit limitations in WDP conditions: the influence of neighboring ions becomes
+non-negligible. The neighboring ions can directly influence the screening potential
+around the target ion, and similar to solid-state systems, outer atomic orbitals expand
+into continuous energy bands due to neighboring ion interactions. Electrons
+distributed in these continuous bands can travel from the target ion into neighboring
+ions and become delocalized, and electrons excited into these continuous bands can
+be considered ionized even if their total energy is �< 0, which is different from the
+
+situation of isolated ions, where electrons can be considered ionized when they are
+excited into states with �> 0. In previous single-atom approximation models, the
+direct contributions of neighboring ions to the screening potential were not considered.
+By including “inner-ionization” correction in IPD, some models have attempted to
+consider the change in ionization conditions for ions in dense plasma[39]. However, as
+the delocalization of electrons in the continuous energy bands was not considered, the
+contribution from the changes in ionization conditions might be underestimated.
+In the plasma environment, plasma electrons can temporarily recombine with
+ions and distribute into negative-energy states with
+�< 0
+through three-body
+recombination (TBR), dielectronic recombination (DR) and other inelastic collision
+processes between electrons and ions. These temporarily recombined electrons also
+contribute to plasma screening, which are not considered in previous models. In our
+recent works on atomic-state-dependent screening models[41, 42], the contributions
+from these temporarily recombined electrons with non-LTE distributions due to
+different atomic processes were considered in a unified framework. However, similar
+to the other previous models, the direct contributions from neighboring ions to the
+screening potential are not included.
+In this work, we refine the atomic-state-dependent screening model by further
+considering the direct contribution of neighboring ions to the screening potential and
+the changes in ionization conditions due to neighboring ions. The developed model is
+successfully validated by well reproducing the IPDs in recent WDP experiments of Al,
+Mg and Si plasmas under wide-range conditions of 70–700 eV temperature and 1–3
+times the solid density, as well as the hollow Al ions measured experimentally[4]. Our
+results show that the influence of neighboring ions and the change in ionization
+conditions are crucial in determining the IPD in WDP. Compared with existing
+experimental measurements and other analytic or more sophisticated models, our
+model can hold the characteristics of plasma in a wider range of plasma conditions
+and can be applied to ions in highly excited states, such as hollow ions. With lower
+computational costs and a wider application range, our work provides a promising
+tool for treating IPD in WDP, which will facilitate future studies of radiation and
+
+particle transport properties.
+Theory and calculation method
+In a dense plasma environment characterized by electron temperature
+eT
+and
+average electron density �0, electrons around ions experience a screening potential
+induced by the target ion, plasma electrons and other ions. In this work, the
+contributions from neighboring ions to the screening potential are considered. In the
+plasma environment, neighboring ions can be populated at different ionization
+degrees. In the present work, to include the average influence of neighboring ions and
+simplify, neighboring ions are approximated in terms of the average ionization degree.
+In the mean field approximation and considering the contribution from neighboring
+ions, the screening potential can be written as
+����(�) =−
+�
+�+
+0
+�0 ��+��(�')
+�−�'
+��'
+׬
+−
+��
+|�−�| for |�| < �0, (1)
+Here,
+Z
+is the nuclear charge number, ��
+is the density distribution of bound
+electrons of the target ion, and
+��(�) = �(�) −�0 is the plasma electron density
+fluctuation induced by the presence of ions. The plasma electron density �(�)
+is
+related to the screening potential in Eq. (1). The average distance between the target
+ion and neighboring ions can be determined by the density of ions as �= 2
+3
+4���
+1/3
+,
+where ��is the density of ions and where �0 is the distance where ����has the
+maximum value between the target and neighboring ions, which can be viewed as the
+edge of the target ion. The third term in Eq. (1) is the direct contribution from
+neighboring ions, and ��is the effective charge of the neighboring ions, which can
+be calculated as ��= �−
+0
+�−�0 ��
+�(�') + ���(�') ��'
+׬
+. ��
+�
+and ���
+are the
+density of bound electrons in neighboring ion and the density fluctuation induced by
+the presence of neighboring ions, respectively. In a dense plasma environment, there
+will be several neighboring ions on average in the sphere with radius �= 2
+3
+4���
+1/3
+;
+for simplicity, the screening potentials are approximated as spherically symmetrical as
+�→�and |�−�| →|�−�| in the present work.
+
+When the plasma environment reaches equilibrium, the plasma electron density
+���(�) can be written as
+���(�) = 1
+�2
+�0
+∞
+���(�, �)�1/2��
+න
+, (2)
+where �FD = 1
+exp �+����−�
+��+1
+is the Fermi‒Dirac distribution, �is the
+kinetic energy of electrons, �0
+is the lower limit of �, and �
+is the chemical
+potential, which can be determined by the average density of electrons �0.
+In most of the present plasma models, only electrons with total energy �= �+
+����r > 0
+are considered. However, in a dense plasma environment, plasma
+electrons can temporarily recombine with ions and distribute into negative-energy
+states with �< 0 through the TBR, DR and other inelastic collision processes
+between electrons and target ions. These temporarily recombined electrons also
+contribute to the screening potential in Eq. (2). Therefore, in the present work,
+electrons populated in the outermost shell are considered in the screening potential,
+and the orbital energy of the outermost shell is chosen as the lower limit of the total
+energy as ����= �0 + ����in Eq. (2).
+On the other hand, as shown in Figure 1, the ionization conditions change in a
+dense plasma environment. As presented in Figure 1 (a), in an isolated situation,
+electrons being excited into states with �> 0 can be considered ionized. In a dense
+plasma environment, which is influenced by free electrons and neighboring ions, the
+screening potential is lower than that of isolated ions. As presented in Figure 1 (b), in
+previous models, the sphere surrounding an ion can be defined by the Wigner–Seitz
+radius ��=
+3
+4���
+1/3
+; at the edge of the ion, the screening potential ����(��) < 0,
+where electrons are excited into states with
+����(��) < �< 0 , is called “inner
+ionization”, which can be considered ionized[39]. Nevertheless, as presented in Figure
+1 (c), owing to the neighboring ions, the outer orbitals of the target ion expand into
+continuous bands, and electrons populated in these bands can travel from the target
+ion into neighboring ions, which is similar to the situation in solid materials. As a
+result, these electrons become delocalized, even if their total energy �< ����(��),
+
+and electrons being excited into these bands can be considered ionized. Without
+considering the delocalization of these electrons, the “inner ionization” may
+underestimate the contribution of the variation in the ionization conditions to IPD.
+Figure 1 (a) Schematic of ionization in an isolated ion. (b) “Inner ionization” in dense
+plasma. (c) Influence of neighboring ions on the target ion in WDP. The outer orbitals of the target
+ion expand into continuous bands, and electrons excited into these continuous energy bands
+become delocalized and can be considered ionized.
+In the present work, the outermost shell is considered a continuous energy band,
+and electrons populating the outermost shell are considered ionized. The IPD of ions
+in ground states can be calculated as
+��= �0 −(�1���−�1�2), (3)
+where �0 is the ionization potential in the absence of a plasma outside, �1�2 is the
+energy of the ground state and �1���is the energy of the delocalized state with nl
+orbits in the outermost delocalized shell. In the present calculation of Al, Mg and Si
+plasmas with solid density and ~100 eV temperature, as presented in the experiment[4,
+5], the M shell is the outermost shell, and the energy of the M shell should be chosen
+as the lower limit of the total energy as �min = �0 + ����. On the other hand, when an
+electron is excited into the M shell, this electron is considered ionized, and the IPDs
+are calculated via Eq. (3).
+The IPDs of different charge states of Mg, Al and Si ions are calculated by
+applying the present model. In detail, in the first step, the atomic orbitals (AOs) of
+
+isolated ions are prepared by using the GRASP2K code with the multiconfiguration
+Dirac Fock (MCDF) method[43]. Then, the density of bound electrons ��
+can be
+obtained via AOs, and the occupation numbers of the target ion are as follows:
+��(�) =
+�=1
+�����
+2(�) + ��
+2(�)
+σ
+, (4)
+where N is the number of orbits, ��
+is the occupation number of each orbit, and
+��(�) and ��(�) are the large and small components of AOs, respectively. In the
+second step, the density of bound electrons is substituted into Eq. (1), the initial
+plasma electron density fluctuation ��
+can be chosen as 0, and then, the effect
+potential with only the influence of the bound electrons of target ions ������
+is
+obtained. In the third step, we substitute ������as the trial solution into Eq. (2), and
+a plasma electron density fluctuation ��related to ������can be calculated from
+Eq. (2). By substituting ��into Eq. (1), a new screening potential ����is obtained.
+����is substituted into Eq. (2), and the second and third steps are repeated until ����
+converges. Finally, IPD can be obtained by substituting the converged ����into an
+MCDF calculation and applying Eq. (3). Notably, AOs are also influenced by the
+screening potential, but under present density and temperature conditions, the Debye
+length �[18], which can be used to estimate the space scale of plasma screening, has
+an evident influence and is still much larger than the radii of the K and L shells; thus,
+the influence of plasma screening on AOs is limited and is neglected in the present
+work. Compared with the other more sophisticated IPD models, the numerical costs of
+our model depend on the precision requirements; in the present work, it only takes
+seconds to compute a particular ionization degree by applying a single thread on a
+personal computer.
+
+Figure 2 Effective screening potential of Al3+, Al6+ and Al9+ ions with and without the influence of
+neighboring ions on the solid density and Te=100 eV.
+To validate the influence of neighboring ions, the effective screening potentials
+����of the Al3+, Al6+ and Al9+ ions with and without the influence of neighboring ions
+on the solid density and Te=100 eV are presented in Figure 2. Under such conditions,
+the average ionization degree is approximately 9, and Al9+ ions are chosen as the
+neighboring ions. Figure 2 shows that neighboring ions significantly influence the
+screening potential, especially at the edge of the target ion. In detail, when �= ��, the
+screening potential ����(��) with the influence of neighboring ions is evidently
+greater than that without neighboring ions, and in the present work, electrons being
+excited into the outermost shell can be considered ionized; the total energy of these
+delocalized electrons is probably even lower than
+����(��) . As a result, the
+consideration of neighboring ions influences the screening potential directly and the
+ionization conditions.
+Under such conditions, the radial wave functions y(r) of the M shell are
+calculated. As an example, y(r) of Al6+ in the [1s 2 s2 2p3 3l1] configuration is
+presented in Figure 3(a). At the edge of the target ion, y(r0) of the M shell orbit still
+deviates from 0, the electrons occupied in these orbits become delocalized, and the
+electrons excited into these orbits can be ionized. As presented in Figure 3(b), under
+such conditions, IPD includes two parts: the variation in the orbital energy of the 1 s
+
+orbit and the change in the ionization condition, which was not adequately considered
+in previous work.
+Figure 3 (a) Radial wave functions y(r) of an Al configuration [1s 2 s2 2p3 3l1] with solid density
+and Te=100 eV. (b) Schematic diagram of the IPD of Al6+; under such conditions, the IPD includes
+two parts: the variation in the orbital energy of the 1 s orbital and the change in the ionization
+conditions.
+Results and Discussion
+The present model is first applied to calculate the IPD in plasma conditions of
+LCLS experiments, in which the density of ions ��is similar to that in solid materials
+and the electron temperature ��ranges from 70 to 180 eV. In the LCLS experiment,
+the ionization of a 1 s electron by the incident laser results in the creation of an ion
+with a hole in the K-shell, followed by a Kα emission to fill the hole in the K-shell.
+Therefore, the signal of the Kα emission is directly proportional to the intensity of the
+incident laser. The incident X-ray pulse reaches its peak at 80 fs[5], leading to the
+
+strongest emitted signal. Additionally, Ref. [3] demonstrated that the temperature of
+the plasma increases during a laser pulse, reaching approximately 70 to 100 eV at the
+peak of the X-ray pulse. Consequently, in this study, the IPDs of Al and Mg Si ions
+with Te=70 and 100 eV and ��
+at the solid material density are calculated in the
+present model and compared with the experimental results, the results of which are
+presented in Figure 4. To validate the influence of neighboring ions, the IPDs
+calculated without the contribution from neighboring ions in ����
+and using the
+“inner-ionization” condition are also presented. Such IPDs can be calculated as ∆�0 =
+�����−�����−����(��), where
+�
+is the atomic orbital function (AO) of the
+bound electron, ����is the effective potential felt by an isolated ion, and the electron
+can be ionized when its energy becomes higher than ������[39]. For comparison,
+the IPDs calculated via the SP and EK models are also presented.
+Figure 4 IPD calculated in the present model and comparison with the LCLS experiment. (a), (b),
+(c): IPDs of Mg, Al and Si ions with solid density and �e = 70 and 100 eV, respectively. Δ�
+represents the results of the present model, and Δ�0 represents the results without the influence
+from neighboring ions in Vscr and uses the widely applied “inner-ionization” conditions.
+
+As shown in Figure 4 (a-c), the IPDs calculated in the present model are in good
+agreement with the experimental values[4, 5]. In detail, both the IPDs with ��=
+70 eV and 100 eV are within the experimental error bar for Mg, Al and Si ions. For
+low ionization degrees such as Mg2+, Al3+ and Si4+ ions, the results with ��= 70 eV
+and 100 eV are fairly close. For higher ionization degrees, the difference between the
+results with ��= 70 eV and 100 eV increases. These results indicate a stronger
+temperature dependence in the IPD of ions with higher ionization degrees. On the
+other hand, as presented in Figure 4, without considering the contribution from
+neighboring ions, the results Δ�0
+are lower than the experimental range, which
+underestimates the IPDs under such conditions. These results indicate that the
+influence of neighboring ions is important and should be considered under such
+conditions.
+Among the previous widely applied analytic models, in the plasma conditions
+related to the LCLS experiments, the IPR-estimated EK model seems to be in better
+agreement with the measurements, whereas the SP model underestimates the IPDs
+under such conditions. However, in higher density and temperature conditions related
+to the Orion experiments[6], EK models overestimate the IPD evidently, whereas the
+SP model has more or less better agreement with the measurements. In addition to the
+LCLS and Orion experiments, the IPDs of Mg7+ ions with solid density and ��=
+75 eV were obtained in the latest experiment[11, 36]. Therefore, for further validation
+of the present model, the IPDs under plasma conditions are related to the Orion
+experiments and are also calculated, and the results are presented in the table. 1.
+Table 1 IPDs calculated under plasma conditions related to the Orion experiment and compared
+with other analytic models and experimental measurements.
+Plasma
+conditions
+Ionization
+degrees
+EK model
+(eV)
+SP
+model
+(eV)
+Present
+model (eV)
+Expt. (eV)
+�= 5.5 g/cm3,
+��= 550 eV
+Al11+
+326
+190
+177
+<224
+Al12+
+353
+206
+201
+<256
+�= 9 g/cm3,
+��= 700 ��
+Al11+
+387
+224
+260
+>224
+Al12+
+419
+242
+278
+>256
+
+��= 3e23/cm3,
+��= 75 eV
+Mg7+
+130
+89
+138
+132
+As presented in Table 1, under conditions where �0 = 3 × 1023/cm3, and �e =
+75 eV, which are close to the conditions of the LCLS experiments[4, 5], our results are
+close to those of the EK model, which are in good agreement with the measurements,
+and the SP model evidently underestimates the IPDs. However, at higher temperatures
+and densities, our model approaches the SP model. In detail, when the density of the
+plasma is
+�= 5.5 g/cm3
+and
+�e = 550 eV , the Orion experiment results in
+transitions between the 3p and 1s orbits in the Al11+ and Al12+ ions, and the M shell
+still exists in such cases. Therefore, in the present calculation, the orbital energy of the
+N shell is chosen as the lower limit of the total energy ����. In such cases, our results
+are close to those of the SP models, which are smaller than the ionization potential of
+the K shell, and the M shell still exists, as the experimental results show. The EK
+model significantly overestimates the IPDs, which are even higher than the ionization
+potential of the M shell. As a result, the M shell merges into a continuum, which is
+inconsistent with the experimental results. When �= 9 g/cm3
+and �e = 700 eV,
+the experiment shows that both the transitions between the 3p and 1 s orbitals in Al11+
+and Al12+ vanish, which demonstrates that the IPDs of Al12+ and Al11+ have exceeded
+the ionization potential of the M shell, i.e., 220 and 256 eV, respectively. On the other
+hand, in such a case, the IPD of Al12+ calculated in the SP model is still lower than the
+ionization potential, which indicates a slight underestimation of the IPD under such
+conditions. In the present calculation, because the M shell merges into a continuum,
+the orbital energy of the M shell is chosen as the lower limit of the total energy ����.
+As presented in Table 1, under such conditions, the IPDs calculated in the present
+model exceeded the ionization potential for both the Al11+ and the Al12+ ions, which is
+in good agreement with the experimental results. From Figure 4 and Table 1,
+compared with the traditional analytic SP and EK modes, our model can be applied
+under
+wider
+plasma
+conditions
+and
+has
+better
+agreement
+with
+existing
+experiments[4-6].
+
+In LCLS experiments, the Kα lines of hollow ions with one K-shell electron
+ionized are also observed; these lines provide our chance to obtain the IPD of hollow
+ions[4, 5, 44]. Compared with ions in ground states, these hollow ions with one 1 s
+electron have a very short lifetime because of the fast auger and radiation processes.
+As a result, the electron distribution around these ions may deviate from LTE
+conditions. The IPD of such highly excited hollow ions cannot be calculated by the
+widely applied SP and EK models, as they are not state-resolution models, and is also
+difficult for DFT, as DFT is focused mainly on ions in ground states.
+Figure 5 IPD of hollow 1 s Al ions with solid density and ��= 70 eV in the present
+model compared with the experimental results.
+The IPDs of the hollow 1 s Al ions are calculated with the solid density and
+�e = 70 eV in our model and compared with the experimental values[4, 5]. The results
+are presented in Figure 5. The uncertainty of the measurements is 10 eV, which is
+estimated by the IPD of ions in ground states, but owing to the much weaker signal,
+the uncertainty may be underestimated. The results of our model are in good
+agreement with the measurements. The slight discrepancy may originate from the
+underestimation of the uncertainty in experiments or from the non-LTE distribution of
+electrons around these hollow ions, such as the selection effect of the pump laser[42].
+
+These results indicate that, compared with widely applied SP and EK models or more
+sophisticated DFT methods, our model is a state-resolution model and can be applied
+in the calculation of highly excited ions.
+Finally, as we discuss in Figure 4, in our model, the IPD of ions with higher
+ionization degrees has a stronger temperature dependence. Therefore, the IPDs of Al3+,
+Al6+ and Al9+ with respect to the solid density and different temperatures are
+calculated. For comparison, the results without considering the influence of
+neighboring ions ��0 and the results from the SP and EK models are also calculated.
+The results are presented in Figure 6. For ions with lower ionization degrees, our
+results are close to those of the SP models, whereas for ions with higher ionization
+degrees, our results are between those of the SP and EK models. In the lower
+temperature area, our model has an evident temperature dependence, especially for
+ions with higher ionization degrees. However, with increasing temperature, the
+temperature dependence becomes weak, and the variation tendency is similar to that
+of the SP models, which have a very weak temperature dependence. As discussed in
+our previous work, the temperature dependence is from the consideration of the
+temporarily recombined electrons[42]. In the high-temperature area, the distribution of
+the temporarily recombined electrons becomes negligible, and the temperature
+dependence becomes weak. Compared with the results of ��0 , the temperature
+dependence of the present model is slightly weaker. These results indicate possible
+competition between temporarily recombined electrons and the influence of
+neighboring ions. On the other hand, the EK model is related only to the density of
+electrons and ions; as the temperature increases and the density of ions remains
+constant, the density of electrons increases; as a result, the IPD calculated by the EK
+model even increases with increasing temperature in such cases.
+
+Figure 6 IPD of Al3+, Al6+ and Al9+ ions as a function of temperature (from 75 to 700 eV) with
+respect to solid density and comparison with the results from the SP and EK models.
+Conclusion
+In conclusion, under WDP conditions, the influence of neighboring ions becomes
+nonnegligible. The contribution from neighboring ions to IPD can be divided into two
+parts. First, neighboring ions directly influence the screening potential around the
+target ion, which then changes the ionization potential. Second, the outer orbitals of
+the target ion expand into continuous bands because of the existence of neighboring
+ions, and electrons in these continuous bands can travel from the target ion into
+neighboring ions and become delocalized. As a result, even if their total energy �<
+
+0 , electrons excited into these continuous bands can be considered ionized, the
+ionization conditions change compared with those in isolated situations. By including
+the direct contribution from neighboring ions in the screening potential of the target
+ion and considering the variation in ionization conditions due to neighboring ions, we
+refine our atomic-state-dependent screening model, which can be applied under WDP
+conditions. The developed model is successfully validated by effectively reproducing
+the IPDs in recent warm and dense plasma experiments under different temperature
+and density conditions. Our results indicate that the contribution from neighboring
+ions is important and should be accounted for when accurately modeling the IPD in
+WDP. Compared with existing experimental measurements and other analytic or more
+sophisticated models, our model can hold the characteristics of plasma in a wider
+range of plasma conditions and can be applied to ions in highly excited states, such as
+hollow ions. With lower computational costs and a wider application range, our work
+provides a promising tool for treating IPD in WDP, which will facilitate future studies
+of radiation and particle transport properties.
+Acknowledgements
+This work is supported by the National Natural Science Foundation of China
+under Grants No. 12204057 and No. 62165007, the Yunnan Applied Basic Research
+Projects under Grant No. 202401CF070090, and the Foundation of the National Key
+Laboratory of Computational Physics. We acknowledge the computational support
+provided by the Institute for Applied Physics and Computational Mathematics.
+Author contributions
+Chensheng Wu: Developed the theoretical framework, implemented computational
+codes, and write the original manuscript. Jiao Sun: Performed numerical simulations,
+conducted
+data
+analysis,
+and
+co-wrote
+the
+original
+manuscript.
+Chunhua
+Zeng and Qinghe Song: Participated in the conceptualization and mathematical
+formulation of the theoretical model. Xiang Gao and Jun Yan: Provided critical
+theoretical guidance, validated methodological rigor, and oversaw manuscript
+
+revisions.
+Data availability statement
+The datasets generated and analyzed during this study are available from the
+corresponding author upon reasonable request.
+References:
+[1]. Tayler, R.J., The Stars: Their Structure and Evolution. 1994, Cambridge: Cambridge University
+Press.
+[2]. Helled, R., et al., Interior models of Uranus and Neptune. The Astrophysical Journal, 2010. 726(1):
+p. 15.
+[3]. Vinko, S.M., et al., Creation and diagnosis of a solid-density plasma with an X-ray free-electron
+laser. Nature, 2012. 482(7383): p. 59-62.
+[4]. Ciricosta, O., et al., Direct Measurements of the Ionization Potential Depression in a Dense
+Plasma. Phys. Rev. Lett., 2012. 109: p. 065002.
+[5]. Ciricosta, O., et al., Measurements of continuum lowering in solid-density plasmas created from
+elements and compounds. Nature Communications, 2016. 7(11713).
+[6]. Hoarty, D.J., et al., Observations of the Effect of Ionization-Potential Depression in Hot Dense
+Plasma. Phys. Rev. Lett., 2013. 110: p. 265003.
+[7]. Gomez, M.R., et al., Experimental Demonstration of Fusion-Relevant Conditions in Magnetized
+Liner Inertial Fusion. Phys. Rev. Lett., 2014. 113: p. 155003.
+[8]. Nagayama, T., et al., Systematic Study of L-Shell Opacity at Stellar Interior Temperatures. Phys.
+Rev. Lett., 2019. 122: p. 235001.
+[9]. Hansen, S.B., et al., Changes in the electronic structure of highly compressed iron revealed by
+X-ray fluorescence lines and absorption edges. High Energy Density Physics, 2017. 24: p. 39-43.
+[10]. Bailey, J.E., et al., A higher-than-predicted measurement of iron opacity at solar interior
+temperatures. Nature, 2015. 517(7532): p. 56-59.
+[11]. van den Berg, Q.Y., et al., Clocking Femtosecond Collisional Dynamics via Resonant X-ray
+Spectroscopy. Phys. Rev. Lett., 2018. 120: p. 055002.
+[12]. Nguyen, H., et al., Atomic structure and polarization line shift in dense and hot plasmas. Phys.
+Rev. A, 1986. 33: p. 1279--1290.
+[13]. Chang, T.N., T.K. Fang and X. Gao, Redshift of the Lyman-α emission line of H-like ions in a
+plasma environment. Phys. Rev. A, 2015. 91: p. 063422.
+[14]. Janev, R.K., S.B. Zhang and J.G. Wang, Review of quantum collision dynamics in Debye plasmas.
+Matter and Radiation at Extremes, 2016. 1(5): p. 237-248.
+[15]. Fang, T.K., et al., Redshift of the He
+α
+emission line of He-like ions under a plasma
+environment. Phys. Rev. A, 2017. 96: p. 052502.
+[16]. Fang, T.K., et al., Variation of the oscillator strengths for the α emission lines of the one- and
+two-electrons ions in dense plasma. Physics of plasmas, 2018. 25(10): p. 102116.
+[17]. Chang, T.N., et al., Redshift of the isolated atomic emission line in dense plasma. Physica Scripta,
+
+2021. 96(12): p. 124012.
+[18]. Chang, T., et al., Atomic Processes, Including Photoabsorption, Subject to Outside Charge-Neutral
+Plasma. Atoms, 2022. 10(1): p. 16.
+[19]. Wu, C., et al., Transition energies and oscillator strengths for the intrashell and intershell
+transitions of the C-like ions in a thermodynamic equilibrium plasma environment. Phys. Rev. E, 2022.
+105: p. 015206.
+[20]. Wu, C., et al., Variation of the transition energies and oscillator strengths for the 3C and 3D lines
+of the Ne-like ions under plasma environment. Journal of physics B-atomic, molecular and optical
+physics, 2019. 52(18): p. 185004.
+[21]. Ma, Y., et al., KLL dielectronic recombination of hydrogenlike carbon ion in Debye plasmas.
+Journal of quantitive spectroscopy & radiative transfer, 2020. 241.
+[22]. Mazzitelli, G. and M. Mattioli, Ionization balance for optically thin plasmas: rate coefficients for
+Cu, Zn, Ga, and Ge ions. Atomic Data and Nuclear Data Tables, 2002. 82(2): p. 313-356.
+[23]. Zeng, J., et al., Screening potential and continuum lowering in a dense plasma under solar-interior
+conditions. Astronomy & Astrophysics, 2020. 634(A117).
+[24]. P Erez-Callejo, G., et al., Dielectronic satellite emission from a solid-density Mg plasma:
+Relationship to models of ionization potential depression. Phys. Rev. E, 2024. 109: p. 045204.
+[25]. Salzman, D., Atomic Physics in Hot Plasmas. 1998, New York: OxfoldUniversity Press.
+[26]. Griem, H.R., Principles of Plasma Spectroscopy, J.E.A.L. Thompson, J.E.A.L. Thompson^Editors.
+1986, Springer Netherlands: Dordrecht. p. 885--910.
+[27]. Stewart, J.C. and K.D.J. Pyatt, Lowering of Ionization Potentials in Plasmas. Astrophysical
+Journal, 1966. 144(3): p. 1203.
+[28]. Ecker, G. and W. Kröll, Lowering of the Ionization Energy for a Plasma in Thermodynamic
+Equilibrium. The Physics of Fluids, 1963. 6(1): p. 62-69.
+[29]. Vinko, S.M., O. Ciricosta and J.S. Wark, Density functional theory calculations of continuum
+lowering in strongly coupled plasmas. Nature Communications, 2014. 5(1).
+[30]. Hu, S.X., Continuum Lowering and Fermi-Surface Rising in Strongly Coupled and Degenerate
+Plasmas. Phys. Rev. Lett., 2017. 119: p. 065001.
+[31]. Rosmej, F.B., Ionization potential depression in an atomic-solid-plasma picture. Journal of
+physics B-atomic, molecular and optical physics, 2018. 51(09LT019).
+[32]. Jin, R., et al., Transient ionization potential depression in nonthermal dense plasmas at high X-ray
+intensity. Phys. Rev. E, 2021. 103: p. 023203.
+[33]. Plummer, D., et al., Ionization calculations using classical molecular dynamics. Phys. Rev. E,
+2025. 111: p. 015204.
+[34]. Lin, C., et al., Ionization-potential depression and dynamical structure factor in dense plasmas.
+Phys. Rev. E, 2017. 96(0132021).
+[35]. Lin, C., Quantum statistical approach for ionization potential depression in multicomponent dense
+plasmas. Physics of Plasmas, 2019. 26(12270712).
+[36]. Zan, X., et al., Local field correction to ionization potential depression of ions in warm or hot
+dense matter. Phys. Rev. E, 2021. 104: p. 025203.
+[37]. Davletov, A.E., et al., Generalized chemical model for plasmas with application to the ionization
+potential depression. New Journal of Physics, 2023. 25(6): p. 063019.
+[38]. Debye, P. and E. Huckel, The theory of electrolytes I. The lowering of the freezing point and
+related occurrences. Physikalische zeitschrift, 1923. 24: p. 185-206.
+
+[39]. Son, S., et al., Quantum-Mechanical Calculation of Ionization-Potential Lowering in Dense
+Plasmas. Phys. Rev. X, 2014. 4(3): p. 031004.
+[40]. Zeng, J., et al., Ionization potential depression and ionization balance in dense carbon plasma
+under solar and stellar interior conditions. Astronomy & Astrophysics, 2020. 644(A92).
+[41]. Zhou, F., et al., Atomic-state-dependent screening model for hot and warm dense plasmas.
+Communications Physics, 2021. 4(1): p. 148.
+[42]. Wu, C., et al., Ionization Potential Depression Model for Warm/Hot and Dense Plasmas. Chinese
+Physics Letters, 2024. 41: p. 085202.
+[43]. Jönsson, P., et al., The GRASP2K relativistic atomic structure package. Computer physics
+communications, 2007. 177(7): p. 597-622.
+[44]. Rosmej, F.B. and C.J. Fontes, Hollow ion atomic structure and X-ray emission in dense hot
+plasmas. Matter and Radiation at Extremes, 2024. 9(6): p. 067202.

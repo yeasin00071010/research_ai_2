@@ -1,0 +1,25 @@
+{
+  "rank": 13,
+  "score": 0.47852957248687744,
+  "paper_id": "2102_10334v1",
+  "title": "Incident-angle dependence of deformation characteristics of aluminum surface under low-energy xenon-ion impact",
+  "published": "2021-02-20T12:51:52Z",
+  "pdf_url": "https://arxiv.org/pdf/2102.10334v1",
+  "arxiv_id": "http://arxiv.org/abs/2102.10334v1",
+  "authors": [
+    "Cheng Zhang",
+    "Jiang Zhou",
+    "Weihua Xie",
+    "Jiacong Yin",
+    "Hongjiao Zhao"
+  ],
+  "categories": [
+    "cond-mat.mtrl-sci",
+    "physics.app-ph"
+  ],
+  "summary": "Ion thruster is a revolution technology with potential applications in space mission but the thrusters operation lifetime is limited by the sputtering from thruster components. In this work, molecular dynamic simulations are performed to explore the dependence of deformation characteristics of an aluminum surface on incident angle and kinetic energy under low-energy xenon-ion impact. The fraction of non-12-coordinated atoms is used to quantitatively characterize the microstructural evolution and defect density levels. It is found that defect density level has a linear relation with incident energy, and there exists a critical incident angle around 20 degrees, at which the aluminum surface has the maximum defect density level. In addition, a collision model is developed to theoretically reveal the physical mechanisms behind the dependence. Our findings may helpful in developing long endurance electric propulsion devices for practical applications.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

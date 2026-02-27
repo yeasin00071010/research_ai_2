@@ -1,0 +1,12 @@
+{
+  "paper_title": "Three-Dimensional Kinetic Simulation of an Ion Thruster Plume with Carbon Backsputtering in a Vacuum Chamber",
+  "one_line": "This study uses kinetic simulation to investigate facility effects on ion thrusters, finding increased neutral particle density and altered charge-exchange ion flux due to electron sheath.",
+  "problem": "High background pressure and conductive walls in ground vacuum chambers affect the performance of ion thrusters in space, leading to uncertainty.",
+  "method": "Fully kinetic simulation to investigate facility effects on the thruster plume.",
+  "key_results": "In-chamber condition shows a 100x larger downstream neutral particle density than in-space case. Charge-exchange ion flux, energy, and angle are altered by electron sheath, which can only be simulated by fully kinetic approach.",
+  "limitations": "Not stated",
+  "missing_info": [],
+  "reliability_score": 87,
+  "kid_explanation": "This study uses a computer simulation to understand how the environment in a vacuum chamber affects the performance of an ion thruster. The simulation shows that there are more particles in the chamber than in space due to some particles combining with the walls. Also, the direction and energy of certain particles are changed by an electric field near the walls, which can only be simulated using a special type of computer model.",
+  "status": "llm"
+}

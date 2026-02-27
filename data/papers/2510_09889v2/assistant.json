@@ -1,0 +1,15 @@
+{
+  "paper_title": "The Coming of Age of the Ultracold Electron Source: A Review",
+  "one_line": "Abstract The ultracold electron source is a unique approach to the generation of high-brightness electron beams. We give an overview of its development over the",
+  "problem": "INTRODUCTION Two decades ago, a radically different approach to the generation of high-brightness, low- emittance electron beams was born: based on the photo-ionization of laser-cooled atoms [1]. Dubbed the UltraCold Electron Source or ’UCES’, it is characterized by an extremely low (order 10 K) transverse electron temperature, promising for the generation of high-brightness electron beams. Such b",
+  "method": "Not clearly stated",
+  "key_results": "Abstract The ultracold electron source is a unique approach to the generation of high-brightness electron beams. We give an overview of its development over the past 20 years, including the underlying physical principles, technical details and recent experiments, and give a flavor of the exciting prospects that the future may hold. I.",
+  "limitations": "Mentions limitations or future work",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing"
+  ],
+  "reliability_score": 74,
+  "kid_explanation": "Abstract The ultracold electron source is a unique approach to the generation of high-brightness electron beams. We give an overview of its development over the past 20 years, including the underlying physical principles, technical details and recent experiments, and give a flavor of the exciting prospects that the future may hold. I.",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

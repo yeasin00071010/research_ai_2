@@ -1,0 +1,945 @@
+A laboratory plasma experiment for X-ray astronomy using a
+compact electron beam ion trap (EBIT)
+Yuki AMANO1,2), Leo HIRATA3,2), Moto TOGAWA4,5), Hiromasa SUZUKI6,2),
+Hiroyuki A. SAKAUE7), Naoki KIMURA7), Nobuyuki NAKAMURA8,2), Makoto SAWADA9,2),
+Masaki OURA10), Jonas DANISCH4), Joschka GOES4), Marc BOTZ4),
+Jos´e R. CRESPO L ´OPEZ-URRUTIA4), and Hiroya YAMAGUCHI1,3,2)
+1)The Institute of Space and Astronautical Science (ISAS), Japan Aerospace and Exploration Agency (JAXA), 3-1-1
+Yoshinodai, Chuo-ku, Sagamihara 252-5210, Japan
+2)RIKEN Pioneering Research Institute, RIKEN, 2-1 Hirosawa, Wako, Saitama 351-0198, Japan
+3)Department of Physics, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan
+4)Max-Planck-Institut f¨ur Kernphysik, Saupfercheckweg 1, 69117 Heidelberg, Germany
+5)European XFEL, Holzkoppel 4, 22869 Schenefeld, Germany
+6)Faculty of Engineering, University of Miyazaki, 1-1 Gakuen Kibanadai-nishi, Miyazaki 889-2192 Japan
+7)National Institute for Fusion Science, Toki, Gifu 509-5292, Japan
+8)Institute for Laser Science, The University of Electro-Communications, Chofu, Tokyo 182-8585, Japan
+9)Department of Physics, Rikkyo University, 3-34-1 Nishi-ikebukuro, Toshima-ku, Tokyo 171-8501, Japan
+10)RIKEN SPring-8 Center, RIKEN, 1-1-1 Kouto, Sayo, Hyogo 679-5148, Japan
+We present the basic performance and experimental results of an electron beam ion trap (JAXA-EBIT),
+newly introduced to the Japanese astronomical community. Accurate atomic data are indispensable for the reli-
+able interpretation of high-resolution X-ray spectra of astrophysical plasmas. The JAXA-EBIT generates highly
+charged ions under well-controlled laboratory conditions, providing experimental benchmarks for atomic data.
+The JAXA-EBIT shows performance comparable to the Heidelberg compact EBIT through dielectronic recom-
+bination measurements of highly charged Ar ions. Furthermore, we conducted resonant photoexcitation spec-
+troscopy of highly charged ions using the soft X-ray beamline BL17SU at the synchrotron radiation facility
+SPring-8. As a result, we successfully detected resonance transitions of He-like O6+ and Ne-like Fe16+. These
+results demonstrate the capability of the JAXA-EBIT for precise measurement of atomic data and show that it
+serves as a powerful tool for advancing astrophysical research.
+Keywords: highly charged ion, electron beam ion trap (ebit), dielectronic recombination, resonant photoexcita-
+tion, X-ray astronomy
+1
+Introduction
+Over 95% of the baryonic matter in the Universe exists
+in the form of high-temperature, X-ray emitting plasma.
+Therefore, X-ray observations of astronomical objects play
+a critical role in understanding the processes of struc-
+ture formation and the chemical evolution of the Uni-
+verse.
+The X-Ray Imaging and Spectroscopy Mission
+(XRISM [1]), launched in September 2023, is equipped
+with a microcalorimeter Resolve [2], which provides high-
+resolution X-ray spectroscopy in the soft X-ray bandpass
+up to 12 keV with an energy resolution of E/∆E ≈1300 at
+6 keV. This spectral resolution enables precise diagnostics
+of astrophysical plasmas, including detailed measurements
+of velocity structures [3, 4] and elemental abundances [5]
+of the objects.
+Improvements in the energy resolution of X-ray spec-
+trometers require plasma modeling based on more reli-
+able atomic data. The X-ray astronomy satellite Hitomi
+author’s e-mail: amano.yuki.t76@kyoto-u.jp
+(ASTRO-H) [6], launched in 2016, was equipped with
+the Soft X-ray Spectrometer (SXS) [7], a microcalorime-
+ter with performance equivalent to XRISM Resolve. Al-
+though the mission was short-lived due to a post-launch
+anomaly, Hitomi provided groundbreaking high-resolution
+X-ray spectra that highlighted the importance of accu-
+rate plasma modeling and atomic data.
+Widely used
+plasma modeling frameworks in X-ray astronomy, includ-
+ing AtomDB/APEC [8, 9], SPEX [10], and CHIANTI
+[11, 12], rely on atomic data obtained from theoretical
+calculations. Comparisons of Hitomi’s observations with
+the theoretical spectra synthesized by these codes revealed
+that there are biases in parameter measurements, such as
+electron temperature and elemental abundances, due to
+non-negligible spectral modeling uncertainties caused by
+model assumptions and atomic data [13]. To address this
+issue, it is necessary to establish experimental benchmarks
+to provide robust constraints on atomic data.
+An electron beam ion trap (EBIT) is a device that
+produces highly charged ions using a magnetically com-
+O-16-00
+arXiv:2511.20135v1  [astro-ph.IM]  25 Nov 2025
+
+pressed electron beam [14]. EBITs have been employed
+not only in fundamental atomic physics [15, 16], such
+as testing relativistic and quantum electrodynamical ef-
+fects, but also in applied studies relevant to fusion re-
+search [17–19] and astrophysical plasmas [20–23]. Recent
+advanced EBITs, such as FLASH-EBIT [24] and PolarX-
+EBIT [25], can be combined with synchrotron radiation fa-
+cilities, enabling resonant photoexcitation spectroscopy of
+highly charged ions. This technique allows precise mea-
+surements of atomic data, such as transition energies and
+probabilities [26, 27], which are important for astrophysi-
+cal applications.
+To address the growing demand for vast amounts of
+atomic data in X-ray astronomy, it is essential for X-ray
+astrophysics and atomic physics to be more closely con-
+nected than ever. Therefore, we have introduced an EBIT
+to the Japanese astronomical community in collaboration
+with Japan Aerospace and Exploration Agency (JAXA)
+and Max-Planck-Institut f¨ur Kernphysik (MPIK). In this
+paper, we present the fundamental performance of the
+EBIT and experimental results obtained at the synchrotron
+radiation facility SPring-8.
+Dielectronic recombination
+measurements demonstrate that our EBIT achieves per-
+formance comparable to the Heidelberg Compact EBIT at
+MPIK [25]. Furthermore, we carried out high-resolution
+photoexcitation spectroscopy of highly charged ions at
+SPring-8, successfully measuring the resonance transitions
+of He-like O6+ and Ne-like Fe16+.
+This experimental
+method can be extended to comprehensive measurements
+of atomic data. Throughout the paper, statistical errors are
+given at a 68% confidence level.
+2
+Specification and performance of the
+EBIT
+Our EBIT (hereafter referred to as the JAXA-EBIT) was
+developed in collaboration with JAXA and MPIK. The
+main specifications of the JAXA-EBIT are comparable to
+those of the Heidelberg Compact EBIT [25] developed by
+MPIK. Figure 1 shows a photograph and schematic view
+of the principal components of the JAXA-EBIT. Neutral
+precursor atoms of highly charged ions are injected as a
+molecular beam through a differential pumping system.
+The injected atoms are subsequently ionized to the charge
+states of choice via successive electron impact ionization.
+The ions are confined radially by the negative space-charge
+potential of the electron beam and axially by the potential
+differences applied to the drift tube. The electron beam
+energy of the JAXA-EBIT is optimized over the range of
+0.2–5.0 keV, allowing the production of Fe ions from Ar-
+like to He-like charge states. The ions can be extracted by
+suddenly increasing the voltage on the central trap elec-
+trode in the drift tube [28]. The ejected ions are detected
+by a micro-channel plate, and the ion charge-to-mass ra-
+tio can be resolved by time-of-flight measurement [29].
+The JAXA-EBIT is equipped with an off-axis electron gun,
+which allows photon beam access to be coaxial with the
+electron beam without damaging the electron gun from
+synchrotron radiation (Figure 1). This specification allows
+precise measurement of atomic data by resonant photoex-
+citation spectroscopy [30–33].
+The JAXA-EBIT reproduces various ion–electron in-
+teractions, including collisional excitation, radiative re-
+combination, and dielectronic recombination (DR) [34]
+without injecting an external photon beam. Investigating
+these processes is not only useful for obtaining atomic data
+but also for evaluating the performance of an EBIT. We
+assessed the fundamental performance of the JAXA-EBIT,
+such as the monochromaticity and energy offset of the elec-
+tron beam, through DR measurements. DR is a resonant in-
+teraction between a free electron and an ion (Figure 2). A
+particularly important case for our purposes is the KLL DR
+process, in which a free electron is captured into an open
+L-shell while a bound K-shell electron is simultaneously
+excited to the L-shell. Measurements of KLL DR are espe-
+cially useful for assessing electron gun performance, as the
+resonance energies and the corresponding X-ray emission
+intensities are well established [35].
+We performed DR measurements by introducing Ar
+gas into the JAXA-EBIT. We scanned the electron beam
+energy from 2210 to 2440 eV in 0.1 eV steps, while X-
+ray signals were recorded with a side-on-mounted silicon
+drift detector (SDD) for 10 seconds at each energy step.
+We performed scans across the four energy bands shown in
+Figure 3, with the electron beam current at approximately
+2 mA throughout the measurements. These energy ranges
+cover the DR resonance energies of highly charged Ar ions
+from C-like to He-like. Figure 3 (a) shows the scan re-
+sults, where the horizontal axis corresponds to the electron
+beam energy, and the vertical axis to the pulse height of the
+SDD. We find resonant enhancements of the X-ray yield
+at specific electron beam energies. The projections of the
+detected signals within selected regions of interest in the
+detector pulse-height channels onto the electron beam en-
+ergy axis are shown in Figure 3 (b). The obtained spectrum
+shows well-reproduced features of the previously reported
+KLL DR spectrum of highly charged Ar ions [36].
+Since the Be-like DR resonance line at 2323 eV is well
+isolated from other DR lines, it provides a suitable refer-
+ence for assessing the monochromaticity and energy offset
+of the electron beam. We fit the line profile using a Gaus-
+sian plus linear function model. The resulting full width at
+half maximum (FWHM) and centroid energy of the Gaus-
+sian component are 2.33 ± 0.03 eV and 2323.38 ± 0.01
+eV, respectively. The measured width reflects broadening
+due to both ion motion and electron beam energy disper-
+sion, and thus represents the effective energy resolution of
+the electron beam of the JAXA-EBIT. The EBIT series is
+known to achieve excellent electron beam energy resolu-
+tion by suppressing ion motion through strong confinement
+[37, 38]. In our measurements, the JAXA-EBIT achieved
+O-16-01
+
+silicon semiconductor  
+detector
+micro-channel plate
+electron beam
+cathode
+drift tube
+photon beam
+electron  
+collector
+silicon semiconductor  
+detector
+micro-channel plate
+electrostatic 
+bender
+ion cloud
+ion trap chamber
+NdFeB 
+magnets
+electron collector
+electron gun
+Fig. 1
+Photograph (upper panel) and schematic diagram (bottom panel) of the principal components of the JAXA-EBIT.
+a resolving power of E/∆E ≈1000 at 2.3 keV, broadly
+comparable to the reported performance of the Heidelberg
+Compact EBIT (E/∆E ≈1500 at 5 keV [25]). The ob-
+served centroid energy 2323.38 ± 0.01 eV is shifted by 13
+eV from the value of 2310 eV obtained using the Flexible
+Atomic Code (FAC) [36, 39]. This energy shift is roughly
+consistent with that expected from the space-charge po-
+tential measured in the Heidelberg Compact EBIT [36].
+These results confirm that the JAXA-EBIT demonstrates
+performance comparable to that of the Heidelberg Com-
+pact EBIT.
+3
+Beam line experiment
+In June 2024, we conducted high-resolution photoexcita-
+tion spectroscopy of highly charged ions at the synchrotron
+radiation facility SPring-8. In this experiment, we success-
+fully measured the L-shell transition of Ne-like Fe16+ and
+the K-shell transition of He-like O6+. Ne-like Fe16+ L-shell
+lines are prominent spectral features of astrophysical plas-
+mas observed in the soft X-ray band below 1 keV [40].
+Compared with Fe K-shell lines, the L-shell transitions
+provide richer photon statistics, allowing robust plasma di-
+agnostics [41,42]. For example, the intensity ratio between
+the (3d–2p) and (3s–2p) transitions serves as a probe of
+plasma opacity [43, 44], owing to the large difference in
+their oscillator strengths [45].
+However, the diagnostic
+K-shell
+L-shell
+Continuum
+hν
+Efree
+EL
+EK
+Fig. 2
+Schematic diagram of the KLL dielectronic recombina-
+tion of a He-like ion. A free electron with kinetic en-
+ergy Efree is captured into the L-shell with binding en-
+ergy EL, while a bound K-shell electron is simultaneously
+excited to the L-shell by the released energy Efree + EL.
+The DR resonance occurs when the condition EK −EL =
+Efree + EL is satisfied. The resulting Li-like ion subse-
+quently decays via Kα X-ray emission.
+O-16-02
+
+Pulse height (ADU)
+1400
+1200
+1000
+800
+2420
+2400
+2380
+2350
+2330
+2300
+2280
+2260
+2240
+2220
+Photon counts
+10
+5
+1
+Electron beam energy (eV)
+(a–1) He-like
+(a–2) Li-like
+(a–3) Be-like
+(a–4) B, C-like
+2360
+2420
+2400
+2380
+2350
+2330
+2300
+2280
+2260
+2240
+2220
+Electron beam energy (eV)
+0
+200
+400
+600
+800
+Photon counts
+(b–1) He-like
+(b–2) Li-like
+(b–3) Be-like
+(b–4) B, C-like
+2360
+Fig. 3
+Results of dielectronic recombination measurements of highly charged Ar ions with the JAXA-EBIT. (a) Count maps around the
+resonance energies of different charge states: (a–1) He-like, (a–2) Li-like, (a–3) Be-like, and (a–4) B- and C-like. The horizontal
+axis corresponds to the electron beam energy, and the vertical axis to the pulse height of the X-ray detector. (b) Projected spectra
+obtained by selecting events within the regions enclosed by the black dashed lines in panel (a) and projecting them onto the electron
+beam energy axis.
+power of this ratio is limited by discrepancies between ob-
+servational results and theoretical predictions of the oscil-
+lator and collision strengths [46–49]. Resonant photoex-
+citation spectroscopy offers one of the most accurate ex-
+perimental approaches for constraining oscillator strengths
+[26, 27, 50].
+We therefore carried out the beamline ex-
+periment to constrain the oscillator strengths ratio of the
+(3d–2p) transition, known as the 3C line ([2p53d3/2]J=1 →
+[2p6]J=0), and the (3s–2p) transition, known as the 3G line
+([2p53s1/2]J=1 →[2p6]J=0). A detailed description of the
+experimental methods and results is provided in [51].
+The experiment was carried out at the soft X-ray
+beamline BL17SU [52–54] of SPring-8. The JAXA-EBIT
+was connected to BL17SU through a differential pump-
+ing system, and a monochromatic photon beam was ir-
+radiated onto the highly charged ions trapped inside the
+EBIT. The incident photon energy was calibrated before
+the beam time by conducting X-ray photoemission spec-
+troscopy measurements of 4f electrons from the thin Au
+foil. The photon beam energy was scanned around the ex-
+pected resonance energies of each transition. X-ray pho-
+tons emitted from resonantly excited ions were recorded
+by a side-mounted SDD equipped with an Al filter, posi-
+tioned perpendicular to the photon beam axis.
+Figure 4 presents the results for the He-like O6+ 2p–
+1s resonance transition line and the Ne-like Fe16+ 3C and
+3G lines. The well-known O6+ Heα line at 574 eV was
+used both as an energy reference for calibration and as an
+alignment check to ensure precise overlap of the photon
+beam with the trapped ion cloud. By fitting the O6+ Heα
+spectrum with a Gaussian plus linear background model,
+the centroid energy was determined to be 573.776 ± 0.001
+eV, revealing a centroid energy shift of −0.17 eV from the
+reference value of 573.95 eV adopted in AtomDB. For the
+Fe16+ L-shell transitions, the 3C line was successfully de-
+tected, whereas the 3G line, with a relatively small oscil-
+lator strength, was not clearly observed. The 3C line fit
+provided a centroid energy of 825.658 ± 0.003 eV and
+a Gaussian area of 1.06 ± 0.06 counts s−1 eV. The cen-
+troid energy is shifted by -0.17 eV relative to the theoretical
+value of 825.83 eV [45], consistent with the offset found
+for the O6+ Heα line. Assuming that the centroid energy of
+the 3G line is shifted by 0.17 eV from the current experi-
+mental value of 727.07 eV [55], we obtained a 95 % upper
+limit of the Gaussian area of the 3G line of 0.378 counts
+s−1 eV.
+We obtained centroid energies and Gaussian area by
+spectral fitting. We constrain the centroid energy of the
+3C line to 825.658 ± 0.003 eV, corresponding to a rel-
+ative accuracy of ∆E/E ≈4 × 10−6. However, both the
+3C line and the He-like O6+ resonance transition exhib-
+ited a systematic shift of ≈0.17 eV from their theoretical
+O-16-03
+
+values. This offset is considered to arise from systematic
+uncertainties in our experimental setup, such as the cal-
+ibration of the synchrotron photon energy. In our experi-
+ment, the calibration of the synchrotron photon energy was
+performed one month before the beamtime. Recent high-
+precision measurements suppressed the systematic uncer-
+tainty to 10–15 meV by simultaneously tracking detailed
+photon energy fluctuations with a high-resolution photo-
+electron spectrometer [56]. Another reliable approach is to
+use well-established reference lines of highly charged ions
+confined within the EBIT, such as the Heα, Heβ, Lyα,
+and Lyβ transitions. Previous studies demonstrated that
+this method can calibrate the beam energy with a relative
+accuracy of ∆E/E ∼10−6 [31]. The Gaussian area ratio
+of the 3C to 3G lines is directly proportional to their os-
+cillator strength ratio [57]. After correcting the Gaussian
+areas for photon beam flux and exposure time, we con-
+strained this ratio to an upper limit of f3G/f3C < 0.322 at
+the 95 % confidence level. Meanwhile, the limited signal-
+to-noise ratio prevented a clear detection of the weaker
+Fe16+ 3G line. The detection of such weak transitions can
+be achieved either by increasing the photon flux, for exam-
+ple, using next-generation beamlines, such as NanoTerasu
+(e.g., [58,59]) and SPring-8-II [60], or by reducing the ex-
+perimental background through improvements in detector
+energy resolution.
+4
+Future prospects
+The XRISM has observed various high-energy astrophys-
+ical phenomena, including supernova remnants [4, 5, 61–
+64], active galactic nuclei [65–67], galaxy clusters [68–
+70], and X-ray binaries [71–74], and is continuously pro-
+ducing pioneering results. At the same time, these obser-
+vations have highlighted the urgent need for new atomic
+data. For example, the transition energies and probabilities
+of Kα and Kβ inner-shell transitions of intermediately-
+charged ions (from Ne-like to Li-like) are crucial for in-
+terpreting the spectra of supernova remnants and X-ray bi-
+naries. XRISM enabled the detection of X-ray emission
+from previously elusive odd-Z elements such as P, Cl, and
+K in supernova remnants (XRISM collaboration in prep.).
+However, several of these lines cannot be clearly distin-
+guished from the Kβ transitions of Li-like Si and S, and
+uncertainties in the intensities of these Kβ lines limit the
+reliability of abundance determinations. Because the ex-
+cited states of the Kβ transition can decay not only through
+radiative transitions but also via Auger processes, measure-
+ments of the branching ratios between these de-excitation
+channels are essential.
+The JAXA-EBIT is suited for such studies, as it al-
+lows simultaneous synchrotron radiation injection and ion
+extraction, enabling direct measurements of both radiative
+and Auger decay probabilities [75]. In addition, compre-
+hensive atomic data measurements require beamlines cov-
+ering a broad energy range. A tender X-ray beamline, such
+as BL13U [58, 59] at NanoTerasu, is ideal for probing the
+K-shell transitions of Si and S, while hard X-ray beam-
+lines at SPring-8 are optimal for measurements of the Fe
+K-shell lines. By combining the JAXA-EBIT and these
+state-of-the-art beamlines with XRISM observations, we
+can establish a robust framework for producing benchmark
+atomic data and gain new insights into both astrophysics
+and atomic physics.
+5
+Conclusion
+We presented the performance and experimental results
+of the JAXA-EBIT. Dielectronic recombination measure-
+ments confirmed that its performance is comparable to the
+Heidelberg Compact EBIT at MPIK. We conducted the
+photoexcitation spectroscopy of highly charged ions using
+the JAXA-EBIT and the soft X-ray beamline BL17SU at
+SPring-8, successfully detecting the O6+ Heα and Fe16+
+3C transitions. These results provide experimental con-
+straints on key atomic data, including transition energies
+and probabilities, which are indispensable for the interpre-
+tation of astrophysical X-ray spectra. Extending this ap-
+proach to a wider range of transitions with next-generation
+beamlines will yield benchmark atomic data that are es-
+sential for XRISM and forthcoming high-resolution X-ray
+missions.
+Acknowledgments
+The authors thank Dr. Atsushi Takada and Dr. Takeshi
+Go Tsuru for their help in the experiment.
+The syn-
+chrotron radiation experiments were performed at beam-
+line BL17SU of SPring-8 with the approval of the
+RIKEN SPring-8 Center (proposal No.
+20240064).
+The authors deeply appreciate all the technical team
+members of BL17SU at SPring-8.
+This work is
+supported by JSPS/MEXT Scientific Research grant
+Nos.
+JP24K17106 (Y.A.), JP22H00158 (H.Y.), and
+JP23H01211 (H.Y.), NIFS Collaboration Research Pro-
+gram grant Nos. NIFS25KSPQ003, NIFS25KIIQ019.
+[1] Makoto Tashiro, Hironori Maejima, Kenichi Toda, Richard
+Kelley, Lillian Reichenthal, James Lobell, Robert Petre,
+Matteo Guainazzi, Elisa Costantini, Mark Edison, et al.
+Concept of the x-ray astronomy recovery mission. In Space
+telescopes and instrumentation 2018: ultraviolet to gamma
+ray, volume 10699, pages 520–531. SPIE, 2018.
+[2] Yoshitaka Ishisaki, Richard L Kelley, Hisamitsu Awaki,
+Jesus C Balleza, Kim R Barnstable, Thomas G Bialas,
+Rozenn Boissay-Malaquin, Gregory V Brown, Edgar R
+Canavan, Renata S Cumbee, et al. Status of resolve in-
+strument onboard x-ray imaging and spectroscopy mission
+(xrism). In Space Telescopes and Instrumentation 2022:
+Ultraviolet to Gamma Ray, volume 12181, pages 409–430.
+SPIE, 2022.
+O-16-04
+
+Count rate (s-1)
+10
+15
+20
+25
+14
+18
+22
+22
+23
+24
+25
+Synchrotron photon energy (eV)
+Synchrotron photon energy (eV)
+Synchrotron photon energy (eV)
+573.70
+573.80
+573.90
+825.50
+825.70
+825.90
+726.50
+727.50
+(a) O6+ Heα resonance
+(b) Fe16+ 3C
+(c) Fe16+ 3G
+Fig. 4
+Results of photoexcitation spectroscopy at the soft X-ray beamline BL17SU of SPring-8. (a) The O6+ Heα resonance line, (b) the
+Fe16+ 3C transition, and (c) the Fe16+ 3G transition. The horizontal axis represents the incident photon energy of the synchrotron
+beam, and the vertical axis shows the count rate recorded by the silicon drift detector. The red solid lines indicate the best-fit
+models (Gaussian plus linear background). Detailed descriptions of the experimental method and analysis procedures are provided
+in [51].
+[3] XRISM Collaboration et al. Kinematic evidence for bipolar
+ejecta flows in the galactic supernova remnant w49b. The
+Astrophysical Journal Letters, 988(2):L58, 2025.
+[4] Shunsuke Suzuki, Haruto Sonoda, Yusuke Sakai, Yuken
+Ohshiro, Shinya Yamada, Manan Agarwal, Satoru Katsuda,
+and Hiroya Yamaguchi.
+Dynamics of the intermediate-
+mass-element ejecta in the supernova remnant cassiopeia
+a studied with xrism. Publications of the Astronomical So-
+ciety of Japan, page psaf040, 2025.
+[5] Paul Plucinsky, Manan Agarwal, Liyi Gu, Adam Foster,
+Toshiki Sato, Aya Bamba, Jacco Vink, Masahiro Ichihashi,
+Koji Mori, Hiroshi Nakajima, et al. Xrism observations of
+cassiopeia a: Overview, atomic data, and spectral models.
+arXiv preprint arXiv:2508.01089, 2025.
+[6] Tadayuki Takahashi, Motohide Kokubun, Kazuhisa Mit-
+suda, Richard Kelley, Takaya Ohashi, Felix Aharonian,
+Hiroki Akamatsu, Fumie Akimoto, Steve Allen, Naohisa
+Anabuki, et al. The astro-h (hitomi) x-ray astronomy satel-
+lite. In Space Telescopes and Instrumentation 2016: Ultra-
+violet to Gamma Ray, volume 9905, pages 212–228. SPIE,
+2016.
+[7] Richard L Kelley, Hiroki Akamatsu, Phillipp Azzarello,
+Tom Bialas, Kevin R Boyce, Gregory V Brown, Edgar
+Canavan, Meng P Chiao, Elisa Costantini, Michael J
+DiPirro, et al. The astro-h high resolution soft x-ray spec-
+trometer. In Space Telescopes and Instrumentation 2016:
+Ultraviolet to Gamma Ray, volume 9905, pages 229–245.
+SPIE, 2016.
+[8] Randall K Smith, Nancy S Brickhouse, Duane A Liedahl,
+and John C Raymond.
+Collisional plasma models with
+apec/aped: emission-line diagnostics of hydrogen-like and
+helium-like ions. The Astrophysical Journal, 556(2):L91,
+2001.
+[9] AR Foster, L Ji, RK Smith, and NS Brickhouse. Updated
+atomic data and calculations for x-ray spectroscopy. The
+Astrophysical Journal, 756(2):128, 2012.
+[10] J. S. Kaastra, R. Mewe, and H. Nieuwenhuijzen. SPEX: a
+new code for spectral analysis of X & UV spectra. In K. Ya-
+mashita and T. Watanabe, editors, UV and X-ray Spec-
+troscopy of Astrophysical and Laboratory Plasmas, pages
+411–414, January 1996.
+[11] KP Dere, E Landi, HE Mason, BC Monsignori Fossi, and
+PR Young. Chianti-an atomic database for emission lines-i.
+wavelengths greater than 50 . Astronomy and Astrophysics
+Supplement Series, 125(1):149–173, 1997.
+[12] G Del Zanna, KP Dere, PR Young, E Landi, and HE Ma-
+son. Chianti–an atomic database for emission lines. version
+8. Astronomy & Astrophysics, 582:A56, 2015.
+[13] Felix Aharonian, Hitomi Collaboration, Hiroki Akamatsu,
+Fumie Akimoto, Steven W Allen, Lorella Angelini, Marc
+Audard, Hisamitsu Awaki, Magnus Axelsson, Aya Bamba,
+Marshall W Bautz, et al. Atomic data and spectral model-
+ing constraints from high-resolution x-ray observations of
+the perseus cluster with hitomi. Publications of the Astro-
+nomical Society of Japan, 70(2):12, 2018.
+[14] RE Marrs, MA Levine, DA Knapp, and JR Henderson.
+Measurement of electron-impact–excitation cross sections
+for very highly charged ions.
+Physical review letters,
+60(17):1715, 1988.
+[15] VM Shabaev. Hyperfine structure of hydrogen-like ions.
+Journal of Physics B: Atomic, Molecular and Optical
+Physics, 27(24):5825, 1994.
+[16] Manuel Vogel and Wolfgang Quint. Aspects of fundamen-
+tal physics in precision spectroscopy of highly charged ions
+in penning traps.
+Annalen der Physik, 525(7):505–513,
+2013.
+[17] JR Kaufman, V Kaufman, J Sugar, TL Pittman, and
+WL Rowan. Magnetic-dipole transitions observed in highly
+ionized ga, ge, as, and kr. Physical Review A, 27(3):1721,
+1983.
+[18] P Beiersdorfer, GV Brown, J Clementson, J Dunn, K Mor-
+ris, E Wang, RL Kelley, CA Kilbourne, FS Porter, M Bit-
+ter, et al. The iter core imaging x-ray spectrometer: X-ray
+calorimeter performance. Review of Scientific Instruments,
+81(10), 2010.
+[19] S Morita, CF Dong, M Goto, D Kato, I Murakami,
+HA Sakaue, M Hasuo, F Koike, N Nakamura, T Oishi, et al.
+A study of tungsten spectra using large helical device and
+compact electron beam ion trap in nifs. In AIP Conference
+Proceedings, volume 1545, pages 143–152. American In-
+stitute of Physics, 2013.
+[20] Peter Beiersdorfer.
+Laboratory x-ray astrophysics.
+An-
+nual Review of Astronomy and Astrophysics, 41(1):343–
+390, 2003.
+[21] MF Gharaibeh, JM Bizau, D Cubaynes, S Guilbaud,
+N El Hassan, MM Al Shorman, C Miron, C Nicolas,
+O-16-05
+
+E Robert, C Blancard, et al.
+K-shell photoionization
+of singly ionized atomic nitrogen: experiment and the-
+ory. Journal of Physics B: Atomic, Molecular and Optical
+Physics, 44(17):175208, 2011.
+[22] Chintan Shah, Stepan Dobrodey, Sven Bernitt, Ren´e
+Steinbr¨ugge, Jos´e R Crespo L´opez-Urrutia, Liyi Gu, and
+Jelle Kaastra. Laboratory measurements compellingly sup-
+port a charge-exchange mechanism for the “dark mat-
+ter”
+3.5 kev x-ray line.
+The Astrophysical Journal,
+833(1):52, 2016.
+[23] Amy C Gall, Adam R Foster, Roshani Silwal, Joan M
+Dreiling, Alexander Borovik, Ethan Kilgore, Marco Ajello,
+John D Gillaspy, Yuri Ralchenko, and Endre Tak´acs. Ebit
+observation of ar dielectronic recombination lines near the
+unknown faint x-ray feature found in the stacked spectrum
+of galaxy clusters. The Astrophysical Journal, 872(2):194,
+2019.
+[24] SW Epp, JR Crespo L´opez-Urrutia, MC Simon, T Bau-
+mann, G Brenner, R Ginzel, N Guerassimova, V M¨ackel,
+PH Mokler, BL Schmitt, et al. X-ray laser spectroscopy of
+highly charged ions at flash. Journal of Physics B: Atomic,
+Molecular and Optical Physics, 43(19):194008, 2010.
+[25] Peter
+Micke,
+S
+K¨uhn,
+L
+Buchauer,
+JR
+Harries,
+Thore Mainart B¨ucking, K Blaum, A Cieluch, A Egl,
+Daniel Hollain, S Kraemer, et al. The heidelberg compact
+electron beam ion traps. Review of Scientific Instruments,
+89(6), 2018.
+[26] SW Epp, JR Crespo L´opez-Urrutia, G Brenner, V M¨ackel,
+PH Mokler, R Treusch, M Kuhlmann, MV Yurkov, J Feld-
+haus, JR Schneider, et al. Soft x-ray laser spectroscopy on
+trapped highly charged ions at flash. Physical review let-
+ters, 98(18):183001, 2007.
+[27] Steffen K¨uhn, Charles Cheung, Natalia S Oreshkina, Ren´e
+Steinbr¨ugge, Moto Togawa, Sonja Bernitt, Lukas Berger,
+Jens Buck, Moritz Hoesch, J¨orn Seltmann, et al.
+New
+measurement resolves key astrophysical fe xvii oscillator
+strength problem. Physical review letters, 129(24):245001,
+2022.
+[28] S K¨uhn, M Togawa, and JR Crespo-L´opez Urrutia.
+Polarx-ebit–a versatile tool for resonant x-ray spectroscopy.
+WE2WH02-Picosecond laser ablation and ion clusters for
+external [...]........, page 38.
+[29] Moto Togawa. Investigation of the M-shell unresolved tran-
+sition array of aluminium-like iron using monochromatic
+soft x-ray synchrotron radiation.
+PhD thesis, Ruprecht-
+Karls-Universit¨at Heidelberg, 2021.
+[30] Moto Togawa, Jan Richter, Chintan Shah, Marc Botz,
+Joshua Nenninger, Jonas Danisch, Joschka Goes, Steffen
+K¨uhn, Pedro Amaro, Awad Mohamed, et al. Hanle effect
+for lifetime determinations in the soft x-ray regime. Physi-
+cal Review Letters, 133(16):163202, 2024.
+[31] MA Leutenegger, Steffen K¨uhn, P Micke, R Steinbr¨ugge,
+Jakob Stierhof, Chintan Shah, N Hell, M Bissinger,
+M Hirsch, R Ballhausen, et al.
+High-precision determi-
+nation of oxygen k α transition energy excludes incongru-
+ent motion of interstellar oxygen. Physical review letters,
+125(24):243001, 2020.
+[32] Moto Togawa, Steffen K¨uhn, Chintan Shah, Vladimir A
+Zaytsev, Natalia S Oreshkina, Jens Buck, Sonja Bernitt,
+Ren´e Steinbr¨ugge, J¨orn Seltmann, Moritz Hoesch, et al.
+High-accuracy measurements of core-excited transitions in
+light li-like ions.
+Physical Review A, 110(3):L030802,
+2024.
+[33] Ren´e Steinbr¨ugge,
+Steffen K¨uhn,
+Fabrizio Nicastro,
+Ming Feng Gu, Moto Togawa, Moritz Hoesch, J¨orn Selt-
+mann, Ilya Sergeev, Florian Trinter, Sonja Bernitt, et al. X-
+ray photoabsorption of density-sensitive metastable states
+in ne vii, fe xxii, and fe xxiii. The Astrophysical Journal,
+941(2):188, 2022.
+[34] Filipe
+Grilo,
+Chintan
+Shah,
+Steffen
+K¨uhn,
+Ren´e
+Steinbr¨ugge, Keisuke Fujii, Jos´e Marques, Ming Feng
+Gu, Jos´e Paulo Santos, Jos´e R Crespo L´opez-Urrutia, and
+Pedro Amaro.
+Comprehensive laboratory measurements
+resolving the lmm dielectronic recombination satellite
+lines in ne-like fe xvii ions.
+The Astrophysical Journal,
+913(2):140, 2021.
+[35] E Takacs, TD Kimmel, KH Brandenburg, RK Wilson,
+AC Gall, JE Harriss, and CE Sosolik. Diagnostic measure-
+ments of cuebit based on the dielectronic resonance pro-
+cess. In AIP Conference Proceedings, volume 1640, pages
+154–160. American Institute of Physics, 2015.
+[36] Weronika Biela-Nowaczyk, Pedro Amaro, Filipe Grilo, and
+Andrzej Warczak. Higher-order recombination processes
+in argon ions observed via x-ray emission in an ebit. Atoms,
+11(1):1, 2022.
+[37] Gabriel J Grell, Maurice A Leutenegger, Pedro Amaro,
+Jos´e R Crespo L´opez-Urrutia, and Chintan Shah. Labo-
+ratory benchmark of n≥4 dielectronic recombination satel-
+lites of fe xvii. The Astrophysical Journal, 971(1):78, 2024.
+[38] Filipe Grilo, Marc Botz, Chintan Shah, Thomas Pfeifer,
+Jos´e R Crespo L´opez-Urrutia, and Pedro Amaro. Labo-
+ratory measurements of ca xix dielectronic recombination
+satellites. arXiv preprint arXiv:2508.09975, 2025.
+[39] M. F. Gu. The flexible atomic code. Canadian Journal of
+Physics, 86(5):675–689, May 2008.
+[40] Ciro Pinto, Jeremy S Sanders, Norbert Werner, Jelle
+de Plaa, Andrew C Fabian, Yu-Ying Zhang, Jelle S Kaastra,
+Alexis Finoguenov, and Jussi Ahoranta. Chemical enrich-
+ment rgs cluster sample (cheers): constraints on turbulence.
+Astronomy & Astrophysics, 575:A38, 2015.
+[41] H Xu, SM Kahn, JR Peterson, E Behar, FBS Paerels,
+RF Mushotzky, JG Jernigan, AC Brinkman, and K Mak-
+ishima.
+High-resolution observations of the elliptical
+galaxy ngc 4636 with the reflection grating spectrome-
+ter on board xmm-newton.
+The Astrophysical Journal,
+579(2):600, 2002.
+[42] P Beiersdorfer, N Hell, and JK Lepson. Temperature mea-
+surements using the dielectronic satellite lines of fe xvii.
+The Astrophysical Journal, 864(1):24, 2018.
+[43] J De Plaa, I Zhuravleva, N Werner, JS Kaastra, E Chura-
+zov, RK Smith, AJJ Raassen, and YG Grange. Estimating
+turbulent velocities in the elliptical galaxies ngc 5044 and
+ngc 5813. Astronomy & Astrophysics, 539:A34, 2012.
+[44] Yuki Amano, Hiroyuki Uchida, Takaaki Tanaka, Liyi Gu,
+and Takeshi Go Tsuru. Evidence for Resonance Scattering
+in the X-Ray Grating Spectrum of the Supernova Remnant
+N49. The Astrophysical Journal, 897:12, July 2020.
+[45] SD Loch, MS Pindzola, CP Ballance, and DC Griffin. The
+effects of radiative cascades on the x-ray diagnostic lines
+of fe16+. Journal of Physics B: Atomic, Molecular and
+Optical Physics, 39(1):85, 2005.
+[46] J Martin Laming, I Kink, Endre Tak´acs, James V Porto,
+John D Gillaspy, EH Silver, HW Schnopper, Simon R Ban-
+dler, NS Brickhouse, SS Murray, et al. Emission-line in-
+tensity ratios in fexvii observed with a microcalorimeter
+on anelectron beam ion trap. The Astrophysical Journal,
+545(2):L161, 2000.
+[47] P Beiersdorfer, E Behar, KR Boyce, GV Brown, H Chen,
+O-16-06
+
+KC Gendreau, M-F Gu, J Gygax, SM Kahn, RL Kelley,
+et al. Laboratory measurements of the relative intensity of
+the 3s→2p and 3d→2p transitions in fe xvii. The Astro-
+physical Journal, 576(2):L169, 2002.
+[48] P Beiersdorfer, M Bitter, S Von Goeler, and KW Hill. Lab-
+oratory measurements of the fe xvii 2p-3s and 2p-3d tran-
+sitions and comparison with solar and astrophysical obser-
+vations. The Astrophysical Journal, 610(1):616, 2004.
+[49] Chintan Shah, Jos´e R Crespo L´opez-Urrutia, Ming Feng
+Gu, Thomas Pfeifer, Jos´e Marques, Filipe Grilo, Jos´e Paulo
+Santos, and Pedro Amaro. Revisiting the fe xvii line emis-
+sion problem: Laboratory measurements of the 3s–2p and
+3d–2p line-formation channels. The Astrophysical Journal,
+881(2):100, 2019.
+[50] Jan K Rudolph, S Bernitt, SW Epp, R Steinbr¨ugge, C Beil-
+mann, GV Brown, Sita Eberle, A Graf, Zoltan Harman,
+N Hell, et al. X-ray resonant photoexcitation: Linewidths
+and energies¡?
+format?¿ of k α transitions in highly
+charged fe ions. Physical Review Letters, 111(10):103002,
+2013.
+[51] Leo Hirata et al. to be submitted to Plasma and Fusion
+Research, 2025.
+[52] Haruhiko Ohashi, Yasunori Senba, Hikaru Kishimoto,
+Takanori Miura, Eiji Ishiguro, Tomoyuki Takeuchi, Masaki
+Oura,
+Katsutoshi Shirasawa,
+Takashi Tanaka,
+Masao
+Takeuchi, et al.
+Performance of a highly stabilized and
+high-resolution beamline bl17su for advanced soft x-ray
+spectroscopy at spring-8. In AIP Conference Proceedings,
+volume 879, pages 523–526. American Institute of Physics,
+2007.
+[53] Yasunori Senba, Haruhiko Ohashi, Hikaru Kishimoto,
+Takanori Miura, Shunji Goto, Shik Shin, Tsumoru Shin-
+take, and Tetsuya Ishikawa. Fundamental techniques for
+high photon energy stability of a modern soft x-ray beam-
+line. In AIP Conference Proceedings, volume 879, pages
+718–721. American Institute of Physics, 2007.
+[54] Takashi Tanaka, Takamitsu Seike, Akihiro Kagamihata,
+Hideki Aoyagi, Tomoya Kai, Mutsumi Sano, Sunao Taka-
+hashi, and Masaki Oura. Development of an insertion de-
+vice selectively operational as a helical/figure-8 undulator.
+Journal of Synchrotron Radiation, 30(2):301–307, 2023.
+[55] Chintan Shah, Moto Togawa, Marc Botz, Jonas Danisch,
+Joschka J Goes, Sonja Bernitt, Marleen Maxton, Kai
+K¨obnick, Jens Buck, J¨orn Seltmann, et al. High-precision
+transition energy measurements of neon-like fe xvii ions.
+The Astrophysical Journal, 969(1):52, 2024.
+[56] Chintan Shah, Moto Togawa, Marc Botz, Jonas Danisch,
+Joschka J Goes, Sonja Bernitt, Marleen Maxton, Kai
+K¨obnick, Jens Buck, J¨orn Seltmann, et al. High-precision
+transition energy measurements of neon-like fe xvii ions.
+The Astrophysical Journal, 969(1):52, 2024.
+[57] Sven
+Bernitt,
+GV
+Brown,
+Jan
+K
+Rudolph,
+Ren´e
+Steinbr¨ugge, A Graf, M Leutenegger, SW Epp, Sita Eberle,
+K Kubiˇcek, Volkhard M¨ackel, et al. An unexpectedly low
+oscillator strength as the origin of the fe xvii emission prob-
+lem. Nature, 492(7428):225–228, 2012.
+[58] Yoshiyuki Ohtsubo, Tetsuro Ueno, Hideaki Iwasawa,
+Jun Miyawaki, Koji Horiba, Kento Inaba, Akane Agui,
+Nobuhito Inami, Takeshi Nakatani, Takashi Imazono,
+et al. Design of nano-spintronics beamline at 3-gev next-
+generation synchrotron radiation facility, nanoterasu.
+In
+Journal of Physics: Conference Series, volume 2380, page
+012037. IOP Publishing, 2022.
+[59] Shuhei Obara, Kota Ueshima, Takao Asaka, Yuji Hosaka,
+Koichi Kan, Nobuyuki Nishimori, Toshitaka Aoki, Hi-
+royuki Asano, Koichi Haga, Yuto Iba, et al. Commission-
+ing of a compact multibend achromat lattice nanoterasu: A
+new 3 gev synchrotron radiation facility. Physical Review
+Accelerators and Beams, 28(2):020701, 2025.
+[60] Hitoshi Tanaka,
+Takahiro Watanabe,
+Toshinori Abe,
+Noriyoshi Azumi, Tsuyoshi Aoki, Hideki Dewa, Takahiro
+Fujita, Kenji Fukami, Toru Fukui, Toru Hara, et al. Green
+upgrading of spring-8 to produce stable, ultrabrilliant hard
+x-ray beams.
+Synchrotron Radiation, 31(6):1420–1437,
+2024.
+[61] XRISM Collaboration, Marc Audard, Hisamitsu Awaki,
+Ralf Ballhausen,
+Aya Bamba,
+Ehud Behar,
+Rozenn
+Boissay-Malaquin, Laura Brenneman, Gregory V Brown,
+Lia Corrales, et al. The xrism first-light observation: Veloc-
+ity structure and thermal properties of the supernova rem-
+nant n 132d. Publications of the Astronomical Society of
+Japan, 76(6):1186–1201, 2024.
+[62] XRISM Collaboration, Marc Audard, Hisamitsu Awaki,
+Ralf Ballhausen,
+Aya Bamba,
+Ehud Behar,
+Rozenn
+Boissay-Malaquin, Laura Brenneman, Gregory V Brown,
+Lia Corrales, et al.
+Overionized plasma in the super-
+nova remnant sagittarius a east anchored by xrism obser-
+vations. Publications of the Astronomical Society of Japan,
+77(1):L1–L8, 2025.
+[63] Jacco Vink, Manan Agarwal, Aya Bamba, Liyi Gu,
+Paul Plucinsky, Ehud Behar, Lia Corrales, Adam Foster,
+Shin-ichiro Fujimoto, Masahiro Ichihashi, et al.
+Map-
+ping cassiopeia a’s silicon/sulfur doppler velocities with
+xrism/resolve. Publications of the Astronomical Society of
+Japan, page psaf053, 2025.
+[64] Aya Bamba, Manan Agarwal, Jacco Vink, Paul Plucinsky,
+Yukikatsu Terada, Ehud Behar, Satoru Katsuda, Koji Mori,
+Makoto Sawada, Hironori Matsumoto, et al. Measuring the
+asymmetric expansion of the fe ejecta of cassiopeia a with
+xrism/resolve. Publications of the Astronomical Society of
+Japan, page psaf041, 2025.
+[65] Marc Audard, Hisamitsu Awaki, Ralf Ballhausen, Aya
+Bamba, Ehud Behar, Rozenn Boissay-Malaquin, Laura
+Brenneman, Gregory V Brown, Lia Corrales, Elisa Costan-
+tini, et al. Xrism spectroscopy of the fe kα emission line
+in the seyfert active galactic nucleus ngc 4151 reveals the
+disk, broad-line region, and torus. The Astrophysical Jour-
+nal Letters, 973(1):L25, 2024.
+[66] Jon M Miller, Ehud Behar, Hisamitsu Awaki, Ann Horn-
+schemeier, Jesse Bluem, Luigi Gallo, Shogo B Kobayashi,
+Richard Mushotzky, Masanori Ohno, Robert Petre, et al.
+Xrism reveals a remnant torus in the low-luminosity agn
+m81. The Astrophysical Journal Letters, 985(2):L41, 2025.
+[67] Missagh Mehdipour, Jelle S Kaastra, Megan E Eckart, Liyi
+Gu, Ralf Ballhausen, Ehud Behar, Camille M Diez, Keigo
+Fukumura, Matteo Guainazzi, Kouichi Hagino, et al. Delv-
+ing into the depths of ngc 3783 with xrism. i. kinematic and
+ionization structure of the highly ionized outflows. arXiv
+preprint arXiv:2506.09395, 2025.
+[68] XRISM Collaboration et al. Xrism reveals low non-thermal
+pressure in the core of the hot, relaxed galaxy cluster abell
+2029. arXiv preprint arXiv:2501.05514, 2025.
+[69] The bulk motion of gas in the core of the centaurus galaxy
+cluster. Nature, 638(8050):365–369, 2025.
+[70] Marc Audard, Hisamitsu Awaki, Ralf Ballhausen, Aya
+Bamba, Ehud Behar, Rozenn Boissay-Malaquin, Laura
+Brenneman, Gregory V Brown, Lia Corrales, Elisa Costan-
+tini, et al. Xrism forecast for the coma cluster: stormy, with
+O-16-07
+
+a steep power spectrum. The Astrophysical Journal Letters,
+985(1):L20, 2025.
+[71] Marc Audard, Hisamitsu Awaki, Ralf Ballhausen, Aya
+Bamba, Ehud Behar, Rozenn Boissay-Malaquin, Laura
+Brenneman, Gregory V Brown, Lia Corrales, Elisa Costan-
+tini, et al. The xrism/resolve view of the fe k region of cyg
+x-3. The Astrophysical Journal Letters, 977(2):L34, 2024.
+[72] Yuto Mochizuki, Masahiro Tsujimoto, Richard L Kelley,
+Bert Vander Meulen, Teruaki Enoto, Yutaro Nagai, Chris
+Done, Pragati Pradhan, Natalie Hell, Katja Pottschmidt,
+et al. Detection of the orbital modulation of fe kα fluores-
+cence emission in centaurus x-3 using the high-resolution
+spectrometer resolve on board xrism. The Astrophysical
+Journal Letters, 977(1):L21, 2024.
+[73] Masahiro Tsujimoto, Teruaki Enoto, Mar´ıa D´ıaz Trigo,
+Natalie Hell, Priyanka Chakraborty, Maurice A Leuteneg-
+ger, Michael Loewenstein, Pragati Pradhan, Megumi Shi-
+datsu, Hiromitsu Takahashi, et al. Outflowing photoion-
+ized plasma in circinus x-1 using the high-resolution x-ray
+spectrometer resolve onboard xrism and the radiative trans-
+fer code cloudy. Publications of the Astronomical Society
+of Japan, page psaf022, 2025.
+[74] Daiki Miura, Hiroya Yamaguchi, Ralf Ballhausen, Timothy
+Kallman, Teruaki Enoto, Shinya Yamada, Tomohiro Haka-
+mata, Ryota Tomaru, Hirokazu Odaka, Natalie Hell, et al.
+Xrism spectroscopy on orbital modulation of fe lyα lines
+in cygnus x-3. Publications of the Astronomical Society of
+Japan, page psaf057, 2025.
+[75] R Steinbr¨ugge, S Bernitt, SW Epp, Jan K Rudolph, C Beil-
+mann, Hendrik Bekker, Sita Eberle, A M¨uller, OO Verso-
+lato, H-C Wille, et al. Absolute measurement of radiative
+and auger rates of k-shell-vacancy states in highly charged
+fe ions. Physical Review A, 91(3):032502, 2015.
+O-16-08

@@ -1,0 +1,652 @@
+Direction for the Future – Successive Acceleration of Positive and
+Negative Ions Applied to Space Propulsion
+A. Aanesland, J. Bredin, L. Popelier and P. Chabert
+Laboratoire de Physique des Plasmas, CNRS – Ecole Polytechnique, France
+Abstract
+Electrical space thrusters show important advantages for applications in outer
+space compared to chemical thrusters, as they allow a longer mission lifetime
+with lower weight and propellant consumption. Mature technologies on the
+market today accelerate positive ions to generate thrust. The ion beam is neu-
+tralized by electrons downstream, and this need for an additional neutralization
+system has some drawbacks related to stability, lifetime and total weight and
+power consumption. Many new concepts, to get rid of the neutralizer, have
+been proposed, and the PEGASES ion–ion thruster is one of them. This new
+thruster concept aims at accelerating both positive and negative ions to gener-
+ate thrust, such that additional neutralization is redundant. This chapter gives
+an overview of the concept of electric propulsion and the state of the develop-
+ment of this new ion–ion thruster.
+1
+Introduction
+In the late 1950s, the golden years of space exploration began. The technology improvements in rocketry
+after World War II allowed us to meet the challenge of creating thrust that could overcome Earth’s gravity.
+Human exploration to the Moon became a reality; and also the huge technology breakthrough led to
+increasing numbers of satellites in orbit around the Earth and unmanned missions to our neighbouring
+planets, comets, asteroids, etc. The early Pioneer and Voyager missions have now reached interstellar
+space and still transmit signals back to Earth.
+Electrical space thrusters show important advantages for applications in outer space compared to
+chemical thrusters, as they allow a longer mission lifetime with lower weight and propellant consump-
+tion. The ﬁrst mission that used electric propulsion as a unique propulsion system was launched in 1989
+with the Deep Space I programme. Since then, this technology has become more and more popular
+within the space sector, but still this makes up only a few per cent of the launched missions. The mature
+technologies on the market today rely on accelerating ions either via the Hall current (i.e., Hall thrusters
+or closed drift thrusters) or via electrostatic grids (i.e., ion thrusters) [1, 2]. Hall thrusters and gridded
+thrusters have various advantages and drawbacks, and it is mainly political issues that determine which
+one is used on a mission. The advantages of gridded thrusters (over Hall thrusters) are lower beam diver-
+gence, slightly longer lifetime and the fact that they can deliver higher thrust and ion beam velocity. The
+common point is that positive ions are accelerated from the plasma via electric ﬁelds to generate thrust.
+As the beam is positively charged, electrons are injected into the downstream space to ensure current and
+charge neutralization. This need for downstream neutralization is a drawback in all existing systems, as it
+takes up space and adds to the weight of the system. It also increases the complexity of the thrusters and
+consequently the risk of failure. The HAYABUSA mission is one example illustrating this problem [3].
+The PEGASES thruster concept has been proposed to improve electric propulsion and to remove
+the need for additional neutralization systems [4]. PEGASES is an acronym for ‘plasma propulsion with
+electronegative gases’. It belongs to the electrostatic gridded thruster family, but, contrary to classical
+systems, it accelerates alternately positive and negative ions to provide thrust. In this way additional
+electron neutralization is redundant. It is also thought that, since the recombination rate of oppositely
+charged ions is much higher than that for electron–ion recombination, the downstream beam or plume
+will mainly consist of fast neutrals and a low density of charged particles.
+arXiv:1411.1538v1  [physics.acc-ph]  6 Nov 2014
+
+This chapter will outline the various stages of the PEGASES thruster, from plasma generation to
+the formation of an electronegative plasma and the acceleration of both positive and negative ions to
+provide thrust.
+2
+Thrust and speciﬁc impulse in space propulsion
+The thrust T acting on a spacecraft is given by the change in momentum such that
+T = −d(mv)
+dt
+= −vex
+dm
+dt ,
+(1)
+where vex is the exhaust velocity and dm/dt is the rate of change of the total mass ejected. The thrust
+required in space applications can vary from meganewtons to micronewtons. To escape the Earth’s
+gravitational ﬁeld, the thrust needs to overcome the weight of the spacecraft. This requires very high
+thrust, which today can only be reached by chemical rockets that expel a large amount of mass very
+quickly (i.e., a large dm/dt). However, when in space, the thrust can be much lower. Sometimes, only
+micro-thrust is needed to precisely position space vehicles with respect to one another, and at other times
+the goal is to reach a target with as little propellant as possible but with no strict requirement on the
+mission duration. With low thrust, the spacecraft will not travel as fast, but will eventually reach the
+target.
+0
+1000
+2000
+3000
+4000
+5000
+0
+200
+400
+600
+800
+1000
+Isp [s]
+6 m [kg]
+∆v = 4.0 km/s
+∆v = 0.5 km/s
+Fig. 1: Propellant mass required as a function of the speciﬁc impulse for two different types of missions
+Integrating Eq. (1) gives the well-known rocket equation,
+∆v = vex ln
+m0
+mf
+
+,
+(2)
+where ∆v is the change in velocity of the space vessel, and m0 and mf are its initial and ﬁnal mass,
+respectively. Hence, ∆m = m0 −mf is the required propellant mass. This equation was ﬁrst derived
+by Konstantine E. Tsiolkovsky (1857–1935) and is sometimes referred to as the Tsiolkovsky rocket
+equation. The speciﬁc impulse is deﬁned as
+Isp = vex
+g0
+,
+(3)
+and is given in the unit of seconds (g0 is the gravitational constant at sea level). Eq. (2) shows that the Isp
+of a thruster is indirectly a measure of the propellant consumption: the higher Isp, the less propellant is
+2
+
+needed to reach the same change in velocity. Figure 1 is an example given for an interplanetary mission
+that will need a velocity change ∆v of 0.5 km s−1, or for a positioning in low Earth orbit with a velocity
+change of 4 km s−1. In the ﬁrst example, to achieve the same manoeuvre one could go from a propellant
+mass of around 400–800 kg to only 25 kg by choosing electric rather than chemical propulsion. Yet, the
+duration to achieve the manoeuvre is very different due to the thrust level. To bring 1 kg up to low Earth
+orbit with an Ariane V rocket costs around 20 000 euros [5]. Hence reducing the propellant consumption
+translates into real money for the industry. In the example above, a mission to the Moon saves 7–15
+million euros.
+2.1
+Thrust from gridded ion thrusters
+For an ion beam, vex is equivalent to the ion beam velocity vb and dm/dt can be expressed as the ion
+ﬂux Γi out of the thruster with the given mass Mi through an effective grid area for ions Ai. Assuming
+that vb =
+p
+2eV0/Mi is obtained by accelerating the ions across a voltage difference V0, we can express
+the thrust provided by an ion beam as
+Ti = AiΓiMivb = Aiens
+p
+2TeV0.
+(4)
+Hence, the thrust depends on the plasma density at the sheath edge ns, the electron temperature Te, the
+acceleration voltage V0, and the area of active extraction/acceleration Ai. When the thruster is operated
+at its maximum performance, the current is limited by the space-charge-limited current through the grids,
+given by the Child–Langmuir relation [6]
+JCL = 4
+9ε0
+ 2e
+Mi
+1/2 V 3/2
+0
+d∗2 ,
+(5)
+where d∗is the effective space-charge-limited distance between the grids. Assuming that the plasma
+density and hence the ﬂux from the plasma is balanced with the space-charge-limited current, such that
+Γi = JCL/e, the maximum thrust can be expressed as
+Tmax = 8
+9ε0
+Ai
+d∗2 V 2
+0 .
+(6)
+Here we neglect beam divergence, which would reduce the thrust by cos2 θ, where θ is the beam di-
+vergence angle, and we neglect any losses in the grid system. Hence, provided that the plasma is of
+sufﬁcient density, the thrust depends only on the grid dimensions and the acceleration voltage. Higher
+thrust is achieved with larger surfaces and smaller grid distance (or, to be precise, a smaller space-charge-
+limited distance). As a short remark, note that the mass of the ions does not effect the thrust under these
+conditions. However, the mass plays a signiﬁcant role in the speciﬁc impulse, and hence the propellant
+consumption.
+A global (volume-averaged) model of a gridded ion thruster has recently been developed [7].
+The neutral propellant (xenon gas) is injected into the thruster chamber at a ﬁxed rate and a plasma is
+generated by circulating a radio-frequency (RF) current in an inductive coil. The ions generated in this
+plasma are accelerated out of the thruster by a pair of d.c. biased grids. The neutralization downstream is
+not treated. Xenon atoms also ﬂow out of the thruster across the grids. The model, based on particle and
+energy balance equations, solves for four global variables in the thruster chamber: the plasma density,
+the electron temperature, the neutral gas (atom) density, and the neutral gas temperature. Figure 2 shows
+(a) the densities and (b) the thrust as functions of the input RF power, for a gridded system where the
+grids are separated by 1 mm. Intuitively, the thrust increases with increasing plasma density, as the
+current or ﬂux from the plasma increases. What is less intuitive is that the maximum thrust, limited
+by the space charge, is reached for rather low RF power and plasma density. The ionization degree in
+gridded thrusters needs therefore only to be around 5–10%.
+3
+
+a) 
+b) 
+Fig. 2: (a) Atom and ion densities and (b) corresponding thrust as a function of power. The dotted line indicates
+the Child–Langmuir space-charge limit for the grids used in this calculation (d = 1 mm).
+3
+The physics of the PEGASES thruster
+Our team at Laboratoire de Physique des Plasmas (LPP) is developing a new thruster for space propul-
+sion. This thruster is called PEGASES (for ‘plasma propulsion with electronegative gases’) and belongs
+to the electric thrusters family. As for classical thrusters, the aim is to generate thrust and high speciﬁc
+impulse by the acceleration of charged particles. The innovative idea behind the PEGASES thruster is to
+generate thrust by both positive and negative ions, which has many advantages over existing technolo-
+gies, such as eliminating the additional neutralization system and decreasing the weight and size of the
+thruster.
+A+
+e-
+A+
+A-
+A-
+RF
+ power
+A2
+Magnetic
+filtering
+Plasma 
+core
+Ion-Ion 
+plasma
+Acceleration
+Recombination
+A+ A-
+Fig. 3: Illustration of the PEGASES thruster, where positive and negative ions are accelerated alternately from an
+ion–ion plasma to generate thrust.
+The PEGASES concept is illustrated in Fig. 3 and can be described by three almost independent
+stages:
+Stage 1 is the plasma generation stage, where RF power is coupled to the plasma such that electrons are
+heated and cause ionization. This stage is important for the power efﬁciency of the thruster.
+Stage 2 is the formation of an ion–ion plasma a certain distance from the ionization in Stage 1. For this
+we use a magnetic ﬁlter to conﬁne and cool down the electrons. The hot electrons upstream of the
+barrier lead to high ionization and production of positive ions, while the cold electrons downstream
+of the barrier lead to efﬁcient electron attachment and production of negative ions (for this to occur
+we need to use electronegative gases such as halogen-containing gases, e.g., O2, SF6 or I2). As a
+result, positive and negative ions exist downstream with negligible contribution of electrons. This
+downstream region is described as an ion–ion plasma.
+Stage 3 is the acceleration stage, where an alternate acceleration of positive and negative ions (from the
+4
+
+ion–ion region in Stage 2) will provide the thrust for the spacecraft. The acceleration in PEGASES
+is based on classical gridded thrusters, where the acceleration is obtained by creating an electric
+ﬁeld between two or more grids. In PEGASES the acceleration ﬁeld is changed in time by applying
+a square waveform to the plasma grid; this allows consecutive bursts of positive and negative ion
+beams.
+3.1
+Stage 1: plasma generation
+RF plasmas are very often used in the semiconductor industry for etching and deposition, and a detailed
+description of the physics of these plasma discharges can be found elsewhere [8]. Brieﬂy, the electro-
+magnetic ﬁeld from the RF power supply will couple to the electrons in the plasma and transfer energy
+to them. As illustrated in Fig. 4, there are a variety of methods to couple this energy to the electrons. For
+example, in Fig. 4(a) the RF voltage (from an electrode or a coil) couples capacitively to the electrons
+within an oscillating sheath. In Fig. 4(b) the RF current ﬂowing in a coil induces an RF current in the
+plasma. The induced electric ﬁeld transfers the energy to the electrons and consequently the ﬁeld decays
+over a distance of a few centimetres in the plasma, called the skin depth. In Fig. 4(c) an additional static
+magnetic ﬁeld allows an electromagnetic wave to propagate in the plasma and in this case transfers the
+energy to the electrons in the volume.
+The plasma source in the PEGASES thruster is a purely inductively coupled plasma (ICP) without
+capacitive coupling, symmetrically driven at 4 MHz. The planar inductor is separated from the plasma
+by a thin (3 mm) ceramic window and encapsulated in a ferrite to reduce losses and to enhance the ICP
+coupling to the plasma [9,10]. The RF power is fed to the inductor via an impedance matching network
+using a low-loss transmission-line transformer and air variable capacitors in symmetrical (push–pull)
+conﬁguration. The symmetrical drive of the ICP inductor practically eliminates capacitive coupling to
+the plasma, resulting in negligible plasma RF potential. The power efﬁciency in such systems can reach
+up to 90% or more [9] and is very important in space applications where every gram and every unit of
+electric power counts.
+I ~ 
+B 
+~ 
+Iind 
+~ 
+Skin depth 
+I 
+V
+Sheath 
+E 
+~ 
+~ 
+~ 
+I ~ 
+B0 
+EM wave 
+Capacitive E-mode 
+Inductive H-mode 
+Wave W-mode 
+B 
+~ 
+Volume 
+a) 
+b) 
+c) 
+Fig. 4: Illustration of RF power discharges operated in the (a) capacitive, (b) inductive and (c) wave modes
+3.1.1
+Ionization and attachment in electronegative plasmas
+The plasma in the PEGASES thruster contains both positively and negatively charged ions. To create
+negative ions, the gas has to be electronegative, allowing electrons to attach to neutral species. This
+process can occur in the volume or on surfaces with low work function. In the negative ion sources for
+fusion, negative hydrogen ions are for example produced on a caesium surface [11,12].
+In most other experiments with negative ions, negative ion production occurs in volume by what
+we call dissociative attachment collisions. Electrons are typically too energetic to attach directly to a
+neutral, so in the process either the excess energy leads to the neutral molecule breaking up and/or it dis-
+sipates into vibrational and rotational energies. Electronegative gases are therefore molecular gases and
+typically formed by halogens (group 17 in the periodic table) such as Cl2 and I2 or halogen-containing
+molecules such as SF6 and CF4. Although not halogens, O2 and H2 are also electronegative gases.
+5
+
+The ionization and attachment rate coefﬁcients are typically increasing and decreasing functions of the
+electron temperature, where the typical reactions are given in the form [13]
+ABx + e
+→
+AB+
+x + 2e
+(7)
+ABx + e
+→
+AB−
+y + Bz
+(8)
+for ionization and dissociative attachment. Hence, for most electronegative gases, ionization dominates
+for high electron temperatures whereas attachment occurs for low temperatures.
+3.2
+Stage 2: ion–ion plasma formation
+The aim for this stage is to segregate the plasma into two regions: (i) the plasma core, where electrons
+have a rather high temperature for efﬁcient ionization; and (ii) a downstream ion–ion plasma, where the
+electron density can be neglected and the plasma dynamics is controlled by ions. As seen above, to
+acquire this segregation, we need to control the electron temperature in the plasma. Commonly, in low-
+temperature plasmas, the electron temperature Te is governed by the ionization balance (electron creation
+and loss processes) and is a function of the kind of gas and the product pL, where p is the gas pressure and
+L is the characteristic size of the plasma [14]. The speciﬁc mechanism of electron heating seen in Fig.
+4 and the value of discharge power have a minor inﬂuence on the electron temperature. In negative ion
+sources, the electron cooling is usually achieved with magnetic ﬁlters (a localized transverse magnetic
+ﬁeld) placed in front of the ion extracting aperture. This technique is also used in the PEGASES thruster,
+where a localized magnetic barrier is generated by a set of permanent neodymium magnets forming a
+localized Gaussian magnetic ﬁeld perpendicular to the extraction axis. The illustration of the PEGASES
+prototype with the magnetic ﬁeld lines is shown in Fig. 5(a). We have recently shown that the gradient
+and strength of the magnetic ﬁeld strongly affect the electron cooling, and the position of the minimum
+electron temperature is achieved at the maximum magnetic ﬁeld strength [10]. We have also shown that
+the ion–ion plasma is also generated around the maximum ﬁeld region [15]. As an example, the electron
+temperature measured in argon, and the measured densities in SF6 are shown in Fig. 5. Close to the
+maximum magnetic ﬁeld, the electron density is three orders of magnitude lower than the ion densities.
+The ion densities in this region remain high, showing that ion transport across the magnetic ﬁeld is not
+affected by the magnetic ﬁeld. For an RF power of only 120 W, the ion density reaches 3 × 1017 m−3 in
+the ion–ion region.
+RF coil 
+Distributed  
+gas injection 
+Ceramic  
+window 
+1 cm 
+7.5 cm 
+Pumping  
+surface 
+Ferrite  
+material 
+Teflon 
+Aluminum  
+body 
+12 cm 
+x
+z 
+y
+x
+Magnets 
+Flange 
+0
+1
+2
+3
+4
+5
+Te (eV)
+ 
+ 
+0
+2
+4
+6
+8
+10
+12
+140
+50
+100
+150
+200
+250
+B (G)
+ 
+ 
+a) 
+!'
+!
+"
+#
+$
+%
+(!
+("
+(#!
+&'+,-/
+'
+B=0 
+B=245 G 
+0
+5
+10
+15
+10
+13
+10
+14
+10
+15
+10
+16
+10
+17
+10
+18
+x (cm)
+n (m−3)
+n+
+n−
+nEEPF
+ne
+a) 
+a) 
+c) 
+b) 
+Fig. 5: Illustration of RF power discharges operated in the (a) capacitive, (b) inductive and (c) wave modes
+3.3
+Stage 3: alternate acceleration of ions to generate thrust
+The PEGASES thruster is a gridded thruster based on the same principles as classical gridded acceler-
+ation systems. However, the originality of this thruster is that positive and negative ions are alternately
+accelerated from an ion–ion plasma using the same grids. To achieve this, the ﬁrst grid in contact with
+6
+
+the plasma is biased with alternate voltage waveforms and the second grid is grounded [16]. The walls
+in the thruster are ﬂoating such that the potential of the plasma follows the plasma grid potential, and
+hence the electric ﬁeld between the two grids will change direction during one bias period. A simpliﬁed
+illustration of this concept is shown in Fig. 6, where (a) shows one hole in the grid system with idealized
+ion trajectories, and (b) shows the potential distribution in the plasma and across the grids for the positive
+and negative bias period applied to the ﬁrst grid. Note that possible variations of the plasma potential
+within the bulk plasma are not shown here.
+sheath
+grid 1
+meniscus
+ﬂoating 
+boundaries
+grid 2
++Vg1
+0
+position
+Potential (V)
+0 V
+Biased 
+waveform
+ion beam 
+packets
++
+ion-ion plasma
+-
+-Vg1
++
+-
+a)
+b)
+Fig. 6: Illustration of RF power discharges operated in the (a) capacitive, (b) inductive and (c) wave modes
+The acceleration grids in any ion source are designed and adapted to the acceleration voltage and
+the available plasma parameters (density and temperature), to achieve the desired beam properties with
+respect to thrust, beam current, divergence, etc. Square waveforms are therefore best suited. Particle-in-
+cell simulations have shown that the ratio of extracted positive and negative ion ﬂuxes from the plasma
+depends strongly on the electronegativity, particularly when the negative ion density ni−is much higher
+than the electron density ne [17]. When negative ions are extracted from the plasma, we should therefore
+expect co-extracted electrons. In this case, the period over which the negative charges are accelerated
+should be shorter than the corresponding period for positive ions in order to compensate both the charge
+density and the current (i.e., the duty cycle can be optimized). This asymmetry could even be pushed
+towards a system of accelerating positive ions and electrons. For an optimized system, the acceleration
+voltages for the positive and negative charges should also be adapted independently to compensate for the
+difference in their effective temperatures. The most suitable waveform is therefore a square waveform
+with adjustable duty cycle and voltage offset.
+The upper and lower frequency requirements for the applied voltage should take into account:
+(i) both the ion plasma frequency (so the ions can react to the variations) and the transit time of the ions
+through the grids; and (ii) the potential barrier created in the downstream space from the space charge
+of the single beam packet or envelope, respectively. Analytical models developed in one dimension,
+which completely neglect any secondary electron emission or other external sources of space-charge
+neutralization, predict an operating frequency in the lower megahertz region [18].
+7
+
+3.4
+First laboratory tests in PEGASES II
+Successive positive and negative ion beams have been measured downstream of the alternately biased
+grids in the PEGASES II thruster. The grids are placed in the ion–ion plasma region and the bias fre-
+quency is only 1 kHz biased. Figure 7(a) shows a typical result of time-resolved ion energy distribution
+functions (IEDFs) measured downstream of the acceleration stage. The red and blue curves are obtained
+during the positive and negative bias periods, respectively. Both the positive and negative ions are mea-
+sured with a constant amplitude and energy during their respective bias period. However, their mean
+energies are not the same. Figure 7(b) shows the IEDFs measured for various positions downstream of
+the grounded grid. These measurements are continuous while the grid is alternately biased. The peak ion
+energies remain constant downstream of the grid, but interestingly the positive peak amplitude decreases
+while the negative ion peak increases as a function of position.
+−150
+−100
+−50
+0
+50
+100
+150
+0
+1
+2
+3
+4
+5x 10
+−9
+VD [V]
+IEDF
+ 
+ 
+−150
+−100
+−50
+0
+50
+100
+150
+0
+0.2
+0.4
+0.6
+0.8
+1x 10
+−8
+VD [V]
+IEDF
+ 
+ 
+2 mm
+20 mm
+10 mm
+a) 
+b) 
+Fig. 7: (a) IEDFs measured during the bias period, where the red and blue curves are measured during the positive
+and negative bias period, respectively. (b) IEDF measured continuously for various positions downstream of the
+grounded grid. The acceleration voltage is here V0 = ±100 V at a bias frequency of 1 kHz.
+Figure 8(a) shows the ion mean energies as a function of the applied acceleration voltage for con-
+tinuous and alternate acceleration operated in a mixture of argon and SF6 (about 20% SF6). The positive
+ions have energies equivalent to the acceleration voltage V0. Some variations are obtained between each
+dataset, possibly due to slight differences in the ion–ion plasma conditions and therefore a change in the
+sheath voltage in front of the grids. The negative ions are, on the contrary, measured with lower energies
+than expected from the applied acceleration voltage. Similar results are obtained with planar probes.
+Figure 7(b) shows that the beam energy does not depend on the downstream position, indicating that the
+bipolar beam is space-charge-neutralized downstream.
+The difference in the positive and negative ion energies can be understood as follows. In plasma
+immersed ion implantation (PIII) sudden negative bias pulses are applied to a surface such that positive
+ions are implanted in the material [19]. Several authors have seen that implanting into a dielectric sub-
+strate results in a signiﬁcant voltage build-up in the wafer, reducing the effective implant energy [20,21].
+In our case, a ﬁlm composed of ﬂuorine and sulfur can deposit on the acceleration grids. A dielectric
+ﬁlm is observed by eye on the grids after some hours of operation in mixed Ar/SF6 and after some tens
+of minutes in pure SF6. This ﬁlm is also detectable by measuring a decrease in the current on the grids.
+In the presence of a dielectric layer on the plasma grid, a certain voltage will be dropped in the dielectric
+such that the effective acceleration voltage is [21]
+Veﬀ= V0 −eδQ
+ε0εr
+,
+(9)
+8
+
+−200
+−100
+0
+100
+200
+−200
+−100
+0
+100
+200
+V0 [V]
+Vb [V]
+ 
+ 
+−200
+−100
+0
+100
+200
+−150
+−100
+−50
+0
+50
+100
+150
+V0 [V]
+Vb [V]
+ 
+ 
+a) 
+b) 
+Fig. 8: Ion mean energy as a function of the acceleration voltage. (a) Circles and diamonds are obtained for alter-
+nate and continuous acceleration, respectively, and measured with the Retarding Field Energy Analyser (RFEA).
+Triangles are measured with a planar probe in continuous mode. (b) Increasing deposition of a ﬂuorine–sulfur ﬁlm
+on the acceleration grid. Diamonds are the initial conditions, triangles after about 5 min and diamonds after 30 min
+of operation, and circles after cleaning the grids.
+where δ is the thickness of the dielectric ﬁlm and Q is the surface charge. For a quick estimate using
+δ ∼1 µm, Q ∼1 × 1016 and εr = 3.7 as for pure sulfur, the voltage drop in the dielectric is about
+50 V, which is of the order of the measured energy loss for negative ions. Figure 8(b) shows the beam
+energies as a function of V0 in pure SF6 after about 5 min and 30 min of operation, i.e., the deposit on the
+grids became thicker and thicker. The negative ions are not affected much with increasing ﬁlm thickness.
+However, the positive ion energies are similar to the negative ion energies after some time of operation.
+It seems likely that it is the dielectric ﬁlm that is responsible for the lower beam energies. However, it is
+still uncertain why the negative ions are affected more than the positive ions in the initial conditions. This
+might be due to a change in the dielectric layer formed as a function of the bias voltage or a change in
+how this dielectric is charged when applying a positive or negative bias. Further experiments are needed
+before any deﬁnite conclusion can be drawn.
+4
+Conclusion
+The PEGASES thruster is a new and promising gridded ion thruster where, in contrast to classical grid-
+ded thrusters, both positive and negative ions are accelerated alternately from the same source. This
+concept makes the additional neutralization system redundant and provides therefore many advantages
+over existing thrusters. The summary given here provides a brief overview of the state of the art in the
+development of this thruster. Although there is still a long way to go before this thruster is ﬂying in
+space, we show that an ion–ion plasma is efﬁciently produced downstream of a localized magnetic ﬁlter,
+such that the degree of ionization required in a gridded thruster is met. The ion–ion plasma source can
+therefore provide high enough densities for gridded ion thrusters operating with an acceleration of 500 V
+or so, and can therefore provide similar thrust and Isp as classical gridded thrusters. We have also shown
+the ﬁrst laboratory evidence that alternate acceleration of positive and negative ions can be achieved.
+5
+Acknowledgements
+This work was funded by EADS Astrium and by Agence Nationale de la Recherche (ANR) under con-
+tract ANR-11-BS09-040. The authors would like to thank V. Godyak, J.-P. Booth and G. Hagelaar for
+useful discussions and collaboration.
+9
+
+References
+[1] H.R. Kaufman, Technology of closed-drift thrusters. AIAA J. 23 (1985) 78–87.
+[2] D.M. Goebel and I. Katz, Fundamentals of Electric Propulsion: Ion and Hall Thrusters (JPL Space
+Science and Technology Series, Wiley, Hoboken, NJ, 2008).
+[3] N. Kazutaka and H. Kuninaka, Trans. Jpn. Soc. Aeronaut. Space Sci., Aerosp. Technol. Jpn. 10
+(2012) Tb-1.
+[4] A. Aanesland, A. Meige, and P. Chabert, Electric propulsion using ion–ion plasmas. J. Phys.: Conf.
+Ser. 162 (2009) 012009.
+[5] R. Janovsky and D.E. Koelle, Development and transportation costs of space launch systems. Pre-
+sented at the DGLR/CEAS European Air and Space Conference (2007).
+[6] H.R. Kaufman, Technology and applications of broad-beam ion sources used in sputtering. Part I.
+Ion source technology. J. Vac. Sci. Technol. 21 (1982) 725.
+[7] P. Chabert, J. Arancibia Monreal, J. Bredin, L. Popelier, and A. Aanesland, Global model of
+a gridded-ion thruster powered by a radiofrequency inductive coil. Phys. Plasmas 19(7) (2012)
+073512.
+[8] P. Chabert and N.S.J. Braithwaite, Physics of Radio-Frequency Plasmas (Cambridge University
+Press, Cambridge, 2011).
+[9] V.A. Godyak, Electrical and plasma parameters of ICP with high coupling efﬁciency. Plasma
+Sources Sci. Technol. 20 (2011) 025004.
+[10] A. Aanesland, J. Bredin, P. Chabert, and V.A. Godyak, Electron energy distribution function and
+plasma parameters across magnetic ﬁlters. Appl. Phys. Lett. 100 (2012) 044102.
+[11] Yu.I. Belchenko, G.I. Dimov, and V.G. Dudnikov, A powerful injector of neutrals with a surface-
+plasma source of negative ions. Nucl. Fusion 14(1) (1974) 113.
+[12] M. Bacal, Physics aspects of negative ion sources. Nucl. Fusion 46 (2006) S250–S259.
+[13] D. Rapp and D.D. Briglia, Total cross sections for ionization and attachment in gases by electron
+impact. II. Negative-ion formation. J. Chem. Phys. 43 (1965) 1480.
+[14] Lieberman, M. A., and Lichtenberg, A. J., Principles of Plasma Discharges and Materials Process-
+ing. (2nd ed.). Wiley-Interscience (2005).
+[15] J. Bredin, P. Chabert, and A. Aanesland, Langmuir probe analysis of highly electronegative plas-
+mas. Appl. Phys. Lett. 102 (2013) 154107.
+[16] A. Aanesland, P. Chabert, M. Irzyk, and S. Mazouffre, Method and device for forming a plasma
+beam. Patent WO 2012/042143 A1 (2012).
+[17] N. Oudini, J.-L. Raimbault, P. Chabert, A. Meige, and A. Aanesland, Particle-in-cell simulation
+of an electronegative plasma under direct current bias studied in a large range of electronegativity.
+Phys. Plasmas 20 (2013) 043501.
+[18] A. Aanesland, Low temperature plasmas exposed to external magnetic and electric ﬁelds. Habilita-
+tion à Diriger des Recherches, Université Pierre et Marie Curie, 2013.
+[19] M.A. Lieberman, Model of plasma immersion ion implantation. J. Appl. Phys. 66 (1989) 2926.
+[20] N. Cheung, Plasma immersion ion implantation for semiconductor processing. Mater. Chem. Phys.
+46 (1996) 132–139.
+[21] R.K.Y. Fu, Inﬂuence of thickness and dielectric properties on implantation efﬁcacy in plasma im-
+mersion ion implantation of insulators. J. Appl. Phys. 95(7) (2004) 3319.
+10

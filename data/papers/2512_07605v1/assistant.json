@@ -1,0 +1,15 @@
+{
+  "paper_title": "Efficient Simulation of Electron-Positron Pair Production in Foam Targets in the low χ-Regime",
+  "one_line": "The generation of electron-positron pairs using direct laser-accelerated electrons and a cone-shaped reflector target for the generation of strong electromagnet",
+  "problem": "Introduction With the advent of petawatt-class laser systems, such as ELI [1], XCELS [2] and SEL/SULF [3], probing new frontiers of ultra-high-energy laser-plasma interactions has come into reach. With such intensities, it is possible to approach the critical Sauter-Schwinger field Ecr = mc3/eℏ corresponding to an intensity ∼1023 W/cm2. In these regimes, strong field quantum electri- cal (SF-QED) ",
+  "method": "Not clearly stated",
+  "key_results": "The generation of electron-positron pairs using direct laser-accelerated electrons and a cone-shaped reflector target for the generation of strong electromagnetic fields is investigated using particle-in-cell simulations. A newly implemented sub-sampling routine for the code vlpl is presented which allows for a better description of quantum electrodynamical processes which would otherwise come at a high computational cost.",
+  "limitations": "Mentions limitations or future work",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing"
+  ],
+  "reliability_score": 74,
+  "kid_explanation": "The generation of electron-positron pairs using direct laser-accelerated electrons and a cone-shaped reflector target for the generation of strong electromagnetic fields is investigated using particle-in-cell simulations. A newly implemented sub-sampling routine for the code vlpl is presented which allows for a better description of quantum electrodynamical processes which would otherwise come at a high computational cost.",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

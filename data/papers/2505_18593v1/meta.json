@@ -1,0 +1,25 @@
+{
+  "rank": 15,
+  "score": 0.4084622263908386,
+  "paper_id": "2505_18593v1",
+  "title": "Ionization potential depression model with the influence of neighboring ions for warm/hot and dense plasma",
+  "published": "2025-05-24T08:41:01Z",
+  "pdf_url": "https://arxiv.org/pdf/2505.18593v1",
+  "arxiv_id": "http://arxiv.org/abs/2505.18593v1",
+  "authors": [
+    "Chensheng Wu",
+    "Jiao Sun",
+    "Qinghe Song",
+    "Chunhua Zeng",
+    "Xiang Gao",
+    "Jun Yan"
+  ],
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "summary": "For warm or hot and dense plasma, ionization potential depression plays a crucial role in determining the ionization balance and understanding the resulting microscopic plasma properties. However, the applicability of the widely used IPD models is currently limited under WDP conditions, where the influence of neighboring ions on IPD becomes nonnegligible. Neighboring ions can directly influence the screening potential around the target ion, which then changes the ionization potential. Furthermore, similar to solid-state systems, outer atomic orbitals expand into continuous energy bands due to the existence of neighboring ions, and electrons in these continuous bands can travel from target ion into neighboring ions and become delocalized. As a result, even for their total energy E<0, electrons excited into these continuous bands can be considered ionized, and the ionization conditions differ from those in isolated situations. In our previous work with an atomic state dependent screening model, we included the influence of temporarily recombined electron distributions due to inelastic collision processes between plasma electrons and ions, and evident contributions from these electrons to the screening potential were found under WDP conditions. We now further incorporate the direct contributions of neighboring ions to both screening potentials and ionization conditions. This extended framework reveals that the contribution from neighboring ions substantially influences IPD in WDP. The developed model demonstrates good agreement with experiments for Al, Mg, and Si plasmas with a wide range of 70 to 700 eV temperatures and 1 to 3 times the solid density as well as the hollow Al ions measured in the experiment.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

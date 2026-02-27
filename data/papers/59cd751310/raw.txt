@@ -1,0 +1,1673 @@
+Understanding In-Chamber Plasma Behavior Using a Dimensionally Scaled
+Gridded Ion Thruster in Three-Dimensional Kinetic Particle-in-Cell
+Simulations
+Gyuha Lim and Deborah Levin
+Department of Aerospace Engineering,
+University of Illinois, Urbana-Champaign.
+(*gyuhal2@illinois.edu)
+(Dated: November 19, 2025)
+Abstract
+We investigate facility effects on a reduced-scale gridded ion thruster plume using a fully kinetic, three-
+dimensional Particle-in-Cell/Monte Carlo Collision (PIC-MCC) solver coupled with a Direct Simulation
+Monte Carlo (DSMC) neutral background. This approach enables detailed examination of key plasma
+processes governing beam neutralization and wall interactions under ground-test conditions. We find that
+inelastic electron cooling is essential for achieving a physically consistent, neutralized beam. Increasing
+the background pressure enhances ion-neutral collisions, leading to more charge- and momentum-exchange
+events that reduce ion mean energies, broaden the beam, and increase sidewall losses. Including inelastic
+processes flattens the potential, sustains quasi-neutrality, and preserves beam collimation farther down-
+stream. Single-particle trajectory analyses show that primary electrons undergo mixed escape and tem-
+porary trapping, while low energy post-inelastic electrons remain confined, sustaining the neutralization
+cloud. Sheath diagnostics reveal that at the beam dump, classical Child-Langmuir and Hutchinson models
+underpredict the sheath length due to residual electrons, while near the sidewall, the sheath is truncated
+by beam-sheath interference within the compact domain. Current-flow analysis indicates that higher back-
+ground pressure conditions yield lower beam energies and increased sidewall currents.
+1
+arXiv:2511.14036v1  [physics.plasm-ph]  18 Nov 2025
+
+I.
+INTRODUCTION
+Electric propulsion (EP) is increasingly central to modern spacecraft architecture, particularly
+for small satellites and constellation missions where high efficiency and long operational lifetimes
+are essential [1, 2]. Among EP options, gridded ion engines (GITs) are recognized as a leading ar-
+chitecture capable of scaling to high power densities with high specific impulse [3]. Ground-based
+testing of GITs is indispensable for development and qualification. However, elevated neutral
+pressures, finite chamber dimensions, grounded walls, and sputtered material from chamber walls
+can distort the plasma plume and electric field, biasing key performance metrics such as thrust,
+specific impulse, beam divergence, and lifetime [4]. Understanding and mitigating these facility
+effects is especially critical for the next generation of high-power-density thrusters.
+Two main classes of plasma plume simulation models have been widely employed. In the first
+approach, ions are tracked as macroparticles while electrons are treated as a massless fluid obeying
+the Boltzmann relation. Although computationally efficient, Hu and Wang showed the electrons
+in a plasma plume are non-equilibrium and the electron temperature is anisotropic. Thus, the
+electron fluid method neglects the anisotropic and non-equilibrium character of electrons and does
+not resolve the beam neutralization region, which can lead to overestimation of plume potentials
+and incorrect electron cooling [5, 6]. The second type of models are fully kinetic approach because
+they model both ions and electrons to investigate plasma plume and neutralization processes[5–
+20]. Table I summarizes prior fully kinetic studies of beam neutralization and highlights the main
+characteristics of the present simulation framework.
+Using a kinetic approach, Nishii and Levin performed three-dimensional Particle-In-Cell Direct
+Simulation Monte Carlo (PIC-DSMC) simulations to compare a low-density gridded ion thruster
+under in ground-test versus in-space conditions [19]. Their results showed that elevated neutral
+pressure enhances charge-exchange (CEX) and momentum-exchange (MEX) collisions, leading
+to the formation of ion sheaths near the chamber walls. They also demonstrated that the position
+of the neutralizer strongly influences the formation of a plasma bridge between the neutralizer and
+the ion beam, underscoring the importance of modeling neutralizer placement and wall boundary
+conditions when investigating beam neutralization.
+More recently, experiments by Topham et al. [21, 22] further characterized facility effects by
+measuring beam properties, neutralizer coupling, and near-wall plasma properties in gridded ion
+thrusters. While the PIC-DSMC approach of Nishii and Levin [19] accurately captures rarefied
+2
+
+Table I. Previous studies of the gridded ion thruster plume using a fully kinetic PIC approach.
+AuthorRef
+Neutralizer Species Ion-neutral Electron-neutral
+Geometry
+position
+collision
+collision
+Hu and Wang[5]
+Co-located Proton
+No
+No
+2D In-space
+Wang et al.[7]
+Co-located Proton
+No
+No
+2D In-space
+Hu et al. [8]
+Co-located Proton
+CEXb
+No
+2D In-space
+Wang et al. [9]
+Co-located Argon
+CEXb
+No
+3D In-chamber
+Li et al.[10]
+Co-located Proton
+No
+No
+2D In-space
+Wang and Yuan[6]
+Co-located Xenon
+No
+No
+2D In-space
+Nuwal et al. [11]
+Co-located Xenon CEX/MEXc
+No
+3D In-space w/SAPa
+Jabunathan and Levin[12]
+Co-located Xenon CEX/MEXc
+No
+3D In-space w/SAPa
+Nishii and Levin[13]
+Co-located Xenon CEX/MEXc
+No
+3D In-chamber
+Usui et al. [14]
+External
+Proton
+No
+No
+3D In-space
+Jambunathan and Levin[15]
+External
+Xenon
+No
+No
+3D In-space
+Brieda and Wang [16]
+External
+Xenon
+No
+No
+3D In-space
+Brieda [17]
+Internal
+Oxygen
+No
+No
+2D In-space
+Jabunathan and Levin[18]
+External
+Xenon
+No
+No
+3D In-space
+Nishii and Levin[19]
+External
+Xenon CEX/MEXc
+No
+3D In-chamber
+Guaita et al.[20]
+External
+Xenon CEX/MEXb elastic/inelastic
+2D In-chamber
+This study
+External
+Xenon CEX/MEXb elastic/inelastic
+3D In-chamber
+a SAP stands for a solar array panel geometry.
+b Calculated by Monte Carlo Collisions calculation (MCC).
+c Calculated by Direct Simulation Monte Carlo calculation (DSMC).
+plasma behavior, it becomes computationally prohibitive when applied to plasma densities one
+to two orders of magnitude higher, consistent with values used in recent gridded-ion-thruster
+experiments.[21, 22] In addition, the continued use of the more computationally expensive DSMC
+collision modeling, instead of MCC, to model neutral-ion collisions is no longer required at higher
+plasma density conditions. Finally, simply increasing the plasma density within such simplified
+geometries leads to the formation of a virtual anode near the thruster exit, indicating that a direct
+3
+
+scaling of the earlier low-density thruster models cannot reproduce realistic potential distributions
+under facility-relevant conditions.
+The work of Guaita et al. [20] demonstrated the importance of including electron-xenon col-
+lisions in a kinetic framework to accurately capture beam neutralization dynamics under ground
+facility conditions. Similarly, we found in our earlier DSMC-informed PIC-MCC simulations of a
+dimensionally scaled version of the NSTAR Little Brother configuration that inclusion of electron-
+neutral interactions resolves the formation of the high-potential (virtual-anode) formation near the
+thruster exit.[23] Furthermore, the use of a dimensionally scaled model allows us to study the key
+key plasma processes and scaling behavior prior to pursuing computationally intensive full-scale
+simulations. Whereas our previous work[23] primarily examined the transient behavior and initial
+validation of this reduced-scale model, the present study provides a more detailed, physics-based
+analysis of the gridded-ion-thruster plume under ground-testing conditions, with particular atten-
+tion to the influence of background pressure on plume dynamics and beam neutralization, building
+upon the same computational framework. Examination of the last two rows of Table I also shows
+that the simulations results presented here are the first for a fully three dimensional configuration.
+The remainder of the paper is as follows: the DSMC neutral solution is first presented, fol-
+lowed by analyses of electron-xenon inelastic collisions and the influence of background pressure
+on plume expansion. The subsequent sections examine beam characteristics and single-electron
+trajectory analyses that clarify beam-neutralization processes. Finally, the sheath structures and
+overall current-flow pathways within the chamber are discussed. Together, these results estab-
+lish a comprehensive picture of in-chamber plasma behavior and provide a framework for future
+full-scale kinetic simulations.
+II.
+COMPUTATIONAL METHODS
+Three–dimensional particle–based simulations were performed using the CUDA-based Hybrid
+Approach for Octree Simulation (CHAOS) framework [15]. The overall methodology combines a
+Direct Simulation Monte Carlo (DSMC) module for neutral flow, a Particle–In–Cell with Monte
+Carlo Collisions (PIC–MCC) module for charged species, and a hybrid mapping strategy that
+couples the two. The subsections below summarize the main algorithmic steps.
+4
+
+A.
+Direct Simulation Monte Carlo
+The DSMC module [24] simulates the neutral xenon flow by representing real particles as su-
+perparticles of weight Fnum. Each DSMC time step ∆tn consists of two main stages: (i) sampling
+and executing neutral–neutral collisions, and (ii) ballistic particle advancement. In each cell, the
+neutral–neutral collision frequency is calculated as
+νgg = ng σgg ¯cgg,
+(1)
+where ng is the local neutral number density, σgg is the elastic collision cross section, and ¯cgg is
+the mean relative speed. Collisions are executed as elastic scatterings in the center-of-mass frame
+while conserving momentum and kinetic energy. After the collision stage, all neutral superparti-
+cles are advanced ballistically over ∆tn. Interactions with boundaries result in either absorption or
+reflection according to the specified surface accommodation coefficient.
+To ensure physical fidelity, the DSMC time step satisfies
+∆tn < 0.1 λmfp
+¯cgg
+,
+(2)
+where the local mean free path is λmfp = 1/(ng σgg).
+B.
+Particle–In–Cell with Monte Carlo Collisions
+10
+1
+10
+0
+10
+1
+10
+2
+10
+3
+Electron Energy (eV)
+10
+22
+10
+21
+10
+20
+10
+19
+10
+18
+10
+17
+Cross Section (m²)
+Elastic scattering
+Excitation (8.315 eV)
+Excitation (9.447 eV)
+Excitation (9.917 eV)
+Excitation (11.7 eV)
+Ionization (12.13 eV)
+Figure 1. Electron–xenon collision cross sections (Biagi v7.1) from LXCat [25].
+The Particle-In-Cell Monte Carlo Collisions (PIC–MCC) module advances ions and electrons
+under self-consistently computed electric fields while modeling their collisions with a prescribed
+5
+
+neutral background. At each time step (typically picoseconds to nanoseconds), charge is deposited
+from particles onto the CHAOS Electrical Forest-of-Trees (E-FOT) grid, and Poisson’s equation
+is solved to obtain the electric potential:
+∇2φ = −ρ
+ε0
+,
+E = −∇φ.
+(3)
+Particles are then pushed in phase space using the computed electric field.
+Collisions between ion-neutral and electron-neutral are modeled using with the null-collision
+method [26]. For each particle, the probability of a collision in ∆t is
+P = 1−exp(−ν ∆t),
+ν = ng∑
+k
+σk v,
+(4)
+where ng is the neutral density, {σk} are the cross sections for each process, and v is the particle
+speed.
+This study includes MEX and CEX collisions for ions, as well as electron–neutral elastic, ion-
+ization, and multiple excitation processes. CEX produces slow ions and fast neutrals via electron
+transfer, whereas MEX redistributes momentum without changing charge state. Inelastic elec-
+tron–neutral processes have been shown to play an important role in beam neutralization [20].
+Figure 1 shows the electron–xenon collision cross sections obtained from the LXCat database [25]
+that were used in this work.
+C.
+PIC–MCC with a DSMC informed neutral background
+Ground tests of gridded ion thrusters exhibit spatially nonuniform neutral distributions [27].
+Although a fully coupled PIC–DSMC approach could resolve these distributions directly, it is
+computationally prohibitive and often unnecessary. In this work, we adopt a hybrid strategy: a
+cold-flow DSMC simulation is first performed to generate the neutral number density and temper-
+ature fields, which are then mapped into the PIC–MCC solver as a spatially varying background.
+Table II summarizes the numerical parameters used in two simulations for all cases.
+This approach retains the essential nonuniformity of the neutral environment while significantly
+reducing the computational cost compared with a fully coupled PIC–DSMC simulation. Both
+memory usage and runtime are improved, while collision modeling in the vacuum chamber is
+much more realistic than assuming a uniform neutral background. A comparison among uniform
+versus spatially varying DSMC backgrounds used in PIC-MCC simulations with a fully coupled
+PIC-DSMC will be presented in future research [28].
+6
+
+Figure 2. Simulation schematic of the NSTAR–Little Little Brother setup: yz-plane cross-section (left) and
+xy-plane cross-section (right). Key dimensions are shown in centimeters. ri and re refer to the radii of the
+ion beam thruster and neutralizer, respectively. Figures are not to scale.
+Table II. Numerical parameters used in this study
+Simulation
+DSMC
+PIC–MCC
+Species
+Xe
+Xe+/e−
+∆t (s)
+2×10−7
+1×10−11
+Fnum∗
+2×106
+1000
+N∗∗
+total
+9.2×106
+5.4×106/4.2×106
+Timesteps
+1.2×106
+4.4×106
+∗Fnum refers to the number of real particles per each computational particle.
+∗∗Ntotal refers to the total number of particles for each species in the whole domain (values shown for case 1A).
+III.
+SIMULATION SETUP
+In this study, we adopt the configuration of the NSTAR–Little Brother device (8 cm thruster
+diameter) recently described by Topham et al. [21, 22], itself a reduced-scale version of the orig-
+inal NSTAR thruster. Because direct simulation of the full chamber geometry is computationally
+expensive, we further downscale the system by an order of magnitude, creating the NSTAR–
+Little Little Brother device (0.8 cm thruster diameter). This miniature configuration enables us
+7
+
+Table III. Inlet conditions at the thruster and neutralizer exits
+Thruster
+Neutralizer
+Parameter
+Xe
+Xe+
+Xe
+e−
+Inlet distribution
+drift Maxwellian
+Gaussian beam (11◦)
+drift Maxwellian
+half Maxwellian
+Number density (m−3)
+2.6×1017
+2.3×1015
+2.5×1018
+1.0×1016
+Temperature (K)
+600
+600
+1500
+23212 (2 eV)
+Bulk velocity (m/s)
+10
+34300
+430
+–
+Current density (A/m2)
+–
+7.99
+–
+379.0
+Current (mA)
+–
+0.40
+–
+1.19
+Table IV. Simulation case characteristics
+Case
+Xe-Xe+
+Xe-e
+Pressure level
+0A CEX, MEX[29]
+No collision
+∼20µTorr
+1A CEX, MEX[29] elastic, excitation, ionization[25]
+∼20µTorr
+1B
+CEX, MEX[29] elastic, excitation, ionization[25]
+∼40µTorr
+to investigate the fundamental physics of beam neutralization before modeling experiments at
+the NSTAR–Little Brother length scale. Figure 2 shows a schematic of the NSTAR–Little Little
+Brother geometry. A symmetry condition is applied along the x-axis, while all other boundaries
+represent vacuum chamber walls at 300 K with an accommodation coefficient of unity for neu-
+tral in DSMC and charge-absorbing species for ions and electrons conditions in PIC–MCC. The
+thruster assembly (thruster, neutralizer, and plasma screen) absorbs all charged particles while
+reflecting neutrals specularly, and a numerical pump removes particles that enter its region.
+Table III summarizes the species properties at the thruster and neutralizer exits. Ion parameters
+were derived from the beam voltage and current reported by Topham et al. [21]. Neutral tempera-
+tures were set to 600 K at the thruster exit and 1500 K at the neutralizer exit, consistent with the
+reported values of 300 ◦C and 1100 ◦C by Soulas [27]. At the thruster exit, the neutral bulk ve-
+locity was modeled as a half-Maxwellian corresponding to 600 K, while the neutralizer flow was
+assumed to choke, producing a supersonic jet with an exit velocity of 440 m/s (Mach 1.08). Neu-
+tral number densities were then computed from the specified temperature, bulk velocity, and mass
+flow rate. The electron current was set to Ie ≈3Ii, following Guaita et al.’s sensitivity analysis,
+8
+
+which demonstrated minimal impact of Ie on downstream results [20].
+To construct the NSTAR–Little Little Brother model, dimensional scaling was applied while
+keeping intensive properties (temperature, density, velocity) identical to those of Little Brother [21,
+22]. Consequently, absolute currents shown in Table III were reduced by a factor of 100, consis-
+tent with the 10× geometric downscaling. DSMC simulations were first performed under these
+baseline conditions fo 20 µTorr, and an additional case was examined by raising the background
+pressure by 20 µTorr through the introduction of uniform neutral density, in order to match exper-
+imental conditions and assess the effect of pressure variation. Subsequent PIC–MCC simulations
+were then carried out for both neutral background profiles. Table IV summarizes the simulation
+cases performed.
+IV.
+RESULTS
+A.
+DSMC solution for neutral background
+We first carried out a neutral-only DSMC simulation to obtain the background xenon distribu-
+tion. Figure 3 presents the neutral number density and temperature in the yz-plane at x = 0. In
+the far field, both quantities remain nearly uniform, reflecting wall-accommodated neutrals that
+remain at 300 K. In contrast, elevated density and temperature appear near the thruster and neu-
+tralizer exits, where fresh neutrals are injected into the chamber. This effect is most pronounced
+in front of the neutralizer, where locally heated neutrals increase the temperature above the back-
+ground level due to hotter inflow neutrals from the neutralizer.
+The corresponding pressure distribution from the DSMC results is shown in the top panel of
+Figure 4, calculated as p = ngkBTg. The representative chamber pressure, obtained at the thruster
+exit plane a short distance from the chamber wall, is approximately 20 µTorr. To match the ex-
+perimental pressure level reported by Topham et al. [21] while maintaining the same temperature
+profiles, we added additional background xenon neutrals to increase the number density in the
+simulation. The resulting higher-pressure case is presented in the bottom panel of Figure 4, which
+reproduces the measured pressure, 40 µTorr, and remains largely uniform throughout the chamber
+except for localized variations near the thruster and neutralizer exits. In particular, the peak pres-
+sure near the neutralizer exit reaches nearly 300 µTorr, which enhances Xe–Xe+ CEX and MEX,
+and Xe–e collision frequencies in this region. These results highlight that the spatially nonuniform
+9
+
+z (m)
+y (m)
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+0.1
+0.11
+0.12
+0.13
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+8E+17
+7.5E+17
+7E+17
+6.5E+17
+6E+17
+5.5E+17
+0.005
+0.01
+0.015
+0.02
+0.025
+0.025
+0.03
+0.035
+0.04
+0.045
+z (m)
+y (m)
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+0.1
+0.11
+0.12
+0.13
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+900
+750
+600
+450
+300
+150
+0.005
+0.01
+0.015
+0.02
+0.025
+0.025
+0.03
+0.035
+0.04
+0.045
+Figure 3. Xenon neutral distributions in the yz–plane in the x = 0 plane. Top: neutral number density ng
+(m−3). Bottom: neutral temperature Tg (K). The dark gray and light gray areas indicate the plasma screen
+and neutralizer, respectively.
+neutral background must be considered to accurately capture collision dynamics near the thruster
+exit. Both neutral background feeds for case 0A, 1A, and 1B.
+B.
+Effect of inelastic collisions
+Our previous study [23] highlighted the importance of inelastic collisions in maintaining beam
+neutralization. Further investigation confirms that, for the present configuration, inelastic colli-
+sions are indispensable for obtaining a physically consistent solution. When inelastic processes
+are excluded as in case 0A, a strong potential gradient forms near the thruster exit and along the
+direction lateral to the plume due to the short distance to the grounded chamber walls. This gener-
+ates intense lateral electric fields that drive ions away from the beam axis, resulting in pronounced
+10
+
+z (m)
+y (m)
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+0.1
+0.11
+0.12
+0.13
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+160
+80
+40
+20
+10
+0.005
+0.01
+0.015
+0.02
+0.025
+0.025
+0.03
+0.035
+0.04
+0.045
+z (m)
+y (m)
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+0.1
+0.11
+0.12
+0.13
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+160
+80
+40
+20
+10
+0.005
+0.01
+0.015
+0.02
+0.025
+0.025
+0.03
+0.035
+0.04
+0.045
+Figure 4. Xenon neutral pressure (µTorr). Top: yz-plane at x = 0m from the DSMC solution, which is
+applied to case 0A and 1A. Bottom: the same plane with a uniform number-density offset applied so that
+p = (n + ∆n)kBT matches the experimental pressure. This corrected background neutral field is used for
+case 1B. The light-gray structure is the plasma screen, and the dark-gray structure is the neutralizer.
+ion depletion and an unphysical charge distribution.
+As shown in left panel of Figure 5, the electric potential in case 0A rises steeply up to nearly
+200 V near the thruster exit. The combination of this sharp potential gradient and the short dis-
+tance to the grounded chamber walls produce an excessively strong lateral electric field. This field
+drives ions away from the beam axis, resulting in a pronounced ion-depleted region along the cen-
+terline, as seen in Figure 6. In contrast, when inelastic electron–neutral collisions are included as
+in case 1A, electron energy is dissipated through inelastic cooling, which lowers the electron tem-
+perature and reduces the local potential. Consequently, the electric field becomes more moderate,
+leading to a physically realistic beam structure where ions remain concentrated near the centerline,
+forming a continuous and stable ion plume.
+11
+
+z (m)
+y (m)
+0
+0.02
+0.04
+0.06
+0.08
+0.1
+0.12
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+0.1
+0.11
+0.12
+0.13
+200
+100
+50
+20
+10
+5
+2
+1
+1A
+0A
+z (m)
+number densities (m
+-3)
+0
+0.02
+0.04
+0.06
+0.08
+0.1
+0.12
+10
+11
+10
+12
+10
+13
+10
+14
+10
+15
+Figure 5. Left: Electric potential (φ) contours in the x = 0 plane for cases 0A (top) and 1A (bottom). Right:
+Axial number density profiles of ions (red) and electrons (blue) for cases 0A (dashed) and 1A (solid). Data
+were post-processed using Tecplot smoothing to reduce numerical fluctuations.
+0.00
+0.02
+0.04
+0.06
+0.08
+0.10
+0.12
+z (m)
+0.00
+0.02
+0.04
+0.06
+y (m)
+0.00
+0.15
+0.30
+0.45
+0.60
+0.75
+0.90
+Normalized Ion Number Density
+0.00
+0.02
+0.04
+0.06
+0.08
+0.10
+0.12
+z (m)
+0.00
+0.02
+0.04
+0.06
+y (m)
+0.00
+0.15
+0.30
+0.45
+0.60
+0.75
+0.90
+Normalized Ion Number Density
+Figure 6. Normalized ion number density contours in the x = 0 plane for cases 0A (top) and 1A (bottom).
+12
+
+Right panel of Figure 5 provides a quantitative comparison of the ion and electron number
+density profiles along the thruster centerline. As seen in the line plot, the ion density of case 0A
+drops sharply near the thruster exit, reflecting the strong divergence that expels ions from the
+beam core. At the same location, case 0A also exhibits pronounced electron depletion due to the
+absence of inelastic energy-loss processes, while case 1A maintains a higher electron population
+through collisional cooling. Further downstream, the overall plasma density remains higher in
+case 1A, indicating more effective beam neutralization and sustained quasi-neutrality compared
+with case 0A. These findings reaffirm the essential role of inelastic collisions in stabilizing the
+charge distribution and producing physically valid plasma behavior. Therefore, the subsequent
+analyses focus on the more representative cases 1A and 1B, which employ time-averaged over
+4 µs to reduce statistical noise and capture steady-state characteristics more clearly.
+C.
+Effect of Pressure levels
+z (m)
+y (m)
+0
+0.02
+0.04
+0.06
+0.08
+0.1
+0.12
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+0.1
+0.11
+0.12
+0.13
+5E+13
+2E+13
+1E+13
+5E+12
+2E+12
+1E+12
+1B
+1A
+Figure 7.
+CEX ion number density (ions/m3) contours in the x = 0 plane for cases 1A (top) and 1B
+(bottom).
+Collisional processes play a crucial role in determining the plume behavior under different
+pressure conditions. As the background pressure increases, CEX collisions become more frequent,
+13
+
+leading to enhanced production of slow ions and increased charge neutrality within the beam. As
+seen in Figure 7, the higher-pressure case 1B exhibits more pronounced CEX ion generation,
+particularly near the thruster exit, resulting in a more balanced local charge distribution.
+z (m)
+x (m)
+0
+0.02
+0.04
+0.06
+0.08
+0.1
+0.12
+-0.03
+-0.02
+-0.01
+0
+0.01
+0.02
+0.03
+2E+13
+1E+13
+5E+12
+2E+12
+1E+12
+5E+11
+2E+11
+1A
+1B
+Figure 8. Ionization induced ion number density (ions/m3) contours at y = 0.033 m for cases 1A (top)
+and 1B (bottom).
+Case 1B also exhibits slightly higher ionization-induced ion number densities near the thruster
+exit, as shown in Figure 8. However, the difference in the number density of ions formed by ioniza-
+tion collisions between the two cases remains small because the elevated pressure enhances colli-
+sional cooling, leading to a lower electron temperature in case 1B. More frequent electron–neutral
+collisions also result in greater energy loss, and the reduced potential gradient in the plume further
+limits electron acceleration. Consequently, although more neutrals are available for impact ioniza-
+tion at higher pressure, the reduced electron energy suppresses inelastic collision rates, resulting
+in only a marginal overall increase in ionization-induced ion number density.
+Left panel of Figure 9 compares the electric potential contours between cases 1A and 1B. At
+higher background pressure (case 1B), the potential field becomes more flattened with lower peak
+electric potential near the thruster exit. This behavior results from more frequent ion–neutral and
+electron–neutral collisions. In particular, the increased number of CEX ions in case 1B reduces the
+effective ion beam velocity, leading to broader and more uniform distributions of ion and electron
+number densities inside the chamber.
+Right panel of Figure 9 illustrates the time evolution of the electron–neutral collision fraction
+for both cases. The higher-pressure case 1B exhibits a significantly larger number of inelastic
+collisions, which accelerates the overall relaxation process of the plasma. Frequent collisions
+14
+
+z (m)
+y (m)
+0
+0.02
+0.04
+0.06
+0.08
+0.1
+0.12
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+0.1
+0.11
+0.12
+0.13
+40
+30
+20
+10
+5
+2
+1
+1B
+1A
+time (µs)
+fraction of collisions
+0
+10
+20
+30
+40
+0
+0.2
+0.4
+0.6
+0.8
+1
+elastic for 1A
+ionization for 1A
+total excitation for 1A
+elastic for 1B
+ionization for 1B
+total excitation for 1B
+Figure 9.
+Left: Electric potential contours in the x = 0 plane for cases 1A (top) and 1B (bottom). Right:
+Electron neutral collision fraction over time for cases 1A and 1B, averaged over the simulation domain.
+enhance electron energy loss and thermal equilibration, allowing the plasma to reach steady state
+more rapidly than in case 1A. However, the effect of increased background pressure is primarily
+seen to cause as faster temporal relaxation rather than a fundamental change in the steady-state
+potential structure.
+number densities (m
+-3)
+y (m)
+10
+12
+10
+13
+10
+14
+10
+15
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+Electrons Attracted by Ion Beam
+number densities (m
+-3)
+y (m)
+10
+12
+10
+13
+10
+14
+10
+15
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+Figure 10. Left: Number density profiles of ions (red) and electrons (blue) at z = 0.01 m (near-field) for
+cases 1A (solid) and 1B (dash-dotted). Right: Number density profiles of ions (red) and electrons (blue) at
+z = 0.1 m (far-field) for cases 1A (solid) and 1B (dash-dotted).
+To examine the effect of background pressure along the plume axis, the plasma number density
+15
+
+distributions of cases 1A and 1B are compared at two axial positions: z = 0.01 m (near-field)
+and z = 0.1 m (far-field). In the near-field region (left panel of Figure 10), both cases exhibit
+a dense ion core, but case 1B shows a higher ion number density in the beam-wing region due
+to enhanced CEX collisions at higher pressure. Additionally, a noticeable increase in electron
+density is observed above the beam axis (positive y-direction), indicating that electrons from the
+neutralizer are being attracted toward the positively charged ion beam.
+Further downstream at z = 0.1 m (right panel of Figure 10), both ion and electron densities
+decrease as the plume expands into the far field. However, case 1B maintains slightly higher
+overall plasma density, primarily because the increased background pressure produces a larger
+population of slower ions through CEX processes. These slower ions contribute to a denser and
+more sustained plume, highlighting the influence of pressure on the downstream plasma structure.
+D.
+Beam characteristics
+To characterize the beam properties, the beam current and divergence were evaluated at various
+axial positions z = z0 using the time-averaged solution. The beam current through a plane at z = z0
+is computed by integrating the axial current density, jbeam = qni uz, as
+IB(z0) =
+Z
+A(z=z0) jbeam(x,y,z0)dA,
+(5)
+where A(z0) = {(x,y) : z = z0} denotes the sampling plane. The local ion velocity components
+(ux,uy,uz) are obtained from the sampled data on this plane. The beam divergence angle is then
+defined as
+λ(z0) = cos−1
+
+
+R
+A(z=z0) jbeam
+uz
+√
+u2x+u2y+u2z dA
+IB(z0)
+
+.
+(6)
+Figure 11 shows the beam current and current-weighted divergence angle as functions of the
+axial position z, evaluated on planes from z = 0.01 to 0.13 m in increments of 0.01 m. Initially,
+the beam current remains close to the imposed value of 0.4 mA for all cases, with only a slight
+decrease as the beam propagates downstream. For case 0A, however, a sharp current drop occurs
+beyond z = 0.06 m, where the beam begins to impinge on the sidewalls due to its large divergence
+angle (bottom panel of Figure 11), resulting in significant ion losses. The excessive divergence in
+case 0A originates from the strong potential gradient formed by the absence of inelastic collisions,
+16
+
+z (m)
+Ibeam (mA)
+0.02
+0.04
+0.06
+0.08
+0.1
+0.12
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0.35
+0.4
+0A
+1A
+1B
+z (m)
+λ (degree)
+0.02
+0.04
+0.06
+0.08
+0.1
+0.12
+0
+5
+10
+15
+20
+25
+0A
+1A
+1B
+Figure 11. Beam current (left) and current-weighted divergence angle (right) versus axial position z, eval-
+uated on planes from z = 0.01 to 0.13 m in 0.01 m steps. For beam divergence from z = 0.07 m (case 0A)
+and z = 0.09 m (case 1A and 1B), values are shown for completeness but may be affected by wall loses. The
+apparent decrease in divergence angle after these positions results from ions with larger divergence angles
+being absorbed by the chamber walls, thereby reducing the contribution of off-axis ions to the computed
+beam divergence.
+which in turn, prevents proper charge neutralization and produces an unrealistically large space-
+charge field. Therefore, the beam spreading and wall losses observed in case 0A are not physically
+representative of actual gridded ion thruster operation. In contrast, cases 1A and 1B maintain
+smaller divergence angles, keeping the beam more collimated and preserving the current farther
+downstream, up to about z = 0.09 m. These results demonstrate that inelastic collisions and charge-
+exchange processes improve beam collimation by enhancing charge neutralization and suppressing
+space-charge divergence.
+When comparing cases 1A and 1B, the beam current of case 1B is slightly lower than that
+of case 1A, which can be attributed to increased ion–neutral collisions at the higher background
+pressure. Regarding beam divergence, case 1B initially exhibits a smaller divergence angle near
+the thruster exit (z = 0.01 m), owing to the lower electric potential and reduced beam acceleration
+in the higher-pressure environment. However, as the plume propagates, collisions with neutrals
+gradually increase the divergence, leading to a slightly broader beam in the downstream region.
+17
+
+E.
+Electron trajectories and trapping
+1.
+Electron trajectories of primary electrons
+To better understand the electron dynamics inside the test chamber, collisionless single-particle
+simulations were performed using the sampled electric potential field obtained from the PIC sim-
+ulation case 1A. Here, we define primary electrons as those emitted from the neutralizer exit that
+have not undergone any inelastic collisions.
+To obtain these trajectories, primary electrons were introduced near the neutralizer exit to re-
+produce the electron current emitted during operation. A half-Maxwellian velocity distribution
+was applied in the axial z-direction, while full Maxwellian distributions were used in the x- and
+y-directions, corresponding to an average electron energy of 2 eV. In left panel of Figure 12, the
+trajectories of five representative primary electrons are shown. It can be seen that some electrons
+escaped rapidly, whereas others undergo multiple reflections within the potential well formed by
+the ion beam before eventually leaving the computational domain.
+Right panel of Figure 12 shows the residual-time distribution for 10,000 simulated primary
+electron trajectories. It can be observed that many primary electrons escape the domain early
+in the simulation, while the remaining electrons continue to escape gradually over time. When
+the maximum simulation time was set to 1 µs, approximately 17.2% of the electrons remained,
+indicating that they were temporarily trapped within the local electric potential structure by the ion
+beam.These results demonstrate the coexistence of both quickly escaping and temporarily trapped
+electron populations, governed by the electric field topology near the thruster and neutralizer.
+2.
+Post-inelastic collision electrons trajectories
+To better understand the motion of electrons generated after inelastic collisions, we performed
+single-particle trajectory simulations of post-collision electrons using the steady state electric po-
+tential field of case 1A. While the detailed statistics of the inelastic collision locations and post-
+collision energy distributions are provided in Appendix A, it is important to note that the initial
+position of these electrons affects their potential energy within the chamber. To minimize variables
+and isolate the effect of kinetic energy on trapping behavior, we fixed the initial location of all post-
+collision electrons near the most probable collision site (x,y,z ≈0,0.033,0.01 m), corresponding
+to a location on the centerline near the thruster exit.
+18
+
+0.03
+0.02
+0.01
+0.00
+0.01
+0.02
+0.03
+x (m)
+0.00
+0.02
+0.04
+0.06
+0.08
+0.10
+0.12
+z (m)
+0.00
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+y (m)
+Electron #1
+Electron #2
+Electron #3
+Electron #4
+Electron #5
+0
+200
+400
+600
+800
+1000
+Residual time (ns)
+0
+250
+500
+750
+1000
+1250
+1500
+1750
+Count
+0
+50
+100
+150
+200
+250
+300
+Residual time (ns)
+0
+100
+200
+300
+400
+Count
+Zoom-in (0 300 ns)
+Figure 12. Left: Representative trajectories of five primary electrons with an initial energy of 2 eV, showing
+both rapidly escaping and temporarily trapped behaviors. The gray structures indicate the plasma screen and
+neutralizer. Electrons #1–#5 exited the domain at 60.47, 271.53, 66.74, 368.59, and 357.91 ns, respectively.
+Right: Residual-time distribution of 10,000 primary electrons with an initial energy of 2 eV. The main
+plot shows that many electrons escape within the first 100 ns, while a small fraction remain longer and
+gradually escape over time. The inset figure provides a zoomed-in view of the early-time distribution
+(0–200 ns), highlighting a strong peak corresponding to the rapid escape of electrons shortly after injection.
+Approximately 17.2% of electrons remained within the domain at 1 µs, indicating temporary trapping in
+the electric potential field. Differences in the histogram counts between the main and inset plots arise from
+the use of different bin sizes and range definitions.
+0.015
+0.005
+0.005
+0.015
+x (m)
+0.00
+0.02
+0.04
+0.06
+0.08
+0.10
+0.12
+z (m)
+0.02
+0.03
+0.04
+y (m)
+Figure 13. Representative trajectories of post-inelastic-collision electrons with different initial energies
+of 10 (blue), 20 (green), and 40 eV (orange). The gray structure represents the plasma screen and the
+neutralizer.
+19
+
+Using this setup, electrons were initialized with kinetic energies ranging from 5 to 80 eV, each
+following an isotropic velocity distribution consistent with a full Maxwellian corresponding to
+the specified kinetic energy. Three representative trajectories as shown in Fig. 13. Low-energy
+electrons remain confined near the thruster exit due to stronger trapping within the local potential
+well, while higher-energy electrons escape more easily. The survival fraction, i.e., the fraction of
+electrons remaining in the simulation domain, after 1 µs decreases with increasing energy, indi-
+cating that higher-energy electrons contribute less to the steady-state neutralization cloud, whereas
+low-energy electrons play a dominant role in maintaining local charge balance.
+Table V. Survived population of post-inelastic-collision electrons using 10,000 electron for each energy
+level after 1 µs for different initial energies.
+Electron Energy (eV) Survived Population (%)
+5
+99.83
+10
+94.38
+15
+84.36
+20
+74.12
+40
+43.58
+80
+19.53
+As summarized in Table V, the survival fraction of electrons drops as the initial energy in-
+creases. This trend shows that low-energy electrons generated from inelastic collisions are much
+more likely to be trapped near the ion beam and thruster exit, enhancing the probability of local
+charge accumulation and beam neutralization.
+F.
+Sheath formation near vacuum chamber walls
+To examine sheath formation along the vacuum chamber walls, the local charge imbalance is
+used as a quantitative indicator of quasi-neutrality. The relative charge imbalance is defined as
+ζ ≡ni −ne
+ni +ne
+,
+(7)
+where ζ ≈0 (white), ζ > 0 (red), and ζ < 0 (blue) denotes quasi-neutral, ion-rich, and electron-rich
+regions, respectively.
+20
+
+z (m)
+y (m)
+0
+0.02
+0.04
+0.06
+0.08
+0.1
+0.12
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+0.1
+0.11
+0.12
+0.13
+0.8
+0.6
+0.4
+0.2
+0.1
+-0.1
+-0.2
+-0.4
+-0.6
+-0.8
+1B
+1A
+Figure 14. Relative charge imbalance (ζ) contours in the x = 0 plane for cases 1A (top) and 1B (bottom).
+Figure 14 shows the sampled contours of ζ in the x = 0 plane for cases 1A and 1B. Electrons
+accumulate near the beam wings, attracted toward the positively charged ion beam. A slight differ-
+ence appears near the beam periphery, where case 1A exhibits a relatively higher electron density
+(i.e., more blue regions) compared to case 1B. This behavior is consistent with the enhanced CEX
+ion production in the higher-pressure case 1B, which increases the population of slow ions near
+the beam edge and thereby improves local charge neutrality. Overall, both cases exhibit similar
+spatial distributions, indicating effective beam neutralization, with ion sheaths observed adjacent
+to the chamber side walls and beamdump (zmax).
+To further investigate sheath formation, first we focus on the centerline, (x,y) = (0.0,0.033) m,
+and examine the sheath formation at the beamdump (zmax). While Franklin [30] noted that it is
+difficult to specify an exact location for the sheath edge, he emphasized that authors should clearly
+state which point they refer to when discussing the plasma–sheath boundary. In this study, we
+define the sheath edge as the point where the charge imbalance parameter satisfies ζ > 0.05 and
+continues to increase, marking the onset of quasi-neutrality breakdown. The corresponding plasma
+properties at the sheath edge along the centerline for cases 1A and 1B are summarized in Table VI.
+21
+
+Table VI. Plasma properties along the centerline at (x,y) = (0.0,0.033) m for cases 1A and 1B, correspond-
+ing to the sheath edge region (ζ = 0.05) near the beamdump. The table compares the measured distance to
+the wall with the analytically evaluated sheath thicknesses based on the Child–Langmuir and Hutchinson
+models. λD, sdata, sCL, and sH are given in centimeters (cm).
+Case ni,s (m−3)
+φs (V) Te,s (eV)
+λD
+sdata
+sCL
+sH
+1A 2.99×1013 19.135
+4.882
+0.301 1.484 0.847 1.131
+1B 3.56×1013 16.186
+3.852
+0.244 1.374 0.726 1.000
+Note. sdata denotes the distance measured from the zmax sidewall along the z-direction toward the plasma region,
+corresponding to the sheath length from the PIC-MCC simulation.
+To estimate the sheath thickness at this location, analytical models are used and compared.
+According to the Child–Langmuir (CL) sheath model [31], the sheath thickness normalized by the
+Debye length is expressed as
+sCL
+λD
+= 0.79
+√αi
+ φs
+Te,s
+3/4
+,
+(8)
+where λD is the Debye length, φs is the potential drop across the sheath, and αi denotes the ratio
+of the ion density at the sheath edge to that in the quasi-neutral plasma (αi = 0.61 in this study).
+While the CL sheath corresponds to the regime where φs ≫Te,s, Hutchinson [32] derived an
+analytical expression for the sheath thickness under the assumption that the electron density within
+the sheath is negligible and that the ion current density at the sheath edge equals the Bohm current.
+The normalized sheath thickness in Hutchinson model (sH) is given by
+sH
+λD
+= 1.02
+
+
+ s
+φs
+Te,s
+−1
+√
+2
+!1/2  s
+φs
+Te,s
++
+√
+2
+!
+.
+(9)
+Compared with the CL model, Hutchinson’s formulation provides a more general description of
+the sheath, offering a smooth transition from the Debye sheath to the CL limit. It extends the
+applicability to regimes with relatively small potential drops (φs/Te), consistent with the present
+simulation conditions where the plasma-edge potential and electron temperature are comparable.
+Compared with the simulation, both analytical models underestimate the sheath length for
+cases 1A and 1B (Table VI). In both cases we observe the ordering sCL < sH < sdata: the CL
+model gives the smallest values, while Hutchinson’s formulation, which remains applicable for
+moderate φs/Te, reduces the discrepancy. Across theory and data, case 1B yields a shorter sheath
+22
+
+z (m)
+x (m)
+0
+0.02
+0.04
+0.06
+0.08
+0.1
+0.12
+-0.03
+-0.02
+-0.01
+0
+0.01
+0.02
+0.03
+0.8
+0.6
+0.4
+0.2
+0.1
+-0.1
+-0.2
+-0.4
+-0.6
+-0.8
+1A
+1B
+Figure 15.
+Relative charge imbalance (ζ) contours in the y = 0.033 plane for cases 1A (top) and 1B
+(bottom).
+than case 1A. This trend arises because the higher plasma density in case 1B leads to a smaller
+Debye length, and this effect dominates over the influence of φs/Te under the present simulation
+conditions.
+The overall underprediction of both analytical models can be attributed to the fact that a non-
+negligible fraction of electrons remains within the sheath region, leading to a weaker electric field
+and a more gradual potential gradient, thereby broadening the sheath compared with the ideal-
+ized analytical models. Although not directly analogous, previous studies [33–35] have similarly
+reported that the presence of electrons in the sheath region can result in increased sheath thickness.
+To analyze sheath formation near the sidewall, we adopt a similar methodology to the centerline
+analysis. Figure 15 shows the sampled contours of ζ in the y = 0.033 m plane for cases 1A and 1B.
+The sampling location is fixed at (y,z) = (0.033,0.025) m, which corresponds to the sheath edge
+region near the sidewall. At this location, plasma parameters are sampled along the x-direction,
+from the wall into the bulk plasma, and the sheath length is estimated from the local plasma
+profiles. Table VII summarizes the key plasma parameters and compares the measured sheath
+length with analytical predictions from the CL and Hutchinson models.
+In both cases, the Hutchinson sheath prediction again remains larger than the CL model, as
+expected due to its inclusion of moderate φs/Te effects. However, in contrast to the centerline
+analysis, the measured sheath length sdata is smaller than both analytical predictions. This lower
+prediction suggests that the simulation domain was insufficient to fully resolve the sheath structure,
+23
+
+Table VII. Plasma properties along the line at (y,z) = (0.033,0.025) m for cases 1A and 1B, corresponding
+to the sheath edge region (ζ = 0.05) near the sidewall. The table compares the measured distance to the wall
+with the analytically evaluated sheath thicknesses based on the Child–Langmuir and Hutchinson models.
+λD, sdata, sCL, and sH are given in centimeters (cm).
+Case ni,s (m−3) φs (V) Te,s (eV)
+λD
+sdata
+sCL
+sH
+1A 3.06×1012 7.919
+3.372
+0.780 1.027 1.497 2.131
+1B 6.53×1012 9.501
+2.982
+0.502 1.236 1.212 1.702
+Note. sdata denotes the distance measured from the xmax sidewall along the x-direction toward the plasma region,
+corresponding to the sheath length.
+likely due to interference between the expanding ion beam and the sidewall boundary, resulting in
+mutual perturbation between the sheath and beam dynamics. Consequently, the physical sheath
+may have been truncated, leading to an underestimation of sdata.
+These observations indicate the need for a larger simulation domain or chamber size in the
+lateral direction, to properly capture sheath formation without edge-induced artifacts. Although
+geometric scaling was applied based on thruster dimensions, it appears insufficient for accurately
+replicating sheath behavior, since sheath characteristics are not governed purely by physical di-
+mensions, but are more strongly influenced by plasma properties. This highlights that dimensional
+scaling must be coupled with plasma-specific constraints, particularly sheath physics, to ensure fi-
+delity when extrapolating to reduced or altered geometries, and it naturally motivates future studies
+toward full-scale simulations.
+G.
+Current flow paths
+Table VIII summarizes the ion and electron current distributions collected at each boundary
+for cases 1A and 1B, based on all particles crossing each boundary after reaching steady state.
+While the injected ion and electron currents are 0.40 mA and 1.19 mA, respectively, the total
+outflow currents increase slightly to 0.41 mA and 1.20 mA for both case 1A and 1B. This small
+increase results from additional charged-particle generation through ionization processes within
+the domain. For both cases, the downstream boundary (zmax) dominates the total current flow,
+carrying over 60% of the outgoing electrons and 64.5% of ions for case 1A and 61.5% for case
+24
+
+Table VIII. Percentage of ion and electron currents collected at each boundary and their corresponding
+mean energies for cases 1A and 1B after reaching steady state. All current values are expressed in percent
+of the total outflow ion and electron currents, Ii,out and Ie,out, respectively. Mean energies, ⟨Ee⟩, ⟨Ei,fast⟩, and
+⟨Ei,slow⟩, are given in electronvolts (eV). The total outflow currents represent the net currents exiting the
+computational domain.
+Boundary
+Case 1A
+Case 1B
+Ie
+⟨Ee⟩
+Ii,fast
+⟨Ei,fast⟩Ii,slow ⟨Ei,slow⟩
+Ie
+⟨Ee⟩
+Ii,fast
+⟨Ei,fast⟩Ii,slow ⟨Ei,slow⟩
+zmax
+60.92 6.627 60.42
+797.7
+4.031
+11.79
+60.17 6.273 54.94
+784.0
+6.505
+9.982
+zmin
+6.119 2.896 0.033
+56.23
+0.205
+32.33
+2.285 3.233 0.053
+45.41
+0.378
+23.83
+ymax
+4.725 5.725 6.199
+666.9
+2.814
+24.10
+6.083 5.939 5.518
+523.3
+4.228
+18.85
+ymin
+3.908 4.675 6.123
+665.6
+2.755
+23.89
+5.018 6.522 5.292
+517.9
+4.291
+18.59
+xmax
+2.770 4.540 5.971
+663.5
+2.610
+24.29
+3.107 5.522 4.960
+516.9
+4.415
+18.85
+xmin
+2.770 4.540 5.971
+663.5
+2.610
+24.29
+3.107 5.522 4.960
+516.9
+4.415
+18.85
+Plasma screen 0.722 2.575 0.128
+60.05
+0.120
+34.22
+0.346 3.019 0.171
+52.73
+0.212
+26.23
+Neutralizer
+18.06 2.076 0.006
+144.7
+0.003
+32.12
+19.88 2.097 0.012
+146.6
+0.011
+24.14
+Total
+100.0
+84.85
+15.15
+100.0
+75.55
+24.45
+Notes. (1) Ii,fast includes beam and MEX ions, whereas Ii,slow represents ions newly generated by CEX or ionization.
+(2) The total current collected at xmax represents contributions from both xmax and xmin due to the symmetry about
+x = 0; hence, it is equally divided between the two boundaries, which share the same mean energy.
+1B. Still, the current flows to sidewalls (xmax/min, ymax/min) is not negligible for both cases.
+In the present simulation, a considerable fraction of the emitted electron current is collected
+at the neutralizer surface, approximately 18 to 20% of the total outflow current. A constant elec-
+tron injection current is prescribed at the cathode boundary, following the simplified treatment
+commonly adopted in previous works [13, 19, 20]. This assumption is necessary because the de-
+tailed cathode–plume coupling, including the internal plasma dynamics and current modulation
+within the neutralizer, is highly complex and cannot be accurately resolved within the present
+model framework. The cathode–plume interaction itself is inherently nonlinear and time depen-
+dent; hence, the actual electron emission from the neutralizer involves complex internal dynamics,
+25
+
+including temperature-driven oscillations and potential instabilities [36]. As a result, a portion
+of the injected electrons is electrostatically redirected back toward the neutralizer, producing a
+finite return current. This return current is therefore thought to result from the constant-injection
+assumption rather than from the detailed neutralizer physics.
+At higher pressure (case 1B), both the fast and slow ion mean energies decrease across all
+boundaries. The mean energy of fast ions at the plume exit drops from approximately 798 eV to
+784 eV, while that of slow ions decreases from ∼12 eV to ∼10 eV. This overall reduction results
+from more frequent ion–neutral interactions, which dissipate ion energy to background neutrals
+through MEX collisions. The current partitioning further supports this collisional behavior: the
+total fraction of slow ions increases from 15.15% in case 1A to 24.45% in case 1B, indicating
+enhanced production of low-energy ions by CEX and ionization processes. Correspondingly, the
+sidewall currents (xmax/min and ymax/min) show a slight increase (about 3% for both ions and elec-
+trons), and this trend is consistent with the expectation that higher pressure conditions promote
+limited beam scattering through cumulative CEX events, which marginally reduce ion direction-
+ality and redirect ions toward the sidewalls [13]. As a result, sidewall collection becomes slightly
+more pronounced, although the overall current transport remains predominantly axial, as also re-
+flected in the beam current profiles of Figure 11, where case 1B exhibits faster current attenuation
+due to increased beam spreading and more ion losses to the charge-absorbing sidewalls.
+Even with the thruster exit and plasma screen boundaries grounded, the electron backstreaming
+current remains effectively suppressed, with only about 0.3 to 0.7% of the total electron current
+collected at the plasma screen. This indicates that the overall potential distribution near the thruster
+exit successfully confines electrons and prevents significant backflow into the discharge region. If
+a negative bias voltage to the thruster exit had been applied, the backstreaming current would have
+been expected to further decrease, although slow ions will be increasingly attracted toward the
+negatively biased surface.
+V.
+CONCLUSIONS
+This study presented three–dimensional, fully kinetic PIC–MCC simulations informed by a
+DSMC neutral background to investigate facility effects on the plume of a reduced–scale gridded
+ion thruster in a ground–test environment. We showed that including electron–neutral inelastic
+processes is necessary to obtain a physically consistent, neutralized beam. In fact, without inelastic
+26
+
+cooling, unrealistically large potential gradients formed near the thruster exit, producing excessive
+lateral electric fields, centerline ion depletion, and premature wall losses in case 0A. With inelastic
+processes enabled (cases 1A and 1B), the potential field flattens, ion and electron populations
+remain collimated, and the beam current is preserved farther downstream.
+Varying the background pressure from low to high levels primarily increases collisionality,
+leading to enhanced ion–neutral interactions that cool and slightly broaden the plume. The higher-
+pressure case exhibits a consistent but modest reduction in both fast- and slow-ion energies and a
+redistribution of the total current toward a larger fraction of slow ions, reflecting the enhanced role
+of CEX collisions. In addition, the potential field becomes more flattened at higher pressure with
+more CEX collisions, which reduce the overall electric-field strength near the thruster exit.
+Electron trajectory analyses clarify the neutralization physics underlying these trends. Primary
+electrons exhibit a mix of rapid escape and temporary trapping in the beam–induced potential well,
+while post–inelastic electrons are preferentially formed at low energy, sustaining the neutraliza-
+tion cloud. Sheath diagnostics further reveal that, at the beam dump, both the Child–Langmuir
+and Hutchinson models underpredict the simulated sheath length (sCL < sH < sdata), consistent
+with a non-negligible electron population persisting inside the sheath. Near the sidewall, however,
+the measured sheath is smaller than both analytical predictions, likely reflecting truncation by
+beam–sheath interference in the laterally compact domain. These findings underscore that cham-
+ber–scale geometry must be considered together with plasma kinetics to capture wall coupling and
+sheath structure. Current-path analyses further show that increasing background pressure enhances
+charge return to the sidewall while maintaining effective beam neutralization near the neutralizer.
+The overall current distribution indicates that electron loss to the sidewall remains limited, with
+most return current passing through the beam core and dump, reinforcing the observed sheath
+asymmetry and wall coupling behavior.
+Overall, the results highlight a coupled physical picture: inelastic electron cooling enables
+physically realistic beam neutralization; increased pressure enhances CEX, lowers ion and electron
+energies, slightly broadens the beam divergence, and increases sidewall losses leading to current
+attenuation. The sheath behavior is found to be sensitive to both residual electron populations
+and beam–wall proximity. Future work will focus first on improving the model fidelity through
+refined wall boundary conditions including electrical boundary condition and incorporation of
+secondary electron emission effects. Subsequently, full-scale simulations will be conducted to
+compare directly with experimental measurements and to systematically assess the influence of
+27
+
+dimensional scaling on plume dynamics and facility-induced phenomena.
+ACKNOWLEDGMENTS
+This work was supported by NASA through the Joint Advanced Propulsion Institute, a NASA
+Space Technology Research Institute, Grant Number 80NSSC21K1118. The authors would like to
+thank Dr. Foster at the University of Michigan and his students, Dr. Topham and Sophia Bergmann,
+for their valuable discussions and collaborative efforts related to this work. The authors also
+acknowledge Brett Bode at the National Center for Supercomputing Applications (NCSA) for his
+technical assistance and support with the Delta computing resources. This research used Delta at
+NCSA through allocation PHY220158.
+Appendix A: Inelastic collision data
+[1] D. M. Goebel, I. Katz, and I. G. Mikellides, Fundamentals of Electric Propulsion, 2nd ed., JPL Space
+Science and Technology Book Series (Jet Propulsion Laboratory, California Institute of Technology,
+2025).
+[2] I. Levchenko, S. Xu, G. Teel, D. Mariotti, M. L. R. Walker, and M. Keidar, Nature Communications
+9, 879 (2018).
+[3] J. E. Foster, G. C. Soulas, and M. J. Patterson, in 36th Joint Propulsion Conference and Exhibit
+(American Institute of Aeronautics and Astronautics, Huntsville, Alabama, 2000) aIAA Paper 2000-
+3812, NASA/TM-2000-210382.
+[4] J.
+E.
+Foster
+and
+T.
+J.
+Topham,
+Physics
+of
+Plasmas
+31,
+030501
+(2024),
+https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0173655/20171929/030501_1_5.0173655.pdf.
+[5] Y. Hu and J. Wang, IEEE Transactions on Plasma Science 43, 2832 (2015).
+[6] J. Wang and Y. Hu, Physics of Plasmas 26, 103502 (2019).
+[7] J. Wang, D. Han, and Y. Hu, IEEE Transactions on Plasma Science 40, 2672 (2012).
+[8] Y. Hu, J. Wang, and Q. Sun, Plasma Sources Science and Technology 29, 125004 (2020).
+[9] J. Wang, D. Han, and Y. Hu, IEEE Transactions on Plasma Science 43, 3047 (2015).
+28
+
+Figure A1.
+Spatial and velocity distributions of inelastic collision events in case 1A up to 40 µs. The
+left column shows the spatial locations (x,y,z) where inelastic collisions occurred, while the right column
+shows the corresponding post-collision electron velocity distributions (u,v,w). These results illustrate both
+the spatial localization of inelastic events and the spread of electron velocities immediately after collisions.
+[10] M. Li, M. Merino, E. Ahedo, and H. Tang, Plasma Sources Science and Technology 28, 034004
+(2019).
+[11] N. Nuwal, R. Jambunathan, and D. Levin, IEEE Transactions on Plasma Science 48, 4305 (2020).
+[12] R. Jambunathan and D. A. Levin, IEEE Transactions on Plasma Science 48, 2017 (2020).
+29
+
+Figure A2. Energy distribution of electrons following inelastic collision events in case 1A up to 40 µs. The
+figure presents the post-collision electron kinetic energy spectrum, illustrating the characteristic spread in
+electron energies produced by inelastic processes. The mean post-collision electron energy is 15.982 eV.
+[13] K.
+Nishii
+and
+D.
+A.
+Levin,
+Journal
+of
+Propulsion
+and
+Power
+40,
+123
+(2024),
+https://doi.org/10.2514/1.B39194.
+[14] H. Usui, A. Hashimoto, and Y. Miyake, in 24th IUPAP Conference on Computational Physics, Journal
+of Physics: Conference Series, Vol. 454 (2013) p. 012017.
+[15] R. Jambunathan and D. A. Levin, Journal of computational physics 373, 571 (2018).
+[16] L. Brieda and J. Wang, in 41st JAIAA/ASME/SAE/ASEE Joint Propulsion Conference, AIAA2005-
+4045 (Tucson, Arizona, 2005).
+[17] L. Brieda, IEEE Transactions on Plasma Science 46, 556–562 (2018).
+[18] R. Jambunathan and D. A. Levin, IEEE Transactions on Plasma Science 48, 610 (2020).
+[19] K. Nishii and D. A. Levin, Plasma Sources Science and Technology 32, 115009 (2023).
+[20] M. Guaita, A. Marín-Cebrián, M. Merino, E. Ahedo, F. Cipriani,
+and K. Dannenmayer, Plasma
+Sources Science and Technology 34 (2025), 10.1088/1361-6595/adc482.
+[21] T. J. Topham, J. Judge, J. Baker, and J. E. Foster, in Proceedings of the 38th International Electric
+Propulsion Conference (International Electric Propulsion Conference, Toulouse, France, 2024).
+30
+
+[22] T. J. Topham, S. Bergmann, A. C. A. Almeida, J. Judge, and J. E. Foster, in AIAA SciTech Forum
+2025 (American Institute of Aeronautics and Astronautics (AIAA), Orlando, Florida, USA, 2025).
+[23] G. Lim and D. Levin, in Proceedings of the 39th International Electric Propulsion Conference, IEPC-
+2025-093 (London, United Kingdom, 2025).
+[24] G. A. Bird, Molecular Gas Dynamics and the Direct Simulation of Gas Flows (Clarendon Press, 1994).
+[25] L. C. Pitchford, L. L. Alves, K. Bartschat, S. F. Biagi, M.-C. Bordage, I. Bray, C. E. Brion, M. J.
+Brunger, L. Campbell, A. Chachereau, B. Chaudhury, L. G. Christophorou, E. Carbone, N. A. Dyatko,
+C. M. Franck, D. V. Fursa, R. K. Gangwar, V. Guerra, P. Haefliger, G. J. M. Hagelaar, A. Hoesl,
+Y. Itikawa, I. V. Kochetov, R. P. McEachran, W. L. Morgan, A. P. Napartovich, V. Puech, M. Rabie,
+L. Sharma, R. Srivastava, A. D. Stauffer, J. Tennyson, J. de Urquijo, J. van Dijk, L. A. Viehland, M. C.
+Zammit, O. Zatsarinny, and S. Pancheshnyi, Plasma Processes and Polymers 14, 1600098 (2017),
+https://onlinelibrary.wiley.com/doi/pdf/10.1002/ppap.201600098.
+[26] K. Nanbu, Physical Review E 55, 4642 (1997).
+[27] G. C. Soulas, Journal of Propulsion and Power 27, 538 (2011).
+[28] G. Lim and D. Levin, in Proceedings of the AIAA SciTech Forum (SciTech2026) (2026) to be presented.
+[29] S. J. Araki and R. E. Wirz, IEEE Transactions on Plasma Science 41, 470 (2013).
+[30] R. N. Franklin, Journal of Physics D: Applied Physics 37, 1342 (2004).
+[31] N. Hershkowitz, Physics of Plasmas 12, 055502 (2005).
+[32] I. H. Hutchinson, Principles of Plasma Diagnostics, 2nd ed. (Cambridge University Press, Cambridge,
+UK, 2002).
+[33] M. M. Hatami, Scientific Reports 12, 4654 (2022).
+[34] T. Gyergyek, M. Cercek, and J. Kovaˇciˇc, Physics of Plasmas 12, 103508 (2005).
+[35] V. I. Demidov, M. E. Koepke, and I. P. Kurlyandskaya, Physical Review Letters 95, 215002 (2005).
+[36] D. M. Goebel, G. Becatti, I. G. Mikellides, and A. Lopez Ortega, Journal of Applied Physics 130,
+050902 (2021).
+31

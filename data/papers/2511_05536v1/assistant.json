@@ -1,0 +1,14 @@
+{
+  "paper_title": "Gravity-Awareness: Deep Learning Models and LLM Simulation of Human Awareness in Altered Gravity",
+  "one_line": "This paper presents a computational framework to model human adaptations to altered gravity using deep learning models.",
+  "problem": "The study aims to understand how the brain adapts to different gravitational loads and quantify these changes.",
+  "method": "A lightweight MLP predicts changes in EEG frequency bands under g-load, while a suite of GPs models broader physiological states like HRV, EDA, and motor behavior. Data was derived from parabolic flight literature.",
+  "key_results": "Not stated",
+  "limitations": "Not stated",
+  "missing_info": [
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 77,
+  "kid_explanation": "This research uses computer models to study how our brain adapts when we experience different amounts of gravity. It helps understand what happens in microgravity (no gravity), on the Moon (less gravity), Mars (more gravity), and in hypergravity (even more gravity). The study also uses data from plane flights that mimic these conditions.",
+  "status": "llm"
+}

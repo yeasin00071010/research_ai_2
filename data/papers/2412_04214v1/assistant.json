@@ -1,0 +1,16 @@
+{
+  "paper_title": "New Methods for Computer Tomography Based Ion Thruster Diagnostics and Simulation",
+  "one_line": "Development of new methods to improve the quality of X-ray reconstructions for electric propulsion thrusters diagnostics.",
+  "problem": "Current reconstruction methods produce strong mathematical artifacts due to aligned parts and stark density contrasts in electric propulsion thrusters, affecting the quality of the 3D density maps.",
+  "method": "Testing various algorithms to improve the quality of X-ray reconstructions for electric propulsion thrusters diagnostics.",
+  "key_results": "Comparison of tested algorithms with a reference picture reconstructed using the device's software. The best reconstruction was achieved with the device's included software.",
+  "limitations": "Not stated clearly",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 55,
+  "kid_explanation": "This paper talks about a problem in making detailed images of electric propulsion thrusters. They use special X-rays and computers to do this, but the pictures can have mistakes because of how the parts are aligned and their differences in density. The researchers tested different ways to fix these problems and found that one method worked best.",
+  "status": "llm"
+}

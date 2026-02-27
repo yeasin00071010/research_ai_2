@@ -1,0 +1,3926 @@
+Relativistic electron dynamics in ultra-intense lasers
+Amol R Holkundkar
+Birla Institute of Technology and Science - Pilani, Pilani.
+amol.holkundkar@pilani.bits-pilani.ac.in
+9th Dec 2024
+Winter School on Intense Laser Science (WiSILS-2024) @ IIT - Jodhpur
+Abstract
+These couple of lectures at WiSILS-2024 will focus on the Relativistic charge
+particle dynamics in ultra-intense laser pulses. We will be learning about the rela-
+tivistic equations of motion, Radiation-Reaction, Thomson scattering, Ponderomo-
+tive scattering, and its usage as the potential diagnostic tool. A simulation code
+LEADS will address the relativistic electron dynamics in the intense-laser pulse.
+Contents
+1
+Relativistic equation of Motion
+3
+1.1
+Lagrangian Formulation
+. . . . . . . . . . . . . . . . . . . . . . . . . . .
+3
+1.2
+Relativistic Lorentz force equation in covariant form . . . . . . . . . . . .
+3
+1.3
+0th Component of the Lorentz Force
+. . . . . . . . . . . . . . . . . . . .
+4
+1.4
+Interpretation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5
+2
+Electromagnetic Fields of a Moving Charge
+5
+2.1
+Lienard-Wiechert Potentials . . . . . . . . . . . . . . . . . . . . . . . . .
+5
+2.2
+Fields from Lienard-Wiechert Potentials
+. . . . . . . . . . . . . . . . . .
+6
+2.3
+What is R?
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+6
+2.4
+Physical Insights
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+7
+2.5
+Special Cases
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+7
+3
+Power Radiated Per Unit Solid Angle (Relativistic Case)
+8
+3.1
+Relativistic Electromagnetic Field . . . . . . . . . . . . . . . . . . . . . .
+8
+3.2
+Poynting Vector . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8
+3.3
+Power Radiated Per Unit Solid Angle . . . . . . . . . . . . . . . . . . . .
+9
+3.4
+Angular Dependence . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9
+3.5
+Total power radiated : Larmor Formula . . . . . . . . . . . . . . . . . . .
+9
+4
+Frequency distribution of the emitted radiation
+10
+4.1
+Explanation of Terms . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11
+5
+Introduction to the Radiation Reaction
+11
+5.1
+When RR is important . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11
+1
+arXiv:2601.14341v1  [physics.plasm-ph]  20 Jan 2026
+
+2
+5.2
+Radiation Reaction Force from Conservation of Energy . . . . . . . . . .
+12
+5.3
+Work-Energy Principle and Abraham-Lorentz equation . . . . . . . . . .
+12
+5.4
+Key Features of the Abraham–Lorentz equation . . . . . . . . . . . . . .
+13
+5.5
+What do we mean by Runaway Solutions and Pre-Acceleration? . . . . .
+13
+5.6
+Lorentz-Abraham-Dirac (LAD) equation . . . . . . . . . . . . . . . . . .
+16
+5.7
+Resolution: Landau-Lifshitz Approximation
+. . . . . . . . . . . . . . . .
+19
+5.7.1
+Classical Electron Radius and Compton Wavelength . . . . . . . .
+20
+5.7.2
+Classical and Quantum Critical fields . . . . . . . . . . . . . . . .
+20
+5.7.3
+Argument by Landau-Lifshitz . . . . . . . . . . . . . . . . . . . .
+21
+5.8
+Litrature on Radiation Reaction . . . . . . . . . . . . . . . . . . . . . . .
+22
+6
+Dimensionless Units
+22
+6.1
+Normalized variables . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+22
+6.2
+Intensity normalization . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+23
+7
+Fig 8 Trajectory Problem
+24
+7.1
+Summary of the equations obtained in dimensionless form
+. . . . . . . .
+27
+7.2
+Trajectory of particle in average rest frame . . . . . . . . . . . . . . . . .
+27
+8
+Canonical Momenta and Constants of motion
+28
+8.1
+Relativistic Kinetic Term . . . . . . . . . . . . . . . . . . . . . . . . . . .
+28
+8.2
+Interaction with the Vector Potential . . . . . . . . . . . . . . . . . . . .
+29
+8.3
+Electric Scalar Potential . . . . . . . . . . . . . . . . . . . . . . . . . . .
+29
+8.4
+Final Expression
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+29
+8.5
+Key Points . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+29
+8.6
+Cyclic Coordinates and Conservation Laws . . . . . . . . . . . . . . . . .
+29
+8.7
+Definition of Cyclic Coordinates . . . . . . . . . . . . . . . . . . . . . . .
+29
+8.8
+Conservation of Conjugate Momentum . . . . . . . . . . . . . . . . . . .
+30
+8.9
+Physical Significance . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+30
+9
+Dynamics in Gaussian (temporal only) Laser profile
+30
+9.1
+Basics of circularly polarized laser-electron interaction . . . . . . . . . . .
+30
+9.2
+Motion in Gaussian circularly polarized plane wave
+. . . . . . . . . . . .
+32
+10 Ponderomotive scattering by paraxial laser beams
+35
+10.1 Theoritical Framework . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+36
+10.2 Addressing Radiation Reaction in this model . . . . . . . . . . . . . . . .
+38
+11 Thomson scattered radiation in laser-cluster interaction
+40
+12 Discussion on LEADS - C++ Code
+43
+12.1 Main file: “LEADS.cpp" . . . . . . . . . . . . . . . . . . . . . . . . . . .
+43
+12.2 Header file: “LEADS.h"
+. . . . . . . . . . . . . . . . . . . . . . . . . . .
+48
+
+3
+1
+Relativistic equation of Motion
+Let us first study the basics of the relativistic dynamics of a charge particle interacting
+with the ultra-intense laser pulse.
+1.1
+Lagrangian Formulation
+The Lagrangian for a relativistic charged particle moving in an electromagnetic field is
+given by:
+L = −mc2
+s
+1 −v2
+c2 + qv · A −qϕ,
+(1)
+where:
+- m: Mass of the particle,
+- c: Speed of light in vacuum,
+- v: Velocity of the particle,
+- q: Electric charge of the particle,
+- ϕ: Scalar potential (electric potential),
+- A: Vector potential (associated with the magnetic field).
+The term −mc2
+q
+1 −v2
+c2 represents the relativistic kinetic term, derived from the
+proper time interval and the relativistic energy of the particle. The term qv·A represents
+the interaction with the magnetic field (via the vector potential A).
+The term −qϕ
+represents the interaction with the electric field (via the scalar potential ϕ).
+The Euler-Lagrange equations derived from this Lagrangian yield the Lorentz force
+equation :
+dp
+dt = q(E + v × B),
+(2)
+where:
+• p = γmv is the relativistic momentum,
+• E = −∇ϕ −∂A
+∂t is the electric field,
+• B = ∇× A is the magnetic field.
+This formulation is especially useful in relativistic mechanics and field theory, as it
+respects the principles of Lorentz invariance and provides a compact way to describe the
+motion of a charged particle in electromagnetic fields.
+1.2
+Relativistic Lorentz force equation in covariant form
+The relativistic Lorentz force equation in 4-vector notation (SI units) is:
+dpµ
+dτ = qF µνuν
+(3)
+where:
+
+4
+• pµ is the 4-momentum of the particle:pµ = (E/c, p)
+• E = γmc2 being the total relativistic energy,
+• p the 3-momentum, and c the speed of light.
+• τ is the proper time of the particle.
+• q is the charge of the particle.
+• F µν is the electromagnetic field tensor, encapsulating the electric field E and the
+magnetic field B:
+F µν =
+
+
+
+
+
+0
+−Ex/c
+−Ey/c
+−Ez/c
+Ex/c
+0
+−Bz
+By
+Ey/c
+Bz
+0
+−Bx
+Ez/c
+−By
+Bx
+0
+
+
+
+
+.
+(4)
+• uν is the 4-velocity of the particle: uν = γ(c, −v), where γ = 1/
+q
+1 −v2/c2.
+This equation describes the relativistic motion of a charged particle under the influence
+of electromagnetic fields. The term qF µνuν represents the force on the particle in 4-
+dimensional spacetime.
+1.3
+0th Component of the Lorentz Force
+We are interested in the 0th component of the Lorentz force law, so we set µ = 0:
+dp0
+dτ = qF 0νuν
+(5)
+Substitute the components of F 0ν and uν into the above equation .
+From the field tensor F µν, we know that:
+F 00 = 0,
+F 01 = −Ex
+c ,
+F 02 = −Ey
+c ,
+F 03 = −Ez
+c
+(6)
+Now, for the covariant 4-velocity:
+uν = γ(c, −v)
+(7)
+Thus, the components are:
+u0 = γc,
+u1 = −γvx,
+u2 = −γvy,
+u3 = −γvz
+(8)
+Now, compute F 0νuν:
+F 0νuν = F 00u0 + F 01u1 + F 02u2 + F 03u3
+(9)
+Substituting the components:
+F 00u0 = 0 · γc = 0
+(10)
+F 01u1 = −Ex
+c · (−γvx) = γ Exvx
+c
+(11)
+
+5
+F 02u2 = −Ey
+c · (−γvy) = γ Eyvy
+c
+(12)
+F 03u3 = −Ez
+c · (−γvz) = γ Ezvz
+c
+(13)
+Thus, we have:
+F 0νuν = γ
+Exvx
+c
++ Eyvy
+c
++ Ezvz
+c
+
+(14)
+Substituting this expression into the Lorentz force equation :
+dp0
+dτ = qγ
+Exvx
+c
++ Eyvy
+c
++ Ezvz
+c
+
+(15)
+This simplifies with p0 = E/c:
+1
+c
+dE
+dτ = qγ
+
+E · v
+c
+
+(16)
+dE
+dτ = qγ (E · v) =⇒γ dE
+dt = qγ (E · v) =⇒dE
+dt = q (E · v)
+(17)
+1.4
+Interpretation
+• The left-hand side, dE/dt, represents the rate of change of the particle’s energy.
+• The right-hand side represents the power delivered to the particle by the electric
+field. The term E · v is the instantaneous power from the electric field.
+2
+Electromagnetic Fields of a Moving Charge
+The electromagnetic fields of a moving charge, particularly an accelerating charge, are
+fully described using the Lienard-Wiechert potentials. These fields depend on the
+position, velocity, and acceleration of the charge and provide a complete solution to
+Maxwell’s equations for a moving point charge.
+2.1
+Lienard-Wiechert Potentials
+The electromagnetic fields of a moving point charge are derived from the following po-
+tentials:
+• Scalar Potential (ϕ):
+ϕ(r, t) =
+q
+4πϵ0
+1
+|r −r′(tr)|(1 −n · β)
+(18)
+• Vector Potential (A):
+A(r, t) =
+qβ
+4πϵ0c
+1
+|r −r′(tr)|(1 −n · β)
+(19)
+Here:
+
+6
+• r′(tr) is the position of the charge at the retarded time tr (the time when the signal
+was emitted from the charge).
+• β = v
+c is the charge’s velocity in units of c.
+• n =
+r−r′
+|r−r′| is the unit vector from the charge to the observation point.
+• 1 −n · β is the relativistic correction factor due to the motion of the charge.
+2.2
+Fields from Lienard-Wiechert Potentials
+Using these potentials, the electric and magnetic fields of the moving charge are:
+The total electric field is a combination of two terms: the Coulomb-like field and the
+radiation field.
+E =
+q
+4πϵ0
+"
+(1 −β2)n
+(1 −n · β)3R2 + n × {(n −β) × ˙β}
+c(1 −n · β)3R
+#
+(20)
+Here:
+• The first term represents the Coulomb-like field, which depends on the velocity
+(β) of the charge.
+• The second term represents the radiation field, which arises from the charge’s
+acceleration ( ˙β).
+The magnetic field is related to the electric field as:
+B = n × E
+c
+(21)
+2.3
+What is R?
+In the context of the electromagnetic fields of a moving charge, R represents the retarded
+distance between the charge and the observation point. It is defined as:
+R = |r −r′(tr)|
+(22)
+Explanation
+1. Observation Point (r): The position in space where the electromagnetic field is
+being measured or observed.
+2. Position of the Charge (r′(tr)): The location of the charge at the retarded time
+tr, which accounts for the time it takes for the electromagnetic signal to propagate
+to the observation point at the speed of light.
+3. Retarded Distance: The distance between the charge at its position at the re-
+tarded time (r′(tr)) and the observation point (r).
+Mathematically:
+R = |r −r′(tr)| =
+q
+(x −x′(tr))2 + (y −y′(tr))2 + (z −z′(tr))2.
+(23)
+
+7
+Retarded Time (tr)
+The retarded time tr is defined implicitly by the relation:
+tr = t −R
+c ,
+(24)
+where:
+• t is the time of observation,
+• c is the speed of light.
+This ensures causality, as the fields at the observation point depend on the charge’s
+state at an earlier time, accounting for the finite speed of electromagnetic signal propa-
+gation.
+2.4
+Physical Insights
+1. Near Field (Coulomb-like term):
+• Dominates at distances close to the charge.
+• Falls off as 1/R2.
+• Depends on the instantaneous velocity of the charge.
+2. Far Field (Radiation term):
+• Dominates at large distances.
+• Falls off as 1/R, indicating radiative energy transfer.
+• Depends on the instantaneous acceleration of the charge.
+3. Angular Dependence:
+• The radiation field is strongest in directions perpendicular to the acceleration
+vector.
+• The fields are zero along the direction of motion for linear acceleration.
+2.5
+Special Cases
+1. Uniform Motion (a = 0):
+• If the charge moves at a constant velocity, there is no radiation field.
+• The fields simplify to a Coulomb-like field modified by relativistic effects (con-
+tracted in the direction of motion).
+2. Accelerated Motion (a ̸= 0):
+• Radiation fields appear.
+• The fields are time-dependent and carry energy away as electromagnetic waves.
+3. Oscillatory Motion:
+• Oscillating charges produce periodic radiation, such as dipole or quadrupole
+radiation patterns, depending on the symmetry of the motion.
+
+8
+3
+Power Radiated Per Unit Solid Angle (Relativistic Case)
+3.1
+Relativistic Electromagnetic Field
+The far-field electric field Erad for a relativistically moving charge q is given by:
+Erad =
+q
+4πϵ0c
+n ×
+h
+(n −β) × ˙β
+i
+(1 −n · β)3 R
+,
+(25)
+where:
+• n is the unit vector pointing from the charge to the observation point,
+• β = v
+c is the velocity of the charge (in units of c),
+• ˙β = a
+c is the acceleration of the charge (in units of c),
+• 1 −n · β is the Doppler factor, which accounts for relativistic corrections,
+• R is the distance to the observation point.
+The corresponding magnetic field is:
+Brad = n × Erad
+c
+.
+(26)
+3.2
+Poynting Vector
+The Poynting vector, representing the radiated energy flux per unit area, is:
+S = 1
+µ0
+(Erad × Brad).
+(27)
+Substituting Brad into S, we get:
+S =
+1
+µ0c|Erad|2n.
+(28)
+The energy per unit area per unit time detected at the obsrevation point at time t
+when the radiation is emitted at tr = t −R/c.
+[S · n]ret =
+1
+µ0c|Erad|2.
+(29)
+Substituting the relativistic Erad, we obtain:
+|Erad|2 =
+
+q
+4πϵ0c
+2 |n ×
+h
+(n −β) × ˙β
+i
+|2
+(1 −n · β)6 R2
+.
+(30)
+The energy radiated per unit area from tr1 to tr2 is:
+Eradiated =
+Z tr2
+tr1
+[S · n]retdt =
+Z tr2
+tr1
+[S · n]ret
+dt
+dtr
+dtr
+(31)
+as tr = t −R/c =⇒dt/dtr = 1 −n · β above equation reduces to (please note that
+R is the vector from the source to the observation point, however when we are doing the
+measurement all the quantites are calculated in Lab frame and hence a negative sign will
+come in the expression):
+Eradiated =
+Z tr2
+tr1
+
+[S · n]ret[1 −n · β]
+
+dtr
+(32)
+Now the term in the {· · · } is actually the power radiated per unit area.
+
+9
+3.3
+Power Radiated Per Unit Solid Angle
+From the above analysis the power radiated per unit solid angle (at retarded time) is
+related to the Poynting vector by:
+dP(tr)
+dΩ
+= R2|S · n|ret[1 −n · β]
+[∵dA = R2dΩ= R2 sin θdθdϕ].
+(33)
+Using the expression fo r |Erad|2, we get:
+dP
+dΩ=
+1
+µ0c
+
+q
+4πϵ0c
+2 |n ×
+h
+(n −β) × ˙β
+i
+|2
+(1 −n · β)5
+.
+(34)
+Simplifying further using µ0c2 = 1
+ϵ0:
+dP(tr)
+dΩ
+=
+q2
+16π2ϵ0c
+|n × [(n −β) × ˙β]|2
+(1 −n · β)5
+.
+(35)
+However, for the power radiated per unit solid angle as evaluated at the time t is then
+given by:
+dP(t)
+dΩ
+=
+q2
+16π2ϵ0c
+
+n × [(n −β) × ˙β]
+(1 −n · β)3
+
+2
+≡|V (t)|2
+say
+(36)
+3.4
+Angular Dependence
+The term |n × [(n −β) × ˙β]|2 describes the angular dependence of the radiation:
+• The factor (1 −n · β)−5 leads to strong collimation of radiation along the direction
+of motion (relativistic beaming).
+• The radiation is strongest perpendicular to the direction of acceleration, as in the
+non-relativistic case.
+In the special case β|| ˙β and n · β = β cos θ, the above equation simplifies to:
+dP(tr)
+dΩ
+=
+q2 ˙β2 sin2 θ
+16π2ϵ0c(1 −β cos θ)5
+(37)
+From this expression it is clear that for non-relativistic cases β ≪1 the maximum
+power will be emitted along θ = π/2, however for relativistic cases β ∼1 the radiation
+will be emitted along the direction of the electron motion.
+3.5
+Total power radiated : Larmor Formula
+Total power radiated can be calcuated by integrating the dP/dΩas:
+P(tr) =
+q2 ˙β2
+16π2ϵ0c
+Z 2π
+0
+dϕ
+Z π
+0
+sin2 θ
+(1 −β cos θ)5 sin θdθ =
+q2 ˙β2
+16π2ϵ0c × 2π × 4
+3
+1
+(1 −β2)3
+(38)
+As we know γ = 1/√1 −β2 and hence above equations simplifies to give us the total
+power radiated, which is refererred as the Larmor Formula.
+P(tr) = q2 ˙β2γ6
+6πϵ0c = µ0q2
+6πc ˙v2γ6
+(39)
+
+10
+Figure 1: Angular distribution of the power radiated for β ≪1 and β →1.
+4
+Frequency distribution of the emitted radiation
+Earlier we obtained the power radiated per unit solid angle as:
+dP(t)
+dΩ
+=
+q2
+16π2ϵ0c
+
+n × [(n −β) × ˙β]
+(1 −n · β)3
+
+2
+≡|V (t)|2
+say
+(40)
+Hence the energy radiated per unit solid angle is then given by using Parseval’s the-
+orem:
+dW
+dΩ=
+Z
+|V (t)|2 dt =
+Z
+|˜V (ω)|2 dω,
+where ˜V (ω) is the Fourier transform of V (t), defined as:
+˜V (ω) =
+1
+√
+2π
+Z
+V (t)eiωt dt.
+V (t) =
+1
+√
+2π
+Z
+˜V (ω)e−iωt dω.
+The energy radiated per unit frequency per unit solid angle is then given by:
+d2I
+dωdΩ= |˜V (ω)|2.
+The energy radiated per unit frequency and unit solid angle becomes after using
+previous expressions:
+d2I
+dωdΩ=
+q2
+16π3ϵ0c
+
+Z ∞
+−∞
+ˆn ×
+
+(ˆn −⃗β) × ˙⃗β
+
+(1 −ˆn · ⃗β)3
+eiωt dt
+
+2
+.
+(41)
+
+11
+Substituting, t = tr + R/c and
+R dt =
+R dtr(dt/dtr) =
+R (1 −ˆn · ⃗β)dtr the above
+expression simplifies to,
+d2I
+dωdΩ=
+q2
+16π3ϵ0c
+
+Z ∞
+−∞
+ˆn ×
+
+(ˆn −⃗β) × ˙⃗β
+
+(1 −ˆn · ⃗β)2
+eiω(tr+R/c) dtr
+
+2
+.
+(42)
+4.1
+Explanation of Terms
+• The cross-product ˆn ×
+
+(ˆn −⃗β) × ˙⃗β
+
+describes the angular and polarization depen-
+dence of the radiation.
+• The term (1 −ˆn · ⃗β)2 accounts for relativistic time dilation and Doppler shifts.
+• The exponential factor eiω(tr+R/c) introduces the frequency dependence, linking the
+particle’s motion to the observed radiation.
+• The integration over tr connects the particle’s trajectory to the radiation field.
+5
+Introduction to the Radiation Reaction
+Radiation reaction is a phenomenon that occurs when an accelerating charged particle
+emits electromagnetic radiation. As the particle radiates energy, it experiences a recoil
+force that alters its motion. This concept lies at the intersection of classical electrodynam-
+ics and modern physics and is essential for understanding processes involving high-energy
+particles, astrophysics, and accelerator physics.
+5.1
+When RR is important
+As we saw previously, the total power radiated by the charge particle is given by:
+P(tr) = µ0q2
+6πc a2γ6
+(43)
+where, a is the acceleration of the particle. The energy radiated by the charge particle in
+time T is then given by:
+Erad = µ0q2
+6πc a2γ6
+T
+(44)
+If, Erad ≪E0 where E0 is the relevant energy scale of the particle then in that case
+the RR is not relevant and one can ignore the same for all practical purposes.
+The
+specification of the relevant energy scale E0 needs a small care. If we assume the particle
+is going through the continuous acceleration, in that case the energy of the particle after
+time T would be:
+E0 ∼m0(aT)2
+(45)
+Therefore, the RR is not important if :
+µ0q2
+6πc a2γ6
+T ≪m0(aT)2 =⇒T ≫
+µ0q2
+6πcm0
+γ6 ≡τ
+(46)
+
+12
+The characteristic time-scale where RR is important for electron dynamics is then
+given by:
+τ = µ0
+6πc
+q2
+m0
+γ6 ∼6.27 × 10−24γ6 sec
+(47)
+5.2
+Radiation Reaction Force from Conservation of Energy
+The radiation reaction force can be derived from the principle of conservation of en-
+ergy, considering the power radiated as electromagnetic waves by an accelerating charge
+(Larmor power).
+Radiated Power (Larmor Formula)
+The power radiated by a non-relativistic charge is given by the Larmor formula:
+P = µ0q2a2
+6πc
+(48)
+where:
+• a is the acceleration of the charge,
+• q is the charge,
+• µ0 is the permeability of free space,
+• c is the speed of light.
+5.3
+Work-Energy Principle and Abraham-Lorentz equation
+The equation of motion with the RR is given by:
+ma = Fext + Frad
+In order to determine the form of the Frad, we can say that the work done by this force
+is equal to the negative of the energy radiated away:
+The work done by a force is related to the rate of change of the particle’s kinetic
+energy:
+Work done by forces = Change in kinetic energy.
+(49)
+Z t2
+t1
+Frad · v dt = −
+Z t2
+t1
+µ0q2
+6πc ( ˙v · ˙v) dt = −µ0q2
+6πc
+h
+˙v · v
+it2
+t1 −
+Z t2
+t1
+¨v · v dt
+
+(50)
+For the circular motion or a periodic motion ˙v ⊥v and hence the first term in the
+[...] is zero. For periodic motion the value in the bracket would be same at t1 and t2 and
+hence it will be zero. Now comparing the RHS and LHS, the form of the Frad can be
+deduced as:
+Frad = µ0q2
+6πc
+da
+dt
+(51)
+where da/dt is the time derivative of acceleration, often called the “jerk.”
+The radiated power represents the energy lost by the charge due to radiation. To
+conserve energy, this must come from an additional force opposing the motion, called the
+radiation reaction force (Frad).
+
+13
+• The force depends on the rate of change of acceleration, which is a third-order time
+derivative of position.
+• It is very small in magnitude because the prefactor µ0q2/(6πc) is extremely small,
+reflecting the fact that radiation reaction effects are typically negligible unless ac-
+celerations are very large (e.g., in particle accelerators or astrophysical processes).
+Now, the equation of the motion will be then modified as:
+m(˙v −τ¨v) = Fext
+where, τ = µ0e2/(6πcm0) for non-relativisitc case γ ∼1. This equation is referred as the
+Abraham-Lorentz equation of motion which approximates the effect of RR.
+The Abraham–Lorentz equation describes the radiation reaction force on a charged
+particle due to the electromagnetic radiation it emits when it is accelerated. This reaction
+arises because the particle loses energy to radiation, which must impact its motion.
+5.4
+Key Features of the Abraham–Lorentz equation
+1. Radiation Reaction Force: The term µ0q2
+6πc
+...x represents the radiation reaction
+force. It shows that the particle’s own emission of radiation feeds back into its
+motion.
+2. Runaway Solutions: The equation predicts unphysical “runaway" solutions, where
+the particle’s acceleration grows exponentially even in the absence of an external
+force. This is a fundamental issue of the equation in its classical form.
+3. Preacceleration: Another issue is the prediction of “preacceleration," where the
+particle seems to anticipate an external force and begins moving before the force is
+applied.
+5.5
+What do we mean by Runaway Solutions and Pre-Acceleration?
+As we learned the Abraham-Lorentz equation is given by:
+m(˙v −τ¨v) = Fext
+Now, in the absence of any externally applied force Fext = 0 the above equation is
+modified as:
+˙v −τ¨v = 0 =⇒da
+dt = a
+τ =⇒a(t) = a0et/τ
+where, a0 is the acceleration of the particle at t = 0. The above equations shows that the
+acceleration of the particle grows exponentially without application of any applied force,
+and hence it is referred as the “Runaway" solutions.
+The Runaway solutions can be remedied by setting a0 = 0 but it gives rise to the so
+called “Pre-Acceleation".
+Example
+With the inclusion of the radiation reaction force, Newton’s second law for a charged
+particle becomes
+a = τ ˙a + F
+m,
+(52)
+where F = Fext is the external force acting on the particle.
+
+14
+(a) A particle is subjected to a constant force F, beginning at time t = 0 and lasting until
+time T. Find the most general solution a(t) to the equation of motion in each of the
+three periods:
+(i) t < 0,
+(ii) 0 < t < T,
+(iii) t > T.
+The equation of motion is:
+a −τ ˙a = F
+m.
+(53)
+This is a first-order linear differential equation . The general solution is:
+a(t) = Aet/τ + F
+m,
+(54)
+where A is an integration constant.
+We now consider the three regions:
+(i) Region t < 0: Before t = 0, no force acts on the particle (F = 0). The equation
+reduces to:
+a −τ ˙a = 0.
+(55)
+The solution is:
+a(t) = A1et/τ,
+(56)
+where A1 is a constant.
+(ii) Region 0 < t < T: A constant force F acts on the particle. The equation is:
+a −τ ˙a = F
+m.
+(57)
+The solution is:
+a(t) = A2et/τ + F
+m,
+(58)
+where A2 is a constant.
+(iii) Region t > T: After t = T, the force is removed (F = 0). The equation reduces
+to:
+a −τ ˙a = 0.
+(59)
+The solution is:
+a(t) = A3et/τ,
+(60)
+where A3 is a constant.
+(b) Impose the continuity condition a(t) at t = 0 and t = T. Show that you can either
+eliminate the runaway in region (iii) or avoid preacceleration in region (i), but not both.
+At t = 0: The acceleration a(t) must be continuous, so:
+A1e0/τ = A2e0/τ + F
+m.
+(61)
+Simplifying:
+A1 = A2 + F
+m.
+(62)
+
+15
+At t = T: The acceleration a(t) must again be continuous:
+A2eT/τ + F
+m = A3eT/τ.
+(63)
+Simplifying:
+A3 = A2 + F
+me−T/τ.
+(64)
+Runaway and Preacceleration: - Runaway: If A3 ̸= 0, the acceleration a(t) for t >
+T diverges exponentially as t →∞.
+- Preacceleration: If A1 ̸= 0, there is nonzero
+acceleration before the force is applied (t < 0).
+To avoid these behaviors: - Eliminate runaway (t > T): Set A3 = 0, which gives:
+A2 = −F
+me−T/τ.
+(65)
+- Avoid preacceleration (t < 0): Set A1 = 0, which gives:
+A2 = −F
+m.
+(66)
+However, both conditions cannot be satisfied simultaneously, as they impose conflict-
+ing requirements on A2. This highlights the paradox of the radiation reaction force.
+Velocity in the Three Regions
+To calculate the velocity v(t) in each region, we integrate the acceleration a(t) over time.
+Region (i): t < 0
+In this region, F = 0, so the acceleration is given by:
+a(t) = A1et/τ.
+(67)
+The velocity v(t) is obtained by integrating a(t):
+v(t) =
+Z
+a(t) dt =
+Z
+A1et/τ dt.
+(68)
+This gives:
+v(t) = A1τet/τ + C1,
+(69)
+where C1 is a constant of integration.
+Region (ii): 0 < t < T
+In this region, F ̸= 0, so the acceleration is:
+a(t) = A2et/τ + F
+m.
+(70)
+Integrating a(t) to find v(t):
+v(t) =
+Z 
+A2et/τ + F
+m
+
+dt.
+(71)
+This gives:
+v(t) = A2τet/τ + F
+mt + C2,
+(72)
+where C2 is a constant of integration.
+
+16
+Region (iii): t > T
+In this region, F = 0, so the acceleration is:
+a(t) = A3et/τ.
+(73)
+The velocity v(t) is:
+v(t) =
+Z
+a(t) dt =
+Z
+A3et/τ dt.
+(74)
+This gives:
+v(t) = A3τet/τ + C3,
+(75)
+where C3 is a constant of integration.
+It should be noted that for the uncharged particle τ = 0 and hence we retrieve the
+Newton’s equation of motion.
+5.6
+Lorentz-Abraham-Dirac (LAD) equation
+The Lorentz-Abraham-Dirac (LAD) equation describes the motion of a charged particle
+under the influence of external forces and its self-radiation (radiation reaction).
+The
+equation is derived from classical electrodynamics and models the recoil force on a charged
+particle as it radiates energy due to acceleration. This LAD equation is the relativistic
+generalization of the Abraham-Lorentz equation.
+LAD Equation : Relativistic Form of the Abraham-Lorentz equation
+Earlier we obtained the non-relativistic version of the RR as is given as:
+ma = Fext + Frad
+(76)
+where,
+Frad =
+q2
+6πϵ0c3
+da
+dt
+(77)
+The relativistic equation of motion can then be written as:
+mduµ
+dτ = F µ
+ext + F µ
+rad
+(78)
+It should be more general and hence in the limit v ≪c we should get results from AL
+equation. It can be easily proved that in the non-relativistic limit the expression,
+F µ
+rad =
+q2
+6πϵ0c3gµ
+;
+gµ ≡d2uµ
+dτ 2
+(79)
+is same as equation 77.
+In the relativistic scenario the 4-acceleration (force) should always be orthogonal to
+the 4-velocity i.e. aµuµ = 0. This comes from the fact that uµuµ = c2 and hence
+d(uµuµ)
+dτ
+= uµ
+duµ
+dτ + uµduµ
+dτ = 2aµuµ = 0
+(80)
+However, the gµ as defined is not satisfying this condition, and hence we can modify
+the gµ as:
+gµ = d2uµ
+dτ 2 + δuµ
+(81)
+
+17
+and then demand gµuµ = 0
+gµuµ = d2uµ
+dτ 2 uµ + δuµuµ = 0
+(82)
+δ = −1
+c2
+d2uν
+dτ 2 uν
+(83)
+where, uνuν = c2 is used. Let us simplify this further and consider:
+d
+dτ
+
+uν
+duν
+dτ
+
+= uν
+d2uν
+dτ 2 + duν
+dτ
+duν
+dτ = 0
+(84)
+because aνuν = 0 is anyway satisfied (LHS of above equation), this implies:
+1
+c2
+duν
+dτ
+duν
+dτ = −1
+c2uν
+d2uν
+dτ 2 = δ
+(85)
+In the relativistic framework, the equation is then finally written as:
+mduµ
+dτ = F µ
+ext +
+q2
+6πϵ0c3
+ d2uµ
+dτ 2 + uµ
+c2
+duν
+dτ
+duν
+dτ
+!
+,
+(86)
+where:
+• m is the rest mass of the particle,
+• q is the charge of the particle,
+• uµ = γ(c,⃗v) is the 4-velocity (γ is the Lorentz factor),
+• τ is the proper time of the particle,
+• F µ
+ext is the external 4-force acting on the particle.
+The radiation reaction term consists of:
+1.
+d2uµ
+dτ 2 , which accounts for changes in the particle’s acceleration due to radiated energy.
+2. Projection term: uµ duν
+dτ
+duν
+dτ , which ensures orthogonality of the 4-velocity and
+4-acceleration, maintaining consistency with relativity.
+Non-Relativistic Limit
+The non-relativistic limit of the Lorentz-Abraham-Dirac (LAD) equation is achieved by
+simplifying the relativistic form under the assumption that the particle’s velocity v is
+much smaller than the speed of light c (v ≪c).
+The relativistic LAD equation is:
+mduµ
+dτ = F µ
+ext +
+q2
+6πϵ0c3
+ d2uµ
+dτ 2 + uµ
+c2
+duν
+dτ
+duν
+dτ
+!
+,
+(87)
+where:
+• uµ = γ(c,⃗v) is the 4-velocity,
+
+18
+•
+duµ
+dτ is the 4-acceleration,
+• τ is the proper time.
+The two main steps to achieve the non-relativistic limit involve simplifying:
+1. Proper time τ in terms of coordinate time t,
+2. Components of the 4-velocity uµ and 4-acceleration duµ
+dτ .
+The proper time τ relates to the coordinate time t via the Lorentz factor γ:
+dτ = dt
+γ ,
+γ =
+1
+q
+1 −v2/c2.
+(88)
+In the non-relativistic limit (v ≪c):
+γ ≈1,
+dτ ≈dt.
+(89)
+This allows us to replace derivatives with respect to τ with derivatives with respect to t:
+d
+dτ ≈d
+dt.
+(90)
+The 4-velocity uµ = (γc, γ⃗v) simplifies in the non-relativistic limit:
+uµ ≈(c,⃗v),
+(91)
+since γ ≈1.
+The 4-acceleration duµ
+dτ has components:
+duµ
+dτ =
+ d(γc)
+dτ
+, d(γ⃗v)
+dτ
+!
+.
+(92)
+For v ≪c, we approximate:
+• The temporal component d(γc)
+dτ
+becomes negligible.
+• The spatial component reduces to the usual 3-acceleration, d⃗v
+dt .
+The radiation reaction term in the relativistic LAD equation is:
+F µ
+rad =
+q2
+6πϵ0c3
+ d2uµ
+dτ 2 + uµ
+c2
+duν
+dτ
+duν
+dτ
+!
+(93)
+In the non-relativistic limit:
+1. The dominant contribution comes from d2uµ
+dτ 2 , as the projection term uµ duν
+dτ
+duν
+dτ in-
+volves v2/c2, which is small and can be neglected.
+2. The spatial component of d2uµ
+dτ 2 simplifies to the second derivative of velocity, d2⃗v
+dt2 .
+Thus, the radiation reaction force simplifies to:
+⃗Frad =
+q2
+6πϵ0c3
+d2⃗v
+dt2 .
+(94)
+
+19
+Final Non-Relativistic LAD equation
+Substituting the simplified expressions into the relativistic LAD equation yields:
+md⃗v
+dt = ⃗Fext +
+q2
+6πϵ0c3
+d2⃗v
+dt2 .
+(95)
+This is the non-relativistic form of the LAD equation which is nothing but the
+Abraham-Lorentz equation , where:
+• The first term ⃗Fext is the external force,
+• The second term accounts for the radiation reaction.
+• LAD equation is the relativistic generalization of the Abraham-Lorentz equation
+of motion, and hence have the same limitations of Runaway/Pre-Acceleration solu-
+tions.
+Key Challenges
+1. Runaway Solutions: The LAD equation permits solutions where the particle’s
+acceleration grows exponentially even in the absence of external forces, which is
+unphysical.
+2. Preacceleration: The equation predicts that a particle may start accelerating
+before the external force is applied, violating causality.
+3. Third-Order Nature: The presence of a third time derivative (d3x
+dt3 ) makes the
+LAD equation challenging to interpret as a standard Newtonian equation of motion.
+5.7
+Resolution: Landau-Lifshitz Approximation
+To address the problems of the LAD equation , the Landau-Lifshitz equation is often
+used. It approximates the radiation reaction force by treating it perturbatively. This
+removes the runaway and preacceleration problems while maintaining agreement with
+the LAD equation in physical scenarios. They realized that if the second (RR) term were
+much smaller than the first in the instantaneous rest frame of the charge, it would be
+possible to reduce the order of the LAD equation by substituting du
+dτ →qF µνuν/m in the
+RR term. The result, called the Landau–Lifshitz equation , is first-order in the electron
+momentum and free from the pathological solutions of the LAD equation Burton and
+Noble (2014).
+As we know the LAD equation is given as:
+mduµ
+dτ = F µ
+ext +
+q2
+6πϵ0c3
+ d2uµ
+dτ 2 + uµ
+c2
+duν
+dτ
+duν
+dτ
+!
+,
+(96)
+mduµ
+dτ = F µ
+ext +
+q2
+6πϵ0c3
+d2uµ
+dτ 2 + uµ
+c2
+q2
+6πϵ0c3
+duν
+dτ
+duν
+dτ ,
+(97)
+The term in the box is actually the Power radiated or in another word the amount of
+the energy lost and hence can be written as:
+dE
+dt = −
+q2
+6πϵ0c3aµaµ
+
+20
+where, aµ = duµ/dτ is the four-acceleration. So the term in the box makes sense as the
+main damping term.
+5.7.1
+Classical Electron Radius and Compton Wavelength
+The classical electron radius re is a quantity that characterizes the effective size of the
+electron in classical electrodynamics, derived by equating the electron’s electrostatic po-
+tential energy with its rest energy. It represents the scale at which classical electrody-
+namics reaches its limits for describing the electron, as it assumes a point particle with
+an associated electric field.
+The classical electron radius re is derived by equating the electron’s electrostatic
+potential energy to its rest energy. The rest energy of an electron is given by:
+Erest = mec2,
+(98)
+where me is the electron’s rest mass and c is the speed of light. The electrostatic potential
+energy of a uniformly charged sphere with radius re and charge e is:
+Uelectrostatic =
+1
+4πϵ0
+e2
+re
+.
+(99)
+Equating these two energies gives:
+mec2 =
+1
+4πϵ0
+e2
+re
+.
+(100)
+Solving for re, we get:
+re =
+e2
+4πϵ0mec2.
+(101)
+Substituting known constants:
+re ≈2.817 × 10−15 m.
+(102)
+The classical electron radius represents a characteristic length scale for the electron’s
+electric field, and is used in classical theories like Thomson scattering.
+The Compton wavelength λC is a quantum mechanical property of a particle. It is
+the wavelength of a photon whose energy is equal to the rest energy of the particle. The
+Compton wavelength gives a scale below which quantum effects become significant in
+describing a particle:
+λC =
+ℏ
+mec ≈3.8616 × 10−13 m.
+(103)
+The Compton wavelength λC is about 2 order larger than the classical electron radius
+re:
+λC
+re
+≈3.8616 × 10−13
+2.817 × 10−15 ≈137 = 1
+α.
+(104)
+5.7.2
+Classical and Quantum Critical fields
+The Classical Critical Field refers to the electromagnetic field strength at which the
+energy of the electromagnetic field acting on a charged particle becomes comparable to
+the rest energy of the particle. This is a critical threshold in classical electrodynamics,
+
+21
+indicating when the particle can no longer be treated as a non-relativistic point particle
+without significant relativistic effects.
+The critical field is given by the expression:
+Ecrit = mec2
+ere
+(105)
+Interpretation:
+• Field Strength: The critical field Ecrit represents the strength of an external
+electric field at which the energy associated with the field acting on a particle
+becomes comparable to the rest energy of the particle itself.
+This implies that
+the particle would begin to exhibit significant relativistic or quantum mechanical
+behavior if subjected to such a field.
+• Physical Meaning: If a particle with charge e (such as an electron) is placed in
+an electric field of strength Ecrit, the energy gained by the particle due to the field is
+equal to the rest energy of the particle. This is the point at which the effects of the
+field become comparable to the particle’s intrinsic energy, and classical treatment
+breaks down.
+Substituting the classical electron radius re ≈2.817 × 10−15 m into the expression for
+Ecrit gives the Classical critical field value:
+Ecrit = mec2
+ere
+≈1.813 × 1020 V/m ≈1.813 × 1018 V/cm.
+(106)
+Similary, the Quantum Critical field is defined as:
+Eqm,crit = mec2
+eλC
+≈1.32 × 1018 V/m ≈1.32 × 1016 V/cm
+(107)
+where, λC = ℏ/mec is the Compton wavelength.
+5.7.3
+Argument by Landau-Lifshitz
+The Landau and Lifshitz showed that if the electric field experieced by the electron in it’s
+instanteneous rest frame is smaller than the Classical Critical field, i.e. |EIRF| ≪Ecrit
+then in such scenarios the Radiation Reaction can be considered as the small perturbation
+on the zeroth order term, implying:
+duµ
+ds ≈F µ
+ext
+me
+So we again rewrite the LAD equation as:
+me
+duµ
+ds = F µ
+ext + meτ
+ d2uµ
+ds2 + uµ
+c2
+duν
+ds
+duν
+ds
+!
+,
+(108)
+and using the LL approximation it can be written as:
+me
+duµ
+ds = F µ
+ext + τ dF µ
+ext
+ds
++ O(τ 2)
+(109)
+
+22
+Here, τ = q2/(6πϵ0c3me) ≈6.26 × 10−24 sec is the characteristic time and s is the
+proper time. One can ignore the O(τ 2) as this term will be even smaller that the quantum-
+corrections. Anyways the Classical critical field is itself smaller than 2 order of magnitude
+from the quantum critical field, so in the purview of the classical ED we are anyway ig-
+noring the terms which are way below the quantum limit. In this sense the LL equation is
+not the approximation but rather the classically exact solution for the radiation reaction.
+So if we substitute F µ
+ext = qF µνuν for the Lorentz force responsible for the motion of
+the electron in the intense electromagnetic field, then eventually the LL equation will be
+then given by after neglecting O(τ 2) as:
+me
+duµ
+dτ = qF µνuν + τ
+" q
+me
+(∂αF µν)uαuν −q2
+m2
+e
+F µνFανuα +
+q2
+m2
+ec2(F ανuν)(Fαλuλ)uµ
+#
+(110)
+It should be noted that the though the LL equation is an approximation but the
+difference between LAD and LL equations are smaller than the quantum effects which we
+have already neglected. In that sense classicaly it is an exact equation of motion which
+takes into account the Radiation Reaction without any issues of “Runaway” solutions,
+i.e. in the absence of the external force all the RHS becomes zero and we have just a
+particle moving with constant velocity.
+5.8
+Litrature on Radiation Reaction
+The field of Radiation Reaction (RR) is very rich and remains an area of active research.
+There are several elaborate review articles, such as Burton and Noble (2014); Blackburn
+(2020). Additionally, there are various theoretical models of RR, mostly based on one
+or another variant of the Landau-Lifshitz equations Sokolov et al. (2009); Piazza (2008);
+Ford and O’Connell (1993); Yaghjian (2021); Tamburini et al. (2010), among many others.
+Although the list of references is not exhaustive, readers are encouraged to appreciate
+this vast field of Radiation Reaction from both the Classical and Quantum perspectives
+6
+Dimensionless Units
+We will be now looking at the numerical examples and for that it is better to define
+dimensionless units.
+6.1
+Normalized variables
+The typical Lorentz force equation is written as:
+md2r
+dt2 = q(E + v × B)
+We can make this equation dimensionless as:
+• β = v/c : velocity
+• m′ = m/me : mass
+• q′ = q/e : charge
+• r′ = kr : position
+
+23
+• t′ = ωt : time (ω = kc is frequency of laser)
+• p′ = p/mec : momentum
+• a0 = eE0/meωc = eB0/meω : dimensionless electric and magnetic field amplitude
+• φ = eϕ/mec2 : scalar potential
+• a0 = eA0/mec : vector potential
+6.2
+Intensity normalization
+The intensity I is related to the peak electric field Epeak through the Poynting vector:
+S = 1
+µ0
+E × B
+(111)
+Since |B| = |E|/c, we have:
+|S| =
+1
+µ0cE2
+peak
+(112)
+The time-averaged intensity is:
+I0 = ⟨I⟩= 1
+2 · 1
+µ0cE2
+peak
+(113)
+I0 = ⟨I⟩= 1
+2 · 1
+µ0c
+a0mecω
+e
+2
+(114)
+Now, using ω = 2πc
+λ :
+I0 = ⟨I⟩= 1
+2 · 1
+µ0c
+ a0mec 2πc
+λ
+e
+!2
+(115)
+Simplifying:
+I0 = a2
+0m2
+ec3(2π)2
+2e2µ0λ2
+=⇒I0λ2 =
+m2
+ec3(2π)2
+2e2µ0
+
+a2
+0
+W/m2 m2
+(116)
+I0λ2 = 10−41012
+m2
+ec3(2π)2
+2e2µ0
+
+a2
+0
+W/cm2 µm2 ≈1.3681671 × 1018 a2
+0
+W/cm2 µm2
+(117)
+If a0 > 1, relativistic dynamics will play an important role. Working with dimension-
+less units is very useful; not only can we get rid of numerical errors during calculations,
+but the problem also becomes scalable. For example, if the wavelength of the laser is
+varied, the main characteristics of the problem will scale accordingly.
+
+24
+7
+Fig 8 Trajectory Problem
+Now let us consider the interaction of an electron with a linearly polarized plane pulse,
+whose vector potential is given by:
+A = a0 cos(ϕ) ˆx
+where, ϕ = ωt −kz is the phase. We have not considered any field envelope at this
+moment to keep the derivation simple to follow.
+The corresponding electric and magnetic fields of the laser pulse can be obtained to
+be:
+E = −∂A
+∂t = a0ω sin(ϕ) ˆx
+;
+B = ∇× A = a0k sin(ϕ) ˆy
+The total energy of the electron is given as E = γmec2 and from the relativistic Lorentz
+force equation we know that :
+dE
+dt = q (E · v) =⇒dγ
+dt =
+q
+mec2a0ω sin(ϕ)vx
+Furthermore, it can be readily be found that:
+dpx
+dt = q[Ex−Byvz] = q[1−vz/c]a0ω sin(ϕ)
+;
+dpy
+dt = 0
+;
+dpz
+dt = qByvx = qa0ω sin(ϕ)vx
+c
+It can be seen that:
+dγ
+dt =
+1
+mec
+dpz
+dt
+=⇒
+d
+dt
+
+γ −pz
+mec
+
+= 0 =⇒
+γ −pz
+mec = α
+(some constant)
+Using the fact γ =
+q
+1 + p · p/m2
+ec2, it can be shown that:
+pz
+mec = 1
+2α[1 −α2 + p2
+⊥/m2
+ec2]
+where, p⊥=
+q
+p2
+x + p2
+y.
+For the initial condition at t = 0 we have px = py = pz = 0 which implies γ(t = 0) = 1
+and hence α = 1 for this case. The above equation then simplifies for py = 0 as for
+linearly polarized it wont change:
+pz
+mec =
+p2
+x
+2m2
+ec2
+Deriving pz(ϕ)
+We now proceed to derive pz(ϕ). The equation for dpz
+dt is:
+dpz
+dt = qa0ω sin(ϕ)vx
+c
+(118)
+Using the chain rule:
+
+25
+dpz
+dt = dpz
+dϕ · dϕ
+dt
+(119)
+The derivative of ϕ = ωt −kz is:
+dϕ
+dt = ω −ωvz
+c
+= ω
+
+1 −vz
+c
+
+(120)
+As we have γ −pz/mec = 1 =⇒1 −vz/c = 1/γ:
+dϕ
+dt = ω
+γ
+(121)
+Substituting this into the equation for dpz
+dt :
+dpz
+dϕ = qa0 sin(ϕ)
+s
+2pz
+mec
+(122)
+Integrating gives:
+pz(ϕ) = q2a2
+0
+4mec (1 + cos(2ϕ))
+(123)
+Deriving px(ϕ)
+From the equation for dpx
+dt , we have with γ −pz/mec = 1 =⇒1 −vz/c = 1/γ:
+dpx
+dt = qa0ω sin(ϕ)1
+γ
+(124)
+Using the chain rule:
+dpx
+dϕ · ω
+γ = 1
+γ qa0ω sin(ϕ)
+(125)
+Simplifying:
+dpx
+dϕ = qa0 sin(ϕ)
+(126)
+Integrating:
+px(ϕ) = −qa0 cos(ϕ)
+(127)
+Deriving x(ϕ) and z(ϕ)
+To obtain the position components x(ϕ) and z(ϕ) from the momentum components px(ϕ)
+and pz(ϕ), we use the following relations from relativistic mechanics:
+px = γme
+dx
+dt ,
+pz = γme
+dz
+dt
+(128)
+where px(ϕ) and pz(ϕ) are the momentum components as a function of the phase ϕ,
+and γ is the Lorentz factor given by:
+
+26
+γ =
+1
+q
+1 −v2
+x/c2 −v2
+z/c2
+(129)
+First, we express the velocities in terms of the momenta. From the above relations:
+dx
+dt =
+px
+γme
+,
+dz
+dt =
+pz
+γme
+(130)
+Thus, we need to integrate dx
+dt and dz
+dt with respect to ϕ.
+Using the chain rule:
+dϕ
+dt = ω
+
+1 −vz
+c
+
+= ω
+γ
+(131)
+So:
+dt
+dϕ = γ
+ω
+(132)
+This will allow us to convert the time derivatives into phase derivatives.
+Using the fact that dx
+dt =
+px
+γme and dz
+dt =
+pz
+γme, we can write:
+dx
+dϕ =
+px
+γme
+· dt
+dϕ =
+px
+γme
+· γ
+ω =
+px
+meω
+(133)
+dz
+dϕ =
+pz
+γme
+· dt
+dϕ =
+pz
+γme
+· γ
+ω =
+pz
+meω
+(134)
+Now we integrate to find the position as a function of the phase ϕ.
+For x(ϕ):
+x(ϕ) =
+Z px(ϕ)
+meω dϕ
+(135)
+Substitute the expression for px(ϕ):
+x(ϕ) =
+Z −qa0 cos(ϕ)
+meω
+dϕ
+(136)
+This gives:
+x(ϕ) = qa0
+meω sin(ϕ)
+(137)
+For z(ϕ):
+z(ϕ) =
+Z pz(ϕ)
+meω dϕ
+(138)
+Substitute the expression for pz(ϕ):
+z(ϕ) =
+Z
+q2a2
+0
+4m2
+ecω (1 + cos(2ϕ)) dϕ
+(139)
+This gives:
+z(ϕ) =
+q2a2
+0
+4m2
+ecω
+
+ϕ + 1
+2 sin(2ϕ)
+
+(140)
+
+27
+Thus, the positions x(ϕ) and z(ϕ) as a function of ϕ are:
+x(ϕ) = qa0
+meω sin(ϕ)
+(141)
+z(ϕ) =
+q2a2
+0
+4m2
+ecω
+
+ϕ + 1
+2 sin(2ϕ)
+
+(142)
+If we consider a0 ←ea0/meω and z ←kz then we have the dimensionless form of the
+above equations as
+x(ϕ) = a0 sin(ϕ)
+(143)
+z(ϕ) = a2
+0
+4
+
+ϕ + 1
+2 sin(2ϕ)
+
+(144)
+7.1
+Summary of the equations obtained in dimensionless form
+pz(ϕ) = a2
+0
+4 (1 + cos(2ϕ)) =⇒⟨pz⟩= a2
+0
+4
+(145)
+here, we also estiamted the cycle average. ⟨cos(2ϕ)⟩= 0 as it is very rapidly oscillating
+function.
+z(ϕ) = a2
+0
+4
+
+ϕ + 1
+2 sin(2ϕ)
+
+(146)
+px(ϕ) = −a0 cos(ϕ) =⇒⟨p2
+x⟩= a2
+0
+2
+(147)
+x(ϕ) = a0 sin(ϕ)
+(148)
+7.2
+Trajectory of particle in average rest frame
+We also obtained earlier,
+pz
+mec = 1
+2α[1 −α2 + p2
+⊥/m2
+ec2]
+which in dimensionless form becomes with py = 0
+pz = 1
+2α[1 −α2 + p2
+x] =⇒⟨pz⟩= 1
+2α[1 −α2 + ⟨p2
+x⟩] = 1
+2α[1 −α2 + a2
+0
+2 ]
+Therefore, for the average rest frame ⟨pz⟩= 0 =⇒
+α =
+q
+1 + a2
+0/2 . Substituting
+the value of α and p2
+x = a2
+0 cos2(ϕ) we will have:
+pz(ϕ) =
+a2
+0
+4
+q
+1 + a2
+0/2
+cos(2ϕ)
+;
+px = −a0 cos(ϕ)
+Now,
+p = γme
+dr
+dt = γme
+dr
+dϕ
+dϕ
+dt = γme
+dr
+dϕαω
+γ
+
+28
+Figure 2: The parametric plot in the x and z coordinate is shown for the IRF of the
+particle. The laser is polarized along the x direction.
+In dimensionless form,
+p = α dr
+dϕ =⇒x(ϕ) = 1
+α
+Z
+pxdϕ ; z(ϕ) = 1
+α
+Z
+pzdϕ
+therefore, finally we obtain the trajectory of the particle in the average rest frame of
+the particle and given as:
+x(ϕ) =
+a0
+q
+1 + a2
+0/2
+sin(ϕ)
+;
+z(ϕ) =
+a2
+0
+8(1 + a2
+0/2) sin(2ϕ)
+The parametric plot of the particle trajectory in IRF is shown in Fig. 4.
+8
+Canonical Momenta and Constants of motion
+Given the Lagrangian for a relativistic charged particle in an electromagnetic field:
+L = −mc2
+s
+1 −v2
+c2 + qv · A −qϕ,
+(149)
+the canonical momentum p is defined as:
+p = ∂L
+∂v.
+(150)
+8.1
+Relativistic Kinetic Term
+The derivative of the relativistic kinetic term is:
+∂
+∂v
+
+−mc2
+s
+1 −v2
+c2
+
+=
+mv
+q
+1 −v2
+c2
+,
+(151)
+which is the relativistic mechanical momentum.
+
+29
+8.2
+Interaction with the Vector Potential
+The derivative of the term involving the vector potential is:
+∂
+∂v (qv · A) = qA,
+(152)
+since the vector potential A does not depend on v.
+8.3
+Electric Scalar Potential
+The scalar potential term −qϕ does not depend on v, so its derivative is:
+∂
+∂v (−qϕ) = 0.
+(153)
+8.4
+Final Expression
+Combining these results, the canonical momentum is:
+p =
+mv
+q
+1 −v2
+c2
++ qA = γmv + qA.
+(154)
+8.5
+Key Points
+• The term
+mv
+q
+1−v2
+c2
+is the relativistic mechanical momentum.
+• The term qA is the contribution due to the interaction with the electromagnetic
+field, arising from the vector potential.
+This distinction between the canonical momentum and the mechanical momentum is
+essential in the Hamiltonian formulation and quantum mechanics.
+8.6
+Cyclic Coordinates and Conservation Laws
+In Lagrangian mechanics, a cyclic coordinate (or ignorable coordinate) is a gener-
+alized coordinate that does not explicitly appear in the Lagrangian. If a coordinate qi is
+cyclic, the corresponding conjugate momentum pi is conserved.
+8.7
+Definition of Cyclic Coordinates
+Consider a Lagrangian L(q1, q2, . . . , qn; ˙q1, ˙q2, . . . , ˙qn; t), where qi are the generalized co-
+ordinates and ˙qi are the corresponding velocities. A coordinate qi is said to be cyclic
+if:
+∂L
+∂qi
+= 0.
+(155)
+This means the Lagrangian does not explicitly depend on qi.
+
+30
+8.8
+Conservation of Conjugate Momentum
+For any coordinate qi, the conjugate momentum is defined as:
+pi = ∂L
+∂˙qi
+.
+(156)
+If qi is cyclic, the Euler-Lagrange equation :
+d
+dt
+∂L
+∂˙qi
+−∂L
+∂qi
+= 0
+(157)
+reduces to:
+d
+dt
+ ∂L
+∂˙qi
+!
+= 0.
+(158)
+Thus, the conjugate momentum pi is conserved:
+pi = constant.
+(159)
+8.9
+Physical Significance
+• A cyclic coordinate represents a symmetry in the system.
+• The conservation of the conjugate momentum pi is a direct consequence of Noether’s
+theorem, which relates symmetries to conservation laws.
+• For example:
+– If the Lagrangian does not depend on a coordinate representing position, the
+conjugate momentum corresponds to linear momentum, which is conserved.
+– If the Lagrangian does not depend on an angular coordinate, the conjugate
+momentum corresponds to angular momentum, which is conserved.
+9
+Dynamics in Gaussian (temporal only) Laser profile
+9.1
+Basics of circularly polarized laser-electron interaction
+For a circularly polarized light Ez = Bz = 0, in such case simplify the Lorentz force
+equation .
+The relativistic Lorentz force law in 4-vector form is given by:
+dpµ
+dτ = qF µνuν,
+(160)
+where:
+• pµ is the 4-momentum of the particle,
+• F µν is the electromagnetic field tensor,
+• uν is the 4-velocity of the particle,
+• q is the charge of the particle,
+
+31
+• τ is the proper time.
+The 4-momentum pµ of a particle is defined as:
+pµ = muµ = mγ(c, vx, vy, vz),
+(161)
+where:
+• m is the rest mass of the particle,
+• γ =
+1
+√
+1−v2/c2 is the Lorentz factor,
+• (vx, vy, vz) are the components of the particle’s velocity.
+The electromagnetic field tensor F µν in SI units is:
+F µν =
+
+
+
+
+
+0
+−Ex/c
+−Ey/c
+0
+Ex/c
+0
+−Bz
+By
+Ey/c
+Bz
+0
+−Bx
+0
+−By
+Bx
+0
+
+
+
+
+,
+(162)
+where Ex, Ey, Ez are the components of the electric field and Bx, By, Bz are the compo-
+nents of the magnetic field.
+Now, we compute the time and spatial components of the Lorentz force law under the
+condition Ez = 0 and Bz = 0.
+The time component of the equation is:
+dp0
+dτ = q
+3
+X
+ν=0
+F 0νuν.
+(163)
+Substituting the relevant components and using Ez = 0, Bz = 0, we get:
+dp0
+dτ = qγ
+c (Exvx + Eyvy).
+(164)
+The spatial z-component of the equation is:
+dp3
+dτ = q
+3
+X
+ν=0
+F 3νuν.
+(165)
+After substituting the relevant components, we get:
+dp3
+dτ = qγ(vxBy −vyBx).
+(166)
+To express the equations in terms of the coordinate time derivative
+d
+dt, we use the
+relation:
+d
+dt = γ d
+dτ .
+(167)
+Thus, we have:
+dp0
+dt = q
+c(Exvx + Eyvy).
+(168)
+dp3
+dt = q(vxBy −vyBx).
+(169)
+
+32
+• Time Component:
+dp0
+dt = q
+c(Exvx + Eyvy).
+(170)
+• Spatial z-Component:
+dp3
+dt = q(vxBy −vyBx).
+(171)
+These equations describe the relativistic Lorentz force law in terms of the coordinate
+time derivative, with the electric and magnetic field components restricted to the x-y
+plane (Ez = 0 and Bz = 0).
+9.2
+Motion in Gaussian circularly polarized plane wave
+We consider the interaction of the relativistic electron(s) with the counter-propagating
+Gaussian laser pulse. The direction of the laser propagation is considered to be along the
+z axis. The plane laser pulse having a frequency ω and a FWHM pulse duration of τ0 is
+expressed in the following vector potential form,
+A = a0 exp
+ 
+−αη2
+τ 2
+0
+! 
+δ cos(η)ex +
+√
+1 −δ2 sin(η) ey
+
+(172)
+where, a0 = eA0/mec is the dimensionless amplitude of the vector potential, η = ωt−kz+
+ϕ0, ϕ0 is some phase constant, and k is the wave number of the laser pulse. Furthermore,
+a0 denotes the magnitude of the dimensionless vector potential, δ is a parameter which
+can be 1 (1/
+√
+2) for linearly (circularly) polarized light respectively, and α ≡4 ln(2) for
+Gaussian laser pulse.
+As can be seen from equation (172) that the vector potential is not a function of x and
+y and hence corresponding conjugate momenta Px and Py will be ca constant of motion.
+We also know that for the charge particle interacting with the elctromagnetic fields the
+conjugate momenta or canonical momenta is given by:
+Pc = γmv + qA ≡P + qA
+(173)
+where, P = γmv represents the kinetic momenta and Pc is the corresponding canonical
+momenta. As we are dealing with electron and hence in the dimensionless units q =
+−1 and with Pc⊥(perpendicular to direction of propagation of electromagnetic waves)
+being the constant of the motion (as the Lagrangian does not depend on the x and y
+coordinates and space dependence only come in the form of η = t −z), which leads to
+P⊥−A⊥= Constant.
+We will be now using the dimensionless units. The dimensionless space and time are
+taken in units of the wave number k and the angular frequency ω respectively as discussed
+earlier. Laser electric field is normalized as a = |e|E/meωc with e and me being the charge
+and the mass of the electron. By using the dimensionless form of the problem, η can be
+written as η = t −z + ϕ0. The definition of the electric field E = −∂A/∂t and magnetic
+
+33
+field B = ∇× A, leads to the following dimensionless form of the fields:
+Ex = δa0 exp
+ 
+−αη2
+τ 2
+0
+! 
+sin(η) + 2αη
+τ 2
+0
+cos(η)
+
+,
+(174)
+Ey =
+√
+1 −δ2 a0 exp
+ 
+−αη2
+τ 2
+0
+! 2αη
+τ 2
+0
+sin(η) −cos(η)
+
+,
+(175)
+Ez = 0,
+(176)
+Bx = −
+√
+1 −δ2 a0 exp
+ 
+−αη2
+τ 2
+0
+! 2αη
+τ 2
+0
+sin(η) −cos(η)
+
+,
+(177)
+By = δa0 exp
+ 
+−αη2
+τ 2
+0
+! 
+sin(η) + 2αη
+τ 2
+0
+cos(η)
+
+,
+(178)
+Bz = 0
+(179)
+The dynamics of the charge particle is governed by the Lorentz force is given by,
+dP µ
+dτ
+= −F µνuν
+(180)
+where, τ is the proper time, P µ = uµ is the four momentum, F µν = ∂µAν −∂νAµ is
+electromagnetic field tensor and Aµ = (0, A) is four potential corresponding to laser.
+The four velocity of the particle(s) is denoted by uµ = (γ, γv), where the relativistic
+factor γ = 1/
+√
+1 −v2. From equation 180 and Eqs. 174-179, it can be shown that the
+rate of the change of energy of the particle in dimensionless form is given by ,
+dγ
+dt = dPz
+dt .
+(181)
+This is obtained by noting that Ex = By and Ey = −Bx, use this in Eqs. (170) and (171)
+and the equation (181) can be easily obtained.
+The above equation can be easily integrated to have the relation between the rela-
+tivistic factor γ and the z component of the momentum of the particle Pz as,
+ξz = γ −Pz
+(182)
+here, ξz is the constant of motion. Furthermore, from the x and the y components of the
+Lorentz force (equation 180), other constants of the motion can be deduced by solving
+the equation ,
+d
+dt(P⊥−A⊥) = 0
+(183)
+this would result in the constants of the motion ξ⊥= P⊥−A⊥. The initial conditions i.e.
+at t = 0, A⊥= 0 would result in P⊥= A⊥. It can be shown that the relation P = γv
+and the definition B = ∇× A would result in following force along the z direction.
+dPz
+dt = υyBx −υxBy = −1
+γ P⊥· ∂A⊥
+∂z
+= −1
+2γ
+∂A2
+⊥
+∂z .
+(184)
+The temporal evolution of the relativistic gamma factor can be estimated from equation
+181 and equation 184 as,
+γ dγ
+dt = −1
+2
+∂A2
+⊥
+∂z
+(185)
+
+34
+It can be simplified if we write the same in the co-moving frame of the laser i.e. in terms
+of η = t −z
+γ dη
+dt
+dγ
+dη = 1
+2
+∂A2
+⊥
+∂η
+(186)
+Furthermore, η = t −z leads to,
+dη
+dt = 1 −Pz
+γ
+=⇒γ dη
+dt = ξz.
+(187)
+The constant of motion ξz = γ−Pz (equation 182) can be obtained by the initial condition
+that t = 0, Pz = −γ0
+q
+1 −γ−2
+0
+∼−γ0 which implies ξz ∼2γ0, and equation 186 can be
+directly integrated as:
+γ(η) ∼
+1
+4γ0
+A2
+⊥(η) + γ0
+(188)
+The trajectory of the particle can easily be obtained by integrating the following
+equations:
+dr
+dη
+dη
+dt = P
+γ
+(189)
+dr
+dη = P
+ξz
+= P
+2γ0
+(190)
+The perpendicular position can be obtained by utilizing the fact that P⊥= A⊥as:
+r⊥(η) =
+1
+2γ0
+Z
+A⊥dη + r0
+(191)
+here, r0 needs to be evaluated by initial conditions.
+Similarly z component can be written as from equation 190 as:
+dz
+dη = Pz
+2γ0
+(192)
+From, equation 181 we can equate γ(η) = Pz(η) + ξz ∼Pz(η) + 2γ0 .
+z(η) =
+1
+2γ0
+Z
+Pzdη + z0 =
+1
+2γ0
+Z
+[γ(η) −2γ0]dη + z0
+(193)
+z(η) = −η + 1
+2γ0
+Z
+γ(η)dη + z0
+(194)
+z(η) = −η + 1
+2γ0
+Z  1
+4γ0
+A2
+⊥(η) + γ0
+
+dη + z0
+(195)
+z(η) = −η
+2 +
+1
+8γ2
+0
+Z
+A2
+⊥dη + z0.
+(196)
+z(η) = −η
+2 +
+1
+8γ2
+0
+a2
+0
+2
+Z
+exp
+ 
+−2αη2
+τ 2
+0
+!
+dη + z0
+(197)
+z(η) = z0 −η
+2 + a2
+0τ0
+16γ2
+0
+r π
+8α erf
+ η
+√
+2α
+τ0
+!
+(198)
+The value of the z0 can be obtained by knowing the initial conditions.
+
+35
+96
+98
+100
+102
+104
+−45
+−30
+−15
+0
+15
+30
+45
+−0.2
+−0.1
+0
+0.1
+0.2
+0
+20
+40
+60
+80
+100 120 0
+20
+40
+60
+80
+100 120
+γ(η)
+Theoretical Results
+no RR
+RR
+Numerical Results
+Px(η)
+x(η)
+η
+η
+Figure 3: Comparing the analytical and numerical results for a0 = 40 Gaussian, linearly
+polarized, laser pulse of 3 cycle interacting with counter-propagating electron having
+γ0 = 100.
+Effect of the Radiation Reaction is also shown for γ(η) in the numerical
+results, as the analytical solution with RR is too involved to be discussed here.
+10
+Ponderomotive scattering by paraxial laser beams
+So far we have used a plane wave without any temporal envelope and study how the
+figure 8 shaped trajectory emerge in the instantenous rest frame of the particle. Next,
+we incorporated the gaussian temporal envelope and solve the problem analytically. The
+results are then compared with the numerical results where the effect of the RR is also
+studied. Now let us consider a scenario when the laser is modelled more realistically
+using the paraxial beam approximation, in such case we will see how the Ponderomotive
+scattering angle can be calculated analytically and how this process can be used as a
+potential diagnostic tool to measure the physical parameters associated with the ultra-
+intense lasers and also as a test tool to validate the theoritical framework of Radiation
+Reaction. This section is based on our previous work Holkundkar and Mackenroth (2022).
+
+36
+−4
+−2
+0
+2
+4
+−4
+−2
+0
+2
+4
+(a)
+×10−2
+−2
+−1
+0
+1
+2
+−2
+−1
+0
+1
+2
+(b)
+×10−2
+−2
+−1
+0
+1
+2
+−2
+−1
+0
+1
+2
+(c)
+×10−1
+4
+8
+12
+16
+20
+24
+50
+60
+70
+80
+90
+100
+(d)
+×10−3
+4
+8
+12
+16
+20
+24
+2
+3
+4
+5
+6
+7
+8
+(e)
+×10−3
+3
+6
+9
+12
+2
+3
+4
+5
+6
+7
+8
+(f)
+×10−2
+υy
+υx (10−2)
+υx (10−2)
+υx (10−1)
+tanΘ
+a0
+simulation
+theory
+no RR
+w′
+0 (µm)
+τ0 (cycles)
+Figure 4: The simulated final transverse velocity of outgoing electrons are compared
+with the predictions of the equation 206 for various interaction parameters [a0,τ0
+(cycles),w′
+0(µm),γi]: (a) [100,4,3,200], (b) [100,3,2,300], and (c) [100,5,4,90]. The outer
+(inner) red (blue) circle represents the theoretically predicted scattering angle when the
+RR is included (excluded). The black dots in (b) are for the case when the RR is force-
+fully disabled in the simulation. Next, we present and compare the scaling of the: (d) a0
+for a fixed τ0 = 3 cycles and w′
+0 = 2µm ; (e) w′
+0 for fixed a0 = 100 and τ0 = 3 cycles ; and
+(f) τ0 for fixed a0 = 100 and w′
+0 = 2µm (refer text for γf used in these scaling laws). We
+have used γi = 300 for the results presented in (d), (e) and (f). The points/small circles
+in all the scaling curves denote the results from the simulation and solid line represent
+the estimation from the equation 206, and dashed blue line is case when RR is disabled
+in equation 206 i.e. γf = γi is considered.
+10.1
+Theoritical Framework
+We model the laser field as,
+A =
+a0
+q
+1 + z2/z2
+r
+exp
+"
+−r2
+w2
+0(1 + z2/z2
+r)
+#
+g(η) cos(η) ex,
+(199)
+which closely resembles the paraxial beam model used for the numerical results as dis-
+cussed in Salamin, Mocken, and Keitel (2002). For now we do not consider RR, such
+that the relativistic equations of motion of an electron under the influence of these laser
+
+37
+fields is given by (using naturalized units e = me = c = 1), dp/dt = −E −υ × B. The
+force equation along the polarization direction can be written as:
+d˜px
+dt = −υx
+∂Ax
+∂x = px
+γ
+2x
+w2
+0(1 + z2/z2
+r)Ax,
+(200)
+where we noted Ay = Az = 0, ˜px ≡px −Ax and υx = px/γ is the electron’s velocity along
+the polarization direction. There will be no external force on the electron once the laser is
+over or it leaves the focus. Hence in a plane wave laser field it holds px ∼Ax. In a finite,
+non-plane-wave field, as considered in equation 199, however, ˜px arises as a correction
+term due to the gradient of the laser’s radial intensity profile. The displacement along the
+polarization direction can easily be estimated to be x ∼x0 + pxη/2γ, with x0 being the
+initial position of the electron in the bunch. Using these simple approximations equation
+200 simplifies to,
+d˜px
+dη ∼
+2
+γ dη
+dt
+A2
+x
+w2
+0(1 + z2/z2
+r)
+
+x0 + Axη
+2γ
+
+.
+(201)
+Similarly, the longitudinal component of the force can be written as: dpz/dt = −υx∂Ax/∂z,
+however the rate change of energy is given by dγ/dt = −υx∂Ax/∂t. It can be shown that
+in a plane wave ζz ≡γ −pz is a constant of motion, whose value can be obtained by
+imposing the condition that initially pi
+z = −γiυi
+z ∼−γi, where γi is the initial energy of
+the electron bunch and minus indicates the counter-propagation of the electron bunch.
+Next, using the definition of η = t −z + ϕ0, one can write dη/dt = 1 −pz/γ, which
+implies γdη/dt = ⟨ζz⟩∼γi + γf. There will be no prominent transverse deflection of the
+electron until it is near the Rayleigh range of the focused laser. So effectively the x0 can
+be considered as the initial position of the particle at z = zr. With these approximations,
+equation 201 is simplified to be
+d˜px
+dη ∼
+2
+(γi + γf)
+A2
+x
+2w2
+0
+
+x0 + Axη
+2γ
+
+(202)
+Terms with ηA3
+x vanish upon integration whence equation 202 can be easily integrated
+over η to obtain ˜px
+˜px ∼
+a2
+0
+(γi + γf)
+x0
+2w2
+0
+exp
+−r2
+0
+w2
+0
+
+∞
+Z
+−∞
+exp
+−8 ln(2)η2
+τ 2
+0
+
+cos2(η)dη
+(203)
+˜px ∼
+s
+π
+32 ln(2)
+a2
+0τ0
+(γi + γf)
+x0
+2w2
+0
+exp
+−r2
+0
+w2
+0
+
+.
+(204)
+There are manifold scattering angles associated with each individual electron in the bunch,
+but the width of the electron bunch on the detector, viz. the most easily accessible signal,
+is set by the largest scattering angle. This largest scattering depends on the maximum
+transverse momentum. From, equation 204 it can be deduced that the ˜px would maximize
+for an electron with initial position x0 = w0/
+√
+2 by setting d˜px/dx0 = 0, and hence the
+maximum net momentum along x can be written as ˜px;max = ˜px|x0=w0/
+√
+2 and is given by,
+˜px;max ∼
+s
+π
+256 ln(2) e
+a2
+0
+(γi + γf)
+τ0
+w0
+.
+(205)
+
+38
+The maximum scattering angle of the electron bunch (as estimated from the z axis)
+would be; tan Θ ∝˜px;max/pz. As discussed earlier, after the scattering pz ∼γf and hence
+the scattering angle is estimated to be
+tan Θ ∼κ
+s
+π
+256 ln(2) e
+a2
+0
+γf(γi + γf)
+τ0
+w0
+.
+(206)
+where, κ is a proportionality constant, to be obtained by fitting the equation 206 with the
+simulation results. The fitting parameter κ accounts for stronger scattering in a realistic
+laser field due to higher order field corrections, unaccounted for in our simple model along
+with other approximations. This value of the κ is obtained by rigorous benchmarking of
+the analytical results against our realistic simulations with paraxial laser field profiles.
+10.2
+Addressing Radiation Reaction in this model
+As we have seen, for a focused laser pulse we only require the final energy γf of the most
+strongly scattered electrons to estimate the maximal scattering angle of the overall elec-
+tron bunch. Generally, γf ∼γi when there is no loss of energy through RR. However, For
+ultra-intense laser beams RR implies radiative energy loss of the electrons. Consequently,
+when RR can not be ignored, the energy of the outgoing electron bunch is always smaller
+than the energy of the incident electron bunch. In the context of ponderomotive scat-
+tering of a relativistic electron bunch, the detailed account of the interaction dynamics
+is not crucial, but the knowledge of final energy of the electron (γf) after the exit from
+the laser focus suffices to estimate the extent of the scattering and radiative energy loss.
+The dominance of RR in the interaction dynamics is conventionally measured in terms
+of the parameter R(a0, γi) ∼4reoa2
+0γi/3, where reo = kre ∼2.21 × 10−8 (for λ = 800 nm)
+is a dimensionless rescaling of the classical electron radius re. Physically, the parameter
+R(a0, γi) corresponds to the average energy loss due to radiation per laser cycle in units
+of the electron rest mass energy. Generally, the quantum effects in RR are prevalent
+when the quantum efficiency parameter χ ∼γiELaser/ES > 1, where ELaser is the peak
+laser field and ES = m2
+ec3/|e|ℏ≃1.32 × 1018 V/m is the Schwinger critical field. In
+terms of dimensionless electric field a0 = eE/meωc, the critical field can be expressed as
+aS ∼mecλ/h ∼329718 for λ = 800 nm laser. For the extreme case of a0 = 100, γi = 900
+used in this work the parameter χ ∼0.27 < 1 and hence quantum RR would not be
+crucial for the results presented in our manuscript.
+We wish to stress, on the other hand, that the full electron dynamics in a focused
+laser field with the inclusion of the RR was found too involved for an analytical solution.
+However, the dynamics of an electron in a plane wave with RR has been extensively
+studied in the past. Consequently, an accurate estimate of the most strongly scattered
+electrons’ final energy can be found by approximating this final energy as that of an elec-
+tron scattered by a plane wave with an intensity equal to the intensity an electron would
+experience inside the focused laser pulse at (r, z) = (w0/
+√
+2, zr). This peak intensity can
+be read off from equation 199 as
+Ap.w. =
+A
+ w0
+√
+2, zr
+! = a0
+√
+2 exp[−0.25],
+(207)
+where we assumed the field to be at the peak of its temporal field oscillations g(η) cos(η) =
+1.
+
+39
+10
+20
+30
+40
+50
+200
+300
+400
+500
+600
+700
+800
+900
+2
+3
+4
+5
+(c)
+−9
+−6
+−3
+0
+3
+6
+9
+−9 −6 −3
+0
+3
+6
+9
+γ f(102)
+(a)
+−9 −6 −3
+0
+3
+6
+9
+(b)
+tanΘ (10−3)
+γ f(102)
+γi
+simulation
+theory
+no RR
+γ f
+υy (10−3)
+υx (10−3)
+3
+4
+5
+6
+7
+8
+9
+υx (10−3)
+Figure 5: The numerically calculated final transverse velocity of electrons for τ0 = 3
+cycles, a0 = 100, and w′
+0 = 2µm are calculated by using γi = 500 (a) and γi = 900 (b).
+The color coded points in (a) and (b) represent each test particle with their respective γf,
+and the outer sold red (inner dashed blue) circle is theoretically estimated scattering angle
+with RR (without RR). The scaling of the scattering angle with the incoming electron
+bunch energies is presented in (c). Open circles (solid orange line) represent the results
+from the full test particle simulations (theoretical calculation). The outgoing energy of
+the single electron (γf) as if it interacts with the plane wave of amplitude Ap.w. [refer
+equation 207] is shown by the line with points on right y axis. These estimates of γf are
+actually used in equation 206 for the scaling (solid orange line) in this figure. The dashed
+blue line is case when RR is ignored.
+The final energy γf is then estimated by numerically solving the LL model dynamics
+of a single electron inside a plane wave of intensity Ap.w.. The energy loss due to the
+RR is typically linear with the laser amplitude a0, and the RR effect can be quantified
+using the dimensionless parameter R(a0, γi). In view of this in we fitted the outgoing
+energy of the electron through the function γf(a0, τ0, γi) = C
+q
+R(a0, γi)τ0 + D [here C
+and D are the fitting parameters]. It should be understood that the fitting parameter C
+and D are not the part of the our analytical framework which predicted the scattering
+angle as in equation 206. However, the final exit energy of the particle is just an input to
+equation 206. There is no straightforward way to calculate γf (apart from experimentally
+measuring the same) and hence we relied on the plane wave ansatz and calculated through
+numerical simulations by fitting the function γf(a0, τ0, γi) = C
+q
+R(a0, γi)τ0 + D. We
+note, that in a real focused laser field, however, the electron would scatter away, thus
+
+40
+Figure 6: Normalized angular distribution (scale factor ξ) of the total energy radiated
+per unit solid angle (Erad) is presented for (a) I = 5 × 1019 W/cm2, (b) 1020 W/cm2, (c),
+5 × 1020 W/cm2 and (d) 1021 W/cm2. The angle at which maximum energy is detected
+(θm) vs. laser intensity is presented as open circles in (e), and solid line represents the
+theoretical estimate as given by equation 222.
+experiencing lower RR and hence the final exit energy would be slightly higher than
+estimated via this simple plane wave model. We will see, however, that this does not
+affect the predictive power of our model.
+11
+Thomson scattered radiation in laser-cluster interaction
+This section is based on our previous work on classical Higher-Harmonic generation from
+the laser-cluster interaction Venkat and Holkundkar (2019). In this case we have used
+the same laser pulse as used while studying the temporal Gaussian envelope previously.
+The trajectory of an electron under the influence of a very intense laser field can be
+obtained by solving the relativistic equations of motion :
+dP
+dt = q[E + v × B]
+(208)
+where, P = γmev is the relativistic momentum, E and B are the electromagnetic fields
+associated with the laser pulse, q and me are the charge and mass of the electron. If
+the laser is polarized along x direction (E = Exˆx; B = Byˆy and By = Ex/c), then the
+dynamics along x and z directions is governed by:
+d(γυx)
+dt
+= q
+me
+(Ex −υzBy) = qEx
+me
+
+1 −υz
+c
+
+(209)
+d(γυz)
+dt
+= q
+me
+υxBy = qEx
+me
+υx
+c
+(210)
+
+41
+The rate change of the energy is given by:
+dγ
+dt =
+q
+mec2(E · v) =
+q
+mec2Exυx
+(211)
+From, equation 210 and 211 :
+d(γυz)
+dt
+= cdγ
+dt =⇒υz
+c = 1 −1
+γ
+(212)
+and from equation 209, 211 and 212 we have:
+d(γυx)
+dt
+= qEx
+me
+1
+γ = c2
+γυx
+dγ
+dt
+(213)
+(γυx)d(γυx)
+dt
+= c2dγ
+dt =⇒
+d
+dt(γ2υ2
+x −2γc2) = 0
+(214)
+by using the initial conditions i.e. γ = 1 for υx = 0 we can easily obtain the expression
+for the υx as:
+υx
+c =
+q
+2(γ −1)
+γ
+.
+(215)
+Furthermore, the relativistic factor γ can also be represented as a function of the laser
+field amplitude as:
+dPx
+dt = qEx −qυzBy = −qdAx
+dt
+=⇒Px = γmeυx = −qAx
+(216)
+where, A is the vector potential associated with the electromagnetic fields of the laser
+(E = −∂A/∂t; B = ∇× A). Using equation 215 and 216 we can obtain the expression
+for relativistic factor as:
+γ = 1 + q2A2
+x
+2m2
+ec2 ≡1 + a2
+0
+2
+(217)
+here, a0 is the dimensionless laser amplitude defined previously. From equation 215, 212
+and 217, the velocity components then can be written as:
+υx
+c =
+2a0
+2 + a2
+0
+;
+υz
+c =
+a2
+0
+2 + a2
+0
+.
+(218)
+The strong ponderomotive push of laser along the propagation direction can easily be
+estimated by equation 218 in terms of the angle (θponder) it makes with the z axis ?:
+θponder = tan−1
+υx
+υz
+
+= tan−1
+ 2
+a0
+
+(219)
+The angle at which maximum radiation (θlw) is emitted when velocity and acceleration
+are along the same direction can be estimated by the potentials:
+θlw = cos−1
+√1 + 15β2 −1
+3β
+
+(220)
+here,
+β ≡
+s
+1 −1
+γ2 =
+s
+1 −
+1
+(1 + 0.5a2
+0)2
+
+42
+is the velocity of charged particle and θlw is the angle it makes with the velocity vector.
+Now, from equation 219 we can estimate the direction of electron motion with respect
+to the propagation axis, and equation 220 would predict the angle (with respect to the
+velocity vector) at which maximum radiation is emitted and as a result, the estimated
+angle at which maximum radiation is emitted is given by:
+θm = θponder + θlw
+(221)
+θm = tan−1
+ 2
+a0
+
++ cos−1
+√1 + 15β2 −1
+3β
+
+.
+(222)
+
+43
+12
+Discussion on LEADS - C++ Code
+We have created a C++ code named “LEADS" (Laser Electron interAction Dynamics
+Simulator) and here the main Physics engine of the code is discussed.
+12.1
+Main file: “LEADS.cpp"
+1
+/*
+2
+LEADS : Laser Electron interAction Dynamics Simulator
+3
+Amol R Holkundkar ,
+4
+Department of Physics ,
+5
+Birla Institute of Technology and Science - Pilani , Pilani.
+6
+India.
+7
+*/
+8
+9
+// To compile use the following command
+10
+// g++ LEADS.cpp -lgsl -lgslcblas -lm
+11
+12
+#include "LEADS.h"
+13
+14
+// Boris Particle Push Algorithm
+15
+// Filippychev D S 2001 Comput. Math. Model. 12 193
+16
+// https :// link.springer.com/article /10.1023/A:1012589205469
+17
+18
+/* ******************************************* */
+19
+int
+RR_Enable = 1; // enable Radiation Reaction
+20
+double gama0
+= 100;// initial gama of electron
+21
+22
+double I0
+= 1.0 e18; // W/cm^2
+23
+double lambda
+= 0.8e-6;
+24
+25
+// double a0
+= sqrt(I0 * SQ(lambda /1e-6) / 1.36816e+18) ;
+26
+double a0
+= 40;
+27
+28
+double WAVE_FLAG = 1; // 1 - Gaussian ; 0 - Infinite wave
+29
+double pola
+= 0; // 0 - Linear , 1 - Circular
+30
+double delta
+= (pola > 0.5 ? 1.0/ sqrt (2) : 1) ;
+31
+double d
+= 3.0 * 2*M_PI;// Dimensionless pulse length
+32
+double TauDL
+= 3*d;
+// Simulation time in dimensionless
+units
+33
+double PHASE
+= -TauDL;
+34
+35
+double omega0
+= 2*M_PI*c/lambda;
+36
+double k
+= 2*M_PI/lambda;
+37
+38
+double dTau
+= 1e-4; //in dimensionless units = Omega*time
+39
+40
+int dataSTORE
+= 10 ;
+//data store interval
+41
+double RR_CONST_LL =
+2 * k * re/3.0 ;
+42
+/* ******************************************* */
+43
+
+44
+44
+void Initialize_Particle(Particles &par)
+45
+{
+46
+par.gama = gama0;
+47
+par.v0 = sqrt(1 - 1/SQ(par.gama)) ;
+48
+par.m = 1;
+49
+par.q = -1;
+50
+par.x =
+0.0;
+51
+par.y =
+0.0;
+52
+par.z =
+0.0;
+53
+par.vx = 0;par.vy = 0.0; par.vz = -par.v0; // vz in units of c
+54
+par.px = par.gama*par.vx; // px,py,pz in units of m*c
+55
+par.py = par.gama*par.vy;
+56
+par.pz = par.gama*par.vz;
+57
+par.ax = 0;par.ay = 0;par.az = 0;
+58
+}
+59
+60
+VD EM_Fields :: E_Field(double t,double r)
+61
+{
+62
+63
+double Ex ,Ey ,Ez ,E0;
+64
+double alpha ,eta;
+65
+66
+alpha =
+4*log (2.0)/SQ(d) ;
+67
+eta = t - r + PHASE;
+68
+69
+E0 = a0;
+70
+71
+if(WAVE_FLAG > 0)
+72
+{
+73
+Ex = E0 * delta * exp(-alpha*SQ(eta))
+74
+* ( sin(eta) + 2 * alpha * eta * cos(eta) ) ;
+75
+Ey = E0 * sqrt(1 - SQ(delta)) * exp(-alpha*SQ(eta))
+76
+* ( 2* alpha*eta*sin(eta) - cos(eta) );
+77
+}
+78
+else
+79
+{
+80
+Ex = E0 * delta * sin(eta) ;
+81
+Ey = -E0 * sqrt(1 - SQ(delta)) *
+cos(eta) ;
+82
+}
+83
+84
+VD field;
+85
+field.assign (4 ,0.0);
+86
+87
+field [1] = Ex ;
+88
+field [2] = Ey ;
+89
+field [3] = Ez ;
+90
+91
+return field;
+92
+}
+93
+94
+
+45
+95
+VD EM_Fields :: B_Field(double t,double r)
+96
+{
+97
+98
+double Bx ,By ,Bz ,B0;
+99
+double alpha ,eta;
+100
+101
+alpha =
+4*log (2) /SQ(d) ;
+102
+eta = t - r + PHASE ;
+103
+104
+B0 = a0;
+105
+106
+if(WAVE_FLAG > 0)
+107
+{
+108
+Bx = -B0*sqrt(1 - SQ(delta)) * exp(-alpha*SQ(eta))
+109
+* ( 2* alpha*eta*sin(eta) - cos(eta) );
+110
+By = B0 * delta * exp(-alpha*SQ(eta))
+111
+* ( sin(eta) + 2 * alpha * eta * cos(eta) ) ;
+112
+}
+113
+else
+114
+{
+115
+Bx = B0*sqrt(1 - SQ(delta))
+* cos(eta) ;
+116
+By = B0 * delta *
+sin(eta)
+;
+117
+}
+118
+119
+VD field;
+120
+field.assign (4 ,0.0);
+121
+122
+field [1] = Bx ;
+123
+field [2] = By ;
+124
+field [3] = Bz ;
+125
+126
+return field;
+127
+}
+128
+129
+int main()
+130
+{
+131
+ofstream outf("data.dat",ios::out); // data file
+132
+outf << scientific << uppercase << setprecision (6);
+133
+134
+cout << endl << "delta = " << delta;
+135
+cout << endl << "a0
+= " << a0;
+136
+cout << endl << "gama0 = " << gama0;
+137
+cout << endl << "TauDL = " << TauDL;
+138
+cout << endl << "dTau
+= " << dTau;
+139
+140
+Initialize_Particle(ELEC);
+141
+142
+VD e_field;
+143
+int counter = 0;
+144
+145
+// Main time loop
+
+46
+146
+for(double tr = 0;tr < TauDL;tr+=dTau)
+147
+{
+148
+149
+CalForceMovePart(tr); // calculate force and move particles
+150
+151
+if(counter/dataSTORE == 1)
+152
+{
+153
+e_field = em.E_Field(tr,ELEC.z) ;
+154
+outf << endl << tr << setw (15) << tr - ELEC.z << setw (15)
+155
+<< e_field [1] << setw (15) << e_field [2] << setw (15)
+156
+<< e_field [3] << setw (15)
+157
+<< ELEC.x << setw (15) << ELEC.y << setw (15) << ELEC.z
+158
+<< setw (15)
+159
+<< ELEC.vx << setw (15) << ELEC.vy << setw (15) << ELEC.vz
+160
+<< setw (15) << ELEC.gama;
+161
+162
+counter = 0;
+163
+}
+164
+counter ++;
+165
+}
+166
+167
+outf.close ();
+168
+cout << endl;
+169
+return 0;
+170
+}
+171
+172
+void CalForceMovePart(double Time)
+173
+{
+174
+175
+double func ,gama ,gamaOld;
+176
+double uxb1 ,uxb2 ,uxb3 ,udb;
+177
+double del ,del_s;
+178
+double Uxm ,Uym ,Uzm;
+179
+double Uxp ,Uyp ,Uzp;
+180
+double B2 ,del2;
+181
+double term1 ,term2;
+182
+double r;
+183
+VD vxb (4),Exv (4);
+184
+VD vv(4);
+185
+VD bb;
+186
+VD ee;
+187
+VD wB;
+188
+vxb.assign (4 ,0.0);vv.assign (4 ,0.0);
+189
+Exv.assign (4 ,0.0);
+190
+bb.assign (4 ,0.0);
+191
+Vector P,UP ,UM ,UxB ,E,B,ACC;
+192
+Vector Pold ,Pave ,Vold ;
+193
+194
+bb = em.B_Field(Time ,ELEC.z);
+195
+ee = em.E_Field(Time ,ELEC.z);
+196
+E = assign(ee[1],ee[2],ee[3]);
+
+47
+197
+B = assign(bb[1],bb[2],bb[3]);
+198
+199
+Vold = assign(ELEC.vx ,ELEC.vy,ELEC.vz);
+200
+P = assign(ELEC.px ,ELEC.py,ELEC.pz);
+201
+ACC = assign(ELEC.ax ,ELEC.ay,ELEC.az); // acceleration
+202
+Pold = P ;
+203
+204
+gama = sqrt(1 + SQ(P.x) + SQ(P.y) + SQ(P.z)) ;
+205
+ELEC.gama = gama;
+206
+gamaOld = gama;
+207
+208
+del_s = (ELEC.q/ELEC.m) *0.5 * dTau;
+209
+del = del_s/gama;
+210
+211
+B2 = SQ(vecMod(B)) ;
+212
+del2 = del*del;
+213
+214
+term1 = (1 - del2*B2) / (1 + del2*B2);
+215
+term2 =
+2*del / (1 + del2*B2);
+216
+217
+UM = add(P,scalar(E,del_s)) ;
+218
+UxB = cross(UM ,B);
+219
+udb = dot(UM ,B);
+220
+UP = add(add(scalar(UM ,term1),scalar(UxB ,term2)),scalar(B,del*
+term2*udb) ) ;
+221
+P = add(UP ,scalar(E,del_s));
+222
+223
+if (RR_Enable == 1) // Landau -Lifshitz Model
+224
+{
+225
+226
+// Radiation Reaction Part
+227
+//New Journal of Physics 12 (2010) 123005 ,
+228
+//"Radiation reaction effects on radiation pressure acceleration
+",
+229
+//M Tamburini et al
+230
+231
+Vector V,FL ,FR ,FR1 ,FR2 ,PR;
+232
+double VdotE ,FL2;
+233
+V = scalar(Pold ,1/ gamaOld);
+234
+FL = scalar(add(E,cross(V,B)), ELEC.q ) ;
+235
+FL2 = dot(FL ,FL);
+236
+VdotE = dot(V,E);
+237
+FR1 = add(cross(B,FL),scalar(E,VdotE)); // B x FL = - FLx B
+238
+FR2 = scalar(V,- SQ(gamaOld)*(FL2 - SQ(VdotE))) ;
+239
+FR = scalar(add(FR1 ,FR2),RR_CONST_LL);
+240
+PR = add(scalar(FR ,dTau),Pold);
+241
+242
+ELEC.px = P.x + ( PR.x - Pold.x );
+243
+ELEC.py = P.y + ( PR.y - Pold.y );
+244
+ELEC.pz = P.z + ( PR.z - Pold.z );
+245
+
+48
+246
+ELEC.rr0 = vecMod(FR);
+247
+ELEC.rr1 = 0;
+248
+ELEC.FL = FL;
+249
+// ------------------------------------------------------
+250
+}
+251
+else
+252
+{
+253
+ELEC.px = P.x;
+254
+ELEC.py = P.y ;
+255
+ELEC.pz = P.z;
+256
+}
+257
+258
+gama = sqrt(1 + SQ(ELEC.px) + SQ(ELEC.py) + SQ(ELEC.pz)) ;
+259
+260
+ELEC.vx = ELEC.px / gama;
+261
+ELEC.vy = ELEC.py / gama;
+262
+ELEC.vz = ELEC.pz / gama;
+263
+264
+ELEC.x = ELEC.x + ELEC.vx * dTau ;
+265
+ELEC.y = ELEC.y + ELEC.vy * dTau ;
+266
+ELEC.z = ELEC.z + ELEC.vz * dTau ;
+267
+268
+ELEC.ax = (ELEC.vx - ELEC.vx0)/dTau;
+269
+ELEC.ay = (ELEC.vy - ELEC.vy0)/dTau;
+270
+ELEC.az = (ELEC.vz - ELEC.vz0)/dTau;
+271
+272
+ELEC.vx0 = ELEC.vx;
+273
+ELEC.vy0 = ELEC.vy;
+274
+ELEC.vz0 = ELEC.vz;
+275
+276
+}
+12.2
+Header file: “LEADS.h"
+1
+#include <iostream >
+2
+#include <cmath >
+3
+#include <fstream >
+4
+#include <vector >
+5
+#include <stdio.h>
+6
+#include <cstring >
+7
+#include <sstream >
+8
+#include <cstdlib >
+9
+#include <iomanip >
+10
+#include <gsl/gsl_spline.h>
+11
+12
+#define c 2.99792458E+8 // Speed of light in meters/second
+13
+#define e 1.602176E-19
+// Charge of electron in Coulombs
+14
+#define me 9.109382E-31 // Mass of electron in kg
+15
+#define re 2.8179402894E-15
+16
+#define ns 1.0E-9 // Nanosecond
+
+49
+17
+#define nm 1.0E-9 // Nanometer
+18
+#define Ang 1.0E-10
+// Angstrom
+19
+20
+double SQ(double x) {return x*x;}
+21
+double CUBE(double x) {return x*x*x;}
+22
+23
+using namespace std;
+24
+typedef vector <double >
+VD;
+25
+26
+class EM_Fields
+27
+{
+28
+public:
+29
+VD E_Field(double ,double);
+30
+VD B_Field(double ,double);
+31
+VD A_Field(double ,double);
+32
+};
+33
+EM_Fields em;
+34
+35
+void CalForceMovePart(double); // Calculate force and move
+particle
+36
+37
+/* ******************************************* */
+38
+// For vector Algebra
+39
+struct Vector
+40
+{
+41
+double x,y,z;
+42
+};
+43
+44
+Vector assign(double x,double y,double z)
+45
+{
+46
+Vector dum0;
+47
+dum0.x = x;
+48
+dum0.y = y;
+49
+dum0.z = z;
+50
+return dum0;
+51
+}
+52
+53
+// Defining particles
+54
+struct Particles
+55
+{
+56
+double m,q,gama ,v0;
+57
+double x,y,z;
+58
+double px ,py ,pz;
+59
+double vx ,vy ,vz;
+60
+double vx0 ,vy0 ,vz0;
+61
+double ax ,ay ,az;
+62
+double KineEner;
+63
+int escapeID;
+64
+double rr0 ,rr1; // Radiation reaction terms
+65
+Vector FL;
+66
+};
+
+50
+67
+Particles ELEC;
+68
+69
+double dot(Vector A,Vector B)
+70
+{
+71
+return A.x*B.x + A.y*B.y + A.z*B.z;
+72
+}
+73
+74
+double vecMod(Vector A)
+75
+{
+76
+return sqrt(A.x*A.x + A.y*A.y + A.z*A.z);
+77
+}
+78
+79
+Vector cross(Vector A,Vector B)
+80
+{
+81
+Vector C;
+82
+C.x = A.y * B.z - A.z * B.y;
+83
+C.y = A.z * B.x - A.x * B.z ;
+84
+C.z = A.x * B.y - A.y * B.x;
+85
+return C;
+86
+}
+87
+88
+Vector scalar(Vector A,double a)
+89
+{
+90
+Vector C;
+91
+C.x = A.x * a;
+92
+C.y = A.y * a;
+93
+C.z = A.z * a;
+94
+return C;
+95
+}
+96
+97
+98
+Vector add(Vector A,Vector B)
+99
+{
+100
+Vector C;
+101
+C.x = A.x + B.x;
+102
+C.y = A.y + B.y;
+103
+C.z = A.z + B.z;
+104
+return C;
+105
+}
+106
+107
+Vector sub(Vector A,Vector B)
+108
+{
+109
+Vector C;
+110
+C.x = A.x - B.x;
+111
+C.y = A.y - B.y;
+112
+C.z = A.z - B.z;
+113
+return C;
+114
+}
+115
+/* ******************************************* */
+
+51
+Acknowledgement
+The author acknowledges the use of ChatGPT by OpenAI for content generation in
+preparing this article. The tool is only used for the content which is well established
+academically. This tool is also used to generate LATEX code from the personal Hand-
+written notes. The generated content has been carefully curated and is accurate to the
+best of the author’s knowledge.
+References
+D. A. Burton and A. Noble, Contemporary Physics 55, 110 (2014).
+T. G. Blackburn, Reviews of Modern Plasma Physics 4, 5 (2020).
+I. V. Sokolov, N. M. Naumova, J. A. Nees, G. A. Mourou, and V. P. Yanovsky, Physics
+of Plasmas 16, 093115 (2009).
+A. D. Piazza, Letters in Mathematical Physics 83, 305 (2008).
+G. Ford and R. O’Connell, Physics Letters A 174, 182 (1993).
+A. D. Yaghjian, Phys. Rev. Accel. Beams 24, 114002 (2021).
+M. Tamburini, F. Pegoraro, A. D. Piazza, C. H. Keitel, and A. Macchi, New Journal of
+Physics 12, 123005 (2010).
+A. R. Holkundkar and F. Mackenroth, Plasma Physics and Controlled Fusion 64, 045019
+(2022).
+Y. I. Salamin, G. R. Mocken, and C. H. Keitel, Phys. Rev. ST Accel. Beams 5, 101301
+(2002).
+P. Venkat and A. R. Holkundkar, Phys. Rev. Accel. Beams 22, 084401 (2019).

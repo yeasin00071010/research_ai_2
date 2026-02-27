@@ -1,0 +1,25 @@
+{
+  "rank": 3,
+  "score": 0.46882012486457825,
+  "paper_id": "2502_05383v3",
+  "title": "Is attention all you need to solve the correlated electron problem?",
+  "published": "2025-02-07T23:41:41Z",
+  "pdf_url": "https://arxiv.org/pdf/2502.05383v3",
+  "arxiv_id": "http://arxiv.org/abs/2502.05383v3",
+  "authors": [
+    "Max Geier",
+    "Khachatur Nazaryan",
+    "Timothy Zaklama",
+    "Liang Fu"
+  ],
+  "categories": [
+    "cond-mat.str-el",
+    "cond-mat.mes-hall",
+    "cs.AI"
+  ],
+  "summary": "The attention mechanism has transformed artificial intelligence research by its ability to learn relations between objects. In this work, we explore how a many-body wavefunction ansatz constructed from a large-parameter self-attention neural network can be used to solve the interacting electron problem in solids. By a systematic neural-network variational Monte Carlo study on a moiré quantum material, we demonstrate that the self-attention ansatz provides an accurate and efficient solution without human bias. Moreover, our numerical study finds that the required number of variational parameters scales roughly as $N^2$ with the number of electrons, which opens a path towards efficient large-scale simulations.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

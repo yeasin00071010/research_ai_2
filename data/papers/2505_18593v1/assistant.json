@@ -1,0 +1,13 @@
+{
+  "paper_title": "Ionization potential depression model with the influence of neighboring ions for warm/hot and dense plasma",
+  "one_line": "Abstract For warm/hot and dense plasma (WDP), ionization potential depression (IPD) plays a crucial role in determining the ionization balance and understanding",
+  "problem": "Introduction Warm/hot and dense plasma (WDP) widely exists in stars or giant planets[1, 2] and can be created in experiments with high-power lasers and Z pinches[3-11]. For atoms embedded in a dense plasma, the atomic parameters are significantly influenced by the plasma screening due to the complicated many-body interactions with the surrounding plasma[12-21]. Ionization potential depression (IPD",
+  "method": "Not clearly stated",
+  "key_results": "Results and Discussion The present model is first applied to calculate the IPD in plasma conditions of LCLS experiments, in which the density of ions ��is similar to that in solid materials and the electron temperature ��ranges from 70 to 180 eV. In the LCLS experiment, the ionization of a 1 s electron by the incident laser results in the creation of an ion with a hole in the K-shell, followed by a Kα emission to fill the hole in the K-shell. Therefore, the signal of the Kα emission is directly ",
+  "limitations": "Mentions limitations or future work",
+  "missing_info": [],
+  "reliability_score": 84,
+  "kid_explanation": "Abstract For warm/hot and dense plasma WDP, ionization potential depression IPD plays a crucial role in determining the ionization balance and understanding the resulting microscopic plasma properties. However, the applicability of the widely used IPD models is currently limited under WDP conditions, where the influence of neighboring ions on ionization potential depression IPD becomes nonnegligible. Neighboring ions can directly influence the screening potential around the target ion, which then changes the ionization potential. Furthermore, similar to solid-state systems, outer atomic orbitals expand into continuous energy bands due to the existence of neighboring ions, and electrons in these continuous bands can travel from target ion into neighboring ions and become delocalized. As a result, even for their total energy E<0, electrons excited into these continuous bands can be considered ionized, and the ionization conditions differ from those in isolated situations. In",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

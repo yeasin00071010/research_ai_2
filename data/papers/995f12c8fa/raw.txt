@@ -1,0 +1,2069 @@
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Geophysical and Astrophysical Fluid Dynamics
+Vol. 00, No. 00, 00 Month 2026, 1–31
+Nonlinear interaction between dynamo-generated magnetic ﬁelds, mean
+ﬂows and internal gravity waves in stellar stably-stratiﬁed layers: From 3D
+to 1D
+F.Daniela,b ∗, L.Petitdemangec, C.Pin¸cond, K.Belkacemc, B.Longoe and C.Gissingerf,
+aLaboratoire de Physique de l’Ecole normale superieure, ENS, Universite PSL, CNRS, Sorbonne
+Universite, Universite de Paris, Paris, France
+b Center for Interdisciplinary Exploration and Research in Astrophysics (CIERA), Northwestern
+University, Evanston, IL, USA
+c Laboratoire d’Instrumentation et de Recherche en Astrophysique (LIRA), Observatoire de Paris,
+Universit´e PSL, Sorbonne Universit´e, Universit´e Paris Cit´e, CY Cergy Paris Universit´e, CNRS, 75014
+Paris, France
+d Universit´e Paris-Saclay, CNRS, Institut d’astrophysique spatiale, 91405, Orsay, France
+e Departament d’Astronomia i Astroﬁsica, Universitat de Valencia, Dr. Moliner 50, 46100 Burjassot,
+Val`encia, Spain
+f Laboratoire de Physique de l’Ecole normale superieure, ENS, Universite PSL, CNRS, Sorbonne
+Universite, Universite de Paris, Institut Universitaire de France (IUF), Paris, France
+(v4.4 released October 2012)
+The large observational dataset currently available has revealed our ignorance regarding angular momen-
+tum redistribution during the stars’ life. Angular momentum (AM) transport in stars results from a variety
+of physical mechanisms in which internal gravity waves (IGW) and magnetic ﬁelds are expected to play a
+role. While magnetic ﬁelds have been well constrained at the surface of several massive and intermediate-
+mass stars, their origin and properties in deep stellar radiative interiors are still debated, despite recent
+promising detections in the core of some red giant stars. Therefore, the modelling of AM transport in stellar
+radiative layers only relies on theoretical and numerical estimates of magnetic ﬁelds. Recent 3D numerical
+simulations show that a dynamo could occur in such deep radiative regions. A realistic setup for under-
+standing AM transport in such layers thus requires to take into account the mutual interactions of IGW
+and dynamo-generated magnetic ﬁeld. Such eﬀects depend on stellar conditions and can evolve along with
+their structural evolution.
+We model the dynamics induced by IGW and dynamo in rotating radiative stellar layers using a simple
+description applicable to various evolutionary stages. As dynamo action and the propagation of IGW are
+3D processes that have characteristic timescales very short compared to typical periods associated with
+structural evolution of stars, we propose a mean-ﬁeld 1D model by taking advantage of the dynamo coef-
+ﬁcients computed from 3D spherical simulations. In this model, the necessary mean shear ﬂow to trigger
+the dynamo results from the dissipation of monochromatic IGW generated in existing adjacent convective
+layers, which are expected to drive the formation of an oscillating rotational shear layer, the so-called Shear
+Layer Oscillation (SLO). In turn, magnetic eﬀects can act on the mean ﬂow through the Lorentz force.
+We show that the inclusion of magnetic ﬁelds adds up to the already very complex nonlinear problem
+and gives rise to the emergence of new dynamical regimes. Particularly, the fast SLO generated very close
+to the place where IGW are generated is perturbed by magnetic ﬁelds. This dynamical change can ﬁlter
+the wave energy spectrum transmitted towards further layers, with potential inﬂuence on the long-term
+evolution of the inner rotation. Our work constitutes a ﬁrst attempt to account for IGW and magnetic
+ﬁelds interacting dynamically through Lorentz forces and a mean ﬂow in a 1D dynamo model of interest
+for studying long-time evolution of stars.
+Keywords: dynamo - instabilities - stars : angular momentum - Shear Layer Oscillation
+∗Corresponding author. Email: ﬂorentin.daniel@northwestern.edu
+arXiv:2602.02421v1  [astro-ph.SR]  2 Feb 2026
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+2
+Daniel et al.
+1.
+Introduction
+Studying the impact of turbulence and global rotation in stably stratiﬁed layers, as well as their
+interplay with magnetic ﬁelds, is ubiquitous in many research areas addressing fundamental
+questions related to the Earth’s biosphere, atmospheric and oceanic ﬂows as well as stellar
+interiors. In the last twenty years, space-borne helio- and asteroseismic missions such as SoHO
+(Domingo et al. 1995), CoRoT (Baglin et al. 2006) and Kepler (Borucki et al. 2010) enabled
+us to unveil some key physical properties inside stars but also highlighted our inability to
+properly describe the complex dynamics in their radiative stably stratiﬁed interiors. A striking
+example is our incapacity to model the angular momentum (AM) redistribution in the Sun
+and low-mass stars (e.g. Aerts et al. 2019). This is currently a stumbling block as it impacts
+the determination of stellar fundamental parameters such as the age and subsequently our
+knowledge of the structure and evolution of planetary systems as well as the chemodynamical
+history of the Milky Way (e.g. Miglio et al. 2017). The redistribution of AM in stellar stably
+stratiﬁed regions is expected to be driven by diverse processes, such as stellar winds, structural
+modiﬁcations (contraction and dilatation), meridional circulation, waves (generated at the
+interfaces between convective and radiative regions), turbulence, and magnetic ﬁeld, but no
+clear picture yet emerges on their respective role and interplay (see for instance Maeder 2009).
+In this context, we focus on AM transport due to internal gravity waves (IGW, hereafter) and
+magnetic ﬁelds, as these two processes appear as promising candidates to shape rotation
+proﬁles in stars.
+On the one hand, the potential of IGW to transport angular momentum has been studied
+for decades in stellar physics (e.g. Press 1981, Schatzman 1996). These waves, for which
+buoyancy serves as the restoring force, are generated by turbulent motions at the edges of
+convective regions of stars and propagate into the adjacent radiative layers. They can notably
+be damped by radiative diﬀusion and deposit as well as extract angular momentum into the
+medium, which modiﬁes locally the rotation proﬁle (e.g. Zahn et al. 1997, Kumar et al. 1999a).
+While rapidly recognised to be able to explain the quasi-solid rotation in solar radiative zone
+(Talon and Charbonnel 2005), recent studies also indicate that IGW could potentially slow
+down the core rotation of more evolved stars on the subgiant and red giant branches (Fuller
+et al. 2014, Belkacem et al. 2015, Pin¸con et al. 2017), as well as explain the diﬀerential rotation
+of massive main-sequence stars (Rogers 2015). However, these preliminary estimates call for
+more sophisticated investigations as several important simplifying assumptions, related to
+the complex interplay between the waves and the rotation, have been made. In particular,
+they did not properly take into account the wave-driven formation of an oscillating rotational
+shear layer just below the base of the convective zone, the so-called Shear Layer Oscillation
+(SLO). This is equivalent to the Quasi-Biennal Oscillation (QBO) which generates equatorial
+periodic winds in the Earth’s atmosphere, evolving on a period of about 28 months (Baldwin
+et al. 2001), or the Quasi-Quadrennial Oscillation for Jupiter (Leovy et al. 1991), for which the
+period is approximately 54 months. The SLO can ﬁlter the wave energy spectrum transmitted
+towards deeper layers and can therefore inﬂuence the long-term evolution of the inner rotation
+(Talon et al. 2002). The nonlinear dynamics of such a SLO (or QBO) has been studied in
+several works, either based on the 1D model by Plumb and McEwan (1978) initially developed
+for the QBO (e.g., Kim and MacGregor 2001, Renaud et al. 2019a, Renaud and Venaille 2020,
+L´eard et al. 2020), laboratory experiments (e.g., Semin et al. 2016, 2018, L´eard et al. 2021)
+and Cartesian direct numerical simulations (DNS) (e.g., Couston et al. 2018). However the
+possibility of a SLO in a stellar context is still debated, notably due to the many uncertainties
+concerning for instance the period of the oscillation, estimated to vary according to the solar
+cycle (Kumar et al. 1999b) or on a few hundreds years (Talon et al. 2002) for the Sun, or
+on few years for stars slightly heavier than the Sun (Talon and Charbonnel 2003). Previous
+numerical simulations of full stars in 2D (e.g., Rogers et al. 2006) or 3D (e.g., Alvan et al. 2014)
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+3
+in spherical geometry have not reproduced such an oscillation, possibly because they evolve
+in regimes with unrealistically high-diﬀusivity coeﬃcients. In a forthcoming paper (Daniel
+and Lecoanet 2025), we nevertheless demonstrate the possibility of such a phenomenon in 2D
+polar geometry when thermal diﬀusion dominates over kinematic viscosity. Such simulations
+are however very demanding in terms of computational power. In this regard, due to the
+intrinsic limitation of global DNS, reduced models oﬀer a ﬁrst interesting perspective to study
+the eﬀects of IGW on angular momentum transport (Plumb and McEwan 1978, Renaud et al.
+2019b). Although very simpliﬁed compared to the entire dynamics of a star, they enable a
+ﬁrst approach to understand how the mean ﬂow and the waves can interact to inﬂuence AM
+transport in a stellar environment.
+On the other hand, magnetic ﬁelds are also thought to play a major role in the redistribution
+of AM in stars (e.g., Eggenberger et al. 2019). Strong magnetic ﬁelds can signiﬁcantly aﬀect
+the dynamics of a plasma ﬂow, inducing magnetic braking and potentially triggering mag-
+netohydrodynamic (MHD) turbulence—thus enhancing both eﬀective viscosity and angular
+momentum transport. The recent rise of ground-based spectropolarimeters (e.g., NARVAL,
+ESPaDOnS, SPIRou) has already provided surface estimates of stellar magnetic ﬁelds mag-
+nitudes and topologies (e.g., Donati et al. 2023) and the space-borne mission Kepler has
+permitted for the ﬁrst time to directly infer internal magnetic ﬁelds in radiative interiors (Li
+et al. 2022, 2023, Deheuvels et al. 2023). However, despite the growing amount of available
+constraints, understanding the origin of magnetic ﬁelds, their diversity, and their feedback on
+stellar plasmas remains a considerable theoretical challenge. In this context, and related to
+the SLO, the eﬀect of adding a magnetic ﬁeld on the dynamics of IGW has been investigated
+(Kim and MacGregor 2003), showing a strong modiﬁcation of the oscillating layer and thus
+of the AM transport properties when a toroidal ﬁeld is applied (Rogers and MacGregor 2010,
+MacGregor and Rogers 2011) or when were both simulated a radiative and a convective zone
+(Rogers and MacGregor 2011). Magnetic instabilities have also been intensively investigated,
+in particular the magneto-rotational instabilities (e.g., Petitdemange et al. 2013, R¨udiger et al.
+2015, Meduri et al. 2024) and the Tayler-Spruit dynamo (e.g. Fuller et al. 2019, Eggenberger
+et al. 2022). The latter was initially proposed by Spruit (2002) and is based on a dynamo
+mechanism occurring in radiative stably stratiﬁed regions. In this scenario, the magnetic ﬁeld
+generation relies on the destabilisation of a strong, toroidal and axisymmetric magnetic ﬁeld
+by Tayler instability (Tayler 1973), which creates a poloidal ﬁeld and thus (in theory) closes
+the dynamo loop initiated by diﬀerential rotation. As for the SLO, the existence of this Tayler-
+Spruit dynamo has been debated for a long time (Braithwaite 2006, Zahn et al. 2007) as well
+as its ability to explain observations (e.g. Cantiello et al. 2014, Fuller et al. 2019, Eggen-
+berger et al. 2022). If recent simulations by Petitdemange et al. (2023), Daniel et al. (2023)
+and Petitdemange et al. (2024) have proven the possibility of a highly-eﬃcient dynamo to
+transport angular momentum in radiative zones, the highly-idealised setup they considered
+where a large scale shear is imposed (see section 2.1) can raise some reasonable concern as
+to the relevance for astrophysical applications. In addition, while their results showed some
+similarities with Spruit’s formalism, other aspects of the theory were not veriﬁed, particularly
+about the location of the saturated ﬁeld, situated close to the equator, while one would rather
+expect the ﬁeld to be near the poles (Spruit 1999). Nevertheless, the fact that a dynamo is
+obtained in a radiative zone, and that it is highly subcritical, i.e. that it can be maintained
+at a very low level of shear (Daniel et al. 2023) makes it an interesting possibility for stellar
+interiors where waves can provide the necessary shear, as small as it may be compared to the
+rotation of the star.
+The scope of this work is thus to build on the recent 3D DNS results of Petitdemange
+et al. (2023), Daniel et al. (2023) and Petitdemange et al. (2024) to investigate the mutual
+interaction between the obtained dynamo and IGW. Indeed, these results brought some
+numerical evidence that contrary to past theoretical studies (Goossens et al. 1981, Spruit
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+4
+Daniel et al.
+1999), a dynamo could occur in regions of mid latitudes or centred on the equator, quite
+similar to the Tayler-Spruit’s (TS) one. In these regions the wave-induced mean ﬂow is
+expected to develop. Our approach consists in studying the overlap of the two phenomena
+through a reduced model in which the diﬀerential rotation needed to trigger Tayler instability
+originates from the wave-induced oscillating mean ﬂow. As a ﬁrst step in the investigation,
+we propose a simple new 1D description. Such 1D models can serve as a guideline for future
+numerical investigations of the problem through global simulations. Moreover, they can also
+be of interest to go beyond the usual picture regarding the eﬀect of the magnetic ﬁelds and
+waves on the angular momentum redistribution in 1D stellar evolution codes, which mostly
+rely on simplistic theoretical arguments (e.g., diﬀusive modelling) and neglect interaction
+between both (e.g., Spruit 2002, Maeder and Meynet 2003a, Cantiello et al. 2014, Fuller et al.
+2019).
+Adopting a separation of scales between small ﬂuctuations and average background quan-
+tities, we ﬁrst use the recent set of simulations by Petitdemange et al. (2023), Daniel et al.
+(2023) and Petitdemange et al. (2024) to measure the mean-ﬁeld coeﬃcients of the dynamo.
+We also recall more in details the similarities and discrepancies of this previous work with TS
+dynamo, highlighting the idealisation of our simple model (see section 2.1). Second, consider-
+ing a thin local box in the radiative zone, we add the eﬀect of monochromatic IGW generated
+at a convective boundary in the mean ﬁeld equations (section 2.2). The wave-induced oscil-
+lation therefore represents the natural source of diﬀerential rotation required to trigger the
+dynamo, in contrast with previous numerical simulations where the shear results from an im-
+posed Couette ﬂow. In this spirit, our new local 1D model can be seen as a MHD version of
+the hydrodynamical model of Plumb and McEwan (1978), including the induction equation
+with a parameterisation of the electromotive force resulting from the Tayler-Spruit dynamo.
+This toy model also proves to be a new setup for the study of new dynamical regimes as a
+modiﬁcation of the already very rich nonlinear model of Plumb and McEwan (1978). Many
+studies have focused on purely hydrodynamical models in the past on a nonlinear perspective
+and we give here some non exhaustive examples of how these results can be modiﬁed when the
+ﬂow is coupled to the magnetic ﬁeld (section 3). Finally, we discuss astrophysical applications
+of our approach and the prospects for extrapolating to realistic stellar regimes (section 4).
+2.
+From 3D spherical simulations towards a simple 1D modelling
+In this section, we expose the strategy we adopt to build our 1D toy model and the underlying
+assumptions. We ﬁrst remind the results obtained from the recent 3D simulations and how
+they are used to characterise the obtained dynamo in a simple way through the measure of the
+mean-ﬁeld α-eﬀect (subsection 2.1). We then integrate this parameterisation of the dynamo
+into the mean ﬂow equations considering a thin local box and monochromatic IGW emitted
+at one of its boundary (subsection 2.2).
+2.1.
+3D DNS approach
+2.1.1.
+Numerical setup
+As previously described in Petitdemange et al. (2023), a radiative envelope is modelled as a
+spherical shell of inner and outer radii ri and ro, the spheres rotating respectively at Ωo +△Ω
+and Ωo, with a ﬁxed aspect ratio χ = ri/ro = 0.35. The ﬂow is considered incompressible and
+we use Boussinesq approximation, i.e. the density variations are only taken into account in
+the buoyancy term. In this approximation, the stably stratiﬁed nature of the radiative zone
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+5
+is achieved by applying a temperature gradient between the two spheres △T = To −Ti > 0
+(e.g. Gage and Reid 1968). In all the 3D simulations analysed in this paper, we used the
+pseudo-spectral code PaRoDy code (Dormy et al. 1998, Aubert et al. 2008) coupled to the
+ShtNs library (Schaeﬀer 2013) to integrate the magnetohydrodynamics equations for the ﬂow
+velocity v, the magnetic ﬁeld B, the pressure P and the temperature perturbation Θ taken to
+be the deviation from the stationary solution (Daniel et al. 2023). The integrated equations
+are the following:
+∂v
+∂t + (v · ∇)v = −∇P −2
+1
+EkRe
+ez × v + 1
+Re
+△v
++
+
+1
+EkRe
++ 1
+χ
+
+(∇× B) × B +
+Ra
+PrRe2 Θ(r/ro)er,
+(1)
+∇· v = 0,
+(2)
+∂Θ
+∂t + (v · ∇)Θ =
+1
+PrRe△Θ −
+χ
+1 −χ
+vr
+r2 ,
+(3)
+∂B
+∂t = ∇× (v × B) +
+1
+PmRe△B,
+(4)
+∇· B = 0,
+(5)
+where the dimensonless parameters Ek = ν/(r2
+oΩo), Re = rori△Ω/ν, Ra = αT △Tgor3
+o/(νκ),
+Pr = ν/κ and Pm = ν/η are respectively the Ekman, Reynolds, Rayleigh, Prandtl and
+magnetic Prandtl numbers. In their deﬁnitions, ν, κ and η are respectively the ﬂow diﬀu-
+sion coeﬃcient, and the thermal and magnetic diﬀusivities, which are taken to be constant
+throughout each simulation. αT is the thermal expansion coeﬃcient, and go the value of
+the gravity acceleration at r = ro, whose radial proﬁle is considered linear, g = go(r/ro).
+The amplitude of the stable stratiﬁcation can be described by a global Brunt-V¨ais¨al¨a fre-
+quency N =
+p
+αT go△T/(ro −ri). All the dimensionless parameters were varied as reported
+in the simulations described in Petitdemange et al. (2023) and Daniel et al. (2023), that is,
+Ek ∈[10−7, 10−4], Re ∈[3.102, 105], Ra ∈[108, 1010], Pm ∈[0.5, 25]. Pr was ﬁxed to 0.1.
+Anticipating on the following section where the 1D model will be presented, we brieﬂy
+recall how the dynamo was obtained in the 3D simulations, and the similarities it shares with
+Spruit’s picture.
+2.1.2.
+Past results and dynamo regime
+From a nonlinear physics point of view, the model described here corresponds to a spherical
+Couette problem, host to a full range of rich and complex behaviours depending on the
+values of the parameters considered and which has been studied in detail in the past in some
+limits: see for instance Hollerbach et al. (2006) or Wicht (2014) for a purely unstratiﬁed
+hydrodynamical study, and Guervilly and Cardin (2010) or Gissinger et al. (2011) to see
+the eﬀect of the magnetic ﬁeld. Adding stratiﬁcation complicates the physics at hand, and
+several diﬀerent dynamo scenarios have been envisaged inside such environments. Besides
+Spruit (1999) predicting that the Tayler instability would be the more likely to develop, the
+possibility of the azimuthal magneto-rotational instability has also been investigated (e.g.,
+Meduri et al. 2024). In this context, recent results by Petitdemange et al. (2023, 2024) have
+brought some attention as they showed many similarities with the formalism of Spruit, but
+failed to verify other important steps predicted by the theory (e.g., Ma and Fuller 2019). As
+the matter is at the core of the toy-model developed in section 2.2, and because the question
+has received recent theoretical development (Skoutnev and Beloborodov 2024), we remind
+here the key aspects of the theory used to build our model, whose use is motivated by 3D
+DNS results.
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+6
+Daniel et al.
+Spruit makes use of the so-called shellular assumption stating that the angular velocity
+Ωis of spherical symmetry due to the important stratiﬁcation (Zahn 1992). The form of
+an initial toroidal ﬁeld is assumed to be BT ∝sp cos θ, with s the distance from the axis
+of rotation and θ the polar angle. As recalled by Skoutnev and Beloborodov (2024), p = 1
+is the most general case if there is any current density on the axis, but p is kept as a free
+parameter characterising the toroidal ﬁeld for the following local approach, as many forms can
+be envisaged in a fully turbulent stellar environment. Near the rotation pole of the star where
+cos θ ∼1, the previous form of the ﬁeld simpliﬁes. This a priori necessary condition imposes
+to be close to the pole but it can be by-passed if the preliminary/initial ﬁeld already exhibits
+locally such a radial dependency; it is the case in DNS of a weak-ﬁeld dynamo branch (see
+Petitdemange et al. (2023) and after). Considering the general case of a rotating star whose
+diﬀusion cannot be neglected, Tayler (1973) and Spruit (2002) have derived the following
+necessary local conditions—meaning that they must be veriﬁed somewhere in the ﬂow—for
+the Tayler instability:
+p > m2
+2 −1
+(m ̸= 0),
+p > 1
+(m = 0),
+(6)
+ωA
+Ω>
+N
+Ω
+1/2 η
+κ
+1/4  η
+r2Ω
+1/4
+.
+(7)
+where m is the azimuthal order of the considered mode, ωA = Bφ/
+p
+ρµ0r2 and N are the
+Alfv´en and Brunt-V¨ais¨al¨a frequencies, respectively.
+As presented in Petitdemange et al. (2023), the resulting ﬁeld in the DNS is a dominant
+large-scale azimuthal one, close to the equator, for which Eqs. (6-7) are well veriﬁed. Indeed,
+criterion (6) can be translated into Rb > 0, where Rb := (p−1)/2 is a parameter introduced by
+Kirillov et al. (2014), who showed that the Tayler instability would dominate in this case over
+the magneto-rotational one. This holds in our simulations in the region where the magnetic
+ﬁeld is the strongest, i.e. at the equator (Petitdemange et al. 2024). The second criterion (7)
+can also be checked against in the simulations. Petitdemange et al. (2023) pointed out that
+when the ﬁducial simulation they reported saw its magnetic energy cross a threshold in term of
+Λ = (ωA/Ω)2(Pm/Ek) > (N/Ω)(Pr/Ek)1/2, the ﬁeld would become unstable. As explained
+in their supplementary material, this condition is a local one. Interestingly, the thus obtained
+azimuthal ﬁeld is much stronger that the radial one. The latter is associated to a length scale,
+namely the Tayler scale lc deﬁned as:
+lc = r
+Ωo
+N
+1/2 
+κ
+r2oΩo
+1/4
+,
+(8)
+to which can be related the ratio Br/Bφ ∼lc/r. This is somehow true in our case, at least
+in orders of magnitude (Petitdemange et al. 2024). To this general agreement between Spruit
+(2002) and our simulations—radial proﬁle and amplitude of Bφ, as well as scale separation
+with Br—must be added the behaviour of the Maxwell stress (Petitdemange et al. 2023, 2024)
+and the minimum level of diﬀerential rotation needed to maintain the dynamo (Daniel et al.
+2023), both remarkably close to theoretical estimates.
+It is nevertheless as important to mention the points that fail to agree with the theory. The
+most crucial one seems to be the location of the dynamo, situated at the equator and not at
+the poles. The latitudinal dependency of the Tayler instability has been notably investigated
+by Goossens et al. (1981) who showed that the instability was more likely to occur close to
+the rotation axis in an idealised adiabatic system, which was conﬁrmed more recently by Ma
+and Fuller (2019). As recalled by Skoutnev and Beloborodov (2024), previous studies have
+considered idealised and simpliﬁed angular dependency for the stability of the toroidal ﬁeld,
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+7
+that is BT ∝sin θ or BT ∝sin θ cos θ, corresponding to the marginal case for stability of the
+toroidal ﬁeld (p = 1). It may indeed be possible that a diﬀerent latitudinal geometry for the
+ﬁeld may aﬀect this traditional Spruit’s picture occuring close to the axis, as stronger values of
+p could aﬀect its stability. The question of the precise localisation of the magnetic instability
+therefore appears as a discrepancy between DNS and theory. It suggests that the generation of
+the ﬁeld we observe in the DNS might only be achieved through some meridional transport to
+comply with the classical picture of the TS dynamo. The previous discussion, besides being a
+reminder of past studies, emphasises that direct comparisons between simulations and theory
+are sometimes made diﬃcult due to a diﬀerent set of assumptions in the two approaches; in
+our DNS, the ﬂow is not shellular and the dominant toroidal ﬁeld cannot be described by a
+simple sin θ latitudinal dependency (see ﬁgure 1(a)). Nevertheless in the following, the precise
+localisation of the instability does not matter as, inspired from DNS results, we adopt a local
+approximation to constrain nonlinear eﬀects.
+Beyond the obvious diﬀerences between local analysis and global simulations, one should
+keep in mind the key question at hand here, which is the transport of angular momentum in
+a radiative stellar context. The results described in Petitdemange et al. (2023, 2024) exhibit a
+mechanism which can extract angular momentum, through the nonlinear coupling of Maxwell
+and Reynolds stresses, and that can be maintained at arbitrary low diﬀerential rotation as long
+as the induction present in the plasma is high enough (Daniel et al. 2023). The controversy
+on whether this mechanism should be depicted as Tayler or not is actually secondary on the
+question of AM transport. This is why in what follows we use the many similarities with the
+TS dynamo to build our model, but the reader should keep in mind the above discussion:
+the TS formalism is a pretext to show how the properties of the wave-induced mean ﬂow are
+modiﬁed with a simple parameterisation of dynamo action.
+In this regard, we particularly make use of the strong scale separation between the radial
+and azimuthal components of the magnetic ﬁeld, which naturally suggests the introduction
+of a mean ﬁeld formalism as proposed in the following. In particular, based on the simula-
+tions in Daniel et al. (2023), we know that in the mean-ﬁeld paradigm, the dynamo can be
+characterised through the so-called α-eﬀect.
+2.1.3.
+A measure of the α-eﬀect in Direct Numerical Simulations
+We decompose any physical quantity X as X = X +X∗with X∗= 0, where we have deﬁned
+the azimuthal mean:
+X = 1
+2π
+Z 2π
+0
+Xdφ .
+(9)
+To go further, one can average Eq. (4) to obtain (Moﬀatt 1978):
+∂B
+∂t =
+1
+RePm△B + ∇× (v × B) + ∇× E,
+(10)
+where E = v∗× b∗is the electromotive force (EMF), with v∗, b∗the perturbations from the
+averages of v and B, respectively. Making use of the linearity of Eq. (10) in B one can get
+the following expansion:
+Ei = aijB0j + ...,
+(11)
+where Einstein notations have been used with summation over repeated indices (i = r, θ or
+φ) and with aij the coeﬃcients of a an order 2 tensor describing the correlations between the
+EMF and the mean ﬁeld B0 := B. Note that for simpliﬁcation we limit ourselves to a ﬁrst
+order expansion but higher-order terms in spatial derivatives could be considered. Splitting
+the mean ﬁelds into toroidal (BT, vT) and poloidal (BP, vP) parts, Eq. (10) can be projected
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+8
+Daniel et al.
+as (Krause and R¨adler 1980):
+DBT
+Dt
+=
+1
+RePm△BT + BP · ∇vT + ∇× (aBP),
+(12)
+DBP
+Dt
+=
+1
+RePm△BP + ∇× (aBT),
+(13)
+where D/Dt = ∂/∂t + vP · ∇stands for the material derivative and aBT the product of a by
+BT.
+Several regimes can be distinguished then, depending on which source term dominates in
+Eq. (12). Indeed, if BP can only be ampliﬁed by α−eﬀect—∇× (aBT)—BT can either be
+ampliﬁed by Ω−eﬀect, corresponding to BP · ∇vT, or an α term ∇× (aBP), describing
+classical α −Ωor α2 dynamo solutions, or even α2 −Ωif the last two terms in Eq. (12) are
+of comparable magnitudes. Following Daniel et al. (2023), in which Tayler-Spruit dynamos
+were described as compatible with α −Ωsolutions, the second source term in Eq. (12) will be
+dropped in what follows.
+Introducing α and γ the symmetric and antisymmetric parts of a, one can rewrite Eq. (11)
+as:
+Ei = αijB0j + (γ × B0)i .
+(14)
+The tensor α is usually seen as a generalisation of a, which is going to play the role of a source
+term in Eq. (12) and (13), while γ plays the role of an eﬀective velocity advecting the mean
+magnetic ﬁeld (Schrinner et al. 2007, 2012). Their components are related to a’s as:
+αij = 1
+2 (aij + aji) ,
+γk = 1
+2ϵkijaij.
+(15)
+In order to be able to implement a simple α −Ω1D model with little computational cost,
+we measured the coeﬃcients of the tensor a in our data set of simulations. Several methods
+exist to measure such mean-ﬁeld components as for instance the test-ﬁeld method (Schrinner
+et al. 2007). As the test-ﬁeld method is rather heavy to implement in 3D simulations, we
+chose to work with the Singular Value Decomposition (SVD) approach (Racine et al. 2011,
+Simard et al. 2016, Dhang et al. 2020). The idea of this approach is to bypass the a priori
+lack of equations in Eq. (11)—3 equations for 9 aij unknown—through a minimisation
+process. Details are given in Appendix A, in which we compare the SVD approach to the test-
+ﬁeld method for a run reported in Schrinner et al. (2012) and show the results are comparable .
+Making use of this technique for our data set, one can get a map of each coeﬃcient as
+the one displayed in ﬁgure 1(a) for αφφ. αφφ is going to be the most signiﬁcant one as the
+dominant part of the magnetic ﬁeld is its azimuthal component, which is centred around the
+equator (see some isovalues on ﬁgure 1(a)). Note that this is characteristic of our 3D results.
+Indeed, a diﬀerent setup studied by Barr`ere et al. (2023) also exhibits many similarities with
+Spruit (2002)’s formalism but leads to a dynamo located close to the poles.
+In our case we see on ﬁgure 1(a) that the αφφ obtained is indeed very important at the
+equator, as it is a measure of the correlation of the EMF and the magnetic ﬁeld. It remains
+however poorly captured close to the poles. Thus, we will focus on the strong ﬁeld region
+for extracting a relevant value used for parameterising the α-eﬀect. To do so, we need a way
+of quantifying αφφ for each parameter Ek, Ra.., going from a 2D (r, θ) map to a scalar. We
+therefore require a norm which we choose to be:
+N(αij) =
+s
+max
+r∈[0.4,0.7]
+Z 3π/4
+π/4
+α2
+ij(r, θ) sin θdθ,
+(16)
+and study how it varies with the control parameters. The norm (16) is a choice. The motivation
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+9
+4.0
+2.0
+0.0
+2.0
+4.0
+×10 4
+(a)
+10 2
+Ek aRabRecPmd
+10 4
+10 3
+(
+)
+(b)
+Figure 1.
+A measure of the α-eﬀect. (a) Meridional section of the component αφφ measured with the SVD technique
+applied to the simulation Ek = 10−5, Ra = 109, Re = 27500, Pr = 0.1 and Pm = 1 (Petitdemange et al. 2023).
+Isovalues of the time-averaged azimuthal magnetic ﬁeld Bφ are visible. (b) Linear regression of N(αφφ) for our data
+set.
+is to focus on the zone where the dynamo eﬀect considered is dominant, i.e. centred around
+the equator, so as to ﬁlter out the non-relevant values close to the poles. Other ﬁlters could
+have been considered (see for instance Livermore et al. 2010).
+We report in ﬁgure 1(b) the result of a linear regression in which the dependency of N(αφφ)
+(in code units, that is in units of ri△Ω) is searched as proportional to EkaRabRecPmd,
+which leads to a = −0.07, b = −0.42, c = 0.35 and d = 0.17. Caution need be taken when
+considering this ﬁt. Indeed, as it appears on ﬁgure 1(b), the measure presented here can be
+very dispersed. However, it enables us to get some estimate of the variation of the coeﬃcient
+as a function of the parameters so as to be able to implement this estimate in a 1D code. Such
+a dependency could be reﬁned in a future study. We nevertheless get a behaviour of αφφ with
+the parameters which makes sense regarding the respective signs of the previous exponents; an
+increased rotation leads to stabilising eﬀects and a decrease of αφφ, and the same can be said
+about stratiﬁcation and the Rayleigh number. On the contrary, increasing large-scale shear
+through the Reynolds number leads to a larger value of αφφ.
+2.2.
+1D model of the magnetised wave-induced oscillation
+As recalled in the introduction, IGWs excited in convective regions can propagate in the adja-
+cent radiative layers and possibly generate a mean shear oscillation induced by the Reynolds
+stresses. Several works modelled this phenomenon in an hydrodynamical way (Plumb and
+McEwan 1978, Renaud et al. 2019a), without accounting for the possibility of a Tayler-Spruit
+dynamo to set in due to the strong shear gradient. In this section, we aim to build a simple 1D
+model including the generation of magnetic ﬁelds by TS dynamo and its feedback on the mean
+ﬂow by Maxwell stresses and relying on the parameterisation based on previous DNS. Note
+that contrary to some past studies who investigated the role of an imposed magnetic ﬁeld on
+the dynamics of IGW and mean ﬂow oscillation (e.g. Rogers and MacGregor 2010, MacGregor
+and Rogers 2011), our setup allows for the ﬁeld to grow and maintain itself in time through
+dynamo action because of the parameterisation of the α−eﬀect we use. We therefore expect
+signiﬁcant diﬀerences with these past studies who notably observed a time-independent shear
+layer or wave reﬂection due to the strong magnetic ﬁeld applied.
+In the following we adopt a Cartesian geometry, in a box of radial size d = ro −ri situated
+at the base of the convection zone of a rotating solar-like star (see ﬁgure 2). Our goal is then
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+10
+Daniel et al.
+Figure 2.
+Geometry of the domain (in red) (not to scale). Left: Global view where the domain
+is located at the base of the convective zone (CZ) and at the top of the radiative zone (RZ).
+Right: Radial representation of the computational domain of extent d = ro −ri ≪ro.
+to describe locally the evolution of the zonal ﬂow V , the toroidal component of the magnetic
+ﬁeld B and the potential vector A in this box. A simple 1D description can be obtained by
+considering the induction equations Eqs. (12-13) and the Navier-Stokes one Eq. (1) averaged
+in the azimuthal direction φ (see Appendix B). In our case, we do not consider the eﬀects
+associated with meridional circulation nor latitudinal ﬂuxes of angular momentum as the
+former develop on timescale longer than the magnetic eﬀects (Maeder and Meynet 2003b). It
+means that most eﬀects due to rotation are discarded for this ﬁrst simple approach (see next).
+We acknowledge that the nonlinear interplay between dynamo-generated magnetic ﬁelds and
+meridional circulation could considerably aﬀect the distribution of chemical species and the
+global evolution of stars (Maeder and Meynet 2005); this should be the subject of a future
+paper, beyond the scope of this work. In this paper, we limit our attention to dynamical
+timescales associated with the mean ﬂow and magnetic ﬁeld evolutions. As a consequence of
+neglecting rotational eﬀects, the dependency of the ﬁelds on the variable θ has been dropped
+so as to simplify the study. This can hold if the computational domain lies far from the poles or
+close to the equator which is consistent with the region where we have measured αφφ through
+the norm in Eq. (16) (e.g., see Jouve et al. 2008, for a 2D approach where the variations with
+the colatitude are explicitly taken into account).
+In this framework, the total mean magnetic ﬁeld B and velocity ﬁeld V read:
+B(r, t) = ∇× (A(r, t)eφ) + B(r, t)eφ,
+(17)
+V(r, t) = V (r, t)eφ.
+(18)
+The governing mean-ﬁeld equations are thus (see Eqs. (12-13) and Appendix B):
+∂
+∂tV = ν ∂2
+∂r2 V −∂
+∂r (Rey −Max) ,
+(19)
+∂
+∂tA = η ∂2
+∂r2 A + E · eφ,
+(20)
+∂
+∂tB = η ∂2
+∂r2 B +
+
+s(BP · ∇)V
+s
+
+· eφ,
+(21)
+where
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+11
+• BP = ∇× (Aeφ) = cot θA
+r
+er −1
+r
+∂
+∂r(rA)eθ is the mean poloidal magnetic ﬁeld.
+• E · eφ = αφφB is the electromotive force introduced in section 2.1. Note that a priori,
+two other terms could be considered for E · eφ, namely αφrB · er and αφθB · eθ, as we
+have access to the whole tensor α from DNS. However, we do not expect those to play a
+crucial role as in Spruit’s theory BP ≪BT . Assuming that αφr and αφθ are comparable
+(which is relatively well veriﬁed in our SVD measurement from DNS) we will then discard
+them but they might be kept in a future study.
+• s = r sin θ is the cylindrical radius which appears due to the spherical geometry.
+• Rey is the Reynolds stress representing the radial momentum ﬂuxes carried by IGW. For
+a monochromatic wave whose phase velocity is ω/k, with ω the wave frequency and k the
+azimuthal wave number, this term can be obtained by using a Wentzel-Kramers-Brillouin
+(WKB) approximation (e.g., Press 1981, Zahn et al. 1997):
+Rey = v∗rv∗
+φ = FJ exp
+
+−
+Z r
+ro
+γ
+(ω −kV )4 dr′
+
+−FJ exp
+
+−
+Z r
+ro
+γ
+(ω + kV )4 dr′
+
+,
+(22)
+with γ = k3κN3. We refer to Couston et al. (2018)’s supplementary material for details
+of the derivation. Eq. (22) describes the sum of the ﬂuxes of both a prograde and ret-
+rograde waves propagating by hypothesis in planes parallel to the equatorial plane (i.e.,
+no latitudinal propagation). These waves are assumed to be generated at the base of the
+convection zone ro with amplitude FJ and −FJ respectively, and attenuated in the ra-
+diative zone over a typical length ω4/γ. Note here that due to the nature of the damping
+by the radiative regions of stars, this term involves the thermal diﬀusivity whereas it
+usually is the molecular viscosity in the atmosphere, where viscous eﬀects dominate the
+damping. Eq. (22) besides considers pure internal gravity waves. Rotation and magnetic
+ﬁeld do not aﬀect these waves. Note that because we focus on the interplay between
+Tayler-Spruit dynamos and the action of the waves, Rey only contains the latter, but
+as described in Daniel et al. (2023), it could also include some turbulence as the one
+induced by the former.
+• Max is the Maxwell stress resulting from the magnetic ﬁeld retroaction on the velocity.
+We assume that it is of the form Max = cot θ AB
+ρ0µ0r, ρ0 being the ﬂuid density which is
+assumed constant.
+The fact that θ remains here comes from the local expression of the MHD equations in
+spherical geometry. Varying the latitude here would mean that we rotate the ”box” which
+would result in changing the prefactor of the Maxwell stress for instance. The range of latitude
+reachable must therefore stay near the equator as we would expect huge variations of V notably
+close to the poles, which would go against the assumptions of no-dependence in the θ direction.
+We cannot however situate the domain exactly at the equator as some term would cancel due
+to the prefactor cot θ. Following the discussion in section 2.1.2, it means that to describe the
+equatorial dynamics we should account for some meridional circulation, which is beyond the
+scope of the present work. In practice, we did not vary θ and we worked for all the work
+reported here at θ = π/3. Note that this is out of the range of where we measured N(αφφ)
+(Eq. (16)) as the point of the present work is to extend global DNS results to a local approach.
+Introducing l0 = d, t0 = d2/κ, B0 = √ρµκ/d respectively the length, time and magnetic
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+12
+Daniel et al.
+ﬁeld scales, the previous equations Eqs. (19,20 and 21) are made dimensionless as:
+∂eV
+∂et = Pr ∂2
+∂er2 eV −∂
+∂er
+ 
+F g
+Rey −cot θ eA eB
+er
+!
+,
+(23)
+∂eA
+∂et = Pr
+Pm
+∂2
+∂er2 eA + cot θ ^
+α(er, et) eB,
+(24)
+∂eB
+∂et = Pr
+Pm
+∂2
+∂er2 eB + cot θ eA ∂
+∂er
+eV
+er ,
+(25)
+with:
+g
+Rey = exp
+
+
+−
+Z r/d
+ro/d
+L−1
+
+1 −D eV
+4 dr′
+
+
+−exp
+
+
+−
+Z r/d
+ro/d
+L−1
+
+1 + D eV
+4 dr′
+
+
+,
+(26)
+and where dimensionless quantities have been noted as e... We have introduced the following
+additional parameters:
+• L = ω4
+dγ =
+ω4
+dk3κN3 quantiﬁes the typical length over which the waves will be damped
+(compared to the size of the domain).
+• D = κ/d
+ω/k is the ratio between the velocity scale of the ﬂow (κ/d) and the phase velocity
+of the waves (ω/k).
+• F =
+FJ
+κ2/d2 can be seen as the ratio between the momentum of the waves at the base
+of the convective zone in r = ro—the prefactor FJ of the Reynolds tensor—to the large
+scale characteristic kinetic energy of the ﬂow—(κ/d)2 with our choice of velocity scale. It
+is a measure of the two competing physical phenomena of the problem, the forcing term
+coming from the waves and dissipation due to diﬀusion.
+• Pr = ν
+κ and Pm = ν
+η are the thermal and magnetic Prandtl numbers, respectively.
+The domain of integration is bounded by ro the size of the radiative zone on top and by
+ri below (ﬁgure 2). The choice of ri is non-trivial, as it introduces a new length scale to the
+problem d = ro −ri. For this model, we want d ≪ro so that it corresponds to a local box
+conﬁned at the top of the radiative zone, but d must also be large compared to the length
+over which the waves will be damped ω4/γ so that the oscillation can be maintained. In this
+spirit, we work at ro/d = 10 and L = 0.25 < 1. The chosen value of L is consistent with
+previous works (e.g., Renaud et al. 2019b); the size of the box is 4 times the length over
+which the waves are damped.
+The boundary conditions we consider are no slip with V = 0 for the velocity at er = ro/d as
+we set ourselves in the reference frame of the boundary between the convective and radiative
+zones, the so-called tachocline, and stress-free at er = ri/d, enforcing ∂V/∂r = 0. The latter
+is motivated by the fact that we want the ﬂow to evolve freely at the bottom of the radiative
+zone. For the magnetic ﬁeld, as we want to focus on the possibility of a ﬁeld to develop in the
+radiative zone, we impose B = A = 0 at er = ro/d so as not to consider any magnetic inﬂuence
+to or from the convective zone. At er = ri/d, we also enforce B = A = 0 as we expect the
+magnetic ﬁeld to be localised where the ﬂow gradients are strong, i.e. close to ro.
+The last piece of information missing is the choice of the function ^
+α(er, et), which is connected
+to the results obtained in DNS (see section 2.1). We write it as:
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+13
+^
+α(er, et) = f(er, et)g
+α1D.
+(27)
+The ﬁrst term in the right hand side (RHS) of Eq. (27) is a function f which accounts for
+the activation of the α−eﬀect. Indeed, this term cannot always be present in the equations or
+it would mean that a dynamo is possible as long as a mean ﬂow develops. Motivated by the
+conditions for Tayler instability to set in, Eqs. (6) and (7), we impose that f becomes non
+zero when the following conditions are respected:
+d log eB
+d log es > 1,
+(28)
+eB
+√
+er
+> (τκω)1/6
+ d
+ro
+1/2  Pr
+Ek
+1/4  Pr
+Pm
+1/2
+1
+D1/2L1/6 ,
+(29)
+with τκ := d2/κ a thermal diﬀusion time. Concretely, we converted the criteria of Eqs. (6) and
+(7) which are expressed with dimensions into the dimensionless system used in the present
+1D model. Besides these ﬁrst criteria (Eqs. (28-29)), we proceed similarly to enforce a spatial
+dependency. For the radii where conditions (28) and (29) are veriﬁed, we impose that eα be
+set equal to an order 2 polynomial whose roots will be enforced to be separated by Tayler’s
+critical length (Eq. 8) and centred on such a radius (see ﬁgure 3):
+lc
+d = (τκω)−1/6
+ Pr
+Ek
+1/4
+D1/2L1/6.
+(30)
+The second term g
+α1D in the RHS of Eq. (27) is the amplitude of this parameterised α−eﬀect.
+It is controlled by the dependency obtained with global simulations. Noting that it has the
+dimension of a velocity, we have to transform the dimensionless system of 3D DNS to the one
+of the present 1D model:
+g
+α1D = V0,DNS
+V0,1D
+^
+αDNS,
+(31)
+with V0,DNS = ri△Ω, V0,1D = κ/d and ^
+αDNS = N(αφφ). Eventually we get:
+g
+α1D = βEkaPmd
+(τκω)2/3
+Pr
+1
+D2L2/3
+b
+1
+Prc
+
+max
+r
+eΩ−min
+r
+eΩ
+1+c
+,
+(32)
+where β is a prefactor which depends only on geometric factors that are due to diﬀerent
+length units in the DNS and 1D model. It is equal to 5. We note that the ﬁrst term in
+brackets in the RHS of the last equation is the Rayleigh number expressed as a function of
+the other parameters of the problem. The major diﬀerence between the 1D model and the
+3D DNS is how the diﬀerential rotation is handled. In DNS, we impose a large scale shear
+through the mean of the velocity boundary conditions—it is a Couette problem. Here, the
+source of diﬀerential rotation is directly given by the transport of angular momentum by
+waves generated at the top boundary, leading to the shear-layer oscillation. Therefore, the
+△Ωof the DNS is set equal in the 1D code to the last term in Eq. (32), max
+r
+eΩ−min
+r
+eΩ,
+which is now a function of time, with eΩ= eV /es. The prefactor cot θ in front of the α term in
+Eq. (24) is to assure that our equations respects the equatorial symmetry.
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+14
+Daniel et al.
+9.0
+9.2
+9.4
+9.6
+9.8
+10.0
+r/d
+0
+5
+10
+15
+20
+B
+lc/d
+0.000
+0.005
+0.010
+0.015
+0.020
+0.025
+Figure 3.
+Typical proﬁle for B (left, dashed black) and α (right, red) (the values are in code
+units). The waves are excited on the right of the domain, at r/d = 10.
+A comment need be made on the absence of quenching on the amplitude in Eq. (32).
+Indeed, classical models (Moﬀatt 1978, Cattaneo and Hughes 1996) suggest that once the mean
+toroidal ﬁeld becomes ”important enough”, the α−term should be quenched, i.e. reduced.
+This is to describe the fact that such an important magnetic ﬁeld should be associated with
+a braking of the ﬂow and a decrease of the kinetic helicity to which classical models relate
+α. This usually takes the form of α ∝α0/(1 + µB2) with α0 its typical amplitude and µ a
+constant whose value is still debated (Proctor 2003). The key point is that this quenching
+coming from a kinematic study, it is not needed here as the Lorentz force is included to act
+on the ﬂow, and thus reduces the eﬀective diﬀerential rotation and eventually g
+α1D (Eq. 32).
+In describing the α-eﬀect implemented in our model, two other parameters have been in-
+troduced. The ﬁrst one is τκω = ωd2/κ, the ratio of the thermal diﬀusion time to the typical
+timescale of the waves ω−1, which is expected to be larger than unity in the radiative zone of
+the Sun. In all the simulations reported here it will be set to 103.
+The second one is the Ekman number Ek which controls how the Tayler-Spruit dynamo
+will develop through the value of the threshold on the amplitude of B (Eq. 29), the Tayler
+critical lengthscale (Eq. 30) and the amplitude of the α term (Eq. 32). It therefore introduces
+an eﬀective rotation in the problem. This is yet another hypothesis of the problem where we
+assumed that the meridional circulation which would account for the Coriolis force in Eq. (19)
+is weak compared to the zonal ﬂow we focus on (Maeder and Meynet 2003b). In the following
+simulations, its value will be set to 10−5.
+We can from these last two parameters deﬁne the ratio of the Brunt-V¨ais¨al¨a N to the
+overall rotation Ωo as N/Ωo = (τκω/L)1/3Ek(ro/d)2/(DPr). A list of all the parameters is
+presented in Table 1 with some typical values for our 1D model as well as more realistic values
+corresponding to the top of the solar radiative zone.
+3.
+Towards stellar applications
+We now integrate Eqs. (23-25) using a numerical model inspired from the one described in
+Renaud (2018), employing an explicit scheme for the time evolution and a centred one for the
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+15
+Expression
+1D model
+top of the Sun’s RZ
+Independent parameters
+F =
+FJ
+κ2/d2
+[102 −103]
+1012
+D = κ/d
+ω/k
+3.10−3
+10−8
+L =
+ω4
+k3κN3d
+0.25
+10−1
+Pr = ν/κ
+10−2
+10−6
+Pm = ν/η
+10
+10−2
+τκω = (d2ω)/κ
+103
+107
+Ek =
+ν
+r2oΩo
+10−5
+10−15
+Relation with other parameters
+ω
+N = L1/3D (τκω)2/3
+0.2
+10−3
+N
+Ωo
+= (τκω
+L )1/3Ek(ro/d)2
+DPr
+529
+103
+Table 1.
+List and values of the dimensionless parameters used in the 1D model (ro/d = 10). Estimated values are also given
+at the top of the radiative zone of the Sun, following numerical values reported in Press (1981), Kim and MacGregor (2001),
+Garc´ıa et al. (2007), Rogers and MacGregor (2010), Schumacher and Sreenivasan (2020).
+spatial derivatives.
+In the following, we ﬁx Pr = 0.01, L = 0.25 and D = 3.10−3 and vary F. As discussed in
+the previous section, we also recall that we have set ro/d = 10, τκω = 103 and Ek = 10−5.
+Although these values are far from values expected in a stellar environment such as the top of
+the solar RZ (see Table 1), they enable us to investigate the eﬀect of coupling the SLO with
+a dynamo at a small numerical cost. Indeed, the large values of Pr and Ek aﬀect the Tayler
+length scale (Eq. 30), so the values of ν and κ used in their deﬁnition can be seen as eﬀective
+turbulent diﬀusion coeﬃcients. Despite this limitation which will be focused on in a future
+work, we emphasise that we integrate the present 1D model with a value of N/Ωo = 529. The
+simulated 1D environment is therefore much more stratiﬁed than what was reached in DNS
+(O(1 −10)), besides being close to the value expected for the top of the Sun’s radiative zone
+(O(103)).
+For the sake of simplicity, we drop the e.. over the dimensionless variables of the problem in
+what follows. We describe the results obtained by deﬁning key output variables.
+Besides the classical energies averaged over the volume:
+EX := 1
+2
+Z ro/d
+ri/d
+X(r)2dr,
+(33)
+X being either V, A or B, we also introduce the following probes in the bulk of the domain:
+X1 := X(ro/d −L/2, t)
+and
+X2 := X(ro/d −3L, t).
+(34)
+Changing the positions of these probes does not aﬀect the interpretation we make in what
+follows.
+Figure 4 shows an example of bifurcation diagram for the standard deviation of V1, σ(V1) :=
+rD
+(V1 −⟨V1⟩t)2E
+t as F varies, every other parameter being ﬁxed, with or without including
+magnetic eﬀects. ⟨..⟩t = 1/τκ
+Z tstatio+τκ
+tstatio
+..dt stands for a time average once a stationary state
+tstatio is reached and is measured on one thermal diﬀusive time τκ. The bifurcation diagram
+illustrates the wide variety of dynamical regimes. In the hydrodynamical regime, the mean ﬂow
+oscillation was notably observed by Plumb and McEwan (1978) in a laboratory experiment and
+later characterised numerically by Yoden and Holton (1988) as a Hopf bifurcation. Following
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+16
+Daniel et al.
+Figure 4.
+Bifurcation diagram of σ(V1) the standard deviation of V1 (see text for deﬁnition) for Pr = 0.01, Pm =
+10, Ek = 10−5, L = 0.25, D = 3.10−3 and increasing F, normalised by the measured critical value of the onset
+of oscillations Fc = 117. a-e: Phase portraits in the (V1, V2) plane for F/Fc = {1, 2.56, 6.84, 10.26, 12.82} (a,b,c,d
+and e respectively). Simulations are here reported without (HD, black crosses) or with magnetic ﬁeld, being either
+initialised from the condition described in the text (MHD scratch, red squares) or restarted from a previously
+computed solution (MHD restart, green crosses).
+recent developments for a laboratory experiment by Semin et al. (2016) in the context of the
+Quasi-Biennial Oscillation (QBO), a weakly nonlinear computation was proposed by Semin
+et al. (2018) in an inﬁnite domain and showed that depending on the relative inﬂuence of
+diﬀusion and linear damping, this Hopf bifurcation could either be sub or supercritical, the
+threshold being a function of the other parameters L, D and Pr. In our case, as we do not
+consider linear damping on the momentum equation, we do not expect any subcriticality, at
+least in the non-magnetised case.
+3.1.
+Dynamics of the wave-induced oscillation
+Before describing the novelty of our approach by highlighting magnetic inﬂuences, we will
+ﬁrst recall purely hydrodynamical (A = B = 0) results illustrated in ﬁgure 4 in black. The
+initial velocity is taken linear as a function of the radius and arbitrarily weak (5.10−2 in code
+units at r = ri/d and 0 at r = ro/d). We do not observe any dependency on the shape
+of the initial proﬁle for the saturated solutions. In the case of the sum of a prograde and
+a retrograde monochromatic wave with symmetric forcing, i.e. corresponding to F and −F
+prefactor respectively, V = 0 is a stable solution of Eq. (23) for moderate values of F (see
+ﬁgure 4 black crosses). This can be understood qualitatively by saying that in a stationary
+state, the diﬀusion term is stronger than the Reynolds stresses and prevents a non-zero solution
+from existing. However, if F is increased above a threshold Fc, this balance does not hold
+anymore and a non-zero mean ﬂow can be driven by the ﬂux of the two waves which will
+lead to an oscillating solution. The inset (a) of ﬁgure 4 exhibits the limit cycle of the phase
+portrait of V1 and V2 close to this onset. Increasing the control parameter F past the ﬁrst
+onset leads to a modiﬁcation of the limit cycle of ﬁgure 4(a), with the emergence of harmonics
+in the Fourier spectrum of a given probe (ﬁgure 4(b) in black). The limit cycle will afterwards
+undergo a transition leading to the locking of the dominated period to new ones (ﬁgure 4(c)),
+through several phase-locking episodes (ﬁgure 4(d) in black for the emergence of the quarter
+of the dominant frequency) before eventually transitioning to a chaotic regime (ﬁgure 4(e)).
+The emergence of peculiar frequencies on the way to chaotic regime was ﬁrst observed by
+Kim and MacGregor (2001). The successive frequency locking events leading to chaos were
+elegantly displayed by Renaud et al. (2019b). The mechanism of the SLO therefore hosts a
+wide range of hydrodynamical regimes, either periodic or quasi-periodic, phase-locking events
+or even chaos. Adding magnetic ﬁeld will modify this picture.
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+17
+3.2.
+Coupling with the dynamo
+Having identiﬁed the regions of the parameter space corresponding to diﬀerent ﬂow regimes,
+we now add a non-zero magnetic ﬁeld initially, whose proﬁle is once again taken linear with
+arbitrary weak amplitudes (10−1 in code units for A and B). The result is represented by
+red squares in ﬁgure 4. Below Fc we unsurprisingly obtain a null solution as the diﬀerential
+rotation needed to ”activate” the magnetic instability is not present. However, simply reaching
+Fc is not suﬃcient to obtain a dynamo. Indeed, the ﬁrst magnetic solution we obtain is for
+F/Fc = 1.154, which we attribute to the fact that the diﬀerential rotation of the mean ﬂow is
+not suﬃcient before to trigger and maintain the parameterised dynamo. Beyond this threshold,
+several oscillating solutions exist (see insets b, d and e of ﬁgure 4).
+Figure 5(a) shows typical time series for F/Fc = 1.71 both with or without magnetic ﬁeld.
+For the former, as the mean ﬂow quickly sets in (t/τκ < 100), it leads to the generation of
+Ω−eﬀect and thus to the ampliﬁcation of B (Eq. 25). Once the threshold for Tayler instabil-
+ity is reached by B, the parameterised α-eﬀect becomes non-zero, and in turn ampliﬁes A,
+therefore again amplifying B. This is a classical α −Ωdynamo loop. The natural quenching
+here appears once B becomes strong enough (t/τκ ≈100). Indeed, at this point, the Maxwell
+stress is suﬃcient to act back on the mean ﬂow (Eq. 23) which leads to a decrease of the
+overall kinetic and magnetic toroidal energy. This is due to the fact that as the ﬂow is slowed
+down by the Lorentz force, the Ω−eﬀect is reduced and gives rise to saturation of the dynamo.
+Such a retroaction of the ﬂow on the magnetic ﬁeld was also observed in the low-dimensional
+model proposed in Daniel et al. (2023) but with a diﬀerent outcome as it indeed gave rise to
+an ampliﬁcation of the turbulent velocity ﬁeld. This diﬀerence is notably due to the fact that
+the Reynolds stress term used in the present study only models the action of the waves and
+not the turbulence induced by the dynamo: in the present case, V represents the mean ﬂow.
+Besides being a source of turbulence, dynamo action can lead to subcritical behaviours, which
+are not a priori expected here.
+Focusing on the observed magnetic oscillating solutions reported here, their stability region
+is however not trivial as for F/Fc ∈[3, 9] we did not obtain a dynamo starting from the
+initial condition described before nor by varying the amplitude of the initial ﬁeld. Non-zero
+magnetised solutions could be obtained but by restarting a simulation from a previously
+saturated computation at a diﬀerent F/Fc (see the green crosses in ﬁgure 4) which led to
+the emergence of several branches. Interestingly, for F/Fc = 12.82 (ﬁgure 4(e)) we observe an
+oscillating solution in a region where the purely hydrodynamical solution is chaotic. Adding
+magnetic ﬁeld therefore changes the successive onsets of diﬀerent hydrodynamical solutions
+described earlier. The magnetic ﬁeld can even in some cases laminarise the ﬂow. This is
+comparable with previous results from Kim and MacGregor (2003) who, in contrast to our
+model, studied the eﬀect of a uniform toroidal magnetic ﬁeld directly on the internal gravity
+waves (through the dispersion relation) and observed that the mean shear proﬁle would be
+smoother in the presence of the magnetic ﬁeld. Cattaneo et al. (1996) also observed such an
+eﬀect in a diﬀerent context when describing the diﬀerences between kinematic and dynamic
+dynamos; if the ﬂow of the former exhibited chaotic behaviour, taking into account the back
+reaction of the ﬁeld on the ﬂow for the latter led to a drastic suppression of its chaotic
+properties; the retroaction of the Lorentz force decreases the amplitude of the ﬂow, leading the
+magnetised system to evolve with a reduced eﬀective velocity amplitude. As chaotic regimes
+are obtained in the hydrodynamical limit when the velocity of the ﬂow is important enough,
+this qualitative description suggests that in the magnetised case the amplitude of the velocity
+is too small to reach chaotic attractors. Note that magnetised chaotic solutions could be
+obtained but at a higher value of the control parameter F, the presence of the magnetic ﬁeld
+simply shifting the values of F at which chaos is reached. Our results are however diﬀerent
+from the work of Rogers and MacGregor (2010) who showed by imposing a toroidal magnetic
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+18
+Daniel et al.
+ﬁeld on the stably stratiﬁed layer that the resulting ﬂow could become time independent; here
+all the magnetised solutions are oscillatory.
+Figures 5(b and c) compare the Hovm¨oller—space and time—diagrams of V with and with-
+out magnetic ﬁelds, respectively, for the same simulation parameters. Although the MHD
+solution is still periodic, the associated period is nearly divided by two compared to the
+hydrodynamical solution. This is conﬁrmed by the Fourier spectra of V1 computed once a sta-
+tionary state has been reached (see ﬁgure 5(d)). Now, focusing on the ﬂow amplitude, ﬁgure
+5(e) displays timeseries of V2 normalised by its maximum in the HD case for the two cases. In
+the hydrodynamical regime, the mean goes to 0 (black dashed line) but does not when the dy-
+namo sets in. We attribute this to the fact that in the former case, the equations are invariant
+with respect to the symmetry V →−V , but this symmetry is broken in the latter. This leads
+the mean ﬂux of stresses to being non-zero locally so as to deposit angular momentum and
+strongly aﬀects the evolution of the ﬂow. The ﬁgure also illustrates the drastic reduction of
+the amplitude of the ﬂow in the MHD case. Such a decrease merely results from the quenching
+induced by the additional Maxwell stress. To complement ﬁgure 5, we also show the diagrams
+for A and B in the magnetic case in ﬁgure 6, for the same simulation parameters as in ﬁgure
+5.
+Figure 7(a) quantiﬁes the change of period by showing the bifurcation of the dominant
+frequency for each simulation. We see that the dominant frequency increases in general as F
+increases on both the HD and MHD branches. Indeed, with F becoming more important, the
+transfer of momentum from the IGW to the mean ﬂow gets faster, resulting to an increase
+of the velocity oscillation. Moreover, we also see that the magnetic ﬁeld usually ampliﬁes the
+frequency, which we will discuss later.
+Adding magnetic ﬁeld therefore strongly aﬀects the evolution of the ﬂow and the transport
+of angular momentum. Besides the behaviour observed in ﬁgure 5(e), the changes concerning
+the latter can be quantiﬁed in terms of a Rossby number Ro := δV/dΩo whose bifurcation
+is reported in ﬁgure 7(b). δV stands here for the time average value of max
+r
+V −min
+r
+V . The
+MHD solution exhibits a reduced value of Ro compared to the hydrodynamical one. Even
+if the discrepancy between the two seems to diminish as F increases, a highly supercritical
+branch does seem to maintain a reduced value of Ro. The fact that Ro is reduced with
+the magnetic ﬁeld can give some explanations as to why the oscillation in the MHD case
+is increased compared to the purely hydrodynamical one. Indeed, the form of the Reynolds
+stresses assumed in Eq. (26) describes the action of two waves, a prograde one propagating
+in the sense of the zonal ﬂow and a retrograde one propagating in the opposite sense. The
+damping rate as a function of the travelled distance is proportional to (1 ± D|V |)−4, with
+the plus (minus) sign for the retrograde (prograde) component. In other words, the prograde
+wave is more rapidly damped than the retrograde one. This statement is true even in the
+purely hydrodynamical case and it’s notably this asymmetry that permits the development
+of the SLO despite a null total ﬂux of angular momentum (i.e., the sum of both the prograde
+and retrograde components) injected at the top boundary. Using the mean ﬂow equation in
+Eq. (23) and taking explicitly the derivative of Rey, we can estimate from heuristic arguments
+the timescale on which IGW can modify the mean ﬂow. For the prograde component acting
+eﬃciently on the mean ﬂow close to the base of the convective interface, it is given by τP ∼
+V0(1 −DV0)4L/F (in code units), whereas for the retrograde component acting eﬃciently in
+deeper layers, we have τR ∼V0(1 + DV0)4L/F, with V0 the typical velocity amplitude of the
+mean ﬂow. The time needed for the retrograde component to act on the ﬂow and eﬃciently
+create the shear is thus the largest one: it thus mostly determines the oscillation timescale. In
+the MHD case, we have seen that V0 (and thus the value of Ro) is decreased. The retrograde
+component is thus expected to act more rapidly, noting in addition the large sensitivity of the
+wave damping to V to the power four. This simple analysis certainly explains the increase of
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+19
+Figure 5.
+Comparison of the simulation at Pr = 0.01, Pm = 10, Ek = 10−5, L = 0.25, D = 3.10−3, F = 200 with (MHD)
+or without magnetic ﬁeld (HD). a: Timeseries of the energies. b and c: Hovm¨oller diagrams of the velocity ﬁeld for the
+MHD case (b) and the HD (c) one. The dashed line corresponds to the location of the second probe X2. d: Fourier spectra
+of V1. e: Time evolution of V2 in the two cases.
+frequency in the MHD case that is displayed in ﬁgure 7(a).
+4.
+Conclusion and discussion
+In the spirit of mean-ﬁeld dynamos such as classical α −Ωloops, the toy model reported here
+describes how parameterised equations can account for the combined eﬀects of the shear-layer
+oscillation induced by internal gravity waves and the Tayler-Spruit dynamo. Measuring mean-
+ﬁeld coeﬃcients on 3D DNS by the SVD technique, we have shown that the magnetic ﬁeld
+can strongly aﬀect the properties of the classical (hydrodynamical) shear-layer oscillation. The
+period of the ﬂow or the successive onsets of phase-locking events leading to a chaotic state
+are indeed modiﬁed once the dynamo sets in, the latter strongly changing the transport of
+angular momentum. Being one dimensional, the equations reported here can be implemented
+at little computational cost and provide the community with rich behaviours concerning the
+dynamical regimes achievable and have possible applications concerning the evolution of stars.
+One could indeed modify the angular momentum conservation equation considered in stellar
+evolution models (e.g., Charbonnel and Talon 2005, Marques et al. 2013) to describe the
+action of the Maxwell stress, besides taking into account the evolution of the magnetic ﬁeld
+through the induction equation. The wave generation at the interface between the radiative
+and convective zones could be done similarly as what was proposed in previous studies (e.g.,
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+20
+Daniel et al.
+Figure 6.
+To complement ﬁgure 5, we also report Hovm¨oller diagrams of A
+and B for the simulation at Pr = 0.01, Pm = 10, Ek = 10−5, L = 0.25, D =
+3.10−3, F = 200.
+100
+101
+F/Fc
+10 1
+100
+f0
+Hydro
+MHD (scratch)
+MHD (restart)
+F
+F 2
+(a)
+2
+4
+6
+8
+10
+12
+F/Fc
+0
+1
+2
+3
+4
+Ro
+Hydro
+MHD (scratch)
+MHD (restart)
+(b)
+Figure 7.
+Quantitative diﬀerences between the MHD and HD solutions of the runs reported in ﬁgure 4. a: Dominant
+frequency measured for each run by Fourier transform. The two branches exhibit a clear distinct behaviour. b: Rossby
+number Ro = δV/dΩo measured for the same simulations, again displaying a diﬀerent behaviour whether magnetic
+ﬁeld is present or not. In the former, Ro is reduced compared to the latter.
+Kumar et al. 1999a, Lecoanet and Quataert 2013, Pin¸con et al. 2016).
+We nevertheless reiterate that our results are preliminary and highly idealised, both con-
+cerning the dynamo implementation and the possibility of a SLO in a stellar context. We have
+however mentionned the arguments that led us to derive such a simple dynamo model (see
+section 2.1.2). A future conﬁrmation through thorough DNS models taking into account both
+the action of IGW and a dynamo will nevertheless be necessary.
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+21
+4.1.
+Limitations of our approach
+We now discuss the assumptions we took in order to build our reduced model. At the core
+of the current model lies the choice of forcing frequency and amplitude, namely the choice
+of ω/N and F. It is interesting to compare our value of ω/N with those reported in the
+literature for solar-like stars by Rogers and Glatzmaier (2006), Alvan et al. (2014) or Pin¸con
+et al. (2016). It is nevertheless worth pointing out that these studies, whether numerical or
+theoretical, deal with a broad range of frequencies rather than our monochromatic case. If
+Rogers and Glatzmaier (2006) report only small values with ω/N ranging from 10−3 to 10−2,
+Alvan et al. (2014) and Pin¸con et al. (2016)’s spectra extend up to ω/N ∼0.4. Our choice of
+ω/N is therefore in their range of frequencies. The same can be said about recent simulations
+by Daniel and Lecoanet (2025) where spectra peak close to the value of ω/N ∼0.2 we chose.
+Nevertheless, it is true that the estimated peak of ω/N is rather around 10−3 at the top of
+the RZ (e.g., Press 1981). As this value constrains the SLO and Tayler length scales, we chose
+to work with this rather large values in order to study the feasibility of the coupling between
+the SLO and TS dynamo in a context similar to previous numerical studies.
+On comparing forcing amplitudes, a useful tool highlighted by Daniel and Lecoanet (2025)
+in order to compare monochromatic and continuous forcing is the value of the parame-
+ter originally introduced by Plumb and McEwan (1978) which reads Λ1 = νcγ/(ω4FJ) =
+(Pr/F) (N/ω)3 (τκωD)2. When suﬃciently small, a mean ﬂow can develop as this parameter
+compares viscous diﬀusion to wave forcing. In both the present 1D case and the top of the
+Sun’s RZ (Table 1), it is at most equal to 10−3 and in good agreement with what they reported
+in order to observe a mean ﬂow develop.
+Besides the choice of forcing mechanism, in the hope of extrapolating such simple models
+to actual astrophysical considerations, it is also important to discuss some of the hypotheses
+that were used to derive the equations at hand, notably concerning the ordering of typical
+time scales. Based on the formalism developed by Spruit (2002), the magnetic ﬁeld that can
+develop must remain weak, i.e. the Alfv´en frequency must be small compared to the rotation
+of the star and the Brunt-V¨ais¨al¨a frequency. This weak ﬁeld assumption must be completed
+by saying that the Alfv´en frequency must also be small compared to the one of the waves (Kim
+and MacGregor 2003) to work with a version of the SLO equations in which the retroaction of
+the ﬁeld on the ﬂow is simply taken into account in the Lorentz force and not in the Reynolds
+stress tensor (see also Rogers and MacGregor 2010, MacGregor and Rogers 2011). If the Alfv´en
+frequency is not small compared to the frequency of the waves, this could lead to a strong
+modiﬁcation of the waves properties, such as their damping length and propagation (e.g. Kim
+and MacGregor 2003, Mathis and de Brye 2012). Waves may then be become magneto-gravity
+modes (e.g. Fuller et al. 2015, Lecoanet et al. 2017, Rui and Fuller 2023, David et al. 2025) or
+vertically trapped by an azimuthal magnetic ﬁeld. In this context, a natural extension of the
+present work would be to consider the modiﬁed expression of the Reynolds stress in the case
+where a strong azimuthal magnetic ﬁeld can modify the waves properties, as is for instance
+done by Mathis and de Brye (2012).
+Besides considerations on magnetic ﬁeld, the frequency of the waves must be smaller than N
+and in the mean time much bigger than the rotation of the star so as to neglect the inﬂuence
+of the Coriolis acceleration on the waves. This leads to a regime of validity which must verify:
+ωA ≪Ωo ≪ω ≪N.
+(35)
+Translating these inequalities as a function of the dimensionless parameters of the toy model,
+we can write:
+eB Ek
+Pr
+ro
+d ≪1 ≪(τκω)Ek
+Pr
+ro
+d
+2
+and 1 ≫(τκω)2/3L1/3D ,
+(36)
+where we have considered ro for the radius in the expression of the Alfv´en frequency. As an
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+22
+Daniel et al.
+additional assumption, we also note that when the conditions for instability are met (Eq. 7),
+the α term used to regenerate poloidal ﬁeld from toroidal one (Eq. 24) is implemented in-
+stantly. The underlying assumption is that the relevant time for the instability to set in τTI
+(Pitts and Tayler 1985) is small compared to the typical period of the SLO, which is close on
+order of magnitude to the timescale associated with the transport by IGW, discussed at the
+end of section 3. This can be translated by the following inequality:
+τTI = Ωo
+ω2
+A
+≪τSLO ≈Lf
+V0
+F
+d2
+κ ,
+(37)
+or as a function of the dimensionless parameters:
+Pr
+Ek ≪L
+F
+f
+V0 eB2,
+(38)
+which even though is veriﬁed in our simulations is not a strong one. Note that Ωo in Eq. (37)
+could be chosen diﬀerently as the growth rate τTI was derived in a context where Ωo is a good
+order of magnitude of the dominant angular velocity for the radiative zone of the star. In our
+case, the diﬀerential rotation induced by the SLO can lead to rotational proﬁle in the bulk
+of the ﬂow more important than the value at r = ro. See for instance ﬁgure 7(b) where the
+Rossby number exceeds unity.
+These limitations add up to the ones mentioned in Renaud and Venaille (2020) for the
+hydrodynamical case. Considering the parameters used in the present paper, we can check a
+posteriori that the inequalities Eqs. (35) and (37) are in general veriﬁed in our simulations,
+except for the ﬁrst inequality in Eq. (35) related to the weak ﬁeld approximation of the Tayler-
+Spruit dynamo that can sometimes be slightly broken in our simulations when the magnetic
+ﬁeld becomes large. In our simulations, the timescale ordering Eq. (35) is respected most of
+the time, but in a stellar environment such as the Sun’s RZ, the rotation frequency cannot
+be neglected compared to the wave frequency (Table 1), which means that future studies
+should focus on modifying the present work to account for inertial gravity waves. Checking
+the ordering in Eq. (37) is less obvious. In particular, realistic values of τκω, D or F are needed
+in future work to check to what extent the model remains valid in stellar physical conditions,
+and the toy model with its explicit limitations lays the foundation for a more thorough study.
+Some estimates of the parameters are given in Table 1 for the Sun’s RZ.
+Moreover, it is worth recalling that the toy model, although already complex, nevertheless
+relies on simplistic physical assumptions. Regarding the very simple α function implemented,
+additional terms could be taken into account, such as γ pumping or even 2nd order mean-ﬁeld
+eﬀects related to the β coeﬃcients. Meridional ﬂows, Coriolis acceleration and the strong ﬁeld
+limits could also have an important role as well as a continuous spectrum of waves (L´eard
+et al. 2020). The same goes for the turbulence triggered by the dynamo studied in Daniel
+et al. (2023). There is therefore room for improvement, which will be subject to further work.
+As to the necessary comparison with DNS, numerical setups considering both the convective
+and the radiative zones must be taken into account, as was for instance achieved by Couston
+et al. (2017). Couston et al. (2018) later observed a reversing mean ﬂow in the stably strat-
+iﬁed layer whose generation was attributed to the turbulent motion in the convective layer.
+Such a reversing mean ﬂow is similar to the SLO (or QBO). Adding magnetic ﬁeld in this
+numerical setup would enable to explore the possibility of a TS dynamo to be driven by this
+diﬀerential rotation. Note however that this work was conducted in Cartesian geometry and
+in 2D. Several studies have considered the interaction between a convective and a radiative
+zone in spherical geometry (e.g., Rogers et al. 2006, Alvan et al. 2014) in a hydrodynamical
+regime in the anelastic approximation, or with magnetic ﬁeld (e.g., Brun et al. 2022). None of
+these simulations of full stars reported an oscillating mean ﬂow, perhaps because the adopted
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+Wave-induced mean ﬂow and dynamo
+23
+diﬀusion coeﬃcients are still orders of magnitude away from realistic values. The oscillation is
+nevertheless possible in polar geometry, as shown by Daniel and Lecoanet (2025), where the
+results of Couston et al. (2018) are extended at low Prandtl number.
+4.2.
+Perspectives
+As presented in section 3, our toy model stands currently for a ﬁrst step in the theoretical
+eﬀorts to describe how magnetic ﬁeld can aﬀect angular momentum transport and modify the
+ﬂow. It is thus worth discussing the potential perspectives, which are mainly twofold.
+We can ﬁrst question the possibility to test the formalism of the present model with ob-
+servations in the future. As recalled in the introduction, asteroseismology stands for a unique
+technique to probe the internal rotation of stars. This method usually relies on the study
+of their resonant global modes, which may exhibit detectable high-amplitude peaks in the
+Fourier spectrum of observed light curves. For the Sun, we have detected thousands of oscilla-
+tion modes, enabling us to unveil its mean rotation proﬁle down to about 0.3 R⊙(where R⊙
+is the radius of the Sun) from the surface (e.g., Thompson et al. 1996). However, even with
+more than thirty years of seismic data, directly resolving spatially and temporally the SLO
+below the base of the solar convective envelope where internal waves are generated appears
+unfeasible given its expected typical period and small thickness (Talon et al. 2002). Informa-
+tion on a potential SLO in the Sun could be more likely obtained in an indirect way, that
+is, through for instance its impact on the mean core rotation or on the thermal structure
+or mixing at the interface between the radiative and convective zones that can be probed
+by seismology. To do so, the present model would have to be implemented into a 1D stellar
+evolution code to predict its internal eﬀect over the Sun’s life. This statement also applies
+for distant main sequence (burning hydrogen in their core) and red giant stars (evolved stars
+having exhausted hydrogen in their core) with masses comparable to the solar value, in which
+the mean core rotation rate can also be probed (Mosser et al. 2012, Benomar et al. 2015,
+Ouazzani, R.-M. et al. 2019). For more massive stars, the conﬁguration is reversed compared
+to the Sun, with a convective core and a radiative envelope between which the magnetised
+SLO might develop. The oscillation spectrum of standing waves in these stars becomes more
+complex to interpret; nevertheless, the detection of a stochastic low-frequency variability may
+also represent an interesting probe of the the coupling between dynamo and SLO if they turn
+out to be related (e.g., Bowman et al. 2019). Indeed, the origin of such a spectral signature
+is still debated. Progressive IGW generated by core convective motions and propagating to-
+wards the surface have been previously proposed as a potential explanation for this variability
+(Aerts and Rogers 2015). Lecoanet et al. (2019) disclaimed this idea arguing that radiative
+damping in this frequency regime is too large to allow these waves for reaching the surface
+layers. Keeping in mind that the comparison between the observed spectra and their excita-
+tion models may be subject to tedious discussions (e.g., in this paper, the discrepancy in the
+wave amplitude is very sensitive to the model parameters), it is reasonable to mention that
+the presence of a well-developed SLO close to the core boundary in such stars, which was
+not included in Lecoanet et al. (2019), could also modify the picture. Indeed, the presence
+of a strong shear mean ﬂow close to the core is expected to reduce the damping of outwards
+internal waves and maybe enable them to reach the surface, potentially providing an expla-
+nation for this low-frequency wave activity. In such a case, the observations of the signature
+could give in turn information on the SLO. For instance, if one were to be able to measure the
+amplitude of these waves or even some bursts in their activity with a typical periodicity, one
+might be able to relate them to the nature of the magnetic ﬁeld and of the mean ﬂow through
+simple diagnostics provided by such a toy model (e.g., by comparison with the outwards wave
+Reynolds ﬂux or the dominant frequency reported in ﬁgure 7(a)). This being said, it might
+be premature at this stage to risk ourselves as to give some quantiﬁed predictions concerning
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+24
+REFERENCES
+applications for real stars, due notably to the simplicity of our toy model and the eﬀorts
+still needed to extrapolate towards realistic regimes, as discussed above. Although currently
+speculative, these possibilities are nevertheless worth to be addressed in future works.
+Secondly, regarding a purely nonlinear approach, the variety of dynamical regimes notably
+described in ﬁgure 4 raises some exciting questions for the future and will require further
+studies. An important aspect would be to be able to derive the same kind of weakly nonlinear
+expansion achieved by Semin et al. (2018) to extend it to our setup. As the invariance V →−V
+of the equations is broken by adding magnetic ﬁeld, it raises the question of how does the
+Hopf bifurcation behave once the magnetic ﬁeld is taken into account. Furthermore, if the
+threshold for transitioning to chaos is indeed modiﬁed, will the underlying scenario follow the
+one observed by Renaud et al. (2019a) or, as is more likely, how will it be aﬀected by the
+magnetic ﬁeld?
+Finally, the work considered here adds up to a long list of low-dimensional approaches in
+stellar MHD ﬂuid dynamics as the one introduced in Daniel et al. (2023); see for instance
+Knobloch et al. (1998) for a ”0D” order model describing the coupling between the velocity
+and the ﬁeld, or Tobias et al. (1998) for a 1D one with two magnetic modes. Our toy-model
+follows the tradition of such models by showing some generality. Even if as discussed in
+section 3.1 it cannot be directly described by the one of Daniel et al. (2023), we showed that
+the Tayler-Spruit dynamo originally obtained with an imposed large scale shear of a Couette
+problem can also be triggered by the ﬂow generated by the SLO, i.e. the source of diﬀerential
+rotation needed can be quite general. Beyond the Tayler-Spruit dynamo, one could very well
+adopt the same method as the one presented here to parameterise diﬀerent dynamo eﬀects to
+investigate their long time impact on the evolution of a star.
+Acknowledgements
+This work was granted access to the HPC resources of MesoPSL funded by the Region Ile-
+de-France and the project Equip@Meso (reference ANR-10-EQPX-29-01) of the programme
+Investissements d’Avenir supervised by the Agence Nationale pour la Recherche. FD wishes
+to thank Fran¸cois Petrelis for fruitful discussions. LP acknowledges ﬁnancial support from
+“Programme National de Physique Stellaire” (PNPS) of CNRS/INSU, France. CG acknowl-
+edges ﬁnancial support from the French program ‘JCJC’ managed by Agence Nationale de la
+Recherche (Grant ANR-19-CE30-0025-01).
+References
+Aerts, C. and Rogers, T., Observational signatures of convectively driven waves in massive stars. The Astro-
+physical Journal Letters, 2015, 806, L33.
+Aerts, C., Mathis, S. and Rogers, T.M., Angular Momentum Transport in Stellar Interiors. Annual Review of
+Astronomy and Astrophysics, 2019, 57, 35–78.
+Alvan, L., Brun, A.S. and Mathis, S., Theoretical seismology in 3D: nonlinear simulations of internal gravity
+waves in solar-like stars. Astronomy & Astrophysics, 2014, 565, A42.
+Aubert, J., Aurnou, J. and Wicht, J., The magnetic structure of convection-driven numerical dynamos. Geo-
+physical Journal International, 2008, 172, 945–956.
+Baglin, A., Auvergne, M., Barge, P., Deleuil, M., Catala, C., Michel, E., Weiss, W. and COROT Team, Scientiﬁc
+Objectives for a Minisat: CoRoT; in The CoRoT Mission Pre-Launch Status - Stellar Seismology and Planet
+Finding, edited by M. Fridlund, A. Baglin, J. Lochard and L. Conroy, Vol. 1306 of ESA Special Publication,
+Nov., 2006, p. 33.
+Baldwin, M., Gray, L., Dunkerton, T., Hamilton, K., P., H., Holton, J., Alexander, M., Hirota, I., Horinouchi,
+T., Jones, D., Kinnersley, J., Marquardt, C., Sato, K. and Takahashi, M., The quasi-biennial oscillation,.
+Reviews of Geophysics, 2001, 39, 179–229.
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+REFERENCES
+25
+Barr`ere, P., Guilet, J., Raynaud, R. and Reboul-Salze, A., Numerical simulations of the Tayler–Spruit dynamo
+in proto-magnetars. Monthly Notices of the Royal Astronomical Society: Letters, 2023, 526, L88–L93.
+Belkacem, K., Marques, J.P., Goupil, M.J., Sonoi, T., Ouazzani, R.M., Dupret, M.A., Mathis, S., Mosser, B. and
+Grosjean, M., Angular momentum redistribution by mixed modes in evolved low-mass stars. I. Theoretical
+formalism. A&A, 2015, 579, A30.
+Benomar, O., Takata, M., Shibahashi, H., Ceillier, T. and Garc´ıa, R.A., Nearly uniform internal rotation of
+solar-like main-sequence stars revealed by space-based asteroseismology and spectroscopic measurements.
+MNRAS, 2015, 452, 2654–2674.
+Borucki, W.J., Koch, D., Basri, G., Batalha, N., Brown, T., Caldwell, D., Caldwell, J., Christensen-Dalsgaard,
+J., Cochran, W.D., DeVore, E., Dunham, E.W., Dupree, A.K., Gautier, T.N., Geary, J.C., Gilliland, R.,
+Gould, A., Howell, S.B., Jenkins, J.M., Kondo, Y., Latham, D.W., Marcy, G.W., Meibom, S., Kjeldsen, H.,
+Lissauer, J.J., Monet, D.G., Morrison, D., Sasselov, D., Tarter, J., Boss, A., Brownlee, D., Owen, T., Buzasi,
+D., Charbonneau, D., Doyle, L., Fortney, J., Ford, E.B., Holman, M.J., Seager, S., Steﬀen, J.H., Welsh,
+W.F., Rowe, J., Anderson, H., Buchhave, L., Ciardi, D., Walkowicz, L., Sherry, W., Horch, E., Isaacson,
+H., Everett, M.E., Fischer, D., Torres, G., Johnson, J.A., Endl, M., MacQueen, P., Bryson, S.T., Dotson,
+J., Haas, M., Kolodziejczak, J., Van Cleve, J., Chandrasekaran, H., Twicken, J.D., Quintana, E.V., Clarke,
+B.D., Allen, C., Li, J., Wu, H., Tenenbaum, P., Verner, E., Bruhweiler, F., Barnes, J. and Prsa, A., Kepler
+Planet-Detection Mission: Introduction and First Results. Science, 2010, 327, 977.
+Bowman, D.M., Burssens, S., Pedersen, M.G., Johnston, C., Aerts, C., Buysschaert, B., Michielsen, M.,
+Tkachenko, A., Rogers, T.M., Edelmann, P.V.F., Ratnasingam, R.P., Sim´on-D´ıaz, S., Castro, N., Moravveji,
+E., Pope, B.J.S., White, T.R. and De Cat, P., Low-frequency gravity waves in blue supergiants revealed by
+high-precision space photometry. Nature Astronomy, 2019, 3, 760–765.
+Braithwaite, J., A diﬀerential rotation driven dynamo in a stably stratiﬁed star. A&A, 2006, 449, 451–460.
+Brun, A.S., Strugarek, A., Noraz, Q., Perri, B., Varela, J., Augustson, K., Charbonneau, P. and Toomre, J.,
+Powering stellar magnetism: energy transfers in cyclic dynamos of Sun-like stars. The Astrophysical Journal,
+2022, 926, 21.
+Cantiello, M., Mankovich, C., Bildsten, L., Christensen-Dalsgaard, J. and Paxton, B., Angular Momentum
+Transport within Evolved Low-mass Stars. ApJ, 2014, 788, 93.
+Cattaneo, F. and Hughes, D.W., Nonlinear saturation of the turbulent α eﬀect. Physical Review E, 1996, 54,
+R4532.
+Cattaneo, F., Hughes, D.W. and Kim, E.j., Suppression of Chaos in a Simpliﬁed Nonlinear Dynamo Model.
+Phys. Rev. Lett., 1996, 76, 2057–2060.
+Charbonnel, C. and Talon, S., Inﬂuence of gravity waves on the internal rotation and Li abundance of solar-type
+stars. Science, 2005, 309, 2189–2191.
+Couston, L.A., Lecoanet, D., Favier, B. and Le Bars, M., Dynamics of mixed convective–stably-stratiﬁed ﬂuids.
+Physical Review Fluids, 2017, 2, 094804.
+Couston, L.A., Lecoanet, D., Favier, B. and Le Bars, M., Order Out of Chaos: Slowly Reversing Mean Flows
+Emerge from Turbulently Generated Internal Waves. Phys. Rev. Lett., 2018, 120, 244505.
+Daniel, F., Petitdemange, L. and Gissinger, C., Subcritical transition to turbulence triggered by a magnetic
+dynamo. Phys. Rev. Fluids, 2023, 8, 123701.
+Daniel, F. and Lecoanet, D., A self-consistent numerical model of internal wave-induced mean ﬂow oscillation
+in polar geometry. in prep, 2025.
+David, C.S., Lecoanet, D. and Garaud, P., Conversion and Damping of Non-axisymmetric Internal Gravity
+Waves in Magnetized Stellar Cores. arXiv preprint arXiv:2510.14026, 2025.
+Deheuvels, S., Li, G., Ballot, J. and Ligni`eres, F., Strong magnetic ﬁelds detected in the cores of 11 red giant
+stars using gravity-mode period spacings. A&A, 2023, 670, L16.
+Dhang, P., Bendre, A., Sharma, P. and Subramanian, K., Characterizing the dynamo in a radiatively ineﬃcient
+accretion ﬂow. Monthly Notices of the Royal Astronomical Society, 2020, 494, 4854–4866.
+Domingo, V., Fleck, B. and Poland, A.I., The SOHO Mission: an Overview. Sol. Phys., 1995, 162, 1–37.
+Donati, J.F., Lehmann, L.T., Cristofari, P.I., Fouqu´e, P., Moutou, C., Charpentier, P., Ould-Elhkim, M.,
+Carmona, A., Delfosse, X., Artigau, E., Alencar, S.H.P., Cadieux, C., Arnold, L., Petit, P., Morin, J.,
+Forveille, T., Cloutier, R., Doyon, R., H´ebrard, G. and SLS Collaboration, Magnetic ﬁelds and rotation
+periods of M dwarfs from SPIRou spectra. MNRAS, 2023, 525, 2015–2039.
+Dormy, E., Cardin, P. and Jault, D., MHD ﬂow in a slightly diﬀerentially rotating spherical shell, with con-
+ducting inner core, in a dipolar magnetic ﬁeld. Earth Planet. Sci. Lett., 1998, 160, 15–30.
+Eckhardt, B., Grossmann, S. and Lohse, D., Torque scaling in turbulent Taylor–Couette ﬂow between inde-
+pendently rotating cylinders. Journal of Fluid Mechanics, 2007, 581, 221–250.
+Eggenberger, P., Deheuvels, S., Miglio, A., Ekstr¨om, S., Georgy, C., Meynet, G., Lagarde, N., Salmon, S.,
+Buldgen, G., Montalb´an, J., Spada, F. and Ballot, J., Asteroseismology of evolved stars to constrain the
+internal transport of angular momentum. I. Eﬃciency of transport during the subgiant phase. A&A, 2019,
+621, A66.
+Eggenberger, P., Moyano, F.D. and den Hartogh, J.W., Rotation in stellar interiors: General formulation and
+an asteroseismic-calibrated transport by the Tayler instability. A&A, 2022, 664, L16.
+Fuller, J., Cantiello, M., Stello, D., Garcia, R.A. and Bildsten, L., Asteroseismology can reveal strong internal
+magnetic ﬁelds in red giant stars. Science, 2015, 350, 423–426.
+Fuller, J., Lecoanet, D., Cantiello, M. and Brown, B., Angular momentum transport via internal gravity waves
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+26
+REFERENCES
+in evolving stars. The Astrophysical Journal, 2014, 796, 17.
+Fuller, J., Piro, A.L. and Jermyn, A.S., Slowing the spins of stellar cores. MNRAS, 2019, 485, 3661–3680.
+Gage, K. and Reid, W., The stability of thermally stratiﬁed plane Poiseuille ﬂow. Journal of Fluid Mechanics,
+1968, 33, 21–32.
+Garc´ıa, R.A., Turck-Chi`eze, S., Jim´enez-Reyes, S.J., Ballot, J., Pall´e, P.L., Eﬀ-Darwich, A., Mathur, S. and
+Provost, J., Tracking Solar Gravity Modes: The Dynamics of the Solar Core. Science, 2007, 316, 1591.
+Gissinger, C., Ji, H. and Goodman, J., Instabilities in magnetized spherical Couette ﬂow. Physical Review E,
+2011, 84, 026308.
+Goossens, M., Biront, D. and Tayler, R., Additional results for unstable stratiﬁed toroidal magnetic ﬁelds in
+stars. Astrophysics and Space Science, 1981, 75, 521–526.
+Guervilly, C. and Cardin, P., Numerical simulations of dynamos generated in spherical Couette ﬂows. Geo-
+physical and Astrophysical Fluid Dynamics, 2010, 104, 221–248.
+Hollerbach, R., Junk, M. and Egbers, C., Non-axisymmetric instabilities in basic state spherical Couette ﬂow.
+Fluid Dynamics Research, 2006, 38, 257–273.
+Jouve, L., Brun, A.S., Arlt, R., Brandenburg, A., Dikpati, M., Bonanno, A., K¨apyl¨a, P.J., Moss, D., Rempel,
+M., Gilman, P., Korpi, M.J. and Kosovichev, A.G., A solar mean ﬁeld dynamo benchmark. Astronomy and
+Astrophysics, 2008, 483, 949–960.
+Kim, E.j. and MacGregor, K.B., Gravity Wave-driven Flows in the Solar Tachocline. ApJ, 2001, 556, L117–
+L120.
+Kim, E.j. and MacGregor, K.B., Gravity Wave-driven Flows in the Solar Tachocline. II. Stationary Flows. ApJ,
+2003, 588, 645–654.
+Kirillov, O.N., Stefani, F. and Fukumoto, Y., Local instabilities in magnetized rotational ﬂows: a short-
+wavelength approach. Journal of Fluid Mechanics, 2014, 760, 591–633.
+Knobloch, E., Tobias, S. and Weiss, N., Modulation and symmetry changes in stellar dynamos. Monthly Notices
+of the Royal Astronomical Society, 1998, 297, 1123–1138.
+Krause, F. and R¨adler, K., Mean-ﬁeld magnetohydrodynamics and dynamo theory, 1980 (Oxford: Pergamon
+Press).
+Kumar, P., Talon, S. and Zahn, J.P., Angular Momentum Redistribution by Waves in the Sun. ApJ, 1999a,
+520, 859–870.
+Kumar, P., Talon, S. and Zahn, J.P., Angular Momentum Redistribution by Waves in the Sun. ApJ, 1999b,
+520, 859–870.
+L´eard, P., Lecoanet, D. and Le Bars, M., Multimodal Excitation to Model the Quasibiennial Oscillation. Phys.
+Rev. Lett., 2020, 125, 234501.
+L´eard, P., Margaillan, L., Raymond, T., Rouby, M. and Le Bars, M., Large-scale ﬂow driven by turbulently
+generated internal gravity waves. Physical Review Fluids, 2021, 6, 084801.
+Lecoanet, D., Cantiello, M., Quataert, E., Couston, L.A., Burns, K.J., Pope, B.J.S., Jermyn, A.S., Favier, B.
+and Le Bars, M., Low-frequency Variability in Massive Stars: Core Generation or Surface Phenomenon?.
+ApJ, 2019, 886, L15.
+Lecoanet, D. and Quataert, E., Internal gravity wave excitation by turbulent convection. Monthly Notices of
+the Royal Astronomical Society, 2013, 430, 2363–2376.
+Lecoanet, D., Vasil, G.M., Fuller, J., Cantiello, M. and Burns, K.J., Conversion of internal gravity waves into
+magnetic waves. Monthly Notices of the Royal Astronomical Society, 2017, 466, 2181–2193.
+Leovy, C.B., Friedson, A.J. and Orton, G.S., The quasiquadrennial oscillation of Jupiter’s equatorial strato-
+sphere. Nature, 1991, 354, 380–382.
+Li, G., Deheuvels, S., Ballot, J. and Ligni`eres, F., Magnetic ﬁelds of 30 to 100 kG in the cores of red giant
+stars. Nature, 2022, 610, 43–46.
+Li, G., Deheuvels, S., Li, T., Ballot, J. and Ligni`eres, F., Internal magnetic ﬁelds in 13 red giants detected by
+asteroseismology. A&A, 2023, 680, A26.
+Livermore, P., Hughes, D. and Tobias, S., Nonlinear generation of large-scale magnetic ﬁelds in forced spherical
+shell dynamos. Physics of Fluids, 2010, 22.
+L´eard, P., Lecoanet, D. and Bars, M.L., Multimodal Excitation to Model the Quasibiennial Oscillation. Physical
+Review Letters, 2020, 125.
+Ma, L. and Fuller, J., Angular momentum transport in massive stars and natal neutron star rotation rates.
+Monthly Notices of the Royal Astronomical Society, 2019, 488, 4338–4355.
+MacGregor, K.B. and Rogers, T., Reﬂection and ducting of gravity waves inside the Sun. Solar Physics, 2011,
+270, 417–436.
+Maeder, A. and Meynet, G., Stellar evolution with rotation and magnetic ﬁelds. I. The relative importance of
+rotational and magnetic eﬀects. A&A, 2003a, 411, 543–552.
+Maeder, A. and Meynet, G., Stellar evolution with rotation and magnetic ﬁelds. I. The relative importance of
+rotational and magnetic eﬀects. A&A, 2003b, 411, 543–552.
+Maeder, A. and Meynet, G., Stellar evolution with rotation and magnetic ﬁelds. III. The interplay of circulation
+and dynamo. A&A, 2005, 440, 1041–1049.
+Maeder, A., Physics, Formation and Evolution of Rotating Stars, 2009 (Springer).
+Marques, J., Goupil, M., Lebreton, Y., Talon, S., Palacios, A., Belkacem, K., Ouazzani, R.M., Mosser, B.,
+Moya, A., Morel, P. et al., Seismic diagnostics for transport of angular momentum in stars-I. Rotational
+splittings from the pre-main sequence to the red-giant branch. Astronomy & Astrophysics, 2013, 549, A74.
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+REFERENCES
+27
+Mathis, S. and de Brye, N., Low-frequency internal waves in magnetized rotating stellar radiation zones-II.
+Angular momentum transport with a toroidal ﬁeld. Astronomy & Astrophysics, 2012, 540, A37.
+Meduri, D.G., Jouve, L. and Ligni`eres, F., Angular momentum and chemical transport by azimuthal magne-
+torotational instability in radiative stellar interiors. A&A, 2024, 683, A12.
+Miglio, A., Chiappini, C., Mosser, B., Davies, G.R., Freeman, K., Girardi, L., Jofr´e, P., Kawata, D., Rendle,
+B.M., Valentini, M., Casagrande, L., Chaplin, W.J., Gilmore, G., Hawkins, K., Holl, B., Appourchaux, T.,
+Belkacem, K., Bossini, D., Brogaard, K., Goupil, M.J., Montalb´an, J., Noels, A., Anders, F., Rodrigues, T.,
+Piotto, G., Pollacco, D., Rauer, H., Allende Prieto, C., Avelino, P.P., Babusiaux, C., Barban, C., Barbuy,
+B., Basu, S., Baudin, F., Benomar, O., Bienaym´e, O., Binney, J., Bland-Hawthorn, J., Bressan, A., Cacciari,
+C., Campante, T.L., Cassisi, S., Christensen-Dalsgaard, J., Combes, F., Creevey, O., Cunha, M.S., Jong,
+R.S., Laverny, P., Degl’Innocenti, S., Deheuvels, S., Depagne, ´E., Ridder, J., Matteo, P.D., Di Mauro, M.P.,
+Dupret, M.A., Eggenberger, P., Elsworth, Y., Famaey, B., Feltzing, S., Garc´ıa, R.A., Gerhard, O., Gibson,
+B.K., Gizon, L., Haywood, M., Handberg, R., Heiter, U., Hekker, S., Huber, D., Ibata, R., Katz, D., Kawaler,
+S.D., Kjeldsen, H., Kurtz, D.W., Lagarde, N., Lebreton, Y., Lund, M.N., Majewski, S.R., Marigo, P., Martig,
+M., Mathur, S., Minchev, I., Morel, T., Ortolani, S., Pinsonneault, M.H., Plez, B., Moroni, P.G.P., Pricopi,
+D., Recio-Blanco, A., Reyl´e, C., Robin, A., Roxburgh, I.W., Salaris, M., Santiago, B.X., Schiavon, R.,
+Serenelli, A., Sharma, S., Aguirre, V.S., Soubiran, C., Steinmetz, M., Stello, D., Strassmeier, K.G., Ventura,
+P., Ventura, R., Walton, N.A. and Worley, C.C., PLATO as it is : A legacy mission for Galactic archaeology.
+Astronomische Nachrichten, 2017, 338, 644–661.
+Moﬀatt, H.K., Magnetic ﬁeld generation in electrically conducting ﬂuids, 1978 (Cambridge: Cambridge Univer-
+sity Press).
+Mosser, B., Goupil, M.J., Belkacem, K., Marques, J.P., Beck, P.G., Bloemen, S., De Ridder, J., Barban, C.,
+Deheuvels, S., Elsworth, Y., Hekker, S., Kallinger, T., Ouazzani, R.M., Pinsonneault, M., Samadi, R., Stello,
+D., Garc´ıa, R.A., Klaus, T.C., Li, J., Mathur, S. and Morris, R.L., Spin down of the core rotation in red
+giants. A&A, 2012, 548, A10.
+Ouazzani, R.-M., Marques, J. P., Goupil, M.-J., Christophe, S., Antoci, V., Salmon, S. J. A. J. and Ballot, J.,
+γ Doradus stars as a test of angular momentum transport models. A&A, 2019, 626, A121.
+Petitdemange, L., Dormy, E. and Balbus, S., Axisymmetric and non-axisymmetric magnetostrophic MRI
+modes. Physics of the Earth and Planetary Interiors, 2013, 223, 21–31.
+Petitdemange, L., Marcotte, F., Gissinger, C. and Daniel, F., Tayler–Spruit dynamo simulations for the mod-
+eling of radiative stellar layers. A&A, 2024, 681, A75.
+Petitdemange, L., Marcotte, F. and Gissinger, C., Spin-down by dynamo action in simulated radiative stellar
+layers. Science, 2023, 379, 300–303.
+Pin¸con, C., Belkacem, K. and Goupil, M.J., Generation of internal gravity waves by penetrative convection.
+A&A, 2016, 588, A122.
+Pin¸con, C., Belkacem, K., Goupil, M.J. and Marques, J.P., Can plume-induced internal gravity waves regulate
+the core rotation of subgiant stars?. A&A, 2017, 605, A31.
+Pin¸con, C., Belkacem, K. and Goupil, M., Generation of internal gravity waves by penetrative convection.
+Astronomy & Astrophysics, 2016, 588, A122.
+Pitts, E. and Tayler, R., The adiabatic stability of stars containing magnetic ﬁelds–VI. The inﬂuence of rotation.
+Monthly Notices of the Royal Astronomical Society, 1985, 216, 139–154.
+Plumb, R. and McEwan, A., The instability of a forced standing wave in a viscous stratiﬁed ﬂuid: A laboratory
+analogue of the quasi-biennial oscillation. Journal of the atmospheric sciences, 1978, 35, 1827–1839.
+Press, W.H., Radiative and other eﬀects from internal waves in solar and stellar interiors.. ApJ, 1981, 245,
+286–303.
+Proctor, M., 10.1 Scales for solar magnetic ﬁelds. Stellar Astrophysical Fluid Dynamics, 2003, p. 143.
+Racine, E., Charbonneau, P., Ghizaru, M., Bouchat, A. and Smolarkiewicz, P., On the mode of dynamo action
+in a global large-eddy simulation of solar convection. Astrophysical Journal, 2011, 735.
+Renaud, A., On wave-mean ﬂow interactions in stratiﬁed ﬂuid. Ph.D. Thesis, Universit´e de Lyon, 2018.
+Renaud, A., Nadeau, L.P. and Venaille, A., Periodicity Disruption of a Model Quasibiennial Oscillation of
+Equatorial Winds. Physical Review Letters, 2019a, 122.
+Renaud, A., Nadeau, L.P. and Venaille, A., Periodicity disruption of a model quasibiennial oscillation of equa-
+torial winds. Physical review letters, 2019b, 122, 214504.
+Renaud, A. and Venaille, A., On the Holton–Lindzen–Plumb model for mean ﬂow reversals in stratiﬁed ﬂuids.
+Quarterly Journal of the Royal Meteorological Society, 2020, 146, 2981–2997.
+Rogers, T.M. and Glatzmaier, G.A., Angular momentum transport by gravity waves in the solar interior. The
+Astrophysical Journal, 2006, 653, 756.
+Rogers, T.M., Glatzmaier, G.A. and Jones, C., Numerical simulations of penetration and overshoot in the sun.
+The Astrophysical Journal, 2006, 653, 765.
+Rogers, T., On the diﬀerential rotation of massive main-sequence stars. The Astrophysical Journal Letters,
+2015, 815, L30.
+Rogers, T. and MacGregor, K., On the interaction of internal gravity waves with a magnetic ﬁeld–I. Artiﬁcial
+wave forcing. Monthly Notices of the Royal Astronomical Society, 2010, 401, 191–196.
+Rogers, T. and MacGregor, K., On the interaction of internal gravity waves with a magnetic ﬁeld–II. Convective
+forcing. Monthly Notices of the Royal Astronomical Society, 2011, 410, 946–962.
+R¨udiger, G., Gellert, M., Spada, F. and Tereshin, I., The angular momentum transport by unstable toroidal
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+28
+REFERENCES
+magnetic ﬁelds. A&A, 2015, 573, A80.
+Rui, N.Z. and Fuller, J., Gravity waves in strong magnetic ﬁelds. Monthly Notices of the Royal Astronomical
+Society, 2023, 523, 582–602.
+Schaeﬀer, N., Eﬃcient spherical harmonic transforms aimed at pseudospectral numerical simulations. Geo-
+chemistry, Geophysics, Geosystems, 2013, 14, 751–758.
+Schatzman, E., Do Not Forget Gravity Waves. Sol. Phys., 1996, 169, 245–252.
+Schrinner, M., Petitdemange, L. and Dormy, E., Dipole Collapse and Dynamo Waves in Global Direct Numerical
+Simulations. ApJ, 2012, 752, 121.
+Schrinner, M., R¨adler, K.H., Schmitt, D., Rheinhardt, M. and Christensen, U.R., Mean-ﬁeld concept and direct
+numerical simulations of rotating magnetoconvection and the geodynamo. Geophys. Astrophys. Fluid Dyn.,
+2007, 101, 81–116.
+Schumacher, J. and Sreenivasan, K.R., Colloquium: Unusual dynamics of convection in the Sun. Rev. Mod.
+Phys., 2020, 92, 041001.
+Semin, B., Facchini, G., P´etr´elis, F. and Fauve, S., Generation of a mean ﬂow by an internal wave. Physics of
+Fluids, 2016, 28, 096601.
+Semin, B., Garroum, N., P´etr´elis, F. and Fauve, S., Nonlinear saturation of the large scale ﬂow in a laboratory
+model of the quasibiennial oscillation. Physical Review Letters, 2018, 121.
+Simard, C., Charbonneau, P. and Dub´e, C., Characterisation of the turbulent electromotive force and its
+magnetically-mediated quenching in a global EULAG-MHD simulation of solar convection. Advances in
+Space Research, 2016, 58, 1522–1537 Solar Dynamo Frontiers.
+Skoutnev, V.A. and Beloborodov, A.M., Tayler Instability Revisited. The Astrophysical Journal, 2024, 974,
+290.
+Spruit, H.C., Diﬀerential rotation and magnetic ﬁelds in stellar interiors. A&A, 1999, 349, 189–202.
+Spruit, H.C., Dynamo action by diﬀerential rotation in a stably stratiﬁed stellar interior. A&A, 2002, 381,
+923–932.
+Talon, S. and Charbonnel, C., Hydrodynamical stellar models including rotation, internal gravity waves, and
+atomic diﬀusion. I. Formalism and tests on Pop I dwarfs. A&A, 2005, 440, 981–994.
+Talon, S. and Charbonnel, C., Angular momentum transport by internal gravity waves-I-Pop I main sequence
+stars. Astronomy & Astrophysics, 2003, 405, 1025–1032.
+Talon, S., Kumar, P. and Zahn, J.P., Angular Momentum Extraction by Gravity Waves in the Sun. ApJ, 2002,
+574, L175–L178.
+Tayler, R.J., The adiabatic stability of stars containing magnetic ﬁelds-I.Toroidal ﬁelds. MNRAS, 1973, 161,
+365.
+Thompson, M.J., Toomre, J., Anderson, E.R., Antia, H.M., Berthomieu, G., Burtonclay, D., Chitre, S.M.,
+Christensen-Dalsgaard, J., Corbard, T., De Rosa, M., Genovese, C.R., Gough, D.O., Haber, D.A., Harvey,
+J.W., Hill, F., Howe, R., Korzennik, S.G., Kosovichev, A.G., Leibacher, J.W., Pijpers, F.P., Provost, J.,
+Rhodes, E. J., J., Schou, J., Sekii, T., Stark, P.B. and Wilson, P.R., Diﬀerential Rotation and Dynamics of
+the Solar Interior. Science, 1996, 272, 1300–1305.
+Tobias, S., Proctor, M. and Knobloch, E., Convective and absolute instabilities of ﬂuid ﬂows in ﬁnite geometry.
+Physica D: Nonlinear Phenomena, 1998, 113, 43–72.
+Wicht, J., Flow instabilities in the wide-gap spherical Couette system. Journal of Fluid Mechanics, 2014, 738,
+184–221.
+Yoden, S. and Holton, J., A New Look at Equatorial Quasi-Biennial Oscillation Models.. Journal of the atmo-
+spheric sciences, 1988, 45, 2703–2717.
+Zahn, J.P., Circulation and turbulence in rotating stars. A&A, 1992, 265, 115–132.
+Zahn, J.P., Brun, A. and Mathis, S., On magnetic instabilities and dynamo action in stellar radiation zones.
+A&A, 2007, 474, 145–154.
+Zahn, J.P., Talon, S. and Matias, J., Angular momentum transport by internal waves in the solar interior..
+A&A, 1997, 322, 320–328.
+Appendix A: Singular Value Decomposition (SVD)
+Based on a time series approach, Racine et al. (2011), Simard et al. (2016), Dhang et al.
+(2020) bypass the a priori lack of equations in Eq. (11) - 3 equations for 9 aij unknown - by
+constructing the following matrix system:
+Y(r, θ) = A(r, θ)X(r, θ) + ˆ
+N(r, θ),
+(A.1)
+where Y ∈MN,3, A ∈MN,3, ˆ
+N ∈MN,3 and X ∈M3,3 is the unknown. N is the number of
+steps of the system they consider, once the latter has reached a stationary state, where they
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+REFERENCES
+29
+assume X is constant. More precisely, Y, A and X read, dropping the X:
+Y =
+
+
+Ert1 Eθt1 Eφt1
+..
+..
+..
+ErtN EθtN EφtN
+
+,
+A =
+
+
+Brt1 Bθt1 Bφt1
+..
+..
+..
+BrtN BθtN BφtN
+
+,
+X =
+
+
+arr arθ arφ
+aθr aθθ aθφ
+aφr aφθ aφφ
+
+.
+Each line i of Eq. (A.1) represents the state of the system at time ti. ˆ
+N is the numerical noise
+related to the expansion in Eq. (11). Eq. (A.1) is now over-determined, and an estimate of
+the coeﬃcients of X is found by minimising:
+χ2
+i (r, θ) = 1
+N
+N
+X
+n=1
+"
+(yi (r, θ, tn) −Axi (r, θ, tn))⊤
+σi
+#2
+,
+(A.2)
+where yi and xi represents the ith column of Y and X respectively. σi is the variance associated
+with the ith column of the noise matrix ˆ
+N. To seek Eq. (A.2), the unique Singular Value
+Decomposition (SVD) of A is used:
+A = UwVT ,
+(A.3)
+where U ∈MN,3, V ∈M3,N and w ∈M3,3. U and V are orthonormal, while w is diagonal.
+The solution (i.e best ﬁt) of Eq. (A.2) ˆxi can then be expressed as:
+ˆxi = Vw−1UT yi.
+(A.4)
+The variance associated to each element of ˆxi reads:
+Var
+ [ˆxj]i
+
+=
+X
+l
+Vil
+wll
+2
+σ2
+j ,
+(A.5)
+where σj is calculated from the SVD ﬁt as:
+σ2
+j = 1
+N (yj −Aˆxj)T (yj −Aˆxj) .
+(A.6)
+We compare this approach to the test-ﬁeld method in ﬁgure A1.
+Appendix B: Azimuthally-averaged angular momentum equation
+To move from the 3D system to the 1D one, we start from the azimuthal component of the
+Navier-Stokes equation Eq. (1) with dimension, multiply it by r sin θ and average over the
+azimuthal direction, X = 1
+2π
+Z 2π
+0
+Xdφ. We follow the same idea as Eckhardt et al. (2007) in
+cylindrical coordinates. The result reads:
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+30
+REFERENCES
+1.0
+0.8
+0.5
+0.2
+0.0
+0.2
+0.5
+0.8
+1.0
+×101
+Figure A1.
+αφφ obtained with the SVD approach explained here for a run reported in
+Schrinner et al. (2012) (model 4, see their ﬁgure 9). The SVD technique compares quite well
+to the test-ﬁeld method as we retrieve the large scale component of αφφ and its antisymmetric
+nature with respect to the equatorial plane. Close to the latter, the method did not converge
+probably due to a too little number of data ﬁles which the SVD relies on.
+∂
+∂tvφr sin θ + vrr sin θ ∂
+∂rvφ + vrvφ sin θ
++vθ sin θ ∂
+∂θvφ + vθvφ cos θ = −2Ωor sin θ (cos θvθ + sin θvr)
++VArr sin θ ∂
+∂rVAφ + VArVAφ sin θ + VAθ sin θ ∂
+∂θVAφ
++VAθVAφ cos θ + ν
+ 
+sin θ
+r
+∂
+∂r
+
+r2 ∂
+∂rvφ
+
++ 1
+r
+∂
+∂θ
+
+sin θ ∂
+∂θvφ
+
+−
+vφ
+r sin θ
+
+,
+(B.1)
+where each derivative with respect to φ has disappeared over the azimuthal average (for in-
+stance the pressure term). We noted VAj = Bj/√ρµ for j = r, θ, φ. We will in the following
+make use of the continuity equation Eq. (2) which we will explicitly write in spherical coordi-
+nates:
+1
+r2
+∂
+∂r(r2vr) +
+1
+r sin θ
+∂
+∂θ(sin θvθ) +
+1
+r sin θ
+∂
+∂φvφ = 0.
+(B.2)
+Focusing ﬁrst on the inertial term on the left hand side of Eq. (B.1), we’re going to rewrite
+the two terms involving vθvφ:
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+REFERENCES
+31
+vθ sin θ ∂
+∂θvφ + vθvφ cos θ
+= ∂
+∂θ (vφvθ sin θ) −vφ
+∂
+∂θ (vθ sin θ) + vθvφ cos θ,
+= ∂
+∂θ (vφvθ sin θ) + vφ
+sin θ
+r
+∂
+∂r(r2vr) + ∂
+∂φvφ
+
++ vθvφ cos θ,
+(B.3)
+where the continuity equation Eq. (B.2) has been used. The term vφ
+∂
+∂φvφ = ∂
+∂φ
+v2
+φ
+2 will give
+0 once averaged. Finally, the total inertial contribution reads:
+vrr sin θ ∂
+∂rvφ + vrvφ sin θ + vφ
+sin θ
+r
+∂
+∂r(r2vr) + ∂
+∂θ (vφvθ sin θ) + vθvφ cos θ
+= 1
+r2
+∂
+∂r
+ vrvφ sin θr3
++ ∂
+∂θ (vφvθ sin θ) + vθvφ cos θ.
+(B.4)
+The contribution arising from the Lorentz force has the same nature and reads:
+VArr sin θ ∂
+∂rVAφ + VArVAφ sin θ + VAθ sin θ ∂
+∂θVAφ + VAθVAφ cos θ
+= 1
+r2
+∂
+∂r
+ VArVAφ sin θr3
++ ∂
+∂θ
+ VAφVAθ sin θ
+
++ VAθVAφ cos θ.
+The Coriolis term simply reads:
+−2Ωor sin θ (cos θvθ + sin θvr) = −2Ωor sin θ (cos θvθ + sin θvr) ,
+while the viscous terms becomes:
+ν
+sin θ
+r
+∂
+∂r
+
+r2 ∂
+∂rvφ
+
++ 1
+r
+∂
+∂θ
+
+sin θ ∂
+∂θvφ
+
+−
+vφ
+r sin θ
+
+.
+(B.5)
+Before collecting every term, we’re going to make the following assumptions:
+• We assume that the latitudinal ﬂuxes coming from the Reynolds and Maxwell stresses
+vφvθ and VAφVAθ respectively can be neglected compared to the radial ones vφvr and
+VAφVAr. This can be justiﬁed by saying that due to stable stratiﬁcation, one expects the
+ﬂow or the ﬁeld spatial structures to be much more elongated in the latitudinal than in
+the radial direction and hence the transport more important in the latter than in the
+former case.
+• As discussed in section 2, we neglect the average of the meridional circulation vr and vθ
+with respect to the zonal ﬂow vφ.
+• We make use of the local box approximation d ≪ro which here translates in r∂/∂r ≫1.
+This holds if we set our local box not too close from the pole as the last term in Eq. (B.5)
+would diverge there.
+These assumptions enable us to eventually put Eq. (B.1) in the following form (dividing by
+r sin θ) if we only take into account radial variations:
+∂
+∂tvφ = −∂
+∂r
+ vrvφ −VArVAφ
+
++ ν ∂2
+∂r2 vφ,
+(B.6)
+
+February 3, 2026
+Geophysical and Astrophysical Fluid Dynamics
+paper
+32
+REFERENCES
+which is the equation solved for V := vφ in our 1d toy model.

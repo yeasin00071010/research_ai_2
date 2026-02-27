@@ -1,0 +1,841 @@
+Dark Matter Experimental Overview ∗
+Andrzej M. Szelc
+Laboratori Nazionali del Gran Sasso, 67010 Assergi LAquila, Italy
+and
+The H. Niewodnicza´nski Institute of Nuclear Physics PAN Radzikowskiego 152,
+Krakow, Poland
+Dark Matter is one of the most intriguing riddles of modern astro-
+physics. The Standard Cosmological Model implies that only 4.5% of the
+mass-energy of the Universe is baryonic matter and the remaining 95% is
+unknown.
+Of this remainder, 22% is expected to be Dark Matter - an
+entity that behaves like ordinary matter gravitationally but has not been
+yet observed in particle physics experiments and is not foreseen by the
+Standard Particle Model. It is expected that Dark Matter can be found in
+halos surrounding galaxies, the Milky Way among them, and it is hypoth-
+esized that it exists in the form of massive, weakly interacting particles i.e.
+WIMPs. A large experimental eﬀort is being conducted to discover these
+elusive particles either directly, in underground laboratories, or indirectly,
+using experiments which search for decay or annihilation products of such
+particles in the night sky. This document aims to give a review of the status
+and recent results of selected Dark Matter searches.
+PACS numbers:
+95.35.+d 98.35.Gi
+1. Introduction
+During the last two decades cosmology has seen an immense develop-
+ment. Some even say that it is only recently that it has become a science.
+However, there is still a certain paradox in the fact that we can measure
+cosmological parameters with an accuracy of few percent [1] and yet we
+do not exactly know what constitutes 95% of the mass-energy of the Uni-
+verse. The Standard Cosmological Model [2], which describes our idea of
+∗Presented at the Cracow Epiphany Conference on Physics in Underground Labora-
+tories and Its Connection with LHC, Cracow, Poland, January 5 - 8, 2010.
+(1)
+arXiv:1010.3918v1  [astro-ph.IM]  19 Oct 2010
+
+2
+szelc˙epiphany
+printed on August 1, 2021
+how the Universe is constructed, is also called the Concordance Model since
+it is a result of many very diverse astrophysical and cosmological observa-
+tions and measurements, such as the observations of the Cosmic Microwave
+Background [3], the Supernovae type Ia [4] and the Large Scale Structure
+of the Universe [5] to name only a few. This model states that not more
+than 4.6% of the mass-energy of the Universe can be baryonic matter [6].
+This limit is a result of the measurements of the abundances of light nuclei
+in the Universe [7], which all converge on a value of the relic blackbody
+photon density parameter η which can be converted using the theory of nu-
+cleosynthesis into the total quantity of baryons in the Universe. The result
+is that ordinary matter cannot constitute more than 5% of the so called crit-
+ical density ρc. On the other hand, observations of the Cosmic Microwave
+Background, speciﬁcally the position of the ﬁrst peak in the CMB power
+spectrum [1], lead to the conclusion that the Universe has a ﬂat geometry
+which requires that the total mass-energy in the Universe be very close or
+equal to ρc. This means that in our mass-energy budget we are missing
+about 95% of the ρc or, in other words, roughly 20 times more than the
+matter we know and understand. Out of the missing mass-energy 73% is
+assumed to be Dark Energy, a substance which leads to the acceleration of
+the expansion of the Universe, discovered when observing the SuperNovae
+type 1A and their emission spectra [4]. The remaining 22% is ascribed to
+Dark Matter - an entity that interacts gravitationally like ordinary matter,
+but cannot be baryonic matter. Since Dark Matter probably does not con-
+sist of something that is known to us, its discovery will obviously lead to
+new physics and hopefully to a rapid development of our knowledge of the
+Universe and particle physics.
+1.1. Astronomical Evidence for Dark Matter
+Currently the success of the Concordance Model in describing our Uni-
+verse is viewed as the strongest proof of the existence of Dark Matter. How-
+ever, the idea that there is more in the Universe than we can account for
+has been present in astrophysics for the larger part of the former century.
+Already in the 1930s Fritz Zwicky noticed that the dynamics of the Coma
+Cluster suggests that there is more matter present in the system than one
+would expect from luminous matter [8].
+Another important observation
+suggesting a surplus of matter were the measurements of the galactic rota-
+tion curves [9] which exhibited a behavior incompatible with the hypothesis
+that the gravitational mass in galaxies is present in the galactic disk. On
+the contrary, the shape of the rotation curves suggested that the larger part
+of the mass in galaxies is distributed in a spherical halo. It is expected that
+the Milky Way should be no exception. Quite possibly, the most spectacu-
+
+szelc˙epiphany
+printed on August 1, 2021
+3
+lar evidence for the existence of Dark Matter is the observation of colliding
+galaxy clusters named the Bullet Cluster [10]. The combination of optical
+and x-ray imaging as well as weak gravitational lensing led to the constata-
+tion that the main part of the cluster mass is weakly interacting contrary to
+the ionized hydrogen gas known to be the largest baryonic mass component
+in clusters, thus suggesting that the mass of galaxy clusters is a result of
+the presence of non-baryonic Dark Matter.
+1.2. Dark Matter Candidates
+Currently, the most popular candidate for Dark Matter is the so called
+WIMP (Weakly Interacting Massive Particles). Its seductivity lies in the
+fact that the expansions of the particle standard model predict a particle
+that could play the role of the WIMP. For example in Supersymmetry the
+Lightest Supersymmetric Particle (LSP) and for Kaluza-Klein extra dimen-
+sion theories the Lightest Kaluza-Klein Particle (LKP). The standard theo-
+retical WIMP candidate is the SuperSymmetric Neutralino particle, however
+there are many other possibilities both in SuperSymmetry and outside of it.
+Some of these other viable theoretical candidates are discussed with more
+detail in the corresponding theory review talk [11]. Another enticing prop-
+erty of the WIMP scenario is the idea that if we assume that the WIMP is a
+thermal relic of the Big Bang and assume it has very reasonable properties
+- a mass of ∼100GeV/c2 and an interaction cross-section close to that of
+the weak interactions - the abundance of these relics would be very close to
+the current abundance of Dark Matter [12]. This is sometimes called the
+WIMP miracle.
+Apart from the WIMP scenario, another DM candidate has good the-
+oretical motivation, namely the solution of the strong CP problem.
+To
+theoretically explain the fact that CP violation is not observed in strong
+interactions, even though there is no principle that would forbid it, an extra
+scalar ﬁeld is introduced which corresponds to a particle dubbed the axion.
+For a range of parameters the axions could solve the Dark Matter riddle,
+however since they are not thermal relics they are expected to have a mass
+that is much smaller than that expected in the WIMP scenario, in the range
+between 106 to 3·102 eV/c2 [13].
+Recently the hypothesis that Dark Matter can interact inelastically [14]
+has been gaining some support in the community, however it will not be
+discussed here in detail due to lack of space.
+1.3. Plan
+In this paper we will try to outline the current experimental situation in
+Dark Matter detection both in the indirect and direct search experiments.
+
+4
+szelc˙epiphany
+printed on August 1, 2021
+The aim is to give a broad idea of the progress of the ﬁeld, rather than an
+in-depth detailed, technical description of each experiment. Even so, due
+to the limited space it is not possible to represent all that is happening in
+this very interesting ﬁeld and so some omissions had to be made. To begin,
+the current situation will be brieﬂy signalled, followed by the most recent
+results of the indirect detection experiments. Next a presentation of the
+experimental techniques in direct detection together with sample experi-
+ments will be reported. Experiments searching for the diurnal modulation
+and axions will be mentioned very brieﬂy, followed by the prospects for the
+nearest future.
+2. Dark Matter Detection
+Dark Matter detection is a diﬃcult and challenging task.
+It can be
+approached in a variety of ways, which can be described by looking at Fig.
+1 from diﬀerent angles. The standard, left to right mode, describes the idea
+behind indirect detection, where we assume that the Dark Matter particles
+annihilate and produce known standard model particles. Apart from this,
+indirect detection experiments may be able to register decays of heavy Dark
+Matter particles if they would be unstable. Fig. 1 is of course a general idea
+and the devil lies in the details. First of all, the known particles must be
+extracted from an enormous background of cosmic ray particles arriving at
+the solar neighborhood from the galactic center and other directions, and
+determining this background is in itself a very challenging task. Even if some
+surplus particles are observed one must remember that the energy spectrum
+of the particles observed by us may have been somehow transformed during
+its voyage towards the Earth (for a more detailed discussion see [11] ), so
+it is again diﬃcult to draw deﬁnite conclusions about the models that may
+have caused the observed energy surplus. On the other hand, it does give a
+rather large margin in which theoretical models can dwell.
+Looking at Fig. 1 from right to left represents the idea of collider ex-
+periments, where we try to collide and annihilate known particles in order
+to obtain new, unknown, ones. It is quite probable that if new particles
+are indeed found in the accelerator experiments they will most probably be
+likely candidates for Dark Matter or at least lead toward a particle model in
+which Dark Matter candidates should be present. However, whether thess
+particles are really Dark Matter is a question that will have to be conﬁrmed
+separately, probably by direct detection experiments. Another problem is
+that an actual WIMP candidate will be hard to ﬁnd in the LHC, since its
+signature will most likely be that of missing energy. The topic of DM in
+accelerators is covered more thouroughly in [15].
+Lastly, Fig.1 can describe direct detection experiments if viewed from
+
+szelc˙epiphany
+printed on August 1, 2021
+5
+Fig. 1. A diagram showing the principles of Dark Matter detection. “DM” signiﬁes
+a Dark Matter particle and “SM” a known, Standard Model, one. Description in
+the text.
+bottom to top. In this case the experiments look for an interaction where
+the WIMP scatters oﬀof a detector nucleus transferring some of its kinetic
+energy. This recoil energy of the detector atom is what can be registered
+in the detector. However, there are many challenges connected to this task,
+since it is expected that these energies will be very small and the interactions
+very rare. So, to extract these interactions from background present in a
+detector will be a diﬃcult task.
+2.1. Current Situation
+The last two years in Dark Matter searches have been what one can
+call interesting times. Experimental results have surfaced, which as of yet
+cannot provide deﬁnitive proof of the existence of Dark Matter, yet give, in
+the opinion of the author, a tantalizing sensation that something may be
+just around the corner. What is more, these results are not easily reconciled
+theoretically, thus creating a large stir in the theoretical community with
+literally hundreds of papers on the subject being published on the arxiv.org
+preprint archive.
+The big commotion began with the announcement of a positron sur-
+plus by the PAMELA satellite observatory in August 2008 [16]. This was
+shortly followed by the publication of the observation of an excess of e−by
+the ATIC balloon borne observatory in November 2008 [17]. In May 2009
+the situation became a bit more complicated when the FERMI-LAT obser-
+vatory did see an overabundance of e++e−[18], however this excess was not
+in agreement with the ATIC observation. Apart from that, FERMI-LAT
+
+6
+szelc˙epiphany
+printed on August 1, 2021
+did not conﬁrm the γ ray overabundance seen with the EGRET detector
+[19], which was considered a possible indirect Dark Matter signal before the
+PAMELA result.
+Last but not least, on December 17th 2009 CDMS II announced their
+analysis of their total data sample in which they observed two WIMP can-
+didate events, with an expected background of one [20]. This was however
+not enough to claim discovery. One should also not forget the DAMA and
+DAMA-LIBRA result which is present on the market for almost a decade
+now[21] and which is a claim of the observation of Dark Matter using the
+so-called annual modulation eﬀect.
+All in all, it would seem that there is more and more experimental
+evidence hinting at a discovery, even if none of the observations is yet able to
+pinpoint the Dark Matter particle. However, the experimental hints that we
+do have do not agree very well in the scope of our theoretical expectations.
+So there is still a lot of eﬀort to be done in both the experimental and
+theoretical ﬁelds.
+3. Indirect Detection
+As mentioned before, the indirect detection experiments try to focus on
+detecting the residues of decays or annihilations of Dark Matter particles.
+These can include antimatter and ordinary particles coming from annihi-
+lation into particle-antiparticle pairs (including neutrinos) or γ-radiation
+coming from decays and annihilations. The signals should most likely by
+observed from regions where a larger density of Dark Matter particles is
+expected, which could increase the chance of an annihilation event - this
+could be the Earth and the Sun for neutrino observations and the center
+of the galaxy for other particles. In this work we will concentrate on the
+experiments looking at the galactic center, since this is where most of the
+recent results come from.
+3.1. PAMELA
+The PAMELA experiment is a satellite observatory equipped with a
+Time Of Flight detector, a calorimeter, a neutron detector and a spectro-
+meter. It is set to observe charged particles in the cosmic rays as well as from
+the Sun. In their data run the detector observed an excess of e+/(e++e−)
+[16] with respect to the particles expected from recognized sources inside
+our galaxy [22], see Fig. 2 (upper left). This surplus is inconsistent with a
+standard WIMP scenario, since an overabundance in e+ should be accompa-
+nied by an excess in antiprotons and this was not observed [24]. This caused
+a large stir in the scientiﬁc community, exempliﬁed by the fact that at the
+time of this talk, the PAMELA article has been cited more than 400 times.
+
+szelc˙epiphany
+printed on August 1, 2021
+7
+The discrepancy between positron and anti-protons gave rise to a family of
+leptophilic Dark Matter and other scenarios, but it is also compatible with
+the e+/(e++e−) surplus being generated by standard galactic sources.
+Fig. 2. The recent results of the indirect detection experiments. Upper left, the
+PAMELA e+/(e++e−) overabundance [16], upper right is the ATIC spectrum with
+the e−surplus [17], lower left the comparison of the EGRET γ overabundance with
+the FERMI-LAT results [23] and lower right the FERMI-LAT e+ + e−spectrum
+[18].
+3.2. ATIC
+The ATIC collaboration has operated balloon borne experiments in the
+Antarctic and has published their measurements of the e−spectrum not
+long after PAMELA. Similarly, they observed a surplus of e−compared
+with expectations, which exhibited a peculiar structure in the region be-
+tween 300 and 700 GeV [17], see Fig. 2 (upper right). After the publication
+another run was included into the analysis and the preliminary results seem
+to conﬁrm the obtained result [25]. Again, the ATIC spectrum would sug-
+gest a rather massive Dark Matter particle, rather hard to reconcile with
+the standard WIMP model.
+
+8
+szelc˙epiphany
+printed on August 1, 2021
+3.3. FERMI-LAT
+The main scope of the FERMI Large Area Telescope (LAT) was to create
+the γ map of our sky. It was launched June 2008. One of the objectives, was
+to test the observations of the EGRET satellite, which observed a surplus
+of γ rays compatible with the WIMP scenario [19]. FERMI-LAT was able
+to acquire a much larger statistic and did not conﬁrm the EGRET excess,
+see Fig. 2 (bottom left).
+The FERMI-LAT detector was also used to look at charged particles,
+however since it was constructed to look at photons it is not able to discern
+electrons from positrons. Nevertheless, an overabundance of e+ + e−was
+registered see Fig. 2 (bottom right). However, the FERMI-LAT result is
+not compatible with the ATIC observations.
+3.4. Nearest Future
+Even though the indirect detection experiments have recently provided
+very interesting results and several detectors seem to see something above
+the predicted background, they are far from being conclusive. First of all
+their results are not fully consistent amongst themselves i.e. FERMI and
+EGRET, FERMI and ATIC. They are also diﬃcult to reconcile with the
+standard WIMP scenario Dark Matter. This has caused an enormous rise
+in Dark Matter model building. There is still a chance, that all these ob-
+servations could be explained by standard astrophysical phenomena, like
+pulsars or such. Deﬁnitely, more data is needed - fortunately FERMI and
+PAMELA are still taking data. In the meantime, the PLANCK Microwave
+Background observatory has also arrived in orbit, and the AMS detector
+should be launched in the summer of 2010.
+4. Direct Detection
+The direct detection experiments focus on detecting the WIMPs which
+should be present in the solar neighborhood as a result of the presence of the
+galactic halo surrounding the Milky Way. It is generally assumed that the
+WIMPs in the halo behave according to the Standard Halo Model, which
+states that the Dark Matter particles behave like a gas with a Maxwell-
+Boltzmann velocity distribution [26]. If this is the case, then the bulk ve-
+locity of the WIMPs with respect to the galaxy rest frame would be equal to
+zero. However, due to the gravitational pull of the center of the galaxy, the
+galactic disk and the solar system with it rotate around the galactic center.
+The velocity of this movement for the Sun is about 220 km/s. Another ef-
+fect is that of the annual voyage of the Earth around the Sun, with a speed
+of 48 km/s which should be added to the solar system speed. Together,
+
+szelc˙epiphany
+printed on August 1, 2021
+9
+these speeds become the eﬀective speed of the WIMP wind with respect
+to a detector on Earth. WIMPs interacting in a detector (Fig. 3 left) will
+have a kinetic energy which will be the result of this speed. The resulting
+recoil energy transfers should be of the order of 10-100 keV, where more
+events are expected at low energies as can be seen in Fig. 3 right, where
+a recoil spectrum for a WIMP of 60GeV/c2 mass in argon is shown. From
+this dependence it can be seen that the lower the energy threshold the more
+events a detector can see. Apart from this, one should remember that the
+expected WIMP event rates are very small, with the current experimental
+limits it is expected to see less than 0.01 evt/kg/day in a detector. So, in
+order to operate a Direct Dark Matter search experiment the requirements
+are a large mass, a low energy threshold (implying an excellent control of
+the detector background) and, ﬁnally, patience.
+Tmax ≈ 2 MAc2β2
+Recoil
+WIMP
+WIMP
+Target Atom
+(mass MA)
+β ≈ 10-3
+Fig. 3.
+Left, a diagram showing the idea of a WIMP interaction in a detector.
+Right, the expected event rate per kg per second per keV in argon for a WIMP of
+the mass of 60 GeV/c2 and standard halo parameters.
+The background rejection is usually divided into discriminating the more
+abundant background coming from β and γ interactions and that from neu-
+trons which in principle are much more dangerous since they can mimic a
+WIMP signal.
+4.1. Electron and Gamma Backgrounds
+It is expected that a WIMP interacting with a detector atom should in-
+teract principally with the nucleus transferring its kinetic energy and causing
+the detector atom to recoil. This is caused by the fact, that it has no electric
+charge (otherwise it would have been already detected) which would allow
+it to interact with the electron shell. This leads to expected diﬀerences of
+these interactions from those of minimum ionizing particles, which allows
+the suppression the β and γ (electron-like) background using clever detec-
+tion techniques. Most suppression techniques in some way are based on the
+
+10
+szelc˙epiphany
+printed on August 1, 2021
+diﬀerence in ionization density between electron-like background events and
+recoil-like events caused by the interaction of a WIMP or neutron with a de-
+tector nucleus. If one is able to measure the total energy and the ionization
+(or scintillation, which is complementary) of a given interaction it is possible
+to deduce if the interaction was caused by γ/β background type, or one of
+the recoil-like interesting events. In order to use these background rejection
+techniques usually, but not always, the interaction needs to be registered in
+more than one out of the scintillation, ionization and heat (a result of the
+of phonons in a crystal lattice) channels. The break down of some experi-
+ments based on their chosen data acquisition methods can be seen in Fig.
+4, where the experiments found between two interaction channels acquire
+both of them. Currently the most rapidly developing groups of detectors
+are the cryogenic crystal detectors i.e. (CDMS, CRESST, Edelweiss) and
+liquid noble gas detectors (i.e. XENON, WArP, CLEAN, ArDM).
+Fig. 4. The three main interaction channels of Dark Matter and a selection of the
+experiments that use them in their search for Dark Matter. Experiments found
+halfway between the interaction channels use both of these channels.
+4.2. Neutron Background
+Neutron interactions are a much more dangerous background for Dark
+Matter experiments since, as said before, they can mimic the WIMP in-
+teractions. This means that the above mentioned discrimination methods
+cannot be used to reject neutron events. This is because, the neutrons, like
+WIMPs, have no electric charge and so should interact only with the nuclei
+of detector atoms. There is a diﬀerence however and this is of the interaction
+
+szelc˙epiphany
+printed on August 1, 2021
+11
+cross-section - the neutrons are much more likely to interact than WIMPs.
+And if one expects a WIMP to interact rarely in the detector, a neutron
+will interact almost always, and what is more, for a large enough detector
+it should interact more than once. This gives another strong reason to scale
+up the detector masses. Another possibility is of course trying to determine
+the expected neutron rate in the detector by shielding and measuring the de-
+tector components and surroundings for the expected neutron ﬂux (usually
+coming from uranium and thorium daughters’ interactions) and by having
+under control the muon ﬂux, which can also cause neutron interactions in
+the detector. A large eﬀort is being pursued to construct future detectors
+from ultra low background materials to avoid spurious neutron events as
+much as possible.
+4.3. Dark Matter Experimental Signatures
+Apart from rejecting all known interactions and looking for what re-
+mains, there is another way to approach the direct detection challenge and
+that is to search for speciﬁc experimental signatures which we expect that
+Dark Matter should present. There are two such signatures that are well
+known and searched for experimentally, namely the annual and diurnal mod-
+ulations. The annual modulation is a result of the yearly movement of the
+Earth around the Sun. The speed of the Earth can either augment or de-
+crease (June or December, respectively) the eﬀective speed of the detector
+versus the halo rest frame, hence changing the expected number of events
+in the detector. In eﬀect, one should observe a sinusoidal behaviour with a
+period of 1 year and a peak in June. As of now the experiments searching
+for this eﬀect are usually crystal scintillator detectors with a large mass like
+DAMA-LIBRA, which will be discussed later.
+The diurnal eﬀect results from the rotation of the Earth around its axis.
+Due to this movement and the tilt of the Earth with respect to the galactic
+plane the direction of the eﬀective speed of the WIMP wind changes by 90
+degrees [28], as in Fig. 5. This is an eﬀect that should be extremely hard
+to imitate by background events, however to detect it a detector capable of
+measuring particle tracks is needed and this is a very diﬃcult experimental
+challenge given the expected low energy of WIMP interactions. Neverthe-
+less, such an experimental eﬀort is on the way and low pressure gas TPCs
+are being tested and operated by various collaborations.
+4.4. Cryogenic Crystal Detectors
+4.4.1. CDMS II Result
+The CDMS II (Cryogenic Dark Matter Search) experiment was located
+in the SOUDAN underground laboratory and has been operating there since
+
+12
+szelc˙epiphany
+printed on August 1, 2021
+Fig. 5. The diurnal modulation detection principle [27].
+June 2006. It consisted of 30 crystal detectors totalling a mass of 4.75 kg
+of Ge and 1.1 kg of Si kept at temperatures lower than 50mK. This allowed
+to read out both charge and phonons, as heat, which results in very good
+background suppression. A timing parameter is added to the discrimination
+based on the charge/heat ratio to exclude events close to the surface of the
+detectors, where the standard discrimination method can malfunction. The
+details can be seen in Fig. 6.
+Fig. 6. Left, the calibration data from the CDMS II experiment - the upper band
+are the bulk electron recoils, the lower band are neutron recoils and the black
+squares are electron surface events removed with the phonon timing cut. Right,
+the result of the CDMS II data run, two events are observed in the nuclear recoil
+band [29].
+The recent result of CDMS II, which announced their analysis of the
+total data sample on December 17th 2009 has surely been the most antici-
+pated and discussed in the last month of the year. Just before the CDMS II
+talks a lot of excitement was spreading in the community, because of gossip
+that CDMS II may have seen Dark Matter. At the end of the day, this was
+not conﬁrmed, however, for the ﬁrst time the CDMS collaboration has seen
+Dark Matter candidate events.
+
+szelc˙epiphany
+printed on August 1, 2021
+13
+The analysis was based on an exposure of 612 raw kg-days corresponding
+to 194.1 kg-d WIMP equiv. @ 60 GeV/c2 WIMP mass (due to ﬁducial cuts)
+in the 10 -100 keV recoil energy range. Two events were observed, while
+the expected background was 0.8 ± 0.1(stat) ± 0.2(syst) [20]. Both of the
+events could raise some doubts and since there is a 23% probability that
+both events could be caused by background a Dark Matter detection claim
+could not have been made. However it may be considered as another sign, in
+the opinion of the author, that Dark Matter may be just around the corner.
+4.4.2. Other Cryogenic Detectors
+CDMS is not the only cryogenic detector using the heat readout tech-
+nique. Other noteworthy eﬀorts are EDELWEISS [30] based in the under-
+ground laboratory of Modane and CRESST based at Gran Sasso Laboratory
+[31]. EDELWEISS is an experiment analogous to CDMS, in that it uses ger-
+manium and charge is read out in parallel with heat. CRESST on the other
+hand uses CaWO4 crystals as the detector medium and register scintillation
+together with phonon vibrations of the crystal lattice. Both experiments
+have recently published experimental Dark Matter search results, however
+their exposure is as of yet smaller than that of CDMS (EDELWEISS: 144
+kg days [30], CRESST: 42 kg days. [31]).
+4.5. Scintillation Detectors
+4.5.1. DAMA and DAMA-LIBRA
+The DAMA experiment and its successor DAMA-LIBRA is currently
+the experiment with the largest experimental exposure totaling 0.82 ton
+years. It is placed in the underground laboratory in Gran Sasso, Italy. The
+detection technique is based on registering scintillation pulses from NaI(Tl)
+crystals (100 kg for the DAMA phase and 250 kg for the DAMA-LIBRA
+phase) specially constructed to achieve low internal background and shielded
+from outside radioactive sources. The idea behind DAMA is to search for
+the annual modulation eﬀect looking at the total number of interactions
+registered in the detector throughout the year. In fact, DAMA has made
+the claim of discovery of Dark Matter based on their observation of the
+annual modulation ﬁrst with the DAMA detector [21] and then conﬁrmation
+with the DAMA-LIBRA apparatus[32]. The total modulation is compatible
+with a period of one year peaking in June, as can be seen in Fig. 7. The
+DAMA result has been known since the year 2000, however since then no
+experiment has been able to conﬁrm the DAMA result 1. What is more,
+1 Two months after this talk, a preprint published by the CoGeNT collaboration sug-
+gests that they have observed an excess of events in th energy region close to that of
+DAMA [33]. This result is being tested by the collaboration.
+
+14
+szelc˙epiphany
+printed on August 1, 2021
+most experiments seem to exclude the DAMA claim for the most standard
+WIMP and halo models.
+Fig. 7.
+The annual modulation eﬀect observed by the DAMA detector and its
+successor DAMA-LIBRA [32].
+4.5.2. Testing DAMA
+It has to be said that the DAMA result has not been as of yet thouroughly
+tested by an analogous crystal scintillator experiment. Some attempts were
+made, for instance NAIAD [34] ran from 2000 to 2003 and used pulse shape
+discrimination in a NaI detector. It acquired 44.9 kg years of exposure, but
+was unable to exclude the DAMA region [34]. The KIMS detector - located
+in Korea (Yangyang) is taking data with 12 CsI detectors (total 104.4 kg)
+and has so far acquired 3409 kg-days of exposure. Their observations are up
+to now consistent with a null result [35]. Another group, the ANAIS collab-
+oration, will try to repeat the DAMA measurement with specially prepared
+NaI crystals. At the time of the talk, the ﬁrst 9.7 kg module was being
+tested at the Canfranc underground laboratory. The collaboration is plan-
+ning to operate a total of ∼150 kg of NaI and look for the annual modulation
+signal [36]. Another experimental eﬀort has been recently announced by the
+Princeton group [37], which has begun an R&D program on development
+of NaI crystals radioclean from 40K, a radioactive contamination present
+in sodium which emits radiation exactly around 2-4 keV where DAMA has
+seen their signal. Inclusion of a 4π liquid scintillator veto would reduce 40K
+by many orders of magnitude therefore eliminating one of the last serious
+
+szelc˙epiphany
+printed on August 1, 2021
+15
+doubts concerning the DAMA result.
+4.6. COUPP - the Renaissance of the Bubble Chamber
+The COUPP experiment is a rather new idea that has been proposed
+only a few years ago, yet it has already been able to provide signiﬁcant
+physics results. It is based on the concept of the bubble chamber which
+has been used in many successful experiments in the last century. What
+makes it very interesting from the point of Dark Matter detection is that
+the bubble nucleation depends on the dE/dx energy deposition which is low
+for minimum ionizing particles and high for recoil-like events. Running at
+low pressure it is possible to ﬁne tune the chamber in such a way that only
+recoil-like events create bubbles in the chamber, hence suppressing the elec-
+tron/gamma background. It is also possible to use diﬀerent liquids as the
+target medium, which gives the possibility to cross-check possible system-
+atics and explore diﬀerent eﬀects like the dependence of the interactions on
+the spin of the detector atoms.
+The event readout is performed by means of cameras which observe the
+target volume and register emerging bubbles. Neutrons, as in most experi-
+ments, can be excluded by observing multiple interactions in the detector.
+COUPP has published the results of a test run with a 1.5 kg chamber [38],
+which already was one of the most competitive spin-dependent exclusion
+plots.
+4.7. Liquid Noble Gas Detectors
+In recent years liquid noble gasses detectors have become more and more
+popular as a Dark Matter search medium. The reasons are mainly their rel-
+ative ease of operation and their relatively low price which together allow
+for an easier and cheaper construction of heavier detectors and last but
+not least their intrinsic scintillation properties which allow very good back-
+ground discrimination.
+Liquid noble gas detectors are operated in either double or single phase.
+An example of a double phase detector can be seen in Fig. 8. The de-
+tection method is based on registering the primary scintillation pulses (S1)
+coming from the light emitted just after the interaction in the liquid phase
+and the secondary pulses (S2), i.e. scintillation light emitted by ionization
+electrons, which are ﬁrst drifted up in an electric ﬁeld and then acceler-
+ated in the gaseous phase. This technique provides a very strong rejection
+power due to the fact that the scintillation to ionization ratio in noble liq-
+uids again depends on the dE/dx of the incident particle [40]. Therefore the
+discrimination between γ/β particles and those interacting with the nucleus
+i.e. WIMP and neutrons can be conducted by comparing their S2/S1 ratio
+
+16
+szelc˙epiphany
+printed on August 1, 2021
+Fig. 8. The detection principle in a two-phase liquid noble gas detector, based on
+the WArP experiment [39].
+(Xe, Ar, Ne), see Fig.9. Another method which is possible to use in liquid
+noble gases is the S1 pulse shape discrimination technique which utilizes
+the fact that their scintillation light is emitted via the dimerization process.
+Usually there are two diﬀerent scintillating molecular states, of which the
+relative density depends again on the dE/dx of the incident particles [42].
+This causes a diﬀerence in the shape of the primary scintillation signal as in
+Fig.9. This eﬀect can be practically used only in argon and neon, because
+in xenon the decay times of the molecules are too close together.
+The combination of the above mentioned methods allows for the dis-
+crimination of the more abundant γ/β background, which is especially im-
+portant in argon, because it is dominated by the background coming from
+the cosmogenic isotope of 39Ar [43]. To operate in a Dark Matter search
+the background suppression must be good enough to exclude these events.
+Another solution is to use isotopically depleted argon (centrifuges or under-
+ground reservoirs [44]). Neutrons require a veto detector or a large enough
+proper detector.
+Single phase detectors do not use the charge readout in the gaseous
+phase and therefore must depend on self-shielding which is best in Xe de-
+tectors (∼3 g/cm3 density) or pulse shape discrimination. Most projected
+single-phase detectors use a 4π detector coverage which allows for event
+localization and therefore detector ﬁducialization.
+
+szelc˙epiphany
+printed on August 1, 2021
+17
+Fig. 9. Background discrimination in liquid noble gases using the example of liquid
+argon. Upper plots show the S2 and S1 pulses for an electron-like (upper left) and
+recoil-like(upper right) events. Bottom plots show a close up of the primary pulses
+for the respective events. Note the fast rise of the recoil-like event (bottom right)
+[41].
+4.7.1. XENON
+The XENON Experiment is being operated at the Gran Sasso labo-
+ratory. The collaboration uses the two-phase technique with xenon as the
+target medium. The ﬁrst detector, XENON 10, published DM search results
+in 2008 [45] and this result continues to be one of the leading experimental
+limits. 10 events were observed, with 6.8 expected from γ leakage. At the
+time of the presentation, the next phase, XENON100 was in commissioning
+at LNGS. Currently it is taking data, and with the 50 kg ﬁducial volume it
+should have reached CDMS II exposure after only weeks of data taking.
+4.7.2. WArP
+The WArP collaboration is operating a 100l detector in the Gran Sasso
+laboratory, together with a small 2.3 liter prototype detector. The collabo-
+ration uses the double phase technique and is the ﬁrst experiment to publish
+results of a Dark Matter search with liquid argon [46]. The main, 100l de-
+tector has been commissioned at LNGS in May 2009. Due to problems with
+the high voltage cable, the detector was unable to run in double phase, and
+so it was opened in August. During the operation of the chamber in single
+phase the DAQ and reconstruction algorithms were tested. Subsequently,
+the new HV system was tested and the detector should begin operation in
+the spring of 2010 [47].
+
+18
+szelc˙epiphany
+printed on August 1, 2021
+4.7.3. DEAP/CLEAN
+The DEAP/CLEAN collaboration is planning to operate single phase
+argon and neon detectors, using only the pulse shape discrimination capa-
+bilities of these detectors in the underground laboratory in SNOlab [48].
+The MiniCLEAN detector with 150 kg of Fiducial mass is planned to be
+commissioned at SNOLAB in the middle of 2010. In 2011 the DEAP-3600
+detector with a ﬁducial mass of 1t is planned to be commissioned. At the
+time of the talk it was still in design phase [49].
+4.7.4. ArDM
+ArDm is a 1 ton double phase argon detector.
+However, the charge
+will be collected directly using LEM (Large Electron Multiplier) detec-
+tors instead of using PMTs to register secondary scintillation. The ArDM
+chamber was already operated at ground level with half of the PMTs. A
+light yield of 0.5 phe/keV was obtained, consistent with the expectations of
+1phe/keV with all PMTs. The possible locations of the detector are SUN-
+LAB (Poland), Canfranc (Spain) and Slanic (Romania). The detector is
+described more thoroughly in [50].
+4.8. Directional Detectors
+The searches for diurnal modulation eﬀects are being conducted using
+low pressure gas TPCs. Some projects include DRIFT [51], DMTPC [52].
+A review of such experiments can be found in [53].
+4.9. Axion Searches
+There is also an ongoing eﬀort to detect axions as a source of Dark
+Matter. Examples are the CAST [54] and ADMX [55] experiments.
+4.10. Current Experimental Status
+The current experimental situation is shown in Fig. 10 where the ex-
+clusion plots for the leading experiments are presented. These plots show
+the WIMP mass - interaction cross-section parameter range disallowed by
+null results of the direct Dark Matter searches. The predictions of Super-
+Symmetric models are also plotted. It can be seen that especially in the
+spin-independent case Fig. 10 top, the experimental results of CDMS II,
+XENON 10 and ZEPLIN III are already on the edge of the predicted region
+and what is more the DAMA result is almost completely ruled in out in
+all cases for the standard WIMP and halo scenario. In the spin-dependent
+case, Fig. 10 bottom left and bootom right for proton and neutron coupling
+respectively the results are still quite far from the theoretical predictions.
+
+szelc˙epiphany
+printed on August 1, 2021
+19
+However, also in this case the DAMA preferred region is on the verge of
+being excluded.
+Fig. 10.
+The exclusion plots in spin-independent case (top), in descending or-
+der: for WArP (crosses), CRESST (dashed), EDELWEISS (dashed dots), ZEPLIN
+(crosses), XENON 10 (line), and CDMS II (dots) below are the predictions of Su-
+perSymmetry, the area above is the region preferred by the DAMA result. Bottom
+plots show the spin-dependent cases for coupling with protons (left) for ZEPLIN III
+(circles), EDELWEISS (dashed), CDMS II (line), XENON 10 (crosses), COUPP
+(dots), PICASSO (points) and neutrons (right) EDELWEISS (dashed), ZEPLIN
+III (circles), CDMS II (line), XENON 10 (crosses) both show also the DAMA
+preferred region. [56]
+
+20
+szelc˙epiphany
+printed on August 1, 2021
+4.11. What the (Nearest) Future Holds
+According to the predictions of the experimental collaborations 2010
+should be a very interesting year in Dark Matter detection. Tab. 1 presents
+the lowest sensitivities that are expected to be reached in 2010. One should
+underline that these are the maximum sensitivity values possible to obtain
+only for the optimal WIMP mass for a given detector - for other masses the
+sensitivity would not be as good.
+If one is to believe these declarations it would mean that in the course
+of the year 2010 more than one detector should reach a maximum sensitiv-
+ity of 10−45 cm2 Spin Independent (SI) which would put the experimental
+results below the area most probable from the point of view of theoretical
+expectations. So it would seem that apart from experimental hints there is
+also a suggestion from theory that the WIMP should be discovered soon.
+Detector
+Mass
+max. sensitivity
+months run
+WArP
+144 kg LAr
+∼5· 10−45 cm2
+3 [57]
+XENON 100
+50 kg Xe (ﬁducial)
+∼2· 10−45 cm2
+7 [58]
+CDMS II
+15 kg Ge
+∼4· 10−45 cm2
+- [29]
+CLEAN
+150 kg LAr (ﬁducial)
+∼7· 10−46 cm2
+24 [49]
+LUX
+100 kg LXe (ﬁducial)
+∼7· 10−46 cm2
+10 [59]
+XMASS
+100 kg LXe (ﬁducial)
+∼3· 10−45 cm2
+- [60]
+COUPP
+60 kg Bubble Chamber
+∼5· 10−39 cm2 SD
+- [61]
+Table 1. The expected maximum sensitivities of the detectors expected to run in
+2010 along with the time needed to obtain it (if given). All predictions are for Spin
+Independent measurements except COUPP.
+5. Conclusion
+The ﬁeld of Dark Matter searches is a very diﬃcult but exciting ﬁeld of
+astrophysics. There is an enormous experimental eﬀort going on and one
+can hope that it will bear fruit in the nearest future, which could change
+our outlook both on astrophysics and particle physics.
+REFERENCES
+[1] D. Larson et al., Seven-Year Wilkinson Microwave Anisotropy Probe (WMAP)
+Observations: Power Spectra and WMAP-Derived Parameters, Submitted to
+Astrophys. J. Suppl. Series, [arXiv:1001.4635v1].
+[2] N. Bahcall, J.P. Ostriker, S. Perlmutter, P. J. Steinhardt, Science 284, 1481
+(1999), [arXiv:astro-ph/9906463v4].
+
+szelc˙epiphany
+printed on August 1, 2021
+21
+[3] E. Komatsu et al.,
+Seven-Year Wilkinson Microwave Anisotropy Probe
+(WMAP) Observations: Cosmological Interpretation, Submitted to Astrophys.
+J. Suppl. Series. [arXiv:1001.4538v2].
+[4] S. Perlmutter, et al., ApJ, 517, 565 (1999) A. G. Riess, et al., AJ, 116, 1009
+(1998), [arXiv:astro-ph/9805201],
+A. G. Riess et al., Astrophys. J., 659, 98 (2007).
+[5] M. Colless et al., Mon. Not. R. Astron. Soc. 328, 1039 (2001).
+D.G. York et al., Astron. J. 120, 1579 (2000).
+W. J. Percival et al., Astrophys.J. 657, 645 (2007).
+[6] G Steigman - Annu. Rev. Nucl. Part. Sci, 57, 463 (2007).
+[7] F. Iocco, G. Mangano, G. Miele, O. Pisanti, PD Serpico, Phys.Rept. 472, 1
+(2009), [arXiv:0809.0631].
+[8] F. Zwicky, Helv. Phys. Acta, 6, 110 (1933).
+[9] V. C. Rubin, W. K. Ford & N. Thonnard, Astrophys. J. 225, L107 (1978),
+V. C. Rubin, W. K. Ford & N. Thonnard, Astrophys. J. 238, 471 (1980).
+[10] D. Clowe, S. W. Randall, M. Markevitch, Nucl.Phys.Proc.Suppl. 173, 28
+(2007) [arXiv:astro-ph/0611496v1],
+D. Clowe, A.H. Gonzalez, & M. Markevitch, ApJ, 604, 596 (2004),
+Douglas
+Clowe
+et
+al.,
+Astrophys.J.,
+648,
+L109
+(2006),
+[arXiv:astro-
+ph/0608407v1].
+[11] Y. Mambrini, talk at this conference.
+[12] E. W. Kolb and M. S. Turner, The Early Universe, Redwood City, CA:
+Addison-Wesley, (1990).
+[13] L. J. Rosenberg and K. A. van Bibber, Phys. Rept. 325 , 1 (2000).
+[14] D. Smith, N. Weiner, Phys. Rev. D 64, 043502 (2001).
+[15] P. Bruckman de Renstrom, talk at this conference,
+P. Zalewski talk at this conference.
+[16] O. Adriani et al., Nature 458, 607 (2009), [arXiv:0810.4995v1].
+[17] J. Chang et al., Nature 456, 362 (2008).
+[18] A. A. Abdo, PRL 102,181101 (2009).
+[19] W. de Boer, C. Sander, V. Zhukov, A.V. Gladyshev, D.I. Kazakov As-
+tron.Astrophys. 444, 51 (2005), [arXiv:astro-ph/0508617v1].
+[20] The CDMS Collaboration:
+Z. Ahmed, et al, Science 327. 1619 (2010),
+[arXiv:0912.3592v1].
+[21] R. Bernabei et al., Phys. Lett. B480, 23 (2000).
+[22] ,A.W. Strong, I.V. Moskalenko & O. Reimer, Astrophys. J., 537, 763 (2000),
+[Erratum-ibid. 541, 1109], [arXiv:astro-ph/9811296].
+[23] A. A. Abdo, et al., Phys. Rev. Lett. 103, 251101 (2009), [arXiv:0912.0973].
+[24] O. Adriani et al., Phys. Rev. Lett. 102, 051101, (2009), [arXiv:0810.4994v1].
+[25] J. Isbert, ”Observations of High Energy Cosmic Ray Electrons by the ATIC
+Balloon Experiment“, talk at TANGO 09 workshop, Paris (2009).
+[26] K. Freese,J. Frieman, A. Gould, Phys. Rev. D37, 12, 3388 - 3405 (1988).
+
+22
+szelc˙epiphany
+printed on August 1, 2021
+[27] Image from the L. Baudis’s talk at LAUNCH 09, Heidelberg (2009).
+[28] David N. Spergel Phys. Rev. D 37, 1353 (1988).
+[29] J. Cooley, “New Results from the Final Runs of the CDMS II Experiment”,
+talk at SLAC, 17.12.2009
+[30] E. Armengaud et al., ”First results of the EDELWEISS-II WIMP search using
+Ge cryogenic detectors with interleaved electrodes“,Submitted to Phys Lett. B,
+[arXiv:0912.0805v1]
+[31] G. Angloher et al., Astroparticle Physics 31, 270 (2009), [arXiv:0809.1829v2
+].
+[32] R. Bernabei et al., Eur.Phys.J. C56, 333 (2008), [arXiv:0804.2741v1].
+[33] C.E. Aalseth et al., ”Results from a Search for Light-Mass Dark Matter with
+a P-type Point Contact Germanium Detector”, [ arXiv:1002.4703v2 ].
+[34] The UK Dark Matter Collaboration Phys.Lett. B616, 17 (2005), [arXiv:hep-
+ex/0504031v1].
+[35] H. S. Lee et al. KIMS Collaboration, Phys. Rev. Lett. 99, 091301 (2007).
+[36] J Amar et al., J. Phys.: Conf. Ser. 203, 012044 (2010).
+[37] C. Galbiati ”Future Direct Dark Matter Searches: An Outlook“ talk given at
+the WIN ’09 workshop, Perugia, Italy (2009).
+[38] E. Behnke et al.Science 319, 933 (2008).
+[39] image from L. Grandi, talk at CIPANP 06, Puerto Rico (2006).
+[40] T. Doke et. al. Nucl. Instr. and Meth. A, 269, 291 (1988).
+[41] image from N. Ferrari, talk at TAUP 05, Zaragoza,Spain (2005).
+[42] A. Hitachi et al. Phys. Rev. B 27, 5279 (1983), and references therein.
+[43] P. Bennetti et al., Nucl. Instr. and Meth. A, 574, 83 (2007).
+[44] D. Acosta-Kane et al., Nucl. Instr. and Meth. A 587, 46 (2008).
+[45] J. Angle et al., Phys. Rev. Lett. 100, 021303 (2008), [arXiv:0706.0039].
+[46] P. Benetti et al., Astropart.Phys. 28, 495 (2008), [arXiv:astro-ph/0701286v2].
+[47] R Acciarri et al., J. Phys.: Conf. Ser. 203, 012006 (2010).
+[48] J. Nikkel, talk at TAUP 09, Rome (2009).
+[49] F. Giuliani, ”Dark matter and solar neutrinos with DEAP/CLEAN“, talk at
+WIN ’09 Workshop, Perugia, Italy (2009).
+[50] M. Haranczyk, talk at this conference.
+[51] G.J. Alner, Nucl. Instr. and Meth. A, 555, 173 (2005).
+[52] i.e. D. Dujmic et al, J.Phys.Conf.Ser. 203, 012029 (2010).
+[53] S. Ahlen et al, Int.J.Mod.Phys. A25, 1 (2010).
+[54] CAST collaboration; S. Andriamonje et al., JCAP, 03, 032 (2010).
+[55] L. D. Duﬀy et al., Phys. Rev. D 74, 012006 (2006)
+[56] http://dendera.berkeley.edu/plotter/entryform.html
+[57] E. Segreto, “The WArP Experiment”, Talk at WIN ’09 Workshop, Perugia,
+Italy (2009).
+
+szelc˙epiphany
+printed on August 1, 2021
+23
+[58] A. Ferella, “Status of the XENON100 experiment for WIMP direct detection”,
+talk at EPS-HEP 2009, Krakow, Poland (2009).
+[59] D N McKinsey et al, J. Phys.: Conf. Ser. 203, 012026 (2010).
+[60] K. Martens, “ The XMASS Experiment at the Kamioka Observatory ”, talk
+at TAUP 09, Rome (2009).
+[61] A. Sonnenschein, “Status of COUPP”, talk at TAUP 09, Rome (2009).

@@ -1,0 +1,19 @@
+{
+  "paper_title": "Microwave power absorption to high energy electrons in the ECR ion thruster",
+  "one_line": "Investigation of microwave power absorption efficiency in a type of ion thruster used in Japanese asteroid explorers, with proposed methods and results showing good agreement.",
+  "problem": "To understand the microwave power absorption efficiency of the mu10 ECR ion thruster for performance measurement and improvement.",
+  "method": [
+    "Estimation based on chamber geometry and magnetic field characteristics",
+    "Measurement based on performance parameters",
+    "Measurement performed with Langmuir probes"
+  ],
+  "key_results": "Results from two experiments show good agreement with each other and with the theory, confirming the local electron behavior model and clarifying the physics behind previously observed performance variations.",
+  "limitations": "Not stated clearly",
+  "missing_info": [
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 68,
+  "kid_explanation": "This paper looks at a type of engine used in Japanese spacecraft. It explains three ways to measure how well this engine uses microwave power. The methods were tested and the results matched what was expected. However, it's not clear what the limitations of these methods are and there is no information about how to reproduce the experiments.",
+  "status": "llm"
+}

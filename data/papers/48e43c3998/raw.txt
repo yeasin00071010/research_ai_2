@@ -1,0 +1,1353 @@
+Propulsion Trades for a 2035–2040 Solar Gravitational Lens Mission
+Slava G. Turyshev
+Jet Propulsion Laboratory, California Institute of Technology,
+4800 Oak Grove Drive, Pasadena, CA 91109-0899, USA
+(Dated: February 5, 2026)
+The Solar Gravitational Lens (SGL) enables multipixel imaging and spatially resolved spectroscopy
+of a nearby terrestrial exoplanet from heliocentric distances z ≃650–900 AU, where solar power is
+negligible and transportation largely sets time-to-first-science. Reaching 650 AU in 20 yr implies a
+ballistic lower bound ¯vr ≃32.5 AU yr−1 ≃154 km s−1, motivating propulsion beyond chemical and
+gravity-assist-only options. We compare close-perihelion solar sailing, fission-powered nuclear electric
+propulsion (NEP), and Oberth-enabled hybrid injection using simple time-to-distance models that
+isolate the long outbound leg (i.e., excluding architecture-dependent inner-solar-system injection
+overhead). For solar sailing, rp = 0.05 AU requires σtot ≃4.9 g m−2 for v∞≃105 km s−1 and
+σtot ≃2.3 g m−2 for v∞≃155 km s−1, placing sub-20 yr sail-only access in an ultra-low-areal-density,
+deep-perihelion survivability regime. For NEP, a constant-power stage closure shows that a m0 = 20 t
+spacecraft with mpay = 800 kg and η = 0.7 reaches 650 AU in ∼27–33 yr for αtot = 10–20 kg kW−1
+e
+(typical optima Pe ≃0.18–0.30 MWe, thrust of a few newtons). NEP-only sub-20 yr transfers require
+extremely aggressive assumptions (αtot ≲3 kg kW−1
+e
+and very-high-Isp, long-life EP), whereas hybrid
+architectures become plausible for αtot ∼10–15 kg kW−1
+e
+if an injection stage supplies v0 ≳50–
+70 km s−1 prior to NEP cruise. We map these requirements to technology readiness and identify
+system-level demonstrations needed by the early 2030s for a credible 2035–2040 start.
+CONTENTS
+I. Introduction
+2
+II. Mission context and quantitative requirements
+3
+A. SGL focal region and practical operating range
+3
+B. Image-plane scale drives navigation and power, not propulsion
+3
+C. Outbound speed required for ≤30 yr and ≤20 yr access
+3
+D. Why chemical propulsion is insufficient for SGL access
+4
+III. Payload implications: telescope size and sunlight suppression
+5
+A. Internal coronagraph constraint and wavelength reach
+5
+B. External occulter (starshade) decouples wavelength reach from aperture
+5
+IV. Propulsion models used for engineering trades
+5
+A. Solar sail photonic-assist scaling
+5
+B. Constant-power NEP model
+6
+C. NTP impulsive and Oberth approximations
+6
+V. Solar sailing to the SGL
+7
+A. Performance requirements: σtotal versus rp
+7
+B. Non-solar electrical power is a first-order sail sizing driver
+7
+C. Thermal environment at deep perihelion
+8
+D. Solar sail realism for a 2035 start
+8
+VI. Nuclear electric propulsion (NEP) to the SGL
+9
+A. Why NEP is attractive for SGL even if it is not the fastest
+9
+B. Baseline NEP-only access: what is achievable with constant-power models?
+9
+C. NEP system-closure checks: thrust-to-mass, total impulse, high-voltage operation, and heat rejection
+11
+D. Can NEP reach the SGL in under 20 years? Requirements and the role of hybrid injection
+11
+E. NEP technology readiness and programmatic gates for a 2035–2040 SGL start
+13
+F. Propellant logistics and cost realism
+14
+VII. Nuclear thermal propulsion (NTP) and solar Oberth injection
+14
+arXiv:2602.04198v1  [astro-ph.EP]  4 Feb 2026
+
+2
+A. Energetic limitations of NTP as a standalone SGL solution
+14
+B. Oberth requirements and thermal/cryogenic realism
+14
+VIII. Technology readiness and roadmap for a 2035–2040 mission start
+15
+A. Technology readiness levels (TRL) as a discipline
+15
+B. TRL snapshot for SGL-relevant propulsion elements
+15
+C. Cost and programmatic considerations beyond TRL
+16
+D. Roadmap options consistent with a 2035–2040 start
+17
+IX. Conclusions
+17
+Acknowledgments
+18
+References
+18
+A. Analytic time-to-distance model for constant-power NEP
+19
+I.
+INTRODUCTION
+The Solar Gravitational Lens (SGL), formed by the Sun’s gravitational field, provides extreme gain and angular
+resolution that can enable direct multipixel imaging and spectroscopy of a nearby terrestrial exoplanet with meter-class
+telescopes [1–3]. Realistic mission concepts [4–6] place science operations along the SGL focal line at heliocentric
+distances z ≃650–900 AU, where the spacecraft must (i) maintain precise pointing near the solar limb, (ii) execute
+controlled lateral motion in the image plane for pixel-by-pixel sampling and image reconstruction, and (iii) sustain
+power and communications where solar flux is ∼4.2 × 105 to 8.1 × 105 times weaker than at 1 AU. At these distances,
+solar power is not an enabling resource for high-rate communications or precision control; radioisotope or fission power
+is required throughout the science phase.
+The SGL is scientifically compelling because it enables an observational regime that is otherwise far beyond credible
+near-term telescope or interferometer scaling: direct high-resolution imaging and spatially resolved spectroscopy of an
+Earth-like exoplanet at tens of parsecs. For non-SGL approaches as currently conceived, even a ∼10 × 10 surface map
+of an exo-Earth at 10 pc is not achievable on human timescales, with representative mapping times reaching ∼104–105
+years for a 10 m class telescope once realistic backgrounds and systematics are included [1]. By contrast, the SGL
+provides enormous on-axis amplification (∼1011) and extreme angular resolution (∼10−10 arcsec), collapsing per-pixel
+integration times from centuries to hours and making 104-pixel-class reconstructions feasible on mission-relevant
+timescales, enabling surface/atmosphere context, time variability (rotation, weather, seasons), and spatially localized
+interpretation of biosignature-relevant spectroscopy [1–3]. This motivates treating transportation to z ≳650–900 AU
+not as “deep space for its own sake,” but as access to a unique astrophysical instrument.
+For a 2035–2040 mission start, the dominant feasibility discriminator is outbound schedule to first science. The basic
+kinematic requirement is severe: reaching z = 650 AU in 20 yr implies ¯vr ≃154 km s−1 even for an idealized ballistic
+cruise, and powered trajectories require still higher terminal speeds because a substantial fraction of the transfer
+occurs during acceleration. This schedule pressure pushes propulsion into extreme parameter space and makes it
+essential to treat propulsion not as an isolated ∆v budget but as an integrated system closure problem: thrust-to-mass
+early in flight, propellant throughput and lifetime for multi-year low-thrust operation, thermal management (radiator
+deployability and micrometeoroid tolerance), and nuclear flight approval programmatics.
+Historically, SGL mission architecture studies emphasized close-perihelion solar sailing because it can produce high
+v∞with minimal propellant [5]. In parallel, NASA and DOE have renewed investments in space fission power and
+high-power electric propulsion for transport-class missions, motivating a fresh engineering assessment of whether
+nuclear electric propulsion (NEP) [7, 8] can (i) reduce SGL time of flight, (ii) increase deliverable payload mass and
+electrical power at the focal region, or (iii) serve as the operations-enabling power+propulsion backbone even if it is
+not the fastest transportation mode.
+This paper contributes three elements intended to make the propulsion trade reviewable and engineering-actionable:
+(i) a schedule-driven mapping from SGL operating range (650–900 AU) to required v∞and ¯vr; (ii) a consistent
+comparison of solar sailing, NEP, and NTP-assisted hybrid injection using a transparent time-to-distance metric; and
+(iii) an explicit NEP system-closure discussion that connects αtot, Isp, thruster lifetime/throughput, and heat rejection
+to what must be demonstrated by the early-to-mid 2030s for a credible 2035–2040 launch.
+Model scope is deliberately first-order and comparative. We use analytic or semi-analytic scalings to expose dominant
+dependencies and to avoid embedding hidden assumptions from black-box trajectory solvers. As a result, the reported
+times should be interpreted as optimistic lower bounds: realistic mission designs must include (a) inner-solar-system
+
+3
+injection time and targeting, (b) steering losses for low-thrust flight, and (c) operational margins for long-duration
+propulsion and power. These effects are architecture-dependent and are treated here as schedule margin to be added
+after the propulsion family is selected and a detailed trajectory is optimized.
+This paper is organized as follows. Section II translates SGL operating distance (650–900 AU) into kinematic
+requirements on v∞and time of flight.
+Section III summarizes payload-side drivers (telescope size, solar-light
+suppression, and the starshade option) that couple directly to delivered mass and power at the focal region. Section IV
+presents the propulsion models used for the trade, including the sail (σtot, rp) →v∞scaling and the constant-power
+NEP stage closure in terms of αtot, Isp, and propellant fraction. Section V evaluates close-perihelion solar sailing,
+emphasizing areal-density and thermal-survivability realism at the sail sizes implied by 25–35 yr and sub-20 yr access.
+Section VI evaluates NEP-only transfers and hybrid injection+ NEP architectures, and introduces system-closure
+checks (thrust-to-mass, total impulse, radiator area, and lifetime) needed for engineering credibility. Section VII
+assesses NTP primarily as an Oberth-capable injection enabler rather than as a standalone SGL solution. Section VIII
+synthesizes technology readiness, development gates, and programmatics for a 2035–2040 start. Section IX concludes
+with an architecture recommendation tied explicitly to achievable TRL and schedule risk.
+II.
+MISSION CONTEXT AND QUANTITATIVE REQUIREMENTS
+A.
+SGL focal region and practical operating range
+In the solar gravitational monopole approximation, the start of the SGL focal line, z0, for a ray with impact
+parameter b occurs at [9, 10]
+z0 ≃b2
+2rg
+,
+where
+rg ≡2GM⊙
+c2
+≃2.95 km.
+(1)
+For b ≈R⊙, z0 ≈548 AU, consistent with detailed SGL analyses and mission studies [5]. Practical observing with
+meter-class apertures and internal coronagraphs typically adopts z ≳650 AU to increase angular separation between the
+solar disk and the Einstein ring [2, 3]. Architectures using an external occulter and/or different stray-light assumptions
+may begin useful science closer to the start of the focal line (e.g., z ∼550–650 AU), but we retain 650 AU to 900 AU
+as a conservative, coronagraph-compatible baseline for this trade.
+B.
+Image-plane scale drives navigation and power, not propulsion
+For an exo-Earth observed through the SGL, the projected image in the SGL image plane spans kilometer scales for
+targets at ∼10–30 pc [2, 3]. A representative mission-architecture study reports pixel-step scales of order ∼10 m and
+lateral navigation accuracy requirements at the ∼0.1 m level for robust image reconstruction [5]. These requirements
+drive onboard power, autonomy, and propulsion for transverse control during operations, but do not materially change
+the outbound ∆v requirement, which is dominated by the heliocentric cruise distance.
+C.
+Outbound speed required for ≤30 yr and ≤20 yr access
+A useful first-order discriminator among propulsion options is the heliocentric hyperbolic excess speed v∞after
+leaving the inner solar system. Neglecting gravity losses and assuming a near-radial outbound leg, the ballistic TOF
+scales as
+T ≈
+z
+v∞
+,
+(2)
+with z in AU and v∞in AU/yr. Table I lists representative values; Fig. 1 shows the corresponding required mean
+radial speed for z = 650 and 900 AU.
+For example, a purely ballistic trajectory that cruises at 20 AU/yr requires 650/20 ≃32.5 years to reach 650 AU.
+Meeting a 20-year requirement to 650 AU demands ∼32.5 AU/yr mean radial speed, and powered trajectories take
+longer than 650 AU/v∞because a significant fraction of the distance is covered while the vehicle is still accelerating.
+A mission seeking first science return in ≲30 yr must therefore target v∞≳20 AU/yr ≃95 km s−1. A mission
+seeking arrival in ≲20 yr requires ¯vr ≃32.5 AU/yr ≃154 km s−1 even under idealized ballistic assumptions, and in
+practice requires still higher speed to accommodate inner-solar-system injection time.
+
+4
+TABLE I. Ballistic cruise time to the SGL operating region as a function of asymptotic heliocentric speed v∞. Times neglect
+gravity losses and assume a nearly radial outbound trajectory after departure.
+v∞(AU/yr) v∞(km s−1) T to 650 AU (yr) T to 900 AU (yr)
+10
+47.4
+65.0
+90.0
+12
+56.9
+54.2
+75.0
+15
+71.1
+43.3
+60.0
+20
+94.8
+32.5
+45.0
+25
+118.5
+26.0
+36.0
+10
+15
+20
+25
+30
+35
+40
+45
+50
+Time of ﬂight t (yr)
+10
+20
+30
+40
+50
+60
+70
+80
+90
+Required mean radial speed ¯vr (AU yr−1)
+z = 650 AU
+z = 900 AU
+0
+47
+95
+142
+190
+237
+284
+332
+379
+427
+474
+Equivalent speed (km s−1)
+FIG. 1. Required mean radial speed versus time-of-flight (TOF) for reaching z = 650 and 900 AU. The 20 yr requirement
+corresponds to ¯vr ≈32.5 AU/yr ≈154 km s−1 to 650 AU.
+Definition of time-of-flight (TOF) used in this paper:
+Unless stated otherwise, the reported times to reach z = 650 AU
+refer to the start of the long outbound heliocentric leg (i.e., after the architecture-dependent inner-solar-system injection
+sequence that establishes the initial hyperbolic excess speed v0, see Figure 1). For close-perihelion sail or Oberth-enabled
+cases, additional elapsed time is required for targeting, solar approach, and perihelion operations; for NEP-only cases,
+additional elapsed time is required for launch/escape and for establishing the start-of-NEP condition. This convention
+is adopted to keep the propulsion-family trade transparent; mission-elapsed time should therefore be interpreted as the
+reported cruise time plus an architecture-dependent injection overhead.
+D.
+Why chemical propulsion is insufficient for SGL access
+The speeds required for ≲20–30 yr access to z ≳650 AU (v∞∼95–155 km s−1) are far beyond what chemical
+propulsion can deliver at useful payload mass. With state-of-the-art chemical specific impulse Isp ≲450 s (ve = g0Isp ≲
+4.4 km s−1), the ideal rocket equation implies mass ratios m0/mf = exp(∆v/ve) ≳109–1015 for ∆v = 95–155 km s−1,
+before accounting for inert mass and margins [11, 12]. Even when gravity assists are exploited, the fastest deep-space
+missions achieve only ∼few–AU yr−1 heliocentric escape speeds, i.e., an order of magnitude below the SGL requirement
+[13, 14]. Deep-solar Oberth maneuvers reduce the required impulsive ∆v, but the remaining chemical requirement is
+still prohibitive at realistic stage mass fractions: at rp = 0.02 AU, achieving v∞≃95 km s−1 requires ∆v ≃15 km s−1
+(ideal m0/mf ≃30), while achieving v∞≃155 km s−1 requires ∆v ≃38 km s−1, which is infeasible for chemical stages.
+Finally, flight heritage provides a reality check: even with gravity assists, the fastest chemical/gravity-assist deep-
+space missions have departed the solar system at only ∼3–4 AU yr−1 (∼15–20 km s−1) heliocentric hyperbolic speed
+[13, 14], an order of magnitude below the ≳20–30 AU yr−1 class speeds implied by SGL timelines.
+
+5
+III.
+PAYLOAD IMPLICATIONS: TELESCOPE SIZE AND SUNLIGHT SUPPRESSION
+A.
+Internal coronagraph constraint and wavelength reach
+For an internal coronagraph, the telescope diffraction limit constrains the ability to resolve the Einstein ring from the
+solar disk. Detailed SGL sensitivity calculations show that for a d = 1 m telescope, the beginning of science operations
+is pushed to z ≳650 AU for λ ∼1 µm, while mid-IR (λ ∼10 µm) operation would demand an impractically large
+aperture (d ∼15 m) [3].
+B.
+External occulter (starshade) decouples wavelength reach from aperture
+An external occulter placed at separation zs from the telescope and of diameter D0 blocks the solar disk without
+being limited by telescope diffraction. A representative configuration is a ∼70 m starshade at zs ∼5000 km, which
+can block the Sun with Fresnel number F ∼25 at λ = 10 µm [3]. With a starshade, a d = 0.4 m telescope can achieve
+broadband signal-to-noise ratio (SNR) sufficient for image reconstruction across 0.1 µ to 20 µm for an exo-Earth at
+30 pc observed from z = 650 AU [3]. This is propulsion-coupled: it relaxes the need to deliver large apertures to
+650–900 AU, and the starshade size is comparable to sail sizes contemplated for fast SGL access, suggesting reuse of a
+maneuverable sail as a starshade during science operations [3].
+IV.
+PROPULSION MODELS USED FOR ENGINEERING TRADES
+We use lightweight engineering models designed to (i) preserve the dominant scaling of TOF with key design
+variables and (ii) expose requirements on mass, power, and thermal management. They are not full optimal-control
+trajectory solutions; gravity and steering losses are neglected in the long-distance outbound leg, which is appropriate
+for comparative trades at the ∼10–40 yr level.
+A.
+Solar sail photonic-assist scaling
+For a sailcraft leaving the inner solar system after a deep solar perihelion pass, many studies show that a useful
+bound on the achievable post-perihelion hyperbolic speed is [4–6, 15]
+v∞∝
+s
+β
+rp
+,
+β ≡
+a0
+g⊙(1 AU).
+(3)
+For a perfectly reflecting sail at 1 AU, the radiation pressure is p0 ≃9.08 µN m−2. The characteristic acceleration is
+a0 = p0/σtotal where σtotal is the total system areal density (sail + structure + payload mass per sail area). Since
+g⊙(1 AU) ≃5.93 × 10−3 m s−2,
+β ≃
+p0
+σtotal g⊙(1 AU).
+(4)
+Here σtotal is intended to include all hardware required for a realistic SGL sailcraft, including the non-solar electrical
+power source (RPS/RTG or equivalent), telecommunications, avionics, and attitude-control subsystems, since these
+masses enter directly into β and therefore into v∞.
+Combining yields the widely used photonic-assist mapping
+v∞≃
+s
+2µ⊙β
+rp
+,
+(5)
+where µ⊙≡GM⊙and rp is perihelion distance. Eq. (5) is the basis for Fig. 2.
+For comparison, maintaining σtot ≃5 g m−2 with an O(103 kg)-class payload would imply O(105 m2) sail areas
+(hundreds of meters on a side), so fast sail-first architectures naturally favor smaller spacecraft or distributed systems
+and separate the “transport sail” mass model from the mpay = 800 kg NEP reference case.
+A solar sail can provide propellantless acceleration in the inner solar system, but it does not provide electrical power.
+A sailcraft must therefore carry a non-solar power source—most conservatively a radioisotope power system (RPS; i.e.
+
+6
+an RTG-class unit for O(102 We)) or a compact fission system—to support avionics, attitude control, autonomy, and
+telecommunications during the multi-decade cruise and at the SGL focal region. Because sail performance scales with
+the total system areal density σtot, the mass of the power system must be included in σtot and can materially change
+the required sail size or achievable v∞(Secs. IV and V).
+B.
+Constant-power NEP model
+For an electric thruster operating at electrical power Pe, efficiency η, and specific impulse Isp, the ideal thrust is
+T = 2ηPe
+g0Isp
+,
+(6)
+where g0 = 9.806 65 m s−2 is standard gravity with propellant mass flow
+˙m =
+T
+g0Isp
+= 2ηPe
+g2
+0I2sp
+.
+(7)
+For constant Pe and Isp, thrust is constant and the rocket equation gives
+∆v = g0Isp ln
+ m0
+mf
+
+.
+(8)
+A central system variable is the total specific mass αtot (kg/kWe) of the power and propulsion package (reactor,
+shielding, conversion, radiators, power management and distribution (PMAD), power processing Unit (PPU), thrusters).
+We use the simple dry-mass closure
+mdry = mpay + αtotPe,
+(9)
+where mpay includes the telescope, communications, structure, and non-propulsive subsystems. The wet mass is
+m0 = mdry + mp, where mp is the propellant mass. Time-to-distance is evaluated using an analytic integration of the
+constant-thrust equations in one dimension (Appendix A).
+In this paper, αtot is intended as an integrated specific mass for the flight stage and therefore implicitly subsumes
+the mass of the power source (reactor and shield), conversion, heat rejection, PMAD, PPU, and the propulsion string
+(thrusters, gimbals, harnessing, and representative redundancy). Propellant tankage and feed-system mass can be
+treated either as part of mpay (spacecraft bus) or absorbed into an effective αtot; because the optimized cases already
+require large propellant fractions (Tables II–IV), including realistic tankage would modestly increase αtot and therefore
+lengthen TOF relative to the optimistic lower bounds reported here.
+A key interpretation point is that αtot is not strictly constant with power level. A minimal decomposition that
+captures first-order scaling is
+mps = mfix + αvar Pe,
+αtot ≡mps
+Pe
+= αvar + mfix
+Pe
+,
+(10)
+where mfix aggregates weakly-scaling items (structure, controls, margins, shielding geometry constraints) and αvar
+aggregates approximately power-proportional items (conversion hardware, radiator area/mass at fixed Trad, PMAD, and
+EP string scaling). Eq. (10) makes explicit why αtot values inferred from MW-class point designs do not automatically
+translate to Pe ∼0.2–0.4 MWe stages, and why uncrewed SGL layouts (larger boom separation, shadow shields,
+relaxed dose limits) can materially improve αtot compared to crewed transports.
+Note that published nuclear-electric “specific mass” values are sometimes quoted for the power subsystem only
+(reactor + shielding + conversion + heat rejection + PMAD), and are often given at current-best-estimate (CBE)
+without programmatic contingency. In contrast, αtot in this paper is a stage-level closure parameter that includes both
+the power subsystem and the propulsion string (PPU + thrusters + feed), so αtot should generally exceed a power-
+subsystem-only α for the same Pe. When mapping subsystem point designs into the present trades, propulsion-hardware
+dry mass and any mass-growth allowance should be included before forming αtot.
+C.
+NTP impulsive and Oberth approximations
+NTP is modeled as an impulsive burn with Isp ∼850–950 s. If executed at a perihelion where the local speed is vp,
+the approximate post-burn solar hyperbolic excess is
+v∞≃
+q
+2vp∆v + ∆v2.
+(11)
+
+7
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+0.10
+Perihelion distance rp (AU)
+101
+Required system areal density σtotal (g m−2)
+Photonic-assist scaling (p0 = 9.08 µN m−2 at 1 AU, perfect reﬂector)
+v∞= 95 km s−1
+v∞= 105 km s−1
+v∞= 120 km s−1
+v∞= 140 km s−1
+FIG. 2. Idealized system areal density σtotal required to achieve a target solar hyperbolic excess v∞using the photonic-assist
+scaling v∞≈
+p
+2µ⊙β/rp with β ≃p0/(σtotalg⊙(1 AU)) for a perfect reflector. Lower perihelion or lower areal density increases
+achievable cruise speed.
+Eq. (11) highlights why deep solar perihelia can multiply the effectiveness of high-thrust propulsion; the practical
+question is whether the thermal, cryogenic, and operations constraints of rp ≲0.02 AU are compatible with an NTP
+stage.
+V.
+SOLAR SAILING TO THE SGL
+A.
+Performance requirements: σtotal versus rp
+Eq. (5) indicates that v∞∼100 km s−1 is accessible if β is a few tenths and rp ∼0.04–0.06 AU (∼8–13 R⊙).
+Figure 2 maps the required system areal density σtotal versus perihelion for several target v∞values. Two representative
+examples (ideal reflectivity assumed) illustrate the scale:
+• Example S1 (30 yr-class): rp = 0.05 AU, v∞≈105 km s−1 (22.1 AU/yr) requires β ≃0.31 and σtotal ≃4.9 g m−2.
+A 100 kg sailcraft would require A ≃2.0 × 104 m2, i.e. a ∼142 m square sail.
+• Example S2 (25 yr-class): rp = 0.04 AU, v∞≈120 km s−1 (25.3 AU/yr) requires β ≃0.325 and σtotal ≃4.7 g m−2.
+A 200 kg sailcraft would require A ≃4.2 × 104 m2, i.e. a ∼206 m square sail.
+Recent “extreme solar sailing” studies emphasize that very fast transits are achievable in principle only by combining
+ultra-low total areal density with very deep perihelia (a few solar radii), which moves the feasibility question from
+trajectory mechanics to coupled materials, thermal, and large-area deployment qualification. For example, [16] analyzed
+extreme-proximity solar sailing (≲5 R⊙) and discussed candidate metamaterial sail approaches together with the
+associated environmental and system challenges at these perihelia. These results reinforce the conclusion here: sub-20 yr
+sail-only access is not ruled out by physics, but it lives in a tightly coupled materials+structures+thermal qualification
+regime at mission scale.
+B.
+Non-solar electrical power is a first-order sail sizing driver
+Although the solar sail provides outbound propulsion, it does not provide electrical power at z ≳650 AU where
+solar flux is negligible. A sailcraft must therefore carry a non-solar power system—typically a radioisotope power
+system (RPS/RTG) or a small fission source—to support communications, attitude control, autonomy, and (for SGL
+operations) image-plane navigation and transverse propulsion.
+
+8
+This requirement fundamentally couples to transportation performance because the power system mass enters the
+total system areal density:
+σtot = msail + mstruct + mpay + mpwr
+Asail
+⇒
+σtot = σ0 + σp = σ0 + αpPe
+A
+(12)
+where σ0 denotes the sailcraft areal density excluding the non-solar power subsystem. For illustration, even a modest
+non-solar electrical requirement can be area-dominant: a Pe = 1 kWe power system with αp = 100 kg/kWe contributes
+mp = 100 kg, which at σ0 = 5 g/m2 corresponds to an added area scale ∆A ≃mp/σ0 ≈2 × 104 m2 (equivalent to
+a ∼80 m-radius circular sail). Therefore, improvements in power specific mass (W kg−1) or reductions in required
+electrical power relax the (σtot, rp) →v∞requirements shown in Fig. 2, while higher power demand or heavier power
+systems push the design toward larger sails, deeper perihelia, or reduced payload.
+Sail-first architectures still require continuous electrical power for guidance, navigation and control, telecommuni-
+cations, and onboard autonomy during a multi-decade cruise and at z ≳650 AU, where solar arrays are infeasible.
+Representative SGL sailcraft concepts assume ∼100–150 We-class onboard power per vehicle. For reference, NASA’s
+current Multi-Mission Radioisotope Thermoelectric Generator (MMRTG) [17] produces ∼110 We and has mass
+≲45 kg. For m ∼100–200 kg sailcraft, an RTG-class unit can therefore be a ∼20–50% mass fraction and must be
+counted in σtot. Since v∞∝β1/2 ∝σ−1/2
+tot
+Eq. (5), neglecting RTG mass can overstate achievable v∞by O(10–20%)
+(or equivalently understate required sail area by tens of percent). Accordingly, all sail performance points in Fig. 2
+should be interpreted as requiring that σtot already includes the mass of the selected non-solar power system and
+associated spacecraft subsystems.
+C.
+Thermal environment at deep perihelion
+Deep perihelia are enabled only if the sail survives the solar heat flux. A thin-membrane equilibrium estimate
+(radiating from both sides) gives
+T(r) ≈
+αabsS0/r2
+2ϵσSB
+1/4
+,
+(13)
+where S0 = 1361 W m−2, αabs is absorptivity, ϵ emissivity, and σSB the Stefan–Boltzmann constant. At r = 0.05 AU,
+S ≃400S0. For αabs = 0.05, ϵ = 0.8, Eq. (13) gives T ∼740 K; at r = 0.04 AU, T ∼830 K, underscoring that coatings
+and optical properties are as important as structural strength.
+A mission-architecture study reports a representative (unoptimized) ∼50 kg sailcraft with a ∼104 m2-class sail
+achieving 21 AU/yr with rp = 0.025 AU at a maximum sail temperature of 950 K for reflectivity ρ = 0.95 and emissivity
+ϵ = 0.80 [5]. This result is not directly scalable to heavier payloads without changing σtotal, but it anchors the thermal
+regime for “fast” sails.
+D.
+Solar sail realism for a 2035 start
+Solar sailing has direct flight heritage (IKAROS, LightSail-class missions) and active NASA development (ACS3)
+[18, 19]. However, SGL-relevant performance depends on scaling from ∼10 m-class demos to ∼150–300 m sails
+while holding σtotal to a few g m−2, and on survival at rp ≲0.1 AU. The mission-architecture study explicitly reports
+high TRLs (8–9) for several sailcraft subsystems but low TRL for the sail material system needed for deep-perihelion
+operation [5, 15]. This maturity profile is central to propulsion selection in the 2035–2040 window.
+To avoid conflating distinct regimes, it is useful to separate (i) 25–40 yr-class sail access from (ii) sub-20 yr sail access.
+The 25–40 yr regime corresponds to v∞∼70–110 km s−1 with σtot of a few g m−2 and perihelia rp ∼0.05–0.1 AU,
+where the primary challenges are large-area deployment dynamics, metrology, and maintaining optical properties at
+elevated temperature. In contrast, sub-20 yr sail-only access requires simultaneously deeper perihelia and substantially
+lower σtot (Fig. 2), pushing the design into a combined materials+structures+thermal corner where system-level
+maturity is presently lower. Thus, the “low-maturity” statement in this section should be interpreted as applying to
+the sub-20 yr sail-only regime at mission scale, not to solar sailing as a whole.
+A useful anchor on realistic readiness is provided by recent mission studies that identify areal density and perihelion
+survivability as the key discriminators for fast deep-space applications, together with near-term flight demonstrations
+such as ACS3. These studies consistently emphasize that sub-20 yr sail-only access requires pushing the combined
+(σtot, rp) design space (Fig. 2), i.e., achieving a sufficiently small product σtotrp. For example, reaching v∞∼155 km s−1
+
+9
+10
+20
+30
+40
+50
+60
+NEP system speciﬁc mass αtot (kg kW−1
+e )
+30
+35
+40
+45
+Time to z = 650 AU (yr)
+Constant-power NEP model (Isp = 9000 s, η = 0.7, mpay = 800 kg)
+NEP optimized, m0 = 10 t
+NEP optimized, m0 = 20 t
+30 yr target
+FIG. 3. Optimized NEP time of flight to z = 650 AU versus NEP system specific mass αtot for Isp = 9000 s, η = 0.7, and
+payload mass mpay = 800 kg. Each point is optimized over propellant fraction under the constant-Pe model.
+can be obtained with σtot ≃2.3 g m−2 at rp = 0.05 AU, whereas operating at a less-deep perihelion such as rp = 0.15 AU
+(with the most aggressive cases approaching a few solar radii) would require correspondingly lower total areal density
+(σtot ∼0.8 g m−2) to achieve the same v∞. These results pushed the feasibility question into coupled materials, thermal,
+and large-area deployment qualification at mission scale. This assessment is consistent with the conclusion here: the
+25–40 yr-class sail regime is plausibly within reach if scale-up and thermal-property stability are matured, whereas the
+sub-20 yr sail-only regime requires pushing multiple coupled technology dimensions simultaneously (ultra-low σtot,
+very deep rp, and survivability at mission scale).
+Importantly, this maturity gap is not a physics limit: it is a program-and-demonstration limit. A focused late-
+2020s/early-2030s development that couples (i) large-area deployment validation, (ii) deep-perihelion optical-property
+stability tests, and (iii) integrated areal-density demonstrations at the 104–105 m2 scale could credibly raise the
+SGL-class sail system TRL into the mission-start window, particularly for the 25–40 yr-class access regime.
+VI.
+NUCLEAR ELECTRIC PROPULSION (NEP) TO THE SGL
+A.
+Why NEP is attractive for SGL even if it is not the fastest
+At 650–900 AU, solar flux is negligible; mission power must be radioisotope or fission. Solar electric propulsion
+(SEP) is therefore not an enabling power source for SGL operations at these distances, even though it is attractive in
+the inner solar system. NEP is especially attractive for SGL because it couples a long-lived non-solar electrical power
+source to high-Isp propulsion, enabling (i) large outbound ∆v when operated for years and (ii) sustained electrical
+power for communications, attitude control, and image-plane mobility during SGL operations. (SEP can provide
+high-Isp propulsion in the inner solar system but is not an enabling power source at z ≳650 AU; NTP can provide
+high thrust for injection but does not provide long-lived electric power for the focal-region phase.) As you will see in
+this paper, electromagnetic interference (EMI) and electromagnetic compatibility (EMC), both become system-level
+verification drivers for high-voltage, high-power space electric propulsion stages.
+B.
+Baseline NEP-only access: what is achievable with constant-power models?
+We use Eqs. (6)–(9) and Appendix A to compute TOF to z = 650 AU as a function of αtot, Isp, and propellant
+fraction, for representative wet masses m0 = 10 and 20 t with mpay = 800 kg and η = 0.7. Each point is optimized
+over propellant fraction. Figure 3 shows TOF versus αtot for Isp = 9000 s; Fig. 4 shows TOF contours over (αtot, Isp)
+for m0 = 20 t. Table II lists optimized design points for m0 = 20 t. Because αtot is a stage-level closure parameter,
+applying conventional mass growth/contingency to a CBE point design can be interpreted (to first order) as an upward
+
+10
+10
+15
+20
+25
+30
+35
+40
+45
+50
+NEP system speciﬁc mass αtot (kg kW−1
+e )
+4000
+5000
+6000
+7000
+8000
+9000
+10000
+11000
+12000
+Thruster speciﬁc impulse Isp (s)
+Optimized NEP time to z = 650 AU (m0 = 20 t, mpay = 800 kg, η = 0.7)
+30 yr
+35 yr
+40 yr
+45 yr
+FIG. 4. Optimized NEP time to z = 650 AU for a m0 = 20 t wet-mass spacecraft with mpay = 800 kg and η = 0.7. Contours
+show the coupled requirements on thruster Isp and system specific mass αtot under the constant-Pe model.
+TABLE II. Optimized NEP design points to reach z = 650 AU (1D constant-power model; Isp = 9000 s, η = 0.7, mpay = 800 kg,
+wet mass m0 = 20 t). αtot is total specific mass (power + propulsion). TOF is measured from the start of the modeled NEP
+phase and excludes any inner-solar-system injection overhead (Sec. II C).
+αtot (kg/kWe) Pe (kWe) m0/mf mp (t) vf (km s−1) vf (AU/yr) tb (yr) TOF (yr)
+10
+266
+5.77
+16.54
+155
+32.6
+10.9
+26.9
+12
+241
+5.41
+16.31
+149
+31.4
+11.9
+28.2
+15
+213
+5.00
+16.00
+142
+30.0
+13.2
+30.0
+20
+181
+4.52
+15.58
+133
+28.1
+15.2
+32.6
+30
+143
+3.94
+14.92
+121
+25.5
+18.4
+36.7
+40
+120
+3.58
+14.41
+112
+23.7
+21.2
+40.2
+shift in effective αtot, moving the operating point along the same TOF contours in Fig. 4 and Table II.
+A key point for interpreting these NEP design points is that a large terminal speed does not by itself guarantee a
+short transfer. With constant electrical power the thrust is only a few newtons at hundreds of kWe, so the vehicle
+spends many years accelerating and covers only a modest fraction of the total distance during the burn. The remaining
+hundreds of AU are traversed during coast at the achieved terminal speed. Meeting a strict ≤20 yr requirement
+without an injected v0 therefore demands either (i) much higher thrust-to-mass (larger Pe at the same m0, which in
+turn requires much lower αtot), or (ii) a hybrid architecture that supplies a large v0 prior to initiating the NEP burn.
+Several conclusions are robust:
+• Even with aggressive αtot ∼10 kg kW−1
+e , NEP-only TOF to 650 AU is ∼27 yr for a 20 t class spacecraft,
+dominated by the cruise distance.
+• Achieving ≲30 yr requires αtot ≲15–20 kg/kWe with Isp ≳8000 s.
+• High Isp is mandatory for large outbound ∆v: without Isp ≳5000 s, mass ratios needed for ∆v ∼100 km s−1
+become extreme (Fig. 4).
+The technology implications of these parametric requirements (high-voltage EP operation, multi-year throughput
+and life qualification, and large-area heat rejection) are discussed explicitly in Secs. VI C and VI E.
+
+11
+C.
+NEP system-closure checks: thrust-to-mass, total impulse, high-voltage operation, and heat rejection
+The optimized times in Figs. 3–4 can be misread unless the implied thrust-to-mass and lifetime requirements are
+made explicit. For constant electrical power, thrust scales as T ∝Pe/Isp and the initial acceleration is
+a0 = T
+m0
+=
+2ηPe
+m0g0Isp
+.
+(14)
+For the m0 = 20 t reference cases in Tables II–III, typical optima require Pe ≃0.2–0.35 MWe at Isp ≃8000–9000 s,
+implying thrust levels of only a few newtons. As an example, Pe = 300 kWe, η = 0.7, and Isp = 9000 s yield T ≃4.8 N
+and a0 ≃2.4 × 10−4 m s−2, i.e., an early acceleration of ∼7.6 km s−1 yr−1 before mass depletion increases a. This low
+early acceleration is the fundamental reason NEP-only SGL transfers remain multi-decade unless αtot is extremely
+small or a large v0 is injected prior to NEP cruise.
+The second closure quantity is total impulse. For fixed Isp, the integrated impulse delivered by the electric propulsion
+system is
+Itot =
+Z
+T dt ≃mpg0Isp,
+(15)
+which depends primarily on propellant throughput rather than on thrust history. For the representative mp ≃15–17 t
+cases in Table II with Isp = 9000 s, this implies Itot ∼1.3–1.5 × 109 N s. This requirement should be compared to
+demonstrated long-duration electric propulsion qualification at flight-relevant conditions: the SGL NEP problem is
+dominated by multi-year throughput and erosion management, not by achieving a particular Isp at a single operating
+point.
+The most relevant publicly documented long-duration benchmark for high-Isp electric propulsion is the NEXT
+ion-thruster long-duration test, which exceeded 4.2 × 104 h of operation, processed > 736 kg of xenon, and delivered
+> 2.8 × 107 N s total impulse [20]. Later status reporting documents > 5.0 × 104 h operation, ∼902 kg throughput,
+and ∼3.5 × 107 N s total impulse [21]. By comparison, the SGL NEP reference cases require Itot ∼109 N s at the
+spacecraft level. This does not imply a single thruster must deliver 109 N s: a clustered architecture trades total
+impulse across many strings. For example, a Pe ≃300 kWe stage implemented as ∼40 strings at ∼7–8 kW each
+would process ∼15–17 t total propellant as ∼0.4 t per thruster, comparable to demonstrated NEXT-class throughput
+on a per-thruster basis. The dominant remaining gap for the SGL-fast cases is therefore not merely throughput, but
+simultaneously achieving (i) substantially higher exhaust voltage (Sec. VI C) than NEXT-class operation and (ii)
+multi-string reliability, plume/EMI compatibility, and lifetime qualification at that voltage and duty cycle.
+Third, high-Isp operation implies high acceleration potentials for ion-class thrusters. A singly-charged ion accelerated
+through an electrostatic potential difference V (i.e., the beam/acceleration voltage in an ion thruster) has exhaust
+speed ve ≃
+p
+2qV/mi, giving an order-of-magnitude relation
+V ≃mi(g0Isp)2
+2q
+.
+(16)
+For xenon, Isp = 9000 s corresponds to V ∼5 kV, while Isp ≃12000 s pushes V toward ∼10 kV (propellant- and
+charge-state-dependent). This places demanding requirements on power processing, insulation, contamination control,
+and grid/keeper erosion for decade-scale operation at hundreds of kilowatts.
+Finally, fission-electric NEP at Pe ∼0.2–0.4 MWe is a thermal management problem as much as a propulsion problem.
+Let ηpc be the reactor-to-electric conversion efficiency. The waste heat that must be rejected is Qrej = Pe(η−1
+pc −1),
+which is ∼2.3Pe for ηpc = 0.30 and ∼3Pe for ηpc = 0.25. The corresponding idealized radiator area is
+Arad ≃
+Qrej
+ϵσSBT 4
+rad
+,
+(17)
+so even a moderate Pe = 300 kWe case implies Qrej ∼0.7–0.9 MWth and Arad ∼102–103 m2 for Trad ∼400–600 K
+depending on emissivity and packaging view factors. Therefore, αtot in the 10–20 kg kW−1
+e
+range is not just a
+bookkeeping parameter; it is a compact representation of whether the mission is willing to fly (and qualify) very large
+deployable radiators and a multi-string EP cluster for multi-year operation. These are the dominant realism gates for
+using NEP as a schedule driver for the SGL.
+D.
+Can NEP reach the SGL in under 20 years? Requirements and the role of hybrid injection
+The baseline NEP-only results above assume that NEP begins from modest heliocentric excess speed, effectively
+v0 ≃0 in the long outbound leg. Under this assumption, a 20 yr transfer to 650 AU is only possible if αtot is far below
+
+12
+6
+8
+10
+12
+14
+16
+18
+20
+NEP system speciﬁc mass αtot (kg kW−1
+e )
+17.5
+20.0
+22.5
+25.0
+27.5
+30.0
+32.5
+Time to z = 650 AU (yr)
+Eﬀect of initial hyperbolic excess v0 (start-of-NEP) on SGL transfer time
+v0 = 0
+v0 = 30 km s−1
+v0 = 50 km s−1
+v0 = 70 km s−1
+20 yr
+FIG. 5. Effect of initial hyperbolic excess speed v0 at the start of NEP cruise on optimized time of flight to z = 650 AU
+(m0 = 20 t, mpay = 800 kg, η = 0.7, Isp = 9000 s). A 20 yr transfer is inaccessible for v0 ≃0 unless αtot ≲3 kg kW−1
+e , but
+becomes feasible for αtot ∼10–15 kg kW−1
+e
+if v0 is boosted to ∼50 km s−1 by a high-thrust injection stage.
+TABLE III. Representative hybrid injection + NEP design points that approach or beat a 20 yr transfer to 650 AU in the
+constant-power model. Assumptions: m0 = 20 t at injection, payload mpay = 800 kg, Isp = 9000 s, electrical efficiency η = 0.7.
+For each (v0, αtot) pair we sweep Pe and report the Pe that minimizes time of flight. TOF excludes injection overhead (Sec. II C).
+v0 (km s−1) αtot (kg kW−1
+e ) Pe (kWe) mf (t) mp (t) m0/mf tb (yr) vf (km s−1) TOF (yr)
+50
+9.7
+323
+3.93
+16.07
+5.10
+8.77
+194
+20.02
+60
+12.5
+304
+4.60
+15.40
+4.35
+8.93
+190
+20.01
+70
+15.0
+274
+4.91
+15.09
+4.07
+9.71
+194
+19.69
+values commonly assumed for near-term space fission power. For m0 = 20 t, mpay = 800 kg, η = 0.7, and Isp = 9000 s,
+the required αtot for TOF ≤20 yr is approximately
+αtot ≲2.8 kg kW−1
+e
+(v0 ≃0, Isp = 9000 s).
+(18)
+If Isp is increased to ∼1.2 × 104 s, TOF ≤20 yr can be achieved at αtot ∼3–4 kg/kWe in this simplified model, but
+this demands both extremely lightweight, high-temperature fission power and high-voltage, long-life electric thrusters.1
+A more realistic pathway to ≤20 yr with αtot ∼10–15 kg kW−1
+e
+is a hybrid architecture in which a high-thrust
+injection provides a substantial initial hyperbolic excess v0 before NEP cruise. Figure 5 shows the sensitivity of
+optimized NEP TOF to v0. For Isp = 9000 s, TOF ≤20 yr becomes possible at
+αtot ≲9.7 kg kW−1
+e
+if
+v0 ≳50 km s−1,
+(19)
+or at αtot ≲12.5 kg kW−1
+e
+if v0 ≳60 km s−1. A practical advantage of hybrid injection is that it reduces the required
+full-power NEP operating duration to tb ≈9–10 yr (Table III), relaxing lifetime and qualification demands relative to
+NEP-only cases where tb can exceed a decade and approach two decades (Table II).
+Figures 3–5 show an important but easily-misinterpreted point: even when the optimized final hyperbolic speed
+approaches the 154 km s−1 mean-speed requirement, the transfer time remains longer than the naive “z/v” estimate
+because a constant-thrust vehicle spends a multi-year burn at substantially lower speed. Therefore, a sub-20 yr SGL
+transfer cannot be judged from vf alone; it requires both (i) sufficiently high final speed and (ii) sufficiently high early
+acceleration.
+A compact way to expose the requirement is to combine Eqs. (6)–(7) with a = T/m. At the start of the burn,
+a0 =
+T
+m0
+=
+2 η Pe
+m0 g0 Isp
+,
+(20)
+1 We emphasize that the αtot ≲3 kg/kWe regime is used here primarily as an aspirational lower bound to quantify the thrust-to-mass
+requirement; it should not be interpreted as a claim of near-term achievability for a flight-ready fission-electric stage.
+
+13
+TABLE IV. Sensitivity of optimized NEP time-of-flight to achievable Isp and to injection speed v0 for a representative system-
+specific-mass case (αtot = 15 kg kW−1
+e , m0 = 20 t, mpay = 800 kg, η = 0.7, z = 650 AU). P ⋆
+e is the Pe that minimizes TOF
+under the mass-closure model mdry = mpay + αtotPe.
+Isp (s) v0 (km s−1) P ⋆
+e (kW e) t⋆
+b (yr) TOF (yr)
+4000
+0
+65
+9.7
+39.1
+4000
+70
+93
+6.7
+22.1
+6000
+0
+121
+11.3
+33.2
+6000
+70
+163
+8.0
+20.5
+8000
+0
+182
+12.6
+30.7
+8000
+70
+237
+9.2
+19.9
+9000
+0
+213
+13.2
+30.0
+9000
+70
+274
+9.7
+19.7
+and the propellant consumption rate from Eq. (7) is
+˙m = 2 η Pe
+g2
+0 I2sp
+.
+(21)
+For the 20 t reference spacecraft, achieving O(105 m s−1) class total ∆v within a decade-scale burn generically pushes
+Pe to the few×102 kWe regime and demands a very large propellant throughput. This drives (a) NEP specific mass
+αtot, (b) thruster life and erosion limits, and (c) heat-rejection deployability as first-order feasibility constraints rather
+than second-order implementation details.
+A practical way to interpret Table III is to translate the “few×102 kWe” requirement into thrust level, acceleration,
+and propellant logistics. For Pe ≃300 kWe, η = 0.7, and Isp = 9000 s, the ideal thrust is T = 2ηPe/(g0Isp) ≃4.8 N,
+implying an initial acceleration of only a0 ≃T/m0 ≃2.4 × 10−4 m s−2 for m0 = 20 t. The corresponding propellant
+mass flow from Eq. (21) is ˙m ≃5 × 10−5 kg s−1, i.e., ∼4–5 kg day−1 or ∼1.5–2 t yr−1. Therefore, the sub-20 yr
+hybrid cases in Table III implicitly require multi-year continuous operation with total propellant throughput at the
+∼15–16 t level, while maintaining high-voltage performance and life against erosion. This is the dominant NEP
+realism discriminator: the mission is not merely “high-Isp,” but “high-Isp at high power for a decade-scale integrated
+burn with very large throughput,” which couples directly to thruster lifetime qualification, cathode/keeper wear-out,
+plume interaction with deployable radiators, and tankage/propellant feed system design.
+Although the total TOF to ∼650 AU is multi-decade in many cases, the fission-electric system is required to operate
+at full power primarily during the NEP burn (tb; Tables II–III). After burnout the vehicle coasts for hundreds of AU,
+during which the reactor/EP system could in principle be throttled or placed in a low-power state (subject to restart
+and cruise-power requirements). For technology maturation and mission assurance it is therefore useful to specify both
+(i) full-power operating years (set by tb and the science phase) and (ii) total calendar years to end-of-mission.
+Table IV makes the sub-20 yr conclusion precise: for αtot ∼10 −15 kg kW−1
+e , a ≤20 yr transfer requires both a large
+injection speed (v0 ∼few×10 km s−1) and an electric propulsion system capable of sustained multi-year operation
+at Isp ≳6000 −8000 s with very high propellant throughput. In the absence of the high-thrust injection (v0 ≃0),
+NEP-only transfers remain multi-decade even for optimistic Isp.
+E.
+NEP technology readiness and programmatic gates for a 2035–2040 SGL start
+Technology readiness for NEP must be assessed at the integrated stage level, not at the component level. For
+SGL-relevant missions, the required capability is not “an electric thruster” or “a space reactor” in isolation, but a
+coupled flight system: reactor+shield, power conversion, PMAD, primary heat rejection, and a redundant EP string
+that can operate for multi-year durations with high propellant throughput. In NASA TRL terms, this corresponds to
+demonstrating an integrated subsystem in a relevant environment (TRL 6) before committing a flagship-class science
+mission to it.
+NASA has published dedicated maturation plans for MW-class NEP that explicitly treat the reactor/conversion/
+thermal/PMAD/EP stack as an integrated system, and identify radiator packaging and long-duration EP operation as
+first-order constraints for transport-class missions [7, 22]. Consistent with that framing, NASA TechPort reports the
+(now completed) NEP Technology Maturation project with current TRL 3 and an end-target of TRL 5, underscoring
+that publicly documented NEP efforts have not yet closed to an integrated flight stage at Pe ≳100 kWe. In parallel,
+NASA has investigated modular assembled radiators (MARVL) as a mitigation for the deployable area and packaging
+constraints that dominate megawatt-class concepts [23]. Accordingly, for a 2035–2040 SGL start, the central readiness
+
+14
+question is not whether individual components exist, but whether an end-to-end stage (power source, conversion, heat
+rejection, PMAD, and multi-string EP) can be demonstrated at relevant scale and duration early enough to support
+mission Phase B.
+NASA’s public NEP technology maturation activities have historically targeted raising key elements toward mid-TRL,
+but that does not equate to an SGL-ready stage. A realistic 2035–2040 SGL program that depends on Pe ∼0.2–
+0.4 MWe NEP must therefore either (i) inherit a prior flight demonstration of an integrated fission-electric bus at
+≳100 kWe, or (ii) explicitly include such a demonstration as a schedule-critical precursor within the overall program.
+In the absence of an integrated demonstration, the schedule risk is dominated by nuclear safety approval, end-to-end
+thermal testing, EMI/EMC interactions, plume/radiator compatibility, and long-duration operations qualification
+rather than by analytic performance.
+A practical set of programmatic gates consistent with a 2035–2040 launch is:
+1. By ∼2028: downselect to a specific EP class (ion vs Hall vs alternative) and propellant family consistent with
+the required Isp and throughput; complete life test planning and begin qualification tests at flight-like voltages
+and power densities.
+2. By ∼2030: demonstrate reactor-representative power conversion and PMAD at relevant power with end-to-end
+load following, fault management, and radiation-hard control electronics; demonstrate radiator deployability at
+relevant area and packaging density, including damage tolerance and fluid-loop/heatpipe robustness.
+3. By ∼2031–2032: complete an integrated “nuclear-simulator” NEP stage test (reactor simulator + conversion
++ radiators + multi-string EP) to retire system-level coupling risks (thermal dynamics, plume impingement,
+EMI/EMC, control authority, and safe-mode behaviors).
+4. By ∼2033: if NEP is a mission-critical TOF driver, fly an in-space integrated demonstration (cis-lunar or
+heliocentric) long enough to anchor life predictions and close the verification argument at the system level.
+Without these gates, a 2035 launch is still possible, but NEP should be treated as an operations enabler (power and
+fine-control at the focal region) rather than as the primary transportation system expected to deliver ttof ≲20 yr.
+F.
+Propellant logistics and cost realism
+Fast NEP transfers typically require O(10 t) of propellant for an O(10–20 t) spacecraft when Isp ∼8000–9000 s
+(Table II). Xenon at these masses can be cost- and supply-constrained; krypton or argon become attractive despite
+reduced performance for some thruster types. Iodine is attractive volumetrically (solid storage) but scaling to hundreds
+of kW and long life remains an active development area. These constraints do not invalidate NEP, but they imply that
+an NEP SGL mission is structurally closer to a “large spacecraft” program than to a smallsat.
+VII.
+NUCLEAR THERMAL PROPULSION (NTP) AND SOLAR OBERTH INJECTION
+A.
+Energetic limitations of NTP as a standalone SGL solution
+With Isp ∼900 s, NTP can provide high thrust but is constrained by the rocket equation. Achieving ∆v ∼100 km s−1
+directly is infeasible at reasonable mass ratios; therefore, NTP should not be viewed as a standalone means to reach
+the SGL rapidly. Its most compelling role is as a high-thrust injection stage executed deep in the solar gravitational
+well (Oberth maneuver), where Eq. (11) yields large v∞for modest ∆v.
+B.
+Oberth requirements and thermal/cryogenic realism
+For a parabolic perihelion pass at radius rp, vp =
+p
+2µ⊙/rp. The impulsive ∆v required to reach a target v∞is
+∆v =
+q
+v2p + v2∞−vp.
+(22)
+At rp = 0.02 AU (vp ≃298 km s−1), reaching v∞= 95 km s−1 requires only ∆v ≃15 km s−1; reaching v∞= 60 km s−1
+requires ∆v ≃6 km s−1. These are high but conceivably compatible with high-thrust stages; the larger difficulty is
+
+15
+reaching and surviving rp ∼0.02 AU while maintaining cryogenic hydrogen (for NTP) or maintaining a solid/chemical
+stage and thermal protection.
+The rocket-equation penalty remains nontrivial even when the Oberth effect reduces the required ∆v. For Isp ≃900 s,
+the ideal mass ratio is m0/mf = exp[∆v/(g0Isp)]. Thus ∆v ≃6 km s−1 implies m0/mf ≃2.0 (ideal propellant fraction
+∼0.49), while ∆v ≃15 km s−1 implies m0/mf ≃5.5 (ideal propellant fraction ∼0.82), before accounting for
+inert mass and thermal protection. This reinforces the architectural conclusion: NTP is best suited to providing a
+∼50–70 km s−1-class injected v0 for hybrid trajectories rather than attempting to deliver extreme v∞as a standalone
+solution.
+Recent space nuclear propulsion activity includes NASA investments in nuclear propulsion concepts and the
+DARPA/NASA DRACO nuclear thermal propulsion effort, which was ended in 2025 due to programmatic/budget
+changes [24, 25]. The key engineering point for SGL is that NTP maturity should be evaluated at the integrated stage
+level (reactor + turbomachinery + cryogenic storage + thermal protection + guidance at perihelion), not solely at the
+fuel-element level.
+VIII.
+TECHNOLOGY READINESS AND ROADMAP FOR A 2035–2040 MISSION START
+Technology readiness levels (TRLs) are used here in the NASA sense: TRL 6 corresponds to a system or subsystem
+demonstration in a relevant environment, while TRL 7 and above imply space demonstration and flight qualification.
+For integrated nuclear propulsion, the distinction between component TRL and end-to-end mission capability is
+crucial: high-power thrusters and reactor components can be advanced in isolation, yet the coupled system (reactor +
+conversion + PMAD + thermal management + EP string) remains low-TRL until demonstrated as an integrated
+stage. Programmatically, this integration step also triggers long-lead activities (safety analysis, test infrastructure,
+nuclear launch approval), which must be treated as schedule-critical path items rather than “paperwork.”
+A recurring failure mode in nuclear propulsion advocacy is to quote high TRLs for individual components (e.g.,
+fuel forms, turbines, thrusters, heatpipes) and then implicitly treat the integrated stage as equally mature. For the
+SGL, that inference is invalid: the coupled verification problem (thermal control with large deployables, multi-string
+EP plume interactions, EMI/EMC across high-voltage PMAD, autonomous fault management, and nuclear launch
+approval) is what drives schedule and cost. Accordingly, the TRL values quoted in this section distinguish component
+TRL from stage TRL and treat integrated demonstration as the pacing requirement for a 2035–2040 start.
+Cost realism: any architecture requiring a new space reactor plus high-power EP strings should be treated as
+flagship-class in both development scope and risk posture, unless a separate, sustained technology program retires
+reactor+PMAD+radiator+EP integration before Phase B.
+A.
+Technology readiness levels (TRL) as a discipline
+NASA’s TRL definitions provide a standardized measure of maturity from TRL 1 (basic principles observed) to
+TRL 9 (flight-proven through successful mission operations) [26]. For propulsion selection, it is essential to distinguish
+(i) component TRL (e.g., a thruster demonstrated in a vacuum chamber) from (ii) system TRL (integrated propulsion
+stage demonstrated in a relevant environment), because SGL access depends on the latter.
+B.
+TRL snapshot for SGL-relevant propulsion elements
+Table V summarizes an indicative TRL snapshot. Solar-sail subsystem TRLs are reported directly in the SGL
+mission-architecture study; other values are engineering estimates based on publicly reported maturity and should be
+treated as approximate.
+Public programmatics introduce material schedule risk for NEP. As of early 2026, NASA TechPort lists the NEP
+Technology Maturation project (Project 158369) [27] as completed with TRLcurrent = 3 (target TRLend = 5) and
+indicates close-out actions tied to the FY2026 budget profile. Therefore, a 2035–2040 SGL launch that relies on an
+integrated 0.1–0.3 MWe fission-electric stage would require either (i) reconstitution of a dedicated NEP maturation
+program with stable funding through qualification, or (ii) leveraging non-SNP nuclear power developments (e.g., surface
+power, DoD/DOE microreactors) to retire key risks in conversion, thermal rejection, and nuclear flight safety.
+
+16
+TABLE V. Indicative TRL snapshot for propulsion elements, emphasizing scale-to-mission effects. TRL definitions follow NASA
+guidance [26]. “SGL-class” TRL is assessed at the scale and environment implied by z ≃650–900 AU and (where relevant)
+deep-perihelion operation.
+Element (SGL-class)
+Evidence/anchor
+TRL (now) TRL needed
+for 2035–
+2040 start
+Solar sail deployment (subscale)
+Flight demos at ∼10 m scale; structural deployment
+6–8
+8–9
+heritage; limited area [18, 19]
+Solar sail scale-up (≳104–105 m2)
+No flight demonstration at required area; packaging
+3–4
+6–7
+and dynamics scale nonlinearly
+Solar sail deep-perihelion material system
+Survivability and optical-property stability at ≳700–
+2–3
+6–7
+(rp ≲0.05 AU)
+900 K not yet proven at scale
+High-power EP (∼10–20 kW)
+Flight-proven Hall systems; gateway-class development
+7–9
+8–9
+heritage
+High-power EP (∼100 kW class)
+Ground demonstrations; qualification/life remains
+4–5
+6–7
+pacing; cluster-level verification needed
+High-Isp EP at ≳100 kW and Isp ≳6000 s High-voltage lifetime/erosion at scale remains a key gap
+3–4
+6–7
+Space fission power (10–40 kWe class)
+Active development; relevant to near-term space fission
+3–5
+6–7
+but not yet an NEP stage
+Integrated NEP stage (100–300 kWe class) Conceptual designs and element maturation; integrated
+2–3
+6
+stage demonstration not yet achieved
+NTP injection stage (Oberth-capable)
+Historical ground-test heritage; modern integrated stage
+3–4
+6
+maturity dominated by fuel+CFM+TPS+operations
+C.
+Cost and programmatic considerations beyond TRL
+TRL captures technical maturity but does not by itself capture the dominant cost and schedule drivers for SGL
+transportation (see Table VI). For this mission class, the primary discriminator among propulsion families is the
+amount of mission-unique non-recurring engineering (NRE) required to reach an integrated, flight-qualifiable system,
+together with the associated ground infrastructure and approval processes (especially for nuclear systems).
+a.
+Deep-perihelion solar sailing.
+A sail-first transportation approach avoids nuclear flight approval and reactor
+ground-test infrastructure, which can reduce programmatic cost and regulatory schedule risk. Its dominant mission-
+unique NRE is instead driven by (i) qualification of sail materials/coatings and optical-property stability in the
+∼700–1000 K regime, (ii) large-area deployment dynamics and metrology at the 104–105 m2 scale, and (iii) validation
+of survivability and controllability at deep perihelion. Accordingly, sail-first architectures tend to be “materials-and-
+deployment program” limited rather than “nuclear program” limited.
+b.
+Fission NEP.
+For NEP, the cost drivers are dominated by integrated-stage development and qualification:
+reactor+shielding, power conversion, PMAD, large-area heat rejection, and multi-string EP life testing. Even when
+component demonstrations exist, end-to-end stage verification is typically the pacing item for cost and schedule. Public
+programmatics for NEP maturation can be tracked via NASA TechPort project reporting (e.g., Project 158369) [27].
+Importantly, NEP is a crosscutting capability with potential users beyond SGL (cargo transport, high-power deep-space
+platforms), so the incremental cost to an SGL mission depends strongly on whether NEP stage demonstrations are
+funded and flown for other purposes prior to Phase B.
+c.
+NTP/deep-solar Oberth injection.
+NTP-driven injection introduces additional programmatic complexity: reactor
+propulsion hardware, cryogenic hydrogen storage and boil-off control, and (if used for deep-solar Oberth) perihelion
+thermal protection and operations. Recent program status should be treated as a schedule risk factor; for example,
+NASA TechPort reporting for DRACO indicates a stop-work memo dated 2 April 2025 [28], implying that a 2035–2040
+SGL architecture cannot assume availability of a flight-qualified NTP stage without a separately funded restart path.
+d.
+Hybrid injection + NEP.
+Hybrid architectures can reduce time of flight at realistic NEP specific mass, but
+they accumulate cost drivers from both the high-thrust injection system and the NEP cruise stage, and they add
+integration/verification complexity (e.g., deep-perihelion operations plus multi-year high-power EP plus large deployable
+thermal hardware). As a result, hybrid solutions are often performance-optimal but programmatically heavyweight
+unless major elements are inherited from external investments.
+
+17
+TABLE VI. Qualitative comparison of major mission-unique development and programmatic cost drivers for candidate SGL
+transportation families. “Synergy” indicates the degree to which costs can plausibly be amortized by non-SGL users (cargo
+transport, surface power, national programs).
+Architecture
+Dominant mission-unique NRE cost drivers Major pacing items
+Synergy
+Deep-perihelion sail
+High-T sail materials/coatings; 104–105 m2 Thermal qualification; large-scale
+Medium
+deployment, dynamics, metrology
+deployment tests
+Fission NEP
+Integrated stage: reactor+conversion+
+Nuclear approval; long-duration EP High
+PMAD+radiators+EP string lifetime
++ thermal system verification
+NTP Oberth injection Reactor propulsion stage; cryogenic H2
+Nuclear qualification + genic/
+Medium
+storage; perihelion TPS/operations
+perihelion ops validation
+Hybrid
+Adds both injection and NEP stage costs;
+Combined verification campaign;
+Medium–High
+(injection+NEP)
+system integration complexity
+long-lead nuclear + operations
+D.
+Roadmap options consistent with a 2035–2040 start
+Two propulsion roadmaps appear most realistic for a 2035–2040 launch, depending on whether the mission driver is
+minimum TOF or maximum observatory capability.
+a.
+Option A: Sail-first transportation, nuclear power for operations.
+Prioritize a close-perihelion solar sail to
+achieve v∞≳20 AU/yr with small-to-moderate payloads, and carry a radioisotope or small fission system to support
+operations at the SGL. This option is paced primarily by deep-perihelion sail material qualification (TRL 2→6/7) and
+large-scale deployment.
+b.
+Option B: Hybrid injection + NEP for cruise and operations.
+Use a high-thrust injection (deep solar Oberth)
+to achieve v0 ≳50 km s−1, then use a ∼0.2 MWe–0.5 MWe NEP stage to add tens to hundreds of km/s over multi-year
+burns and to power a capable observatory at 650–900 AU. This option is paced by integrated NEP stage demonstration
+(system TRL 2/3→6) and by the feasibility of a deep-perihelion injection stage that can survive and operate at
+rp ∼0.02 AU.
+IX.
+CONCLUSIONS
+For a 2035–2040 mission start, propulsion selection for an SGL mission is dominated by schedule to first science
+and by deliverable mass and electrical power at z ≃650–900 AU. A 20 yr transfer to z = 650 AU corresponds to
+¯vr ≃32.5 AU yr−1 ≃154 km s−1, an extreme requirement that removes chemical or gravity-assist-only options as
+primary transportation solutions.
+The engineering trades in this paper support five conclusions.
+1. Solar sailing is the most schedule-credible path to very high v∞by 2035–2040, but is paced by deep-perihelion
+scale-up. Close-perihelion sails can in principle deliver v∞∼70–120 km s−1 with σtot in the few-g m−2 class at
+rp ∼0.04–0.08 AU, which corresponds to ∼25–40 yr class access to 650 AU for largely ballistic cruise. Sub-20 yr
+sail-only access demands simultaneously (i) rp ≲0.05 AU survivability with stable optical properties and (ii)
+σtot ∼2–3 g m−2 at very large sail areas, which remains a low-maturity regime at mission scale. This is not a
+physics limit; it is a qualification-and-scale demonstration limit.
+2. NEP is compelling for SGL operations and payload capability, but NEP-only transportation to 650 AU is not
+sub-20 yr under realistic αtot assumptions. Optimized NEP-only transfers for the m0 = 20 t reference stage
+remain ∼27–33 yr for αtot ≃10–20 kg kW−1
+e
+even with high Isp, because constant-power NEP is thrust-limited
+early in flight. NEP therefore buys capability (power, controllability, delivered mass), but does not automatically
+buy schedule unless the stage has extraordinarily low αtot or inherits a large injected v0.
+3. A sub-20 yr SGL transfer using NEP requires hybrid injection plus aggressive EP lifetime and thermal closure.
+In the constant-power model, ttof ≤20 yr is inaccessible for v0 ≃0 unless αtot ≲3 kg kW−1
+e
+together with
+very high Isp and multi-year life. However, ttof ≤20 yr becomes feasible for αtot ∼10–15 kg kW−1
+e
+if a prior
+injection provides v0 ∼50–70 km s−1. In that hybrid regime, the realism gates are (i) decade-class total impulse
+Itot ∼109 N s with multi-string redundancy, (ii) high-voltage operation consistent with Isp ≳6000–9000 s, and
+(iii) waste-heat rejection at ∼MWth with deployable radiators at 102–103 m2 scale.
+4. NTP is not a standalone SGL solution; its value is high-thrust injection (Oberth) to provide v0. With Isp ∼900 s,
+NTP cannot supply ∆v ∼100 km s−1 at feasible mass ratios. Its role in SGL architectures is to provide
+
+18
+short-duration high thrust at deep perihelion where the Oberth effect amplifies injected v∞, enabling the v0
+required by hybrid NEP trajectories.
+5. Programmatically, a credible 2035–2040 start requires aligning architecture choice with what can be demonstrated
+by the early 2030s. If minimum TOF is the primary requirement, solar sailing (with an explicit deep-perihelion
+materials and deployment qualification program) remains the most schedule-aligned approach. If delivered
+capability and operational robustness at the SGL dominate, NEP is uniquely attractive, but a 2035–2040 launch
+that depends on NEP for transportation must be preceded by an integrated stage demonstration that retires
+system-level coupling risks (thermal, EMI/EMC, plume, autonomy, and nuclear approval). In either case, SGL
+transportation should be treated as flagship-class in development complexity because the critical path runs
+through integrated demonstrations rather than through single-component maturity.
+As a result, cost and programmatics favor different architectures depending on whether transportation is mission-
+unique or inherited. A sail-first approach can avoid nuclear flight approval and reactor ground-test infrastructure,
+potentially reducing cost and schedule risk, but it requires a focused materials-and-deployment qualification program for
+deep-perihelion, ultra-low-areal-density sails. Conversely, NEP- and NTP-enabled options are typically dominated by
+integrated nuclear stage verification, long-lead test infrastructure, and approval processes; however, NEP in particular
+is a crosscutting capability with plausible users beyond SGL, so its incremental cost to an SGL mission may be
+substantially reduced if a relevant high-power space fission/EP stage is demonstrated for other applications prior to
+Phase B. If the mission requirement relaxes from ≲20 yr to ≲30 yr to reach 650 AU, the architectural pressure shifts:
+NEP becomes more naturally competitive as a robust operations-and-transport backbone, and sail architectures can
+remain compelling without pushing as aggressively into the deepest-perihelion, lowest-σtot corner of the design space.
+Finally, regardless of the transportation method, SGL operations at z ≳650 AU require radioisotope or fission power;
+for sail-first designs this power-system mass is a first-order contributor to σtot and thus to the attainable v∞.
+Future work should prioritize (i) trajectory optimization including steering losses and realistic injection staging, (ii)
+end-to-end mass/power closure for communications and pointing during SGL operations, and (iii) explicit reliability
+and lifetime modeling for decade-scale power+propulsion operation, because these effects dominate mission credibility
+once the kinematic requirements are met on paper.
+ACKNOWLEDGMENTS
+The work described here was carried out at the Jet Propulsion Laboratory, California Institute of Technology,
+Pasadena, California, under a contract with the National Aeronautics and Space Administration. Pre-decisional
+information for planning and discussion purposes only.
+[1] S. G. Turyshev, Direct high-resolution imaging of Earth-like exoplanets, Phys. Rev. D 113, 023034 (2026), arXiv:2506.20236.
+[2] S. G. Turyshev and V. T. Toth, Resolved imaging of exoplanets with the solar gravitational lens, MNRAS 515, 6122 (2022),
+arXiv:2204.04866.
+[3] S. G. Turyshev and V. T. Toth, Spectrally resolved imaging with the solar gravitational lens, Phys. Rev. D 106, 044059
+(2022), arXiv:2206.03037.
+[4] S. G. Turyshev, M. Shao, V. T. Toth, L. D. Friedman, L. Alkalai, D. Mawet, J. Shen, M. R. Swain, H. Zhou, H. Helvajian,
+T. Heinsheimer, S. Janson, Z. Leszczynski, J. McVey, D. Garber, A. Davoyan, S. Redfield, and J. R. Males, Direct Multipixel
+Imaging and Spectroscopy of an Exoplanet with a Solar Gravity Lens Mission (2020), final Report for the NASA’s Innovative
+Advanced Concepts (NIAC) Phase II proposal, arXiv:2002.11871.
+[5] H. Helvajian, A. Rosenthal, J. Poklemba, T. A. Battista, M. D. DiPrinzio, J. M. Neff, J. P. McVey, V. T. Toth, and S. G.
+Turyshev, Mission Architecture to Reach and Operate at the Focal Region of the Solar Gravitational Lens, JSR 60, 829
+(2023), arXiv:2207.03005.
+[6] L. D. Friedman, D. Garber, S. G. Turyshev, H. Helvajian, T. Heinshiemer, J. McVey, and A. R. Davoyan, A mission to
+nature’s telescope for high-resolution imaging of an exoplanet, Experiment. Astron. 57, 1 (2024), arXiv:2107.11473.
+[7] L. S. Mason, S. R. Oleson, D. T. Jacobson, P. C. Schmitz, L. Qualls, M. Smith, B. Ade, and J. Navarro, Nuclear Power
+Concepts and Development Strategies for High-Power Electric Propulsion Missions to Mars, Tech. Rep. NASA/TM-
+20210016968 (National Aeronautics and Space Administration, 2022).
+[8] NASA,
+Fission
+Surface
+Power,
+https://www.nasa.gov/exploration-systems-development-mission-directorate/
+fission-surface-power/ (2025).
+[9] S. G. Turyshev and V. T. Toth, Diffraction of electromagnetic waves in the gravitational field of the Sun, Phys. Rev D 96,
+024008 (2017), arXiv:1704.06824.
+
+19
+[10] S. G. Turyshev and V. T. Toth, Diffraction of light by the gravitational field of the Sun and the solar corona, Phys. Rev D
+99, 024044 (2019), arXiv:1810.06627.
+[11] G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 9th ed. (John Wiley & Sons, Hoboken, NJ, 2017).
+[12] R. R. Bate, D. D. Mueller, and J. E. White, Fundamentals of Astrodynamics (Dover Publications, New York, 1971).
+[13] NASA, Voyager Fact Sheet, NASA Science mission fact sheet (2026).
+[14] NASA, New Horizons, NASA Science, mission page (2026).
+[15] S. G. Turyshev, D. Garber, L. D. Friedman, A. M. Hein, N. Barnes, K. Batygin, M. E. Brown, L. Cronin, A. R. Davoyan,
+A. Dubill, T. M. Eubanks, S. Gibson, D. M. Hassler, N. R. Izenberg, P. Kervella, P. D. Mauskopf, N. Murphy, A. Nutter,
+C. Porco, D. Riccobono, J. Schalkwyk, K. B. Stevenson, M. V. Sykes, M. Sultana, V. T. Toth, M. Velli, and S. P. Worden,
+Science opportunities with solar sailing smallsats, Planet. Space Sci. 235, 105744 (2023), arXiv:2303.14917.
+[16] A. Davoyan, H. Helvajian, L. Johnson, and M. Velli, Extreme Metamaterial Solar Sails for Breakthrough Space Exploration,
+NIAC Phase II Report (NASA Innovative Advanced Concepts (NIAC), 2021) accessed via NASA NTRS record (downloaded
+from the NASA NTRS citations API).
+[17] NASA Utilization of Space Nuclear Systems for Robotic and Human Exploration Missions, Tech. Rep. NTRS 20210025352
+(National Aeronautics and Space Administration, 2022).
+[18] Y. Tsuda, O. Mori, R. Funase, H. Sawada, T. Yamamoto, T. Saiki, T. Endo, and J. Kawaguchi, Flight status of IKAROS
+deep space solar sail demonstrator, Acta Astronautica 69, 833 (2011).
+[19] NASA, Advanced composite solar sail system (ACS3), https://www.nasa.gov/mission/acs3/ (2024).
+[20] R. Shastry, D. A. Herman, G. C. Soulas, and M. J. Patterson, NASA’s Evolutionary Xenon Thruster (NEXT) Long-Duration
+Test as of 736 kg of Propellant Throughput, Tech. Rep. (NASA, 2012).
+[21] R. Shastry, D. A. Herman, G. C. Soulas, and M. J. Patterson, Status of NASA’s Evolutionary Xenon Thruster (NEXT)
+Long-Duration Test, Tech. Rep. (NASA, 2015).
+[22] A. K. Martin, K. A. Polzin, F. M. Curran, R. M. Myers, and M. A. Rodriguez, A Technology Maturation Plan for the
+Development of Nuclear Electric Propulsion, in Joint Army-Navy-NASA-Air Force (JANNAF) Meeting (2022).
+[23] NASA Langley Research Center, Langley Researchers Explore MARVL-ous Technology for Future Trips to Mars, https://
+www.nasa.gov/centers-and-facilities/langley/nasa-langley-research-center-2025-year-in-review/ (2025), sec-
+tion within “NASA Langley Research Center: 2025 Year in Review” (Dec 17, 2025).
+[24] NASA,
+Space
+Nuclear
+Propulsion,
+https://www.nasa.gov/space-technology-mission-directorate/tdm/
+space-nuclear-propulsion/ (2025).
+[25] Defense Advanced Research Projects Agency (DARPA), Demonstration Rocket for Agile Cislunar Operations (DRACO),
+https://www.darpa.mil/research/programs/demonstration-rocket-for-agile-cislunar-operations (2026).
+[26] C.
+G.
+Manning,
+Technology
+readiness
+levels
+(TRLs),
+https://www.nasa.gov/directorates/somd/
+space-communications-navigation-program/technology-readiness-levels/ (2023).
+[27] NASA TechPort, Nuclear Electric Propulsion Technology Maturation (NEP), Project 158369, public API record (JSON)
+(2026), accessed 2026-01-26. TRL begin/current/end (3/3/5), lead organization: NASA Glenn Research Center (GRC).
+[28] NASA TechPort, Demonstration Rocket for Agile Cislunar Operations (DRACO) (Project 105665), NASA TechPort (API
+record, JSON) (2025), TechPort record includes stop-work memo dated 2025-04-02.
+Appendix A: Analytic time-to-distance model for constant-power NEP
+This appendix summarizes the 1D constant-thrust mapping used to compute time-to-distance for NEP. Let the
+exhaust velocity be ve = g0Isp and mass flow ˙m = T/ve with constant thrust T. Mass evolves as m(t) = m0 −˙m t
+during burn. Velocity is
+v(t) = v0 + ve ln
+ m0
+m(t)
+
+.
+(A1)
+The position during burn follows by integration:
+x(t) = v0t + ve
+˙m
+h
+m0 −m(t) −m(t) ln
+ m0
+m(t)
+i
+.
+(A2)
+After propellant depletion at t = tb = (m0 −mf)/ ˙m, the vehicle coasts at vf = v(tb). Total time to reach distance D
+is then T = tb + (D −x(tb))/vf provided D > x(tb). In the main text, Pe is determined by Eqs. (6) and (9), and the
+TOF is optimized over propellant fraction for each (αtot, Isp) point.

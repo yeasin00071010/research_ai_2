@@ -1,0 +1,2178 @@
+Revealing an Unexpectedly Low Electron Injection Threshold via Reinforced Shock
+Acceleration
+Savvas Raptis1,∗, Ahmad Lalti2,3, Martin Lindberg4,5, Drew L. Turner1, Damiano Caprioli6, James L. Burch7
+1 The Johns Hopkins University Applied Physics Laboratory, Laurel, MD, USA
+2 Swedish Institute of Space Physics, Uppsala, Sweden
+3 Uppsala University, Uppsala, Sweden
+4 Division of Space and Plasma Physics — KTH Royal Institute of Technology,
+Stockholm, Sweden
+5 Department of Physics and Astronomy,
+Queen Mary University of London,
+Mile End Road, London E1 4NS, UK
+6 Department of Astronomy & Astrophysics and E. Fermi Institute,
+The University of Chicago,
+5640 S Ellis Ave, Chicago, IL 60637, USA
+7Southwest Research Institute, San Antonio, TX, USA
+∗Corresponding author : savvas.raptis@jhuapl.edu
+Abstract
+Collisionless shock waves, found in supernova rem-
+nants, interstellar, stellar, and planetary environments,
+and laboratories, are one of nature’s most powerful par-
+ticle accelerators. This study combines in-situ satellite
+measurements with recent theoretical developments to
+establish a novel reinforced shock acceleration model for
+relativistic electrons. Our model incorporates transient
+structures, wave-particle interactions, and variable stel-
+lar wind conditions, operating collectively in a multiscale
+set of processes.
+We show that the electron injection
+threshold is on the order of suprathermal range, obtain-
+able through multiple different phenomena abundant in
+various plasma environments. Our analysis demonstrates
+that a typical shock can consistently accelerate electrons
+into very high (relativistic) energy ranges, refining our
+comprehension of shock acceleration while providing new
+insight on the origin of electron cosmic rays.
+Introduction
+Understanding how charged particles in the universe
+gain immense energy, reaching relativistic levels, remains
+a fundamental challenge in modern physics. Collisionless
+shocks are ubiquitously found throughout the universe
+(e.g., heliospheric [1], astrophysical [2, 3], planetary [4],
+and laboratory [5]) and are considered to be the primary
+drivers of accelerating charged particles to such an en-
+ergetic regime [6]. Therefore, they have been the main
+focus of research for understanding the cosmic ray (ultra-
+relativistic particles) profiles observed at Earth. Shock
+Drift Acceleration (SDA) occurs when a charged parti-
+cle encounters a collisionless shock. This mechanism can
+typically accelerate electrons to relatively high energies,
+but it is not sufficient to explain the observations of rela-
+tivistic electrons [7]. Diffusive Shock Acceleration (DSA),
+known as the first order Fermi mechanism, can acceler-
+ate particles to relativistic energies [8]. However, to get
+particles efficiently accelerated through DSA, they need
+to be pre-energized to a certain threshold before they
+can be ’injected’ into the acceleration process. Ion injec-
+tion to DSA is sufficiently understood since ions have a
+large dynamical scale length, comparable to typical shock
+scales. On the other hand, electrons due to their much
+smaller gyroradius, have a higher injection threshold, re-
+quiring them to reach mildly relativistic energies (10−100
+keV) before they can get further accelerated through
+DSA. Finding which process consistently allows these en-
+ergies to be obtained in a collisionless shock is called the
+electron injection problem and remains one of the open
+questions of modern physics [9–11].
+In this work, we
+propose a potential resolution to this problem by show-
+ing the first in-situ observations of a new comprehensive
+multistep process operating across various scales, allow-
+ing electrons to consistently reach relativistic energies.
+As we present below, our model refines the traditional
+shock acceleration processes by introducing new findings
+revealing a new electron injection threshold. This result
+is obtained through encompassing recent advancements
+on astrophysical plasmas and wave-particle interactions,
+and is generalized to other stellar and interstellar envi-
+ronments.
+The dynamics of a collisionless shock depend greatly
+on a key property, the angle between the shock normal
+vector and the magnetic field in the upstream plasma
+(θBn) [12].
+In a typical plasma consisting of electrons
+and protons, when this angle is approximately less than
+45 degrees, protons (and heavy ions) can get reflected,
+travel far upstream, interact with the incident plasma,
+and cause a series of instabilities and wave activity form-
+ing an extensive region called the foreshock or precur-
+sor.
+The foreshock region consists of a strongly vari-
+able and dynamically evolving plasma, while character-
+ized by temporally varying (transient) and spatially lo-
+calized structures. Subsequently, this extends the shock’s
+arXiv:2502.10643v1  [astro-ph.HE]  15 Feb 2025
+
+2
+presence and intensifies its impact on the nearby plasma.
+As a result, in our Solar System, quasi-parallel shocks
+(θBn ≤45◦) typically emerge as notably more efficient
+particle accelerators compared to quasi-perpendicular
+(θBn ≥45◦) shocks [4, 13, 14]. Foreshock transients (or
+dayside/shock-generated transients) occur multiple times
+per day [15] and form when the solar wind and its em-
+bedded, variable and discontinuous magnetic field inter-
+acts with a shock wave, like Earth’s bow shock [15, 16].
+Foreshock transients are also recognized for their ability
+to accelerate particles to high energies [13, 14, 17]. The
+transients examined in this study are commonly referred
+to as Hot Flow Anomalies (HFAs) in heliophysics litera-
+ture. However, due to their similarities with other tran-
+sients, such as Foreshock Bubbles (FBs), which also play
+a role in particle acceleration, we use the more general
+term ’foreshock transient’ throughout the text.
+Results
+The model presented in this work primarily relies on
+in-situ observations from two NASA missions. The Mag-
+netospheric Multiscale (MMS) mission [18] provides near-
+Earth observations, while the Acceleration, Reconnec-
+tion, Turbulence, and Electrodynamics of Moon’s In-
+teraction (ARTEMIS) mission [19] describes the far up-
+stream plasma environment close to the dayside Moon.
+On December 17, 2017, between 17:50 UT and 17:55 UT,
+the MMS spacecraft were positioned just upstream of
+Earth’s bow shock and observed an unprecedented event.
+MMS recorded a foreshock transient associated with the
+highest energetic electrons ever observed upstream of the
+bow shock since its prime mission started in 2015, un-
+der relatively steady solar wind conditions.
+Electrons
+reached observable intensity enhancements to more than
+500 keV, a remarkable feat considering the typical observ-
+able range is up to only a few keV in the solar wind near
+Earth. This is even more extraordinary as there was an
+absence of significant solar disturbances, like a flare or
+a coronal mass ejection (CME), which could otherwise
+explain the presence of such relativistic electrons. Our
+findings indicate that the electron acceleration during
+this event manifested within a foreshock transient. This
+phenomenon emerged due to a disturbance (discontinu-
+ity) in the interplanetary magnetic field, interacting with
+Earth’s bow shock and foreshock plasma. ARTEMIS, po-
+sitioned in lunar orbit over one hundred thousand kilo-
+meters towards the Sun from MMS, observed this mag-
+netic disturbance along with an associated electron seed
+population a few minutes prior to the foreshock transient
+formation.
+In Fig.
+1, we present an overview plot highlight-
+ing the observations, emphasizing the presence of high-
+energy electrons above the rest mass energy (>511 keV)
+as shown in panels (d) and (g). As displayed in panels
+(a-h) around the green shaded area, a compressive edge
+resulting in a fast collisionless quasi-perpendicular shock
+is formed, which is a typical feature of foreshock tran-
+sients [14, 23].
+Another vital feature of the foreshock
+transient is shown around the purple shaded area, where
+the “core” of the structure is infused by high-amplitude
+electromagnetic waves over a wide range of frequencies
+(illustrated in Fig.
+2), in a low-density plasma envi-
+ronment.
+This wave and topological environment fa-
+cilitates electron scattering, enabling them to cross the
+shock (green shaded area) multiple times, where typical
+shock acceleration mechanisms occur (i.e., DSA/SDA)
+[9, 24]. However, in contrast to theoretical and observa-
+tional expectations of quasi-perpendicular SDA [24], in
+panel (h), the energy power-law spectral index reaches
+canonical values up to p ∼−2, which is the theoretical
+prediction for DSA at strong shocks [25–27].
+This in-
+dicates that the acceleration observed upstream of the
+planetary bow shock results in an even harder spectrum
+than what would typically be produced by a classical
+DSA mechanism. One direct explanation for this obser-
+vation is that in foreshock transients, the wave field is
+found in a lower background magnetic field than a typi-
+cal downstream shocked plasma, which allows particles to
+get more efficiently scattered and subsequent acceleration
+to take place [28, 29]. Moreover, these electrons can ex-
+hibit a bouncing behavior between Earth’s nearby shock
+environment and the foreshock transient. This interplay
+results in ideal confinement, significantly enhancing the
+effectiveness of acceleration compared to a typical quasi-
+perpendicular shock [13, 28, 29] while other factors such
+as the presence of electrostatic waves can also play a role
+in the scattering of particles near the shock transition
+[30–32].
+In Fig.
+2, a crucial factor reinforcing the shock ac-
+celeration process is unveiled. Specifically, by analyzing
+the compressive (shock) region of the foreshock transient,
+the interaction between high-frequency, high-amplitude,
+banded emissions of nonlinear electromagnetic waves and
+the local electron populations is shown.
+Panel (c) of
+Fig. 2 displays a notable electron temperature anisotropy
+(A = 1−Tper/Tpar < 0) known to drive large-amplitude,
+high-frequency electromagnetic waves, termed whistlers
+(or “chorus” in magnetospheric research nomenclature),
+which can experience instability and wave growth from
+electron betatron acceleration localized within the com-
+pression region [14, 33].
+The presence and character-
+istics of these waves enables higher energy electrons to
+cyclotron resonate with them, amplifying the electrons’
+energy through wave-particle interactions [34], thereby
+further enhancing the shock acceleration process [35].
+This phenomenon has been observed in magnetospheric
+environments [35, 36] and recently in collisionless shocks
+[33]. The nature of these waves is identified by the char-
+acteristic narrowband frequency in the magnetic field
+power spectra between 0.1 and 1.0 of the local electron
+cyclotron frequency (panels e and f), the right-hand po-
+larization (panel g), and the propagation parallel to the
+magnetic field (panel h). Finally, cyclotron-resonant ac-
+celeration of relativistic electrons is expected to result in
+
+3
+Fig. 1.
+Overview observations of the main electron acceleration event. (a) magnetic field components and magnitude
+in Geocentric Solar Ecliptic (GSE) system, (b) ion and electron densities, (c) ion plasma velocity components and magnitude
+in GSE coordinates, (d) high-energy (FEEPS) differential energy flux electron spectra, (e) low-mid energy (FPI) differential
+energy flux electron spectra, (f) combined (FPI + FEEPS) differential energy flux ion spectra, (g) integrated energy electron
+flux between 100 and 500 keV, (h) fitted spectra index for Ep between 80-200 keV, (i) electron phase space density (PSD)
+versus energy for the whole energy range (FPI + FEEPS) along with background noise level, (j) series of PSD versus energy
+line plots for high-energy measurements over different time intervals. The colors of panel (j) are indicated as highlighted areas
+in the time series plot of panels (a-h). The event is observed from 17:52:45 to 17:53:25. Panels (d) and (g) show a distinct
+enhancement of relativistic energies in the 100-500 keV range. The green shaded area around 17:53:15-20 shows the area that
+has the strongest acceleration. The electron enhancement there can be seen compared to other times by looking at panel (j).
+The title shows the location of MMS spacecraft in GSE coordinates given in Earth radius units. More information regarding
+the derivation of each product can be found in the Methods section
+a predominantly perpendicular (with respect to the back-
+ground magnetic field) acceleration [35, 36]. As shown in
+panel (h), the pitch angle distribution (PAD) confirms
+that theoretical expectation. The electrons’ pitch angle
+distribution peaks at 90 degrees with respect to the local
+magnetic field as soon as the spacecraft crosses the wave
+acceleration region, in agreement with the wave-particle
+acceleration model. It should be noted that other mecha-
+nisms, such as betatron acceleration, could produce sim-
+ilar pitch angle distributions (PADs) and are expected to
+contribute to the observed acceleration. However, evalu-
+ating the contribution of each mechanism is not feasible
+observationally and falls outside the scope of this study.
+At this point, we have confirmed the presence of mul-
+tiple acceleration and confinement components taking
+place from small (i.e., plasma kinetic) to large (global
+with respect to Earth’s bow shock within the solar wind)
+scales. Specifically, we have shown the presence of shock
+acceleration in the foreshock transient [13, 14], a strong
+wavefield and confining region [28, 29], and nonlinear
+wave-particle interactions and acceleration between the
+electromagnetic whistler waves and the electron distri-
+
+4
+Fig. 2.
+Detailed plot of the main electron acceleration event and wave analysis. (a) magnetic field components and
+magnitude in GSE coordinates, (b) electron density, (c) electron temperature anisotropy, for which gray shaded are indicates the
+region where negative temperature anisotropy takes place, (d) electric field power spectra, (e) magnetic field power spectra, (f)
+zoomed-in plot of magnetic field power spectra, (g) ellipticity showing the polarization of the magnetic field power spectra, (h)
+wave propagation angle, (i) pitch angle distribution (PAD) for electrons between 40 and 200 keV from the FEEPS instrument
+averaged over 6 measurements when the wave activity is the strongest as indicated by the date at the title Error bars represent
+the Standard Error (SE) for each measurement. Nonlinear electron whistler waves are present in the large-amplitude, banded
+emissions between 0.1 and 1.0 of the electron cyclotron frequency, fce, with ellipticity near 1 (red in panel g) and propagation
+angles parallel to the background magnetic field (blue in panel h). 0.1 and 1.0 fce are shown with the bottom-most dotted and
+solid black lines in the wave panels; the magenta line and the middle dashed line in the wave panels are the plasma lower hybrid
+frequency and 0.5 fce, respectively. Such nonlinear whistler-mode wave packets are capable of resonantly interacting with
+relativistic electrons, resulting in predominantly perpendicular acceleration (as shown in panel i). More information regarding
+the derivation of each product can be found in the Methods section.
+
+5
+bution [33, 37]. Furthermore, the environment between
+the primary planetary bow shock and the foreshock tran-
+sient creates a larger bounded environment in which the
+particles can remain confined, bouncing between the re-
+gions [13, 28], this is particularly true for magnetic field
+discontinuities that intersect the bow shock under cer-
+tain geometries like in our case (see Methods section).
+However, these elements cannot entirely explain the dis-
+tinctive presence of electrons with energies ∼500 keV,
+nor the occasional absence of such particle population
+during foreshock transients with similar characteristics
+[28]. Hence, we further explored the possibility of identi-
+fying whether a specific seed population, well beyond the
+vicinity of Earth’s bow shock environment, was present,
+corresponding to global system size effects. From a multi-
+case study described below, our investigation revealed a
+clear increase in the suprathermal electron flux (1-5 keV)
+measured by the ARTEMIS spacecraft, in dayside lunar
+orbit, during all the foreshock transient events associ-
+ated with significant electron acceleration, as observed
+by MMS. Additionally, this seed electron population was
+associated with faster-than-average solar wind, typical of
+what emerges from solar coronal holes at higher solar lati-
+tudes, resulting in high-speed plasma streams [20, 21, 38].
+To validate our model, we extensively reviewed all
+available observations from the operational years of
+MMS. While observational limitations were present
+(MMS required to be upstream of the shock with burst
+data availability and ARTEMIS in dayside far-upstream
+lunar orbit), we found several events aligning, either par-
+tially or fully, with our model components. Upon anal-
+ysis, we noticed a distinct pattern.
+Whenever MMS
+recorded electron fluxes exceeding 100 keV upstream of
+the bow shock, ARTEMIS detected a clear seed popula-
+tion of suprathermal, solar wind electrons. This trend
+consistently occurred when the solar wind originated
+from the Sun’s coronal holes, typically referred to as
+fast solar wind [20–22, 38].
+Our findings were further
+supported by the increased occurrence of magnetic field
+discontinuities and overall variability (necessary ingre-
+dients for the formation of foreshock transients) in fast
+solar wind plasma [39, 40]. In all events associated with
+fast coronal hole plasma, the suprathermal electron flux
+(1-5 keV) was notably elevated, ranging from 2 to 5
+times higher than the background level (see Fig. 3). In
+contrast, slow solar wind events in which no relativistic
+electron acceleration occurred were lacking an enhanced
+seed population.
+As a result, despite the presence of
+magnetic discontinuities and consequently the formation
+of foreshock transients, MMS measured primarily back-
+ground noise on the high-energy particle instruments.
+The source of the initial seed population could potentially
+arise from magnetic reconnection in the solar wind [41],
+turbulence [42], discontinuities impacting the solar wind
+plasma [43] or direct jet outflow from the coronal hole en-
+vironment [44]. Furthermore, by using the high-energy
+instrument on board of ARTEMIS and removing events
+flagged by low quality, we confirm that relativistic elec-
+trons were not present in lunar orbit for the main event
+analyzed and for most of the seeded events. This allowed
+us to rule out the possibilities of pre-accelerated relativis-
+tic electrons coming from external origin. Finally, the en-
+hanced suprathermal electron flux at ARTEMIS contain
+both an earthward and sunward components, while the
+magnetic connectivity to the bow shock is taking place
+only for a couple of cases.
+This indicates that, a sig-
+nificant portion of the observed seed population appears
+to be of Solar origin. However, the connectivity to the
+shock and the presence of sunward particles in some cases
+hints towards an interplay between the solar wind and
+the Earth’s bow shock under which particles from the
+electron foreshock may contribute to the seeding of the
+acceleration mechanism (see e.g., [28]). More details are
+shown in methods - Statistical analysis details. Finally,
+we should note that while the presence of fast coronal
+hole (CH) solar wind and associated suprathermal en-
+ergy elevation is a necessary condition for the accelera-
+tion of high-energy electrons, it is not sufficient on its
+own. There are instances where, despite the fast solar
+wind conditions, the acceleration mechanisms are lim-
+ited, resulting in an absence of high-energy (100+ keV)
+electrons.
+To complete our analysis, we investigated whether the
+energies observed at the most energetic of our events (Fig.
+1 and 2) are bounded by diffusion scale lengths of Earth’s
+bow shock environment. For plasma environments with
+wavefields corresponding to significantly high nonlinear-
+ity (i.e., δB ∼B0) like the foreshock transient’s core
+region (purple shaded area Fig. 1), the diffusion length
+is approximated by assuming Bohm diffusion [6]. This
+means that the effective mean free path of electrons in
+these environments is approximately equal to the electron
+gyroradius (i.e., λ ∼rce) [6]. Using that, we recovered
+that for the maximum energy observed (∼0.5 MeV) we
+obtain, a diffusion length to be in the order of 10-100
+Re ≈6 · 104−5 km (see more details in methods - Diffu-
+sion time scales and spatial scale sizes) which is on the
+same order as foreshock transients’ scale sizes observed
+at Earth [45].
+This finding is particularly interesting, as other plan-
+etary environments with larger system scales sizes (e.g.,
+Jupiter) can sustain higher obtainable maximum energy.
+By using a fixed diffusion length and magnetic field, we
+can calculate the highest energy that an electron can ob-
+tain before the scale of their gyroradius is too large for
+it to remain in the shock acceleration region.
+Specifi-
+cally, by using a diffusion length of L ∼100 −1000 Re ≈
+6 · 105−6 km and a background magnetic field of 1 nT,
+we can obtain higher relativistic energies up to E ∼2
+MeV. which is in agreement with previous observations
+and analysis [45, 46]. It should be noted that this upper
+energy can be significantly higher in other astrophysical
+systems (e.g., ultrahot Jupiters [47]). Following the same
+argumentation as above, our mechanism shows that such
+a system can sustain electrons in the order of GeV to low
+TeV range (even when considering synchrotron losses),
+
+6
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+!
+"!
+#$
+%	&
+0.01
+0.15
+ΔB/B0
+Fig. 3.
+Statistical analysis and validation of the reinforced shock acceleration for relativistic electrons. The
+analysis includes six events with and without the presence of different components that embody our model. The y-axis shows the
+maximum ratio between the 1-5 keV flux of the seed population with respect to the background from the initial solar/stellar
+wind, while the x-axis indicates the number of each event. The colorbar shows the bulk flow velocity of the stellar wind,
+revealing the connection between the high-speed stream and the higher maximum electron flux ratio. The marker color shows
+if the particles originate from fast stellar wind (blue) or slow stellar wind (red). CH refers to coronal hole plasma, SR to sector
+reversal, SB to streamer belts and EJ to ejecta ([20–22]). The marker shape shows the presence of the initial seed enhancement,
+with a diamond indicating the seeded events and with a circle for the non-seeded ones. The different marker size indicates the
+amplitude of the nonlinear electromagnetic waves compared to the background (δB/B0), while each event is accompanied by
+text referring to the energy channel for which a significant electron flux was measured above the noise instrument level close to
+Earth. More information regarding the derivation of each product and the classification of the solar wind can be found in the
+Methods section. The exact times for which we took measurements for MMS and ARTEMIS are given in Methods section at
+Table. IV. Error bars represent the Standard Error (SE), calculated using the information described in the Methods section.
+
+7
+corresponding to the highest, ultra-relativistic energies
+of cosmic ray electrons observed at Earth [48, 49].
+Finally, in Fig. 4, we provide an illustrative summary
+of the proposed, reinforced shock acceleration model, de-
+picting the evolutionary pathway of two distinct events.
+The first event, showcased in blue on the right-hand side
+of the schematic, corresponds to the main seeded event
+detailed in Fig. 1 and 2 (also referenced as #1 seeded
+event in Fig.
+3).
+In contrast, the left-hand side of
+the schematic portrays a non-seeded event (highlighted
+in red), identified as #1 non-seeded in Fig.
+3.
+This
+schematic comparison offers a clear visualization of the
+differences between each possible scenario highlighted by
+in-situ measurements of both ARTEMIS and MMS mis-
+sion.
+Discussion & Conclusion
+Our work engendered a unified shock acceleration
+mechanism applicable to stellar and interstellar plasma
+environments. First, we revealed a surprisingly low elec-
+tron injection threshold, observed for the first time in
+space plasmas. This threshold at Earth system is found
+to be in the order of suprathermal range (∼1 −5 keV).
+These suprathermal electrons occur under fast solar wind
+conditions and are sufficient to enable a reinforced shock
+acceleration mechanism. The presence of this seed pop-
+ulation, allows the foreshock transient to consistently
+produce relativistic electrons [50].
+This is the result
+of a particularly efficient multiscale process (accelera-
+tion efficiency:
+ν = Ue
+Ui ≈0.05 = 5% (see more details
+on methods section).
+On ion kinetic scales, the fore-
+shock transient, along with its compressive edge forms,
+allowing shock acceleration to occur ahead of the pri-
+mary planetary bow shock [14, 17]. On electron kinetic
+scales, within the foreshock’s shock, wave-particle en-
+ergy transfer from the nonlinear high-frequency, high-
+amplitude electromagnetic waves contribute to the accel-
+eration of suprathermal electron to relativistic energies
+[33, 37, 51].
+This resonance mechanism occurs along-
+side larger-scale processes such as betatron and Fermi
+acceleration, which take place within the foreshock tran-
+sient scales [14, 16, 28]. Moving to even larger scales,
+as electrons emerge from the foreshock transient’s shock
+acceleration region, they are confined by the presence of
+a highly nonlinear wavefield within the foreshock tran-
+sient’s core and by the presence of the primary planetary
+bow shock that geometrically bound the electrons. We
+should note that since this whole process is taking place
+upstream of the primary shock, the already accelerated
+electrons can get additional energized via shock processes
+at the primary shock [9, 24, 52].
+Undoubtedly, the most vital result we showed is that
+for Earth’s shock system, the electron injection threshold
+in our model can be in the order of low ∼1-10 keV range
+(seed population in solar/stellar wind). This relatively
+low level of energy requirement in electron flux can be
+achieved through multiple mechanisms, yet it appears to
+be occurring exclusively under coronal hole solar wind
+plasma, corresponding to relatively faster than typical
+solar wind conditions. As the solar activity is approach-
+ing its maximum (2024-2025), we expect solar focused
+missions such as Parker Solar Probe (PSP) and Solar
+Orbiter in conjunction with magnetospheric missions to
+shed light on the nature and origin of this seed population
+embedded within the high speed solar wind stream.
+Additionally, our results significantly enhance the un-
+derstanding of electron acceleration by providing a clear
+explanation for past observations of relativistic elec-
+trons at Earth.
+Previously, these cases were puzzling
+due to their unusually high-energy populations. By re-
+evaluating the three events discussed in Wilson III et al.
+[17] and the event in Liu et al. [14], we identify consis-
+tent conditions across all four events. Specifically, each
+event observed by THEMIS, like our findings, is associ-
+ated with distinct fast coronal hole solar wind. In the few
+cases where ARTEMIS provided undisturbed upstream
+data, an elevated suprathermal electron flux was also ob-
+served. This insight is crucial, as it clarifies the unique
+nature of these foreshock transients, supporting our con-
+clusions and providing the missing piece needed to ex-
+plain previous results.
+Moving on, the generalization of this model is straight-
+forward, since its ingredients are essentially fundamental
+astrophysical plasma processes (collisionless shocks and
+wave-particle interactions).
+The presence of the fore-
+shock transients within our Solar System is also consis-
+tently found in all planetary systems where sufficient in-
+situ measurements are available. Furthermore, the tran-
+sients’ size scales with the planetary system size, allowing
+more efficient acceleration to occur in larger collisionless
+shock systems [45, 46, 53, 54]. Within our Solar System,
+the larger system size of gas giants (e.g., Jupiter) allows
+our mechanism to sustain energization of particles up to
+MeV range, consistent with previous observations. How-
+ever, further evaluation by the planetary research com-
+munity is crucial for the validation of our work and for
+the unification of Heliophysics subdomains.
+Apart from addressing electron acceleration within our
+Solar System, the implications of this model are directly
+influencing the origin of the electron cosmic ray profile.
+Cosmic Rays are thought to originate from high-mach
+number supernova shocks (MA > 10) [55] although de-
+termining the exact details is an active research topic.
+However, it should be noted that even higher Mach num-
+ber shock waves can be found in other planetary sys-
+tems (e.g., Saturn [4] and Jupiter [56]), while collision-
+less bow shock environments with similar intrinsic prop-
+erties are found in the interstellar medium around young
+stellar systems [57]. More importantly, in other stellar
+systems, under the presence of exoplanets like ultrahot
+Jupiters [47], the existence of massive magnetic fields,
+enables our mechanism to potentially sustain GeV-TeV
+electrons. It should be noted that for young stellar sys-
+tems the stellar wind can carry even stronger magnetic
+
+8
+Fig. 4.
+Schematic of the reinforced shock acceleration mechanism. The process unfolds in several steps, illuminating
+the distinctions between two distinct events: the primary seeded event marked in blue and a non-seeded event in red. The first
+step is the fueling of the process, originating directly from the Sun’s activity, in which the fast solar wind plasma provides a
+seed population above the electron injection threshold (1-5 keV) associated with magnetic field discontinuities as measured by
+the ARTEMIS mission during its dayside Lunar orbit. The next step involves a Fermi-type shock (i.e., DSA) and/or stochastic
+shock drift (SDA) acceleration, occurring at the sunward-facing shock within a foreshock transient.
+This transient arises
+after the discontinuity interacts with Earth’s bow shock. The acceleration of electrons is further enhanced by the presence of
+wave-particle interactions between electrons and high-amplitude, high-frequency electromagnetic waves. Lastly, the process’s
+efficiency is intensified by particle scattering and confinement within the local magnetic topology of the transient and its
+connectivity to the primary shock (i.e., Earth’s bow shock in this case). Electromagnetic waves within the foreshock transient
+effectively scatter particles back to the acceleration region, while the surrounding shock’s geometry acts as a confining boundary,
+enabling electrons to accumulate and obtain relativistic energies before reaching Earth and being lost to the downstream
+medium. The image of the Sun was taken during a solar eclipse and credits are attributed to Miloslav Druckm¨uller and Peter
+Aniol (http://www.zam.fme.vutbr.cz/∼druck/Eclipse/Ecl2006l/0-info.htm)
+
+9
+fields, that could sustain electrons to even higher energy
+ranges. Our results therefore imply that a significant por-
+tion of the cosmic ray distribution of relativistic electrons
+might originate from the interaction of planetary quasi-
+parallel shocks with typical stellar winds. This energy
+range is well within what is considered to be the ultra-
+relativistic electron range of cosmic rays. Further inves-
+tigation should be made by the stellar astrophysics and
+particle acceleration communities to determine whether
+such unique systems (young stellar environments with
+ultra-hot Jupiters) can have a more significant contri-
+bution to the ultra-relativistic electron spectra through
+the utilization of the reinforced shock acceleration model.
+These stellar environments would therefore be particu-
+larly good candidates to investigate by looking for po-
+tential synchrotron emission. This implication originates
+directly from our model and its validity needs to be
+studied in the future, especially since up to today the
+main sources of these relativistic energies have been ei-
+ther pulsars or supernovas [58, 59]. To fully address this
+impact, future endeavors will require coordinated cross-
+disciplinary efforts by the Heliophysics and Astrophysi-
+cal communities, through the use of both remote sensing
+observations and computer simulations. Future research
+in Earth’s geospace environment could benefit from in-
+corporating solar wind monitors at the Lagrangian 1
+(L1) point alongside near-Earth observations from MMS
+and THEMIS. This approach would provide a more di-
+rect connection between coronal hole solar wind and the
+seed population. Additionally, large-scale global simula-
+tions that include nonlinear kinetic processes are needed
+to quantify the precise effects and relative contributions
+of each acceleration mechanism and scattering/confining
+process demonstrated in our observations.
+Finally, by reinforcing the acceleration processes at
+quasi-parallel shocks and by evaluating the electron injec-
+tion threshold for obtaining relativistic electrons at Earth
+at suprathermal energy ranges, our model ultimately sup-
+ports the role of quasi-parallel shocks as the source of the
+ultra-relativistic cosmic ray profile [60].
+
+10
+Methods
+Data. For Magnetospheric Multiscale (MMS) data [18],
+we used burst resolution Level-2 data from the Fast
+Plasma Investigation (FPI), Flux Gate Magnetometer
+(FGM), Search Coil Magnetometer (SCM), Fly’s Eye
+Energetic Particle Spectrometer (FEEPS). For the posi-
+tion of the spacecraft, we used the Magnetic Ephemeris
+Coordinates (MEC). For Acceleration, Reconnection,
+Turbulence, and Electrodynamics of Moon’s Interaction
+(ARTEMIS) measurements [19], we used the Flux Gate
+Magnetometer
+(FGM),
+Solid
+Solid
+State
+Telescope
+(SST), and the Electrostatic Analyzer (ESA) and the
+state data for its position. Due to the close configuration
+of the MMS1-4 and ARTEMIS P1-P2, we primarily
+used MMS1 and ARTEMIS P2 for the analysis shown
+in the manuscript unless stated otherwise. Additionally,
+for validation purpose we used OMNIweb data to
+characterize the global scale of the solar wind condi-
+tions.
+The products used are the 1-h dataset and the
+propagated to the bow shock 1-min one, both accessible
+via https://spdf.gsfc.nasa.gov/pub/data/omni/.
+Coordinates
+system
+and
+spacecraft
+position.
+Determining the connection between the MMS and
+ARTEMIS data required the use of position data for each
+spacecraft. We used the position of each satellite in Geo-
+centric Solar Ecliptic (GSE) coordinates. In this system,
+the X-axis on the Sun-Earth line, while the Y-axis lies
+on the ecliptic plane towards the dusk. The Z-axis com-
+pletes the coordinate system by being perpendicular to
+the ecliptic plane. The position of the spacecraft during
+the main event in GSE coordinate and in Earth Radius
+units (RE ≈6371 km) is given as: MMS1: [10.8, 11.1,
+5.1] and ARTEMIS P2: [65.2, -5.3, 5.1].
+Upon using
+the solar wind velocity and convection along the X-GSE
+axis, we obtained an estimate of the time lag between the
+two spacecraft in the order of ∼10-15 mins. The rest of
+the MMS satellites (i.e., MMS2-4) are located in a close
+tetrahedron formation within a few kilometers from each
+other. This close formation allows multi-spacecraft meth-
+ods such as timing to be used throughout our analysis,
+which is a typical method used in multi-spacecraft re-
+search [23, 24]. It should be noted that the position of
+ARTEMIS and MMS is very different on each event (see
+Table. IV). This results in a time lag between the space-
+craft that can vary from instantaneous observations to
+tens of minutes depending on the orientation of the mag-
+netic field discontinuity with respect to the plane MMS
+and ARTEMIS reside. Essentially, the 3D geometry of
+the magnetic field and the fact that discontinuities are
+planar structures allows any kind of time lag between the
+signals (see more details on the following subsections).
+Data post-process and derivations.
+Before using
+the high-energy electron differential energy flux data, ob-
+tained from the FEEPS instrument, the data needs to be
+cleaned from contamination.
+This is done by inspect-
+ing the measurements from MMS1-4. The MMS4 data
+typically, and also in our case, has significant contamina-
+tion which made us choose to discard it in our study (see
+Fig. 5). The contamination can be clearly seen in the
+last panel of the left column. By looking at the MMS2
+data (second panel left), one can see the unphysical high
+flux values appearing every 20 seconds due to the spin of
+the spacecraft. The final (cleaned) MMS1-3 data is then
+shown in the right three panels in Fig. 5
+The energy bins of FEEPS for each of the MMS space-
+craft are slightly different for the electron differential
+energy flux.
+Therefore, when combining the cleaned
+FEEPS electron data of MMS1-3, the energy channels
+need to be combined properly. Table. I shows the indi-
+vidual spacecraft energy bins and the resulting combined
+ones.
+The noise level of the FEEPS high energy electron
+spectra (shown in Fig. 1(i, j)) is obtained by a 15-second
+average window between 17:58:[10-25] on the 2017-12-
+17 UTC. This set of data is observed to have little to
+no counts and is located not too far away in time from
+our event and is therefore ideal to use as a measure of
+the instrument(s) noise level. The noise level of the FPI
+electron flux (Fig. 1i) is determined in the same way but
+for the FPI instrument. However, due to the consistently
+high-count rate observed at energies below 10 keV, the
+procedure is only done for energy channels above 10 keV.
+For energy channels less than 10 keV, the noise level is
+extrapolated linearly using a linear fit obtained from the
+observed noise data above 10 keV.
+Fig. 1 shows the combined ion spectra of the FPI (6
+eV – 30 keV) and FEEPS (60-600 keV) instruments. The
+gap of no data between 30-60 keV is exponentially inter-
+polated by assuming an exponential decay between the
+highest FPI channel and the lowest FEEPS channel.
+The spectral index calculated in Fig. 1h is calculated
+by a fitting process on the phase space density (PSD) pro-
+files for energies between 80-200 keV. The PSD profiles
+are obtained from 2 second averages evenly spaced be-
+tween 17:52:30 to 17:52:50 using the electron differential
+energy flux data shown in Fig. 1. The electron energy
+flux is converted into PSD using the following formula
+[61]:
+f = 1.6 · 10−40 ·
+J
+E2(E + 1.02) [s3/cm6]
+(1)
+where E is given in MeV and J in cm−2s−1sr−1.
+To determine the electron acceleration efficiency, we
+need to estimate the total energy carried by solar wind
+and then which portion is transferred to the suprathermal
+electrons. The suprathermal electron energy density can
+be calculated using the expression:
+Ue = 4π
+p
+2/me
+Z Emax
+E0
+fe(E)
+√
+E3dE
+(2)
+Where we set the initial suprathermal energy to be
+
+11
+E0 = 100 eV and the maximum to be the maximum
+energy the FEEPS instrument can measure (515 keV).
+For the solar wind it is easy to calculate the en-
+ergy density upstream of the compressive edge of the
+foreshock transient structure through the expression
+Ui = nimiV2
+SW/2 , where ni is the ion number density,
+VSW is the ion speed in the spacecraft reference frame,
+and mi is taken to be equal to the proton mass as it is
+the dominating population in the solar wind.
+To compute these two expressions, we need to take
+the electron distribution when the spacecraft probes the
+acceleration region to estimate the suprathermal elec-
+tron part, and in the upstream region for the solar wind.
+These regions are shown in detail on Fig. 1. Specifically,
+they correspond to 2017-12-17 17:53:[15-17] UTC for Ue
+and 2017-12-17 17:53:[30-50] UTC for Ui. For the solar
+wind upstream region, we took the number density to be
+ni = 10 [cm−3] and VSW = 600 km/s which are also typ-
+ical values of the fast solar wind. By using these values,
+we obtain the electron acceleration efficiency to be:
+v = Ue
+Ui
+∼0.05 ∼5%
+(3)
+It should be noted that this refers to the typical
+acceleration efficiency used in the literature.
+Or in
+other words the portion of particles that are above the
+suprathermal range (i.e., 100 eV in our case). If we take
+E0 to be higher so that it corresponds to relativistic
+regimes (e.g., 1 keV), the efficiency drops to less than
+0.5%.
+Solar wind origin determination. To determine the
+origin of the solar wind we used the classification scheme
+described in [20]. In this work the solar wind is classi-
+fied in four categories. Ejecta (EJ), Coronal hole (CH),
+Sector reversal (SR), and Streamer belts (SB). With CH
+essentially consisting of fast solar wind plasma, SR and
+SB indicate slow solar wind conditions, and ejecta are
+transient phenomena such as Coronal Mass Ejections
+(CMEs).
+At first, we evaluated the statistical properties of so-
+lar wind conditions as measured by both OMNIweb data
+in 1-h and 1-min resolution. Additionally, to make sure
+that the classification accurate and does not depend on
+instrumentation variation, we used in-situ observations
+of ARTEMIS satellite to re-classify the dataset. All three
+datasets produced identical classification due to the lim-
+ited variability of the SW between L1 and the lunar orbit.
+The actual classification was initially made through
+visual inspection and by comparing the statistical prop-
+erties of each class to each event [20].
+However, to
+make our classification more robust and reproducible, we
+re-classified the dataset by using a supervised machine
+learning approach as discussed in [22]. Specifically, we
+used the same training set which was carefully curated
+and analyzed in [22] and we applied a Gaussian Process
+(GP) to classify probabilistically the dataset used. All
+the upstream datasets we used resulted in the same clas-
+sification (i.e., the highest probability was consistently
+found to be in the same class).
+In Table. II, we show the probabilities of each class
+for each event, while with bold text one can find the
+highest probability which was used as the dominant
+class characterizing each event.
+Furthermore, in Fig.
+6 OMNIweb 1h data are shown, describing the global
+picture of the solar wind conditions for the main seeded
+event and a non-seeded one (i.e., the #1 non-seeded of
+Fig.
+3).
+The main event analyzed in the manuscript
+occurs a few hours after the beginning of a high-speed
+stream.
+Diffusion time scales and spatial scale sizes. To es-
+timate the diffusion time scales and compare them with
+the system scale sizes, we have used Bohm’s diffusion for-
+mula [6]. This formula is applicable when we have vari-
+ations in the magnetic field that are in the same order
+as the background magnetic field values (i.e., δB ∼B0).
+As shown in Fig.
+1 and 2 and Fig.
+7, this is a sys-
+tematic feature of the foreshock transients’ core environ-
+ment (i.e., the region between the trailing and leading
+compressive edge). Under this framework, the mean free
+path for pitch angle scattered electrons can be computed
+as λmax ∼rce where rce is the electron gyroradius.
+The diffusion length (L) can be estimated through the
+expression L ∼D(Emax)/Vsh , where D(Emax) is the spa-
+tial diffusion coefficient for the maximum energy, and Vsh
+is the velocity of the shock in the spacecraft reference
+frame. Finally, the diffusion coefficient can be calculated
+through D(Emax) = 1/3 · v · λmax, where v is the velocity
+of the particles. Combining the above formulas, one can
+easily obtain an expression for the maximum diffusion
+length as:
+L ∼1/3 · v/Vsh · rce
+(4)
+In the above formula, we can use the relativistic ki-
+netic energy expression, E = (γ −1)mc2, where m is the
+rest mass, c is the speed of light, and γ is the Lorentz
+factor. By expanding the Lorentz factor, and re-writing
+the kinetic energy expression, one can show that:
+v = c
+s
+1 −
+
+mc2
+Emax + mc2
+
+(5)
+Using that expression, since we know the maximum
+energy, we can calculate the equivalent velocity and
+translate that to an effective electron gyroradius though
+rce = γmv
+eB0 where e is the electric charge, and B0 is the
+background magnetic field.
+Therefore, observationally,
+we can obtain a value for the electron gyroradius by mea-
+suring the energy of electrons and the background mag-
+netic field. Finally, to compute the diffusion length, one
+needs to estimate the shock velocity. One can do that by
+timing the shock as it passes through the multiple MMS
+spacecraft. By performing the timing method [23, 24], we
+
+12
+obtain that the shock velocity in the spacecraft reference
+frame to be in the order of Vsh ∼300 km/s.
+The background magnetic field at the core of a fore-
+shock transient is in the order of 1 nT as shown in Fig 1,
+2 and 7, although in extreme cases it can reach values up
+to 10 nT. The maximum energy of electrons observed in
+our event is 523 keV for the main event analyzed in the
+manuscript. By using the above values, we obtain a dif-
+fusion length of L ∼10 −100 Re ∼5 · 104−5 km, which
+is in agreement with the scale sizes foreshock transients
+that have been observed at Earth’s planetary environ-
+ment (with 100 Re corresponding to extreme cases) [45].
+In order now to
+estimate what are the maximum
+obtainable energies in other planetary systems, we can
+take the typical scale sizes found in other planets along
+with typical background magnetic field observations [45].
+This energy basically corresponds to the maximum en-
+ergy that an electron can have before their gyroradius
+gets so large that they cannot remain in the shock accel-
+eration region and get further energized. We can assume
+that for giant planets like Jupiter, a foreshock transient
+scale size can reach values of ∼100 −1000 Re ∼5 · 105−6
+km. Using a background magnetic field value of 0.5-1 nT,
+it can be easily shown that the equivalent energy obtained
+from the electrons’ gyroradius can be > 2 MeV.
+Finally, to generalize our result to systems outside our
+solar system, some assumptions need to be made. Gener-
+ally, the larger the system size (planet size) the larger the
+maximum energy that can be sustained. Similarly, the
+stronger the magnetic field of the stellar wind, the higher
+the energy. As a result, one could investigate ultra-hot
+Jupiters as potential candidates in which electrons can
+achieve extremely high energies. These celestial objects
+are Jupiter like exoplanets with very low orbital periods
+due to their proximity to their star [47].
+If we assume a system size similar to Jupiter, we can
+obtain a foreshock transient scale size can reach values
+of ∼100 −1000 Re ∼5 · 105−6 km. Now depending on
+the age of the stellar system (young stellar systems
+have stronger magnetic field embedded in their stellar
+wind), one can estimate the background magnetic field
+magnitude of the stellar wind near a planet close to
+the star
+to be in the order of B ∼0.01 −1 G ∼103−5
+nT [48, 49].
+By following the exact argumentation as
+above, we can obtain that the maximum energy in these
+systems can be in the order of GeV to TeV. It should
+be noted that even when computing the synchrotron
+losses for these energy ranges and magnetic fields, the
+loss is insignificant.
+As observations and modeling
+efforts in these systems are highly susceptible to errors,
+one should treat the whole discussion here not as a
+direct comparison to other acceleration mechanisms but
+rather as a consequence of our model that needs further
+investigation by the astrophysics and exoplanet research
+communities.
+Foreshock transient & shock characterization.
+While the characterization of the foreshock transients
+is out of the scope of this work, it should be noted
+that the majority of the transients shown in this work
+would have been classified as hot flow anomalies (HFAs)
+in heliophysics terminology. The exact characterization
+of these transients is out of the scope of this work and
+irrelevant to our findings as regardless of the exact na-
+ture, foreshock bubbles and HFAs have been found to
+be extremely efficient accelerators (see e.g., [14, 17, 28]).
+Furthermore, both types of phenomena contain all the
+necessary ingredients for our model (i.e., shock forma-
+tion, compressive edges, high-frequency nonlinear waves,
+large amplitude waves associated to low density region
+to facilitate scattering etc.) [16].
+To characterize the shock formed at the compressive
+edge of the foreshock transient (highlighted in Fig. 1 and
+2), we used single-point and multipoint analysis tech-
+niques (see e.g., [23]). All techniques as expected from
+previous results indicated that the fast shock formed
+at the sun-facing compressive edge of the foreshock
+structure is a typical quasi-perpendicular (θBn > 45◦)
+shock.
+Specifically, all the methods used (i.e., copla-
+narity theorem, timing, and minimum variance analysis)
+showed an angle systematically above 55 degrees similar
+to other similar foreshock transient events [23].
+Wavelet and wave-particle interaction analysis.
+For Fig. 2, we calculate the power spectral density (PSD)
+of the electric and magnetic fields using a wavelet trans-
+form, which allow us to observe how the power of the
+various oscillations is distributed in frequency and how it
+varies with time. Furthermore, to characterize the var-
+ious wave modes excited we use singular value decom-
+position (SVD) to calculate the degree of polarization,
+ellipticity, and θkB, which are respectively a measure of
+the coherence of the waves, a measure of the handedness
+of the waves, and the angle between the wave vector (k)
+and the background magnetic field (B0). The ellipticity
+has a value in the interval [-1,1] where values of -1, 0,
+and 1 reflect waves that are left hand, linearly, or right
+hand polarized respectively. The propagation angle (θkB)
+ranges between 0 and 90 degrees with 0/90 representing
+parallel/ perpendicular propagations with respect to B0.
+The identification of the high-frequency whistler waves
+was mainly obtained by their typical frequency that lies
+within [0.1 1]fce with fce being the electron cyclotron
+frequency. To quantify the relative power of the wave ac-
+tivity, we integrated the PSD in frequency space for each
+interval of interest (compressive region of the foreshock
+transient). This approach allowed us to estimate the to-
+tal magnetic field variability for the specific wave-mode
+(δB2). To evaluate how prominent the wave amplitude
+is compared to the background magnetic field and essen-
+tially quantify the nonlinearity of the wave, we took the
+square root and divided by the background field to ob-
+tain an estimate of δB/B which was used in Fig. 3. The
+exact values obtained from this methodology are shown
+in Table. III.
+To evaluate the cyclotron resonance between the
+
+13
+energetic electrons and the whistler waves, we need first
+to write the resonance condition: ω −kzvz + mΩce = 0
+[42], where ω is the frequency of the wave, while kz
+and vz are the components of the wave vector and the
+electron velocity along the background magnetic field
+respectively. Finally, Ωce is the electron gyrofrequency.
+In the main event presented, we estimate ω ∼0.3Ωce
+which results in a frequency fce ∼500 Hz calculated
+via f
+=
+ω
+2π.
+By using the cold plasma dispersion
+relations, the observed high-frequency whistlers have a
+wavelength of λ ∼25 km.
+For the observed electrons
+a realistic initial energy of 20 keV, the total velocity
+of the particles is estimated to be ve ∼8.4 · 107 km/s.
+For such electrons to be in cyclotron resonance with the
+observed HF whistlers, the pitch angle (PA) of these
+electrons needs to be ∼79◦.
+Similarly, for a slightly
+higher energy of 50 keV, their PA needs to be ∼83◦.
+The interaction between the electrons is shown in Fig.
+3., as the nonlinear resonance of the electrons will make
+them gain energy in the perpendicular direction which
+will further increase their PAs reaching asymptotically
+90◦[35, 36]. As discussed in the Results section, during
+the strongest whistler activity, we see in the Pitch Angle
+distribution (Fig.
+2.
+panel h) an enhanced flux at
+PA 90◦which is a
+signature of the above-mentioned
+resonant energization mechanism.
+We should also note the acceleration process via wave-
+particle interaction discussed in this work is not related to
+quasi-linear theory and pitch angle diffusion (e.g., [62]).
+As written in the main manuscript, the resonance we
+highlight is between nonlinear waves and electrons (e.g.,
+[34]). The nonlinear nature of these waves is evident from
+their relatively high amplitude compared to the back-
+ground (see Fig. 3 and Table III) and their characteristic
+coherent narrowband emission [37, 63]. Having said that,
+acceleration mechanisms through resonance are found to
+be more efficient for low density plasma with high mag-
+netic field (e.g., radiation belts). It has been shown that
+a way to quantify the efficiency of the acceleration ob-
+tained through this mechanism is to look at the ratio
+between the electron plasma frequency (fpe) and gyrofre-
+quency (fce). The ratio in radiation belt can be close to
+unity (see e.g., [62]) while in typical foreshock plasma
+it can be order of magnitudes higher. However, due to
+the special plasma conditions of foreshock transients, the
+core (Fig. 1, blue shaded region) contains very low den-
+sity plasma, while the shock (Fig. 1, green shaded area)
+contains magnetic field that due to compression is sig-
+nificantly higher than the typical foreshock. These com-
+bined allow this ratio for our main event to be in the
+order of fpe/fce ∼30 when considering the bulk proper-
+ties. Considering partial distributions which are more ac-
+curate in shock/foreshock environments should decrease
+the density and therefore also the fpe/fce ratio (see e.g.,
+[64]) even more. Furthermore, although the efficiency of
+wave-particle interactions may not be as pronounced as
+in very low-density plasma environments, recent studies
+have demonstrated that these interactions can still sig-
+nificantly contribute to the energization and scattering
+of electrons in a foreshock transient [33, 65].Moreover,
+when moving to exoplanetary systems with stronger mag-
+netic field (e.g., ultra-hot Jupiters [47]) this ratio is sig-
+nificantly decreased which further supports the gener-
+alization of our model to other environments. Finally,
+while it remains uncertain whether interactions between
+electrons and high-frequency whistlers will average out
+to a quasi-linear picture, the nonlinear characteristics
+observed in the waves suggest deviations from classical
+resonance theory, given that for all events we observe a
+δB/B ∼1 −10%.
+Occurrence and probability analysis of foreshock
+transients. As briefly mentioned in the main text, fore-
+shock transient phenomena can be present in every plane-
+tary environment within a stellar system, and occur very
+frequently [15].
+However, obtaining actual in-situ ob-
+servations in our solar system of all the elements of the
+presented mechanism is heavily influenced by various sta-
+tistical and orbital effects, qualitatively discussed below.
+The first statistical issue affecting our observational
+capabilities is the probability to observe fast solar wind
+(coronal hole) plasma corresponding to the conditions
+we verified as necessary to have a prominent electron
+seed population (1-5 keV range), highlighted throughout
+the main text. Coronal hole plasma consists of roughly
+20% of the total solar wind measurements based on La-
+grangian 1(L1) point observations ([20–22]). Addition-
+ally, fast solar wind is associated with more frequent mag-
+netic field discontinuities [39], and the occurrence rate of
+such a discontinuity is roughly in the order of 1-10 every
+hour [40]. These effects show that while foreshock tran-
+sients can form with an occurrence of hours [15], seeded
+events exhibiting significant electron acceleration like the
+one we describe may have an occurrence rate in the order
+of days.
+Having said that, from an observational point of view,
+to measure the seeded population (ARTEMIS) and the
+foreshock transient (MMS), both spacecraft need to be
+at a specific location of their orbit.
+MMS spacecraft is in the ion foreshock for around 10%
+of its lifetime, although this heavily varies based on its or-
+bit. Furthermore, in order to do the analysis required in
+this manuscript, MMS has to acquire high time resolution
+measurements (i.e., burst data) that are typically un-
+available during foreshock observations, making this per-
+centage significantly lower. Moreover, to observe these
+phenomena, it is not just sufficient to be in the foreshock
+at the right time, but also to observe the foreshock tran-
+sient after it has been fully formed, which reduces the
+occurrence even more. Moving on to ARTEMIS mission
+in lunar orbit, it can provide far upstream measurements
+for less than 50% of the time, as for the rest of the time it
+is on the nightside of the Earth or very close to the shock.
+This results in a net probability of observing such a fore-
+shock transient to be less than 1-5% even considering the
+most conservative estimations. As a result, while these
+
+14
+phenomena can occur very frequently [15], the observa-
+tional capabilities we currently have, allow us to observe
+roughly a few of such conjunction events per year.
+All the effects listed above are the reason that a de-
+tailed investigation of several years of data resulted in
+6 seeded cases that were analyzed in Fig.
+3.
+Our re-
+search targets the detection of high-energy electrons, en-
+abling us to identify specific acceleration events. How-
+ever, it is crucial to recognize that non-energetic events
+can still occur under the influence of coronal hole (CH)
+solar wind. Factors such as suboptimal geometry, lim-
+ited wave-particle interactions, and insufficient compres-
+sion can constrain substantial electron acceleration. As a
+result, significant electron acceleration might not always
+be observed, even in the presence of CH solar wind.
+Statistical analysis details. In this work we focused
+on analyzing the most energetic event (i.e., the one shown
+in Fig. 1 and 2 and #1 seeded in Fig. 3) which highlights
+all the components of the presented acceleration model.
+However, for the statistical verification of our work, we
+examined multiple cases that contained partially or fully
+the components of our model (Fig. 3). On Fig. 7, we
+show an overview plot of an event that was compared
+with the main event (i.e., #1 non-seeded on Fig.
+3).
+There, one can see that a well-formed foreshock transient
+that lacks the initial seeded population from the solar
+wind results in no observable electron acceleration (Fig.
+7 panel d). This is also the event that was compared side
+by side with the main event on Fig 4.
+Furthermore, for verification and to make our work re-
+producible, a table with all the dates for each event as
+measured by MMS along with the associated ARTEMIS
+upstream observations are provided (Table. IV). The in-
+tervals shown there were used to obtain the maximum
+flux ratio compared to the surrounding that was used in
+Fig. 3 and 4.
+It should be noted that for the determination of the
+magnetic field discontinuity responsible for the forma-
+tion of each foreshock transient, we used a multi-step
+process. First, based on the position of the two space-
+craft, we estimated an approximate time lag by using the
+solar wind velocity as measured by MMS. Then we de-
+termined whether a magnetic field rotation was observed
+before and after the foreshock transient at MMS. Us-
+ing the rotation associated to the foreshock transient, we
+proceed to cross-validate our findings with the magnetic
+field rotations occurring within the time lagged interval
+at ARTEMIS dataset. This resulted in an associated dis-
+continuity at ARTEMIS orbit occurring from 2 to up to
+20 minutes before the MMS observations. After confirm-
+ing the magnetic disturbance per event, we limited the
+time interval to be within ∼5 minutes of the observations
+and obtained the background value by evaluating steady
+solar wind calm conditions within a 20-minute window.
+As shown in Table IV, the relative position of the MMS
+with respect to ARTEMIS can have a wide range of val-
+ues. This along with with the fact that the orientation of
+the normal of the discontinuity can be at the same plane
+as the separation vector between MMS and ARTEMIS,
+allows the time lag in certain cases to be relatively small,
+or even instantaneous (e.g., event #5).
+Since the dis-
+continuity can interact with Earth’s bow shock and form
+a foreshock transient at the same time as observed by
+ARTEMIS, these cases are statistically expected.
+At this point we should stress that for the events oc-
+curring on 2018-12-10 (i.e., #3, #5, #6) the high-energy
+electron instrument of ARTEMIS (SST) observed ∼100
+keV electrons. For the rest of the events, either the data
+quality of the instrument showed faulty data and/or no
+high-energy electrons were measured. This suggests that
+the electrons accelerated from the presented mechanism,
+as expected, can be scattered and travel both sunward
+and earthward.
+Finally, as mentioned in the main text, apart from the
+solar origin, the seed population can be associated with
+the presence of an extended electron foreshock. An ex-
+clusive foreshock origin seems unlikely since the electron
+foreshock is always present, and this could not explain
+why in well developed transients (e.g., Fig. 7), with clear
+shock formation and wave activity there is no significant
+particle acceleration. However, it is likely that electron
+foreshock can contribute to the seed population as re-
+flected particles from the planetary bow shock can get
+scattered and interact with the upstream foreshock tran-
+sient (see e.g., relevant articles on ions [13, 28]).
+To evaluate this possibility we first investigated the
+partial distribution function for the low keV seed popula-
+tion observed at ARTEMIS orbit (Fig. 8). For all events
+we see particles between the seed energy (∼1 −5 keV)
+to form a ring-like distribution in the XY GSE plane.
+This type of distribution could be considered a part of a
+Bi-Maxwellian like distribution that hint towards a clear
+solar origin. However, it could be part of the electron
+distribution originating from particles reflected from the
+nearby Earth’s bow shock (i.e., electron foreshock). This,
+while remains a possibility, is not very likely. By examin-
+ing the distribution one can see that the events exhibit-
+ing these features are associated with low statistics both
+due to the instrument mode having a low sampling fre-
+quency but also due to the limitation on energy range
+[19].
+This is illustrated in Fig.
+8 (C) where an event
+with another instrument mode activated allows more fre-
+quent measurements indicates the presence of a typical
+thermalized, SW type distribution being present.
+An-
+other test is to compare the distribution found in seeded
+events with the non-seeded ones (e.g., Fig. 8 (D)). As
+shown there, the distributions of the seeded events (pan-
+els A-B) are very similar to the ones with the non-seeded
+with the exception of enhanced PSD which appears to
+occur for both earthward and sunward particles. This
+hints towards a complex interplay in which both solar
+and foreshock origin particles may be present. It is im-
+portant to note that beam-like distributions are evident
+in the seeded events, as depicted in Figure 8 (panels A-B).
+This observation indicates that, in addition to potential
+contributions from the foreshock, instabilities within the
+
+15
+solar wind may also contribute to the formation of the
+seed population [66, 67].
+Our next step is to investigate the linkage between
+solar wind observations by ARTEMIS and Earth’s bow
+shock. We aim to determine whether a systematic con-
+nection to the electron foreshock exists across all seeded
+events. If such a consistent connection is found, it would
+imply that the reflected foreshock population may be the
+primary mechanism driving the observed seed popula-
+tion. Through a 3D bow shock model ([68]) we used the
+magnetic field orientation for both seeded and non-seeded
+events and investigated whether they intersect the bow
+shock surface. As shown in Fig. 9, 2 out of 6 seeded
+events and 1 out of 6 non-seeded events appear to be un-
+ambiguously mapped to the bow shock. For the seeded
+events we took the magnetic field orientation during the
+peak of the suprathermal electron flux.
+For the non-
+seeded events, since there is no significant enhancement
+in electron flux, we took the magnetic field orientation
+before the discontinuity (taking the magnetic field data
+after the discontinuity produced the same results). The
+analysis shown on Fig. 9 shows that electron foreshock
+cannot be the only source of suprathermal electrons. It
+does show however, that seeded events that experience
+significant acceleration of electrons have discontinuities
+for which the geometry is optimal for the formation of
+foreshock transients. The orientation of these field lines
+(Fig. 9 (A)) essentially allows the intersection point with
+the shock to slowly move across the bow shock as the
+field lines get convected with the nominal solar wind.
+This illustrates the geometrical effect that the foreshock
+transients can have further enhancing the acceleration
+process discussed in the main text and illustrated in Fig.
+4.
+Data
+availability.
+The MMS data are archived
+at
+https://lasp.colorado.edu/mms/sdc/public/.
+The
+THEMIS/ARTEMIS
+data
+can
+be
+found
+at
+https://themis.ssl.berkeley.edu/data_products/
+index.php, while the OMNIweb data is accessed through
+https://spdf.gsfc.nasa.gov/pub/data/omni/.
+Code availability.
+The analysis of the work was
+done
+via
+the
+PySPEDAS
+(https://github.com/
+spedas/pyspedas/tree/master) [69], SPEDAS (http:
+//spedas.org/blog/[70]
+and
+IRFU-Matlab
+(https:
+//github.com/irfu/irfu-matlab/tree/master)
+[71]
+libraries. Specifically PySPEDAS was used to download
+the observations and IRFU-Matlab to analyze and
+process the files for the plots and the analysis shown in
+the manuscript. One can access the version of the codes
+used along with instructions on how to reproduce each
+figure and table of our work on the associated Zenodo
+repository [72].
+
+16
+References
+[1] B. Chen, T. S. Bastian, C. Shen, D. E. Gary, S. Krucker,
+and L. Glesener, Particle acceleration by a solar flare ter-
+mination shock, Science 350, 1238 (2015).
+[2] L. O’C. Drury, An introduction to the theory of diffu-
+sive shock acceleration of energetic particles in tenuous
+plasmas, Reports of Progress in Physics 46, 973 (1983).
+[3] P. Blasi, The origin of galactic cosmic rays, A&ARv 21,
+70 (2013), arXiv:1311.7346 [astro-ph.HE].
+[4] A. Masters, L. Stawarz, M. Fujimoto, S. J. Schwartz,
+N. Sergis, M. F. Thomsen, A. Retino, H. Hasegawa,
+B. Zieger, G. R. Lewis, et al., Electron acceleration to
+relativistic energies at a strong quasi-parallel shock wave,
+Nature Physics 9, 164 (2013).
+[5] F. Fiuza, G. Swadling, A. Grassi, H. Rinderknecht,
+D. Higginson, D. Ryutov, C. Bruulsema, R. Drake,
+S. Funk, S. Glenzer, et al., Electron acceleration in
+laboratory-produced turbulent collisionless shocks, Na-
+ture physics 16, 916 (2020).
+[6] D. Caprioli and A. Spitkovsky, Simulations of ion accel-
+eration at non-relativistic shocks. iii. particle diffusion,
+The Astrophysical Journal 794, 47 (2014).
+[7] L. Ball and D. Melrose, Shock drift acceleration of elec-
+trons, Publications of the Astronomical Society of Aus-
+tralia 18, 361 (2001).
+[8] R. D. Blandford and J. P. Ostriker, Particle acceleration
+by astrophysical shocks, Astrophysical Journal, Part 2-
+Letters to the Editor, vol. 221, Apr. 1, 1978, p. L29-L32.
+221, L29 (1978).
+[9] J. Park, D. Caprioli, and A. Spitkovsky, Simultaneous
+acceleration of protons and electrons at nonrelativistic
+quasiparallel collisionless shocks, Physical Review Letters
+114, 085003 (2015).
+[10] Y. Matsumoto, T. Amano, T. Kato, and M. Hoshino,
+Stochastic electron acceleration during spontaneous tur-
+bulent reconnection in a strong shock wave, Science 347,
+974 (2015).
+[11] M. Shalaby, R. Lemmerz, T. Thomas, and C. Pfrommer,
+The mechanism of efficient electron acceleration at paral-
+lel nonrelativistic shocks, The Astrophysical Journal 932,
+86 (2022).
+[12] D. Caprioli and A. Spitkovsky, Simulations of ion acceler-
+ation at non-relativistic shocks. i. acceleration efficiency,
+The Astrophysical Journal 783, 91 (2014).
+[13] D. Turner, L. Wilson, T. Liu, I. Cohen, S. Schwartz,
+A. Osmane, J. Fennell, J. Clemmons, J. Blake, J. West-
+lake, et al., Autogenous and efficient acceleration of en-
+ergetic ions upstream of earth’s bow shock, Nature 561,
+206 (2018).
+[14] T. Z. Liu, V. Angelopoulos, and S. Lu, Relativistic elec-
+trons generated at earth’s quasi-parallel bow shock, Sci-
+ence advances 5, eaaw1368 (2019).
+[15] S. J. Schwartz, G. Paschmann, N. Sckopke, T. M. Bauer,
+M. Dunlop, A. N. Fazakerley, and M. F. Thomsen, Con-
+ditions for the formation of hot flow anomalies at earth’s
+bow shock, Journal of Geophysical Research:
+Space
+Physics 105, 12639 (2000).
+[16] H. Zhang, Q. Zong, H. Connor, P. Delamere, G. Facsk´o,
+D. Han, H. Hasegawa, E. Kallio, ´A. Kis, G. Le, et al.,
+Dayside transient phenomena and their impact on the
+magnetosphere and ionosphere, Space Science Reviews
+218, 40 (2022).
+[17] L. B. Wilson III, D. G. Sibeck, D. L. Turner, A. Osmane,
+D. Caprioli, and V. Angelopoulos, Relativistic electrons
+produced by foreshock disturbances observed upstream
+of earth’s bow shock, Physical review letters 117, 215101
+(2016).
+[18] J. Burch, T. Moore, R. Torbert, and B.-h. Giles, Mag-
+netospheric multiscale overview and science objectives,
+Space Science Reviews 199, 5 (2016).
+[19] V. Angelopoulos, The artemis mission, The ARTEMIS
+mission , 3 (2014).
+[20] F. Xu and J. E. Borovsky, A new four-plasma categoriza-
+tion scheme for the solar wind, Journal of Geophysical
+Research: Space Physics 120, 70 (2015).
+[21] J. E. Borovsky, The plasma structure of coronal hole so-
+lar wind: Origins and evolution, Journal of Geophysical
+Research: Space Physics 121, 5055 (2016).
+[22] E. Camporeale, A. Car`e, and J. E. Borovsky, Classifi-
+cation of solar wind with machine learning, Journal of
+Geophysical Research: Space Physics 122, 10 (2017).
+[23] D. L. Turner, L. Wilson, K. Goodrich, H. Madanian, S. J.
+Schwartz, T. Z. Liu, A. Johlander, D. Caprioli, I. Co-
+hen, D. Gershman, et al., Direct multipoint observations
+capturing the reformation of a supercritical fast magne-
+tosonic shock, The Astrophysical journal letters 911, L31
+(2021).
+[24] T. Amano, T. Katou, N. Kitamura, M. Oka, Y. Mat-
+sumoto, M. Hoshino, Y. Saito, S. Yokota, B. Giles,
+W. Paterson, et al., Observational evidence for stochas-
+tic shock drift acceleration of electrons at the earth’s bow
+shock, Physical review letters 124, 065101 (2020).
+[25] W. Axford, E. Leer, and G. Skadron, The acceleration of
+cosmic rays by shock waves, in International cosmic ray
+conference, Vol. 11 (Springer, 1977).
+[26] M. S. Longair, High energy astrophysics (Cambridge uni-
+versity press, 2011).
+[27] M. Oka, J. Birn, M. Battaglia, C. Chaston, S. Hatch,
+G. Livadiotis, S. Imada, Y. Miyoshi, M. Kuhar, F. Ef-
+fenberger, et al., Electron power-law spectra in solar and
+space plasmas, Space Science Reviews 214, 82 (2018).
+[28] T. Z. Liu, S. Lu, V. Angelopoulos, H. Hietala, and L. B.
+Wilson III, Fermi acceleration of electrons inside fore-
+shock transient cores, Journal of Geophysical Research:
+Space Physics 122, 9248 (2017).
+[29] X. Shi, T. Z. Liu, V. Angelopoulos, and X.-J. Zhang,
+Whistler mode waves in the compressional boundary of
+foreshock transients, Journal of Geophysical Research:
+Space Physics 125, e2019JA027758 (2020).
+[30] I. Vasko, F. Mozer, V. Krasnoselskikh, A. Artemyev,
+O. Agapitov, S. Bale, L. Avanov, R. Ergun, B. Giles, P.-
+A. Lindqvist, et al., Solitary waves across supercritical
+quasi-perpendicular shocks, Geophysical Research Let-
+ters 45, 5809 (2018).
+[31] S. Kamaletdinov, E. Yushkov, A. Artemyev, A. Lukin,
+and I. Vasko, Superthin current sheets supported by
+anisotropic electrons, Physics of Plasmas 27 (2020).
+
+17
+[32] S. R. Kamaletdinov, I. Y. Vasko, and A. V. Artemyev,
+Nonlinear electron scattering by electrostatic waves
+in collisionless shocks, Journal of Plasma Physics 90,
+905900201 (2024).
+[33] X. Shi, T. Liu, A. Artemyev, V. Angelopoulos, X.-J.
+Zhang, and D. L. Turner, Intense whistler-mode waves
+at foreshock transients: Characteristics and regimes of
+wave- particle resonant interaction, The Astrophysical
+Journal 944, 193 (2023).
+[34] J. Bortnik, R. Thorne, and U. S. Inan, Nonlinear interac-
+tion of energetic electrons with large amplitude chorus,
+Geophysical Research Letters 35 (2008).
+[35] R. e. Thorne, W. Li, B. Ni, Q. Ma, J. Bortnik, L. Chen,
+D. Baker, H. E. Spence, G. Reeves, M. Henderson, et al.,
+Rapid local acceleration of relativistic radiation-belt elec-
+trons by magnetospheric chorus, Nature 504, 411 (2013).
+[36] R. B. Horne, Resonant diffusion of radiation belt elec-
+trons by whistler-mode chorus, Geophysical research let-
+ters 30 (2003).
+[37] A. Artemyev, X. Shi, T. Liu, X.-J. Zhang, I. Vasko,
+and V. Angelopoulos, Electron resonant interaction with
+whistler waves around foreshock transients and the bow
+shock behind the terminator, Journal of Geophysical Re-
+search: Space Physics 127, e2021JA029820 (2022).
+[38] U. Feldman, E. Landi, and N. Schwadron, On the sources
+of fast and slow solar wind, Journal of Geophysical Re-
+search: Space Physics 110 (2005).
+[39] B. T. Tsurutani and C. M. Ho, A review of discontinuities
+and alfv´en waves in interplanetary space: Ulysses results,
+Reviews of Geophysics 37, 517 (1999).
+[40] Y. Liu, H. Fu, J. Cao, Z. Wang, R. He, Z. Guo, Y. Xu,
+and Y. Yu, Magnetic discontinuities in the solar wind
+and magnetosheath: Magnetospheric multiscale mission
+(mms) observations, The Astrophysical Journal 930, 63
+(2022).
+[41] J. Gosling, R. Skoug, D. McComas, and C. Smith, Direct
+evidence for magnetic reconnection in the solar wind near
+1 au, Journal of Geophysical Research: Space Physics
+110 (2005).
+[42] B. Breech, W. H. Matthaeus, S. Cranmer, J. Kasper,
+and S. Oughton, Electron and proton heating by solar
+wind turbulence, Journal of Geophysical Research: Space
+Physics 114 (2009).
+[43] Y. Shen, A. Artemyev, V. Angelopoulos, T. Z. Liu, and
+I. Vasko, Comparing Plasma Anisotropy Associated with
+Solar Wind Discontinuities and Alfv´enic Fluctuations,
+The Astrophysical Journal 961, 41 (2024).
+[44] N. E. Raouafi, G. Stenborg, D. B. Seaton, H. Wang,
+J. Wang, C. E. DeForest, S. D. Bale, J. F. Drake, V. M.
+Uritsky, J. T. Karpen, et al., Magnetic reconnection as
+the driver of the solar wind, The Astrophysical Journal
+945, 28 (2023).
+[45] P.
+Valek,
+M.
+Thomsen,
+F.
+Allegrini,
+F.
+Bagenal,
+S. Bolton,
+J. Connerney,
+R. Ebert,
+R. Gladstone,
+W. Kurth, S. Levin, et al., Hot flow anomaly observed
+at jupiter’s bow shock, Geophysical Research Letters 44,
+8107 (2017).
+[46] A. Masters, H. McAndrews, J. Steinberg, M. Thomsen,
+C. Arridge, M. Dougherty, L. Billingham, S. Schwartz,
+N. Sergis, G. Hospodarsky, et al., Hot flow anomalies
+at saturn’s bow shock, Journal of Geophysical Research:
+Space Physics 114 (2009).
+[47] P. W. Cauley, E. L. Shkolnik, J. Llama, and A. F.
+Lanza, Magnetic field strengths of hot jupiters from sig-
+nals of star–planet interactions, Nature Astronomy 3,
+1128 (2019).
+[48] J. Nichols and S. Milan, Stellar wind–magnetosphere in-
+teraction at exoplanets: computations of auroral radio
+powers, Monthly Notices of the Royal Astronomical So-
+ciety 461, 2353 (2016).
+[49] J. J. Chebly, J. D. Alvarado-G´omez, K. Poppenh¨ager,
+and C. Garraffo, Numerical quantification of the wind
+properties of cool main sequence stars, Monthly Notices
+of the Royal Astronomical Society 524, 5060 (2023).
+[50] D. Turner, N. Omidi, D. Sibeck, and V. Angelopou-
+los, First observations of foreshock bubbles upstream of
+earth’s bow shock: Characteristics and comparisons to
+hfas, Journal of Geophysical Research:
+Space Physics
+118, 1552 (2013).
+[51] J.-H. Li, X.-Z. Zhou, Z.-Y. Liu, S. Wang, A. V. Arte-
+myev, Y. Omura, X.-J. Zhang, L. Li, C. Yue, Q.-G. Zong,
+et al., Identification of coupled landau and anomalous res-
+onances in space plasmas, Physical Review Letters 133,
+035201 (2024).
+[52] M. Oka, L. Wilson III, T. Phan, A. Hull, T. Amano,
+M. Hoshino,
+M. Argall,
+O. Le Contel,
+O. Agapi-
+tov, D. Gershman, et al., Electron scattering by high-
+frequency whistler waves at earth’s bow shock, The As-
+trophysical Journal Letters 842, L11 (2017).
+[53] G. Collinson, D. Sibeck, A. Masters, N. Shane, T. Zhang,
+A. Fedorov, S. Barabash, A. J. Coates, T. Moore,
+J. Slavin, et al., A survey of hot flow anomalies at venus,
+Journal of Geophysical Research: Space Physics 119, 978
+(2014).
+[54] G. Collinson, J. Halekas, J. Grebowsky, J. Connerney,
+D. Mitchell, J. Espley, G. DiBraccio, C. Mazelle, J.-A.
+Sauvaud, A. Fedorov, et al., A hot flow anomaly at mars,
+Geophysical research letters 42, 9121 (2015).
+[55] S. P. Reynolds, Particle acceleration in supernova-
+remnant shocks, Astrophysics and Space Science 336,
+257 (2011).
+[56] G. B. Hospodarsky, W. S. Kurth, S. Bolton, F. Allegrini,
+G. B. Clark, J. E. Connerney, R. W. Ebert, D. K. Hag-
+gerty, S. Levin, D. McComas, et al., Jovian bow shock
+and magnetopause encounters by the juno spacecraft,
+Geophysical Research Letters 44, 4506 (2017).
+[57] T. P. Ray, M. J. McCaughrean, A. Caratti o Garatti,
+P. Kavanagh, K. Justtanont, E. F. van Dishoeck, M. Re-
+itsma, H. Beuther, L. Francis, C. Gieser, et al., Outflows
+from the youngest stars are mostly molecular, Nature
+622, 48 (2023).
+[58] J. Chang, J. Adams, H. Ahn, G. Bashindzhagyan,
+M. Christl, O. Ganel, T. Guzik, J. Isbert, K. Kim,
+E. Kuznetsov, et al., An excess of cosmic ray electrons at
+energies of 300–800 gev, Nature 456, 362 (2008).
+[59] A. Archer, W. Benbow, R. Bird, R. Brose, M. Bu-
+chovecky, J. Buckley, V. Bugaev, M. Connolly, W. Cui,
+M. Daniel, et al., Measurement of cosmic-ray electrons
+at tev energies by veritas, Physical Review D 98, 062004
+(2018).
+[60] P. Crumley, D. Caprioli, S. Markoff, and A. Spitkovsky,
+Kinetic simulations of mildly relativistic shocks–i. parti-
+cle acceleration in high mach number shocks, Monthly
+Notices of the Royal Astronomical Society 485, 5105
+(2019).
+[61] R. Hilmer, G. Ginet, and T. Cayton, Enhancement of
+equatorial energetic electron fluxes near l= 4.2 as a result
+of high speed solar wind streams, Journal of Geophysical
+
+18
+Research: Space Physics 105, 23311 (2000).
+[62] H. J. Allison, Y. Y. Shprits, I. S. Zhelavskaya, D. Wang,
+and A. G. Smirnov, Gyroresonant wave-particle inter-
+actions with chorus waves during extreme depletions of
+plasma density in the van allen radiation belts, Science
+Advances 7, eabc0380 (2021).
+[63] Y. Zhang, H. Matsumoto, and H. Kojima, Whistler mode
+waves in the magnetotail, Journal of Geophysical Re-
+search: Space Physics 104, 28633 (1999).
+[64] S.
+Raptis,
+T.
+Karlsson,
+A.
+Vaivads,
+C.
+Pollock,
+F. Plaschke,
+A. Johlander,
+H. Trollvik, and P.-A.
+Lindqvist, Downstream high-speed plasma jet genera-
+tion as a direct consequence of shock reformation, Nature
+communications 13, 598 (2022).
+[65] A. D. Vargas, A. V. Artemyev, X.-J. Zhang, and J. Al-
+bert, Role of “positive phase bunching” effect for long-
+term electron flux dynamics due to resonances with
+whistler-mode waves, Physics of Plasmas 30 (2023).
+[66] R. Lin, Wind observations of suprathermal electrons in
+the interplanetary medium, Space Science Reviews 86,
+61 (1998).
+[67] D. Verscharen, B. D. Chandran, E. Boella, J. Halekas,
+M. E. Innocenti, V. K. Jagarlamudi, A. Micera, V. Pier-
+rard, ˇS. ˇStver´ak, I. Y. Vasko, et al., Electron-driven in-
+stabilities in the solar wind, Frontiers in astronomy and
+space sciences 9, 951628 (2022).
+[68] J. Chapman and I. H. Cairns, Three-dimensional model-
+ing of earth’s bow shock: Shock shape as a function of
+alfv´en mach number, Journal of Geophysical Research:
+Space Physics 108 (2003).
+[69] E. W. Grimes, B. Harter, N. Hatzigeorgiu, A. Drozdov,
+J. W. Lewis, V. Angelopoulos, X. Cao, X. Chu, T. Hori,
+S. Matsuda, et al., The space physics environment data
+analysis system in python, Frontiers in Astronomy and
+Space Sciences 9, 1020815 (2022).
+[70] V. Angelopoulos, P. Cruce, A. Drozdov, E. Grimes,
+N. Hatzigeorgiu, D. King, D. Larson, J. Lewis, J. McTier-
+nan, D. Roberts, et al., The space physics environment
+data analysis system (spedas), Space science reviews 215,
+1 (2019).
+[71] Y. Khotyaintsev, A. Vaivads, E. P. G. Johansson, T. Nils-
+son, J. Karlsson, D. Graham, C. Cully, C. Norgren,
+A. Johlander, W. Li, E. Eriksson, A. Dimmock, K. Stein-
+vall, M. Mella, S. F. Tigik, J. Boldu, M. Lundberg, P.-A.
+Lindqvist, A. Lalti, H. Fu, D. Sundkvist, E. Yordanova,
+A. Chasapis, A. Retin`o, S. Raptis, S. Toledo-Redondo,
+N. Edberg, A. I. Eriksson, I. Benko, S. Spjuth, P. Thul-
+strup, H. Wiberg, and M. Lindberg, irfu/irfu-matlab:
+v1.16.3 (2024).
+[72] R.
+Savvas,
+SavvasRaptis/Relativistic-Electrons-
+Foreshock: Initial release (2024).
+
+19
+Acknowledgments
+This work was supported by the Magnetospheric
+Multiscale (MMS) mission of NASA’s Science Direc-
+torate Heliophysics Division via subcontract to the
+Southwest Research Institute (NNG04EB99C). SR ac-
+knowledges funding from NASA DRIVE Science Center
+for Geospace Storms (CGS) — 80NSSC22M0163, and
+Johns Hopkins University Applied Physics Laboratory
+independent R&D fund. SR acknowledges the support
+of the International Space Sciences Institute (ISSI)
+team 555, “Impact of Upstream Mesoscale Transients
+on the Near-Earth Environment”, and the Archival
+Research Visitor Programme of the European Space
+Agency (ESA). AL acknowledges funding from Swedish
+Research Council grant 2018-05514.
+ML acknowledges
+the support of the International Space Science Institute
+(ISSI) in Bern, through ISSI International Team Project
+520 and funding from Swedish Research Council grant
+2018-05514. DLT is thankful for funding from NASA’s
+MMS and IMAP missions. DLT also acknowledges fund-
+ing from National Science Foundation (NSF) Geospace
+Environment
+Modeling
+(GEM)
+program
+2225463.
+DC acknowledges funding from NASA H-TMS grant
+80NSSC20K1273, NASA H-TMS grant 80NSSC24K0173
+and NSF–DoE grant PHY-2010240.
+We acknowledge
+the useful discussions with Anton Artemyev, and Florian
+Koller.
+We also acknowledge Vassilis Angelopoulos,
+the instrument PIs and the whole team for use of data
+from the THEMIS/ARTEMIS Mission.
+Finally, We
+acknowledge the entire Magnetospheric Multiscale team
+and instrument PIs for data access and support.
+Author contributions
+Conceptualization: SR, AL, ML, DLT
+Methodology: SR, AL, ML, DLT, DC
+Investigation: SR, AL, ML, DLT, DC
+Visualization: SR, AL, ML, DLT
+Funding acquisition: SR, AL, ML, DLT, DC, JLB
+Writing – original draft: SR
+Writing – review & editing: SR, AL, ML, DLT, DC,
+JLB
+Competing interests The authors declare no competing
+interests.
+
+20
+Fig. 5.
+Raw FEEPS measurements along with cleaned post-processed products. The data to the left (A) show
+electron differential energy flux from MMS1-4 obtained from the FEEPS instrument in burst resolution. The data to the right
+(B) are the cleaned data from MMS1-3 which were used in the manuscript. for the generation of Fig. 1.
+Table. I. The different energy channels measuring electron energies for MMS1, MMS2 and MMS3. The two rightmost columns
+show the combined energy channels (MMS1-3) and which individual MMS channels have been combined to form a common
+energy bin. The dash (-) sign indicate that no channel (or value) was used
+Channel MMS1
+(keV)
+MMS2
+(keV)
+MMS3
+(keV)
+MMS1-3
+(keV)
+Combined Channels
+1
+61.2
+31.2
+27.2
+-
+(-,-,-)
+2
+79.9
+49.9
+45.9
+47.9
+(-,2,2)
+3
+98.6
+68.6
+64.6
+64.8
+(1,3,3)
+4
+117.4
+87.4
+83.4
+83.6
+(2,4,4)
+5
+135.1
+105.1
+101.1
+101.6
+(3,5,5)
+6
+153.2
+123.2
+119.2
+119.9
+(4,6,6)
+7
+174.5
+144.5
+140.5
+140
+(5,7,7)
+8
+199.3
+169.3
+165.3
+169.7
+(7,8,8)
+9
+228.2
+198.2
+194.2
+197.2
+(8,9,9)
+10
+262
+232
+228
+229.4
+(9,10,10)
+11
+301.4
+271.4
+267.4
+266.9
+(10,11,11)
+12
+347.4
+317.4
+313.4
+315.4
+(-,12,12)
+13
+401.2
+371.2
+367.2
+369.2
+(-,13,13)
+14
+464
+434
+430
+432
+(-,14,14)
+15
+537.2
+507.2
+503.2
+515.9
+(15,15,15)
+
+21
+Table. II. Probabilities for each classification made for the presented events (Fig. 3) through a Gaussian process (GP) supervised
+machine learning model (30). Each cell indicates the probability in decimal number format, while with bold text, the most
+dominant class is highlighted. For this table, we used the OMNI 1-h dataset.
+Ejecta
+(EJ)
+Coronal Hole
+(CH)
+Sector Reversal
+(SR)
+Streamer Belts
+(SB)
+#1 seed
+0.07
+0.78
+0.09
+0.06
+#2 seed
+0.10
+0.40
+0.15
+0.23
+#3 seed
+0.07
+0.79
+0.09
+0.05
+#4 seed
+0.13
+0.39
+0.12
+0.37
+#5 seed
+0.07
+0.77
+0.10
+0.07
+#6 seed
+0.06
+0.79
+0.09
+0.06
+#1 no-seed
+0.02
+0.09
+0.09
+0.80
+#2 no-seed
+0.35
+0.18
+0.05
+0.42
+#3 no-seed
+0.56
+0.06
+0.14
+0.23
+#4 no-seed
+0.13
+0.12
+0.31
+0.44
+#5 no-seed
+0.20
+0.01
+0.63
+0.16
+#6 no-seed
+0.25
+0.05
+0.24
+0.46
+Table. III. Wave amplitude with respect to the background magnetic field for each of the event shown in Fig. 3.
+δB/B
+#1 seed
+0.0596
+#2 seed
+0.0374
+#3 seed
+0.0420
+#4 seed
+0.0570
+#5 seed
+0.0779
+#6 seed
+0.1314
+#1 no-seed 0.0145
+#2 no-seed 0.0789
+#3 no-seed 0.0209
+#4 no-seed 0.0597
+#5 no-seed 0.0493
+#6 no-seed 0.0528
+
+22
+Fig. 6.
+Global properties of the solar wind conditions for two events. (a) shows the conditions for the main seeded
+event, while (b) shows the conditions for the #1 non-seeded one (according to the numbering in method section and Fig.
+3). From top to bottom, magnetic field absolute value, ion temperature, plasma density, and ion velocity. The vertical lines
+indicate the time that each foreshock transient was registered at close to earth orbit using MMS. Looking at the global solar
+wind conditions, we clearly see not only the fast and slow solar wind conditions, but also the fact that the main event is clearly
+associated to a high-speed stream occurring after the change from slow solar wind (<400 km/s) to fast solar wind (>400 km/s).
+On the other hand, the non-seeded event is associated with a totally different solar wind profile of less variable, slow speed
+conditions.
+
+23
+Table. IV. Time intervals and positions (in GSE coordinates) for all presented events corresponding to MMS and ARTEMIS
+measurements.
+MMS
+(GSE)
+MMS
+(Start UTC)
+MMS
+(Stop UTC)
+ARTEMIS
+(GSE)
+ARTEMIS
+(Start UTC)
+ARTEMIS
+(Stop UTC)
+#1 seed
+10.8, 11.1, 5.1
+2017-12-17
+17:52:00
+2017-12-17
+17:54:00
+65.2, -5.3, 5.1
+2017-12-17
+17:39:00
+2017-12-17
+17:43:00
+#2 seed
+10.2,-6.0, 5.9
+2021-02-13
+11:05:00
+2021-02-13
+11:06:10
+57.6, 18.6, -4.9
+2021-02-13
+11:02:00
+2021-02-13
+11:10:00
+#3 seed
+8.7, 17.0, 4.7
+2018-12-10
+06:27:00
+2018-12-10
+06:31:00
+50.1, 35.6, -0.2
+2018-12-10
+06:16:00
+2018-12-10
+06:19:00
+#4 seed
+16.6, 1.9, 6.3
+2019-01-05
+17:38:00
+2019-01-05
+17:41:00
+63.3, -3.5, 1.3
+2019-01-05
+17:20:00
+2019-01-05
+17:35:00
+#5 seed
+9.3, 17.4, 4.9
+2018-12-10
+05:12:00
+2018-12-10
+05:25:00
+50.4, 35.3, -0.1
+2018-12-10
+05:17:00
+2018-12-10
+05:23:00
+#6 seed
+9.6, 17.6, 5.0
+2018-12-10
+04:40:00
+2018-12-10
+04:42:00
+50.7, 35.0, -0.1
+2018-12-10
+04:20:00
+2018-12-10
+04:37:00
+#1 no-seed 15.2, 5.6, 5.2
+2018-01-12
+01:50:00
+2018-01-12
+01:52:30
+38.0, -49.4, 5.1
+2018-01-12
+01:35:00
+2018-01-12
+01:45:00
+#2 no-seed 8.7, 12.2, -8.1
+2023-01-16
+08:21:00
+2023-01-16
+08:24:00
+13.1, -55.9, -0.3
+2023-01-16
+08:05:00
+2023-01-16
+08:15:00
+#3 no-seed 11.7, 12.2, -5.6
+2021-01-12
+01:18:00
+2021-01-12
+01:21:00
+58.2, -17.3, -1.1
+2021-01-12
+00:56:00
+2021-01-12
+01:01:00
+#4 no-seed 1.6, -24.8, -1.5
+2022-05-02
+18:23:00
+2022-05-02
+18:25:00
+61.2, 22.2, 1.3
+2022-05-02
+17:55:00
+2022-05-02
+18:03:00
+#5 no-seed -2.3, 23.4, -9.5
+2022-11-24
+04:16:00
+2022-11-24
+04:18:00
+55.1, 22.2, 1.3
+2022-11-24
+03:48:00
+2022-11-24
+03:54:00
+#6 no-seed 14.4, 7.4, 6.1
+2018-12-14
+04:21:00
+2018-12-14
+04:22:00
+16.1,61.9,-3.8
+2018-12-14
+04:00:00
+2018-12-14
+04:10:00
+
+24
+Fig. 7.
+Overview plot of the non-seeded event #1. (a) magnetic field components and magnitude in GSE coordinates,
+(b) electric field components and magnitude in GSE coordinates, (c) electron temperature anisotropy, (d) high-energy (FEEPS)
+differential electron spectra (e) electric field power spectra, (f) magnetic field power spectra, (g) δB/B and δB timeseries filtered
+between 0.1 and 1 electron cyclotron frequency (h) ellipticity showing the polarization of the magnetic field power spectra, and
+(i) wave propagation angle. As shown here, while this foreshock transient is well-formed, the lack of strong electromagnetic
+activity and seed population resulted in FEEPS measurements (panel d) to essentially measure background noise.
+
+25
+THEMIS b EESA 3D Full (gse XY) 2017-12-17/17:40:45 -> 17:40:49 (1)
+-2x104
+0
+2x104
+Vx (km/s) (GSE)
+-2x104
+0
+2x104
+Vy (km/s) (GSE)
+1x10-17
+1x10-16
+f (s3/cm3km3)
+THEMIS b EESA 3D Full (gse XY) 2018-12-10/04:27:16 -> 04:27:20 (1)
+-2x104
+0
+2x104
+Vx (km/s) (GSE)
+-2x104
+0
+2x104
+Vy (km/s) (GSE)
+1x10-17
+1x10-16
+f (s3/cm3km3)
+THEMIS b EESA 3D Full (gse XY) 2018-12-10/06:16:00 -> 06:17:31 (21)
+-4x104
+-2x104
+0
+2x104
+4x104
+Vx (km/s) (GSE)
+-4x104
+-2x104
+0
+2x104
+4x104
+Vy (km/s) (GSE)
+1x10-19
+1x10-18
+1x10-17
+1x10-16
+f (s3/cm3km3)
+(A)
+(B)
+THEMIS b EESA 3D Full (gse XY) 2023-01-16/08:07:52 -> 08:07:57 (1)
+-2x104
+0
+2x104
+Vx (km/s) (GSE)
+-2x104
+0
+2x104
+Vy (km/s) (GSE)
+1x10-17
+1x10-16
+f (s3/cm3km3)
+(C)
+(D)
+Fig. 8.
+2D distribution slices for selected ARTEMIS events. 2D distribution slices in velocity space in GSE coordinates,
+showing ARTEMIS observations for three seeded and one non-seeded events (namely, (A) for #1, (B) for #6, (C) for #3 and
+(D) for #2 no-seed). the X axis shows the velocity along X GSE coordinates (Earth-Sun line). These ring like distributions
+indicate that the electrons population is travelling towards and from the Earth. The slices are obtained by restricting the
+energy between 500 and 5000 eV in order to be directly associated to the seed population discussed in the manuscript.
+
+26
+Bow shock
+Bow shock
+(A)
+(B)
+Bow shock
+Bow shock
+(C)
+(D)
+Fig. 9.
+Bow shock modeling and magnetic connectivity. 3D bow shock model using [68] under typical solar wind
+conditions. (A) shows the location of ARTEMIS and the magnetic field lines in GSE coordinates during the maximum electron
+flux for the suprathermal-seed energy range (see Table IV). As shown here, only 2 out of the 6 seeded events appear to be
+connected to the bow shock. (B) the same plot but for the non-seeded event. (C-D) follow the same format but from a
+different point of view. Here one out of 6 magnetic field lines is connected to the Earth’s bow shock.

@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "http://arxiv.org/abs/2602.04198v1",
+  "title": "Propulsion Trades for a 2035-2040 Solar Gravitational Lens Mission",
+  "summary": "The Solar Gravitational Lens (SGL) enables multipixel imaging and spatially resolved spectroscopy of a nearby terrestrial exoplanet from heliocentric distances $z\\simeq 650$-$900$ AU, where solar power is negligible and transportation largely sets time-to-first-science. Reaching 650 AU in 20 yr implies a ballistic lower bound $\\bar v_r \\simeq 32.5~{\\rm AU/yr}\\simeq 154$ km/s, motivating propulsion beyond chemical and gravity-assist-only options. We compare close-perihelion solar sailing, fission-powered nuclear electric propulsion (NEP), and Oberth-enabled hybrid injection using simple time-to-distance models that isolate the long outbound leg (i.e., excluding architecture-dependent inner-solar-system injection overhead). For solar sailing, $r_p=0.05$ AU requires $σ_{\\rm tot}\\simeq 4.9~\\mathrm{g\\,m^{-2}}$ for $v_\\infty\\simeq 105$ km/s and $σ_{\\rm tot}\\simeq 2.3~\\mathrm{g\\,m^{-2}}$ for $v_\\infty\\simeq 155$ km/s, placing sub-20 yr sail-only access in an ultra-low-areal-density, deep-perihelion survivability regime. For NEP, a constant-power stage closure shows that a $m_0=20$ t spacecraft with $m_{\\rm pay}=800$ kg and $η=0.7$ reaches 650 AU in ~27-33 yr for $α_{\\rm tot}=10$-$20~\\mathrm{kg\\,kW_e^{-1}}$ (typical optima $P_e\\simeq 0.18$-$0.30~\\mathrm{MW_e}$, thrust of a few newtons). NEP-only sub-20 yr transfers require extremely aggressive assumptions ($α_{\\rm tot}\\lesssim 3~\\mathrm{kg\\,kW_e^{-1}}$ and very-high-$I_{\\rm sp}$, long-life EP), whereas hybrid architectures become plausible for $α_{\\rm tot}\\sim 10$-$15~\\mathrm{kg\\,kW_e^{-1}}$ if an injection stage supplies $v_0\\gtrsim 50$-70 km/s prior to NEP cruise. We map these requirements to technology readiness and identify system-level demonstrations needed by the early 2030s for a credible 2035--2040 start.",
+  "authors": [
+    "Slava G. Turyshev"
+  ],
+  "published": "2026-02-04T04:30:42Z",
+  "updated": "2026-02-04T04:30:42Z",
+  "categories": [
+    "astro-ph.EP",
+    "astro-ph.IM",
+    "gr-qc"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2602.04198v1"
+}

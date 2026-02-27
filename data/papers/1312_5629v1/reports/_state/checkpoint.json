@@ -1,0 +1,25 @@
+{
+  "summary_done": true,
+  "kid_done_chapters": [
+    "What this paper is about",
+    "Big ideas you must understand first",
+    "Key terms explained simply",
+    "What problem the authors are solving",
+    "How the method works step by step",
+    "What results mean and why they matter",
+    "What could be wrong or missing",
+    "What you can do next"
+  ],
+  "expert_done_chapters": [
+    "Executive scientist summary",
+    "Problem framing and novelty",
+    "Method details and why it works",
+    "Results, evidence strength, and uncertainty",
+    "Comparisons, baselines, and what is better here",
+    "Limitations, risks, and failure modes",
+    "What becomes possible now",
+    "Next experiments and near term upgrades"
+  ],
+  "updated_at": "2026-02-07T16:41:51Z",
+  "errors": {}
+}

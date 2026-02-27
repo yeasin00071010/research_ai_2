@@ -1,0 +1,16 @@
+{
+  "paper_title": "Low-energy single-electron detector with sub-micron resolution",
+  "one_line": "Abstract Single-electron detectors are a key component of electron microscopes and advanced electron optics experiments. We present a YAG:Ce scintillator-based ",
+  "problem": "Introduction Electron detectors are a crucial component of electron microscopes, electron spectroscopy setups, and quantum electron optics experiments. High spatial and temporal resolution, low noise, and single electron detection efficiency are among the key features of modern electron detectors. 1 arXiv:2510.04743v1  [physics.ins-det]  6 Oct 2025  The high sensitivity and speed of direct electro",
+  "method": "Methods in Enzymology; Crowther, R. A., Ed.; The Resolution Revolution: Recent Advances In cryoEM; Aca- demic Press, 2016; Vol. 579; pp 1–17. (2) Glaeser, R. M. How Good Can Single-Particle Cryo-EM Become? What Remains 15  Before It Approaches Its Physical Limits? Annual Review of Biophysics 2019, 48, 45–61, Publisher: Annual Reviews. (3) Levin, B. D. A. Direct detectors and their applications in electron microscopy ",
+  "key_results": "Results Detection of single 30 keV electrons: Figure 2a shows raw data for the detection of 30 keV electrons. While read noise leads to a random distribution of single photon counts, the electron beam induces localized detection events. To identify these events, we first subtract an averaged background image from the raw data, which we recorded with the electron beam off. We then apply a Gaussian filter of radius σG, yielding the image shown in Figure 2b, which shows distinct event detection can",
+  "limitations": "Not clearly stated",
+  "missing_info": [
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 65,
+  "kid_explanation": "Abstract Single-electron detectors are a key component of electron microscopes and advanced electron optics experiments. We present a YAG:Ce scintillator-based single-electron detector with a spatial resolution of 0.9 µm at an electron energy of 17 keV. Single- electron detection events are identified with an efficiency and purity larger than 0.8 at an electron energy of 17 keV, reaching 0.96 at 30 keV. We show that the detector enables electron diffraction studies with a sample-detector distance comparable to the mean free path of electrons at atmospheric pressure, potentially enabling atmospheric electron diffraction studies.",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

@@ -1,0 +1,15 @@
+{
+  "paper_title": "Experimental Characterization and Simulation-Based Analysis of the RIT-2.5 Radiofrequency Ion Thruster",
+  "one_line": "Research on a small radiofrequency ion thruster, using experiments and simulations to understand its performance.",
+  "problem": "To characterize the RIT-2.5 radiofrequency ion thruster's properties and correlate them with plasma parameters.",
+  "method": "Experimental operation in a vacuum facility with optical spectroscopy, Faraday cup, and retarding field energy analyzer (RFEA) diagnostics, complemented by particle-in-cell (PIC) simulations.",
+  "key_results": "Estimated electron temperature (Te about 3-7 eV), extracted ion energy distribution, plasma density (ne about 1.2x10E16 m-3). Results show the energy spread of the extracted beam depends on plasma density and electron temperature.",
+  "limitations": [
+    "Electron temperature derived from OES relies on assumptions and could have systematic uncertainties",
+    "RFEA measurements sensitive to step size, sweep rate, and noise filtering"
+  ],
+  "missing_info": [],
+  "reliability_score": 84,
+  "kid_explanation": "The paper uses simple language and short sentences. The explanation has a maximum of 140 words.",
+  "status": "llm"
+}

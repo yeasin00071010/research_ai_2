@@ -1,0 +1,293 @@
+Status of direct detection searches of heavy dark matter
+Marcin Kuźniak∗
+AstroCeNT, Nicolaus Copernicus Astronomical Center of the Polish Academy of Sciences,
+ul. Rektorska 4, Warsaw, Poland
+E-mail: mkuzniak@camk.edu.pl
+Dark matter accounts for 26% of the mass-energy density of the Universe, however, its nature and
+origins remain the most important open questions in physics. The search for Weakly Interacting
+Massive Particles (WIMPs), one of the leading dark matter particle candidates, is now in a
+decisive phase, with experiments targeting both the high-mass and the low-mass (1–10 GeV/𝑐2)
+WIMP scenarios. The status of the leading experimental searches is discussed, together with their
+prospects and challenges they are facing. Searches of heavy non-WIMP dark matter candidates
+are also briefly summarized.
+ArXiv ePrint: 2312.10828
+XVIII International Conference on Topics in Astroparticle and Underground Physics (TAUP2023)
+28.08 – 01.09.2023
+University of Vienna
+*The speaker has been supported from the EU’s Horizon 2020 research and innovation programme
+under grant agreement No 952480 (DarkWave), and from the International Research Agenda Pro-
+gramme AstroCeNT (MAB/2018/7) funded by the Foundation for Polish Science from the European
+Regional Development Fund.
+© Copyright owned by the author(s) under the terms of the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
+https://pos.sissa.it/
+arXiv:2312.10828v2  [hep-ph]  15 Jan 2024
+
+Status of direct detection searches of heavy dark matter
+1.
+Introduction
+1.1 Case for heavy dark matter
+The existence of dark matter (DM) is supported by a plethora of observational evidence. It
+constitutes some 26% of the mass-energy balance of the Universe, is in the form of non-baryonic,
+non-dissipative and, most likely, cold DM, and yet its exact nature remains one of the main remaining
+puzzles in physics. Among the various candidates, Weakly Interacting Massive Particle (WIMP)
+produced thermally via freeze-out, called standard or thermal WIMP, is one of the favoured DM
+candidates and received much focus over the last decades, alongside axions. Assuming electroweak
+strength interactions with the Standard Model sector and respecting the relic density constraints,
+implies order of GeV/𝑐2 to TeV/𝑐2 WIMP mass, potentially consistent with neutralino, the lightest
+stable particle expected from a large class of SUSY-based or other types of SM extensions (for a
+recent review, see e.g. [1]). Relaxing somewhat the assumptions on the interaction strength, the
+messenger particles involved and the DM production mechanism (thermal vs. not), shifts the lower
+mass constraint down to the eV/𝑐2 scale, with multiple possible DM scenarios beyond the scope
+of this report. At the same time, super-heavy DM, with mass from multi-TeV/𝑐2 all the way up
+to the Planck scale (1019 GeV/𝑐2), may result from more exotic scenarios, e.g. inflaton decay or
+gravitational mechanisms related to inflation (often related to Grand Unified Theories), millicharged
+gravitino DM, DM produced by primordial black hole radiation or extended thermal production in
+the dark sector [2].
+1.2 Direct detection
+The principle of direct detection of heavy dark matter particles originated 40 years ago from
+the paper by Drukier and Stodolsky [3], where the coherent enhancement of the neutrino elastic
+scattering cross-section on nuclei was first calculated, resulting in values much larger than previously
+anticipated, and within long-term experimental reach. In addition to establishing foundations for the
+CEνNS measurement (only recently accomplished [4]), that work was soon generalized by Goodman
+and Witten [5] to the case of WIMPs, which led to the first dark matter detector concepts [6], and
+the first experimental limits [7].
+Since then, more than 7 orders of magnitude of the WIMP-nucleon scattering cross-section
+parameter space have been experimentally probed. Ultimately, the sensitivity of non-directional
+direct searches is limited by irreducible backgrounds from solar and atmospheric neutrinos, the
+so-called neutrino fog [8].
+2.
+Direct detection techniques
+The experimental signatures of WIMP dark matter are single-site low-energy (keV) nuclear
+recoils, as well as the annual modulation of the dark matter signal, caused by changes in the velocity
+of Earth with respect to WIMP wind, and resulting changes in event rate above the energy threshold.
+For the case of more exotic super-heavy dark matter candidates, multi-site nuclear recoil events
+or electronic recoil events are also a usable experimental signature, if sufficiently distinct from the
+expected backgrounds.
+2
+
+Status of direct detection searches of heavy dark matter
+In essence, dark matter detectors seek for any measurable effects in the target medium caused
+by the recoil events depositing their energy. These typically include scintillation, ionization and
+heat.
+Sensitivity to more than one of these channels, on the one hand, comes at the cost of
+increased readout complexity, additional materials and associated radioactive impurities, on the
+other hand, provides stronger particle identification and background discrimination handles. As
+background events caused by instrumental effects or natural sources of radioactivity, (e. g. traces of
+radioactive isotopes in the detector materials or its surroundings) are the main challenge, designing
+a competitive dark matter detector is a non-trivial balancing act.
+2.1 Crystal detectors
+A conceptually simple strategy of using an O(100 kg) matrix of scintillating NaI(Tl) crystals
+viewed by photomultiplier tubes (PMT) was adopted by the DAMA/LIBRA experiment [9]. This
+is also the case for ANAIS-112 [10], SABRE [11] and COSINE-100 [12], which aim to cross-
+check the DAMA/LIBRA signal claim. In this configuration, nuclear recoil events (WIMP-like)
+are not distinguishable from electronic recoils events (background). COSINUS [13] experiment is
+extending that approach by operating the sodium iodide crystals cryogenically as bolometers, with
+added phonon (temperature) readout, which will enable event-by-event discrimination between e-/γ
+and nuclear recoil events.
+The strategy of reading out multiple interaction channels has been routinely used by exper-
+iments using other types of crystals.
+For instance, EDELWEISS [14] uses cryogenic Ge, and
+CDMS/SuperCDMS [15] employs Ge and Si crystals, instrumented with ionization and phonon
+readout, for e-/γ background discrimination. A fraction of crystals is operated at higher voltage
+with ionization sensed indirectly via Luke-Neganov phonon production, which enables reaching
+lower energy thresholds at the expense of background discrimination power. The CRESST [17]
+collaboration operates cryogenic scintillating bolometers based on calcium tungstate or lithium
+aluminate crystals, which provide background discrimination capabilities based on the scintillation
+and phonon signal ratio.
+Typically, large arrays, stacks or "towers" of individually calibrated crystals, often of mixed
+types, are operated in a single cryostat, providing additional capability to veto multi-scatter events.
+Their common feature is very low O(10 eV) threshold, but also a difficulty in scaling-up to large
+target mass, due to material availability and cost.
+2.2 CCDs
+Silicon based charged coupled devices (CCDs) equipped with skipper readout have been
+developed and operated by DAMIC [18] and SENSEI [19] collaborations.
+While essentially
+sensitive to ionization, dense arrays of CCD pixels provide a powerful way to identify particles and
+discriminate backgrounds based on the hit pattern and track topology. Due to low energy threshold
+and good background discrimination, this technology is competitive in the low-mass WIMP regime.
+2.3 Noble element detectors
+Over the past decade, liquid argon or xenon based detectors have dominated the sensitivity for
+WIMP masses >1 GeV/𝑐2. Some of the main reasons include the ease of purification and scale-up to
+3
+
+Status of direct detection searches of heavy dark matter
+multi-tonne target masses, high scintillation and ionization yields as well as powerful self-shielding
+and background discrimination capabilities, for Xe and Ar, respectively. Furthermore, Xe has
+competitive sensitivity for spin-dependent scattering, particularly on neutrons.
+Time projection chambers
+TPCs, such as currently running XENONnT [20], LZ [21], PandaX-
+4T [22] with LXe, or with LAr DarkSide-50 [23] (already decommissioned), or DarkSide-20k [24]
+(currently under construction), register primary scintillation (S1) and secondary scintillation (S2)
+from drifted electrons, employing the e- drift for position reconstruction and fiducialization. The
+scintillation to ionization ratio is the main electronic recoil discrimination handle in LXe. Gaseous
+TPCs (although not only noble element based) are also the primary technology of choice for
+directional detection, providing position resolution better than the nuclear recoil track length.
+Calorimeters
+Calorimeters such as XMASS[25]withLXe, orcurrently-runningDEAP-3600[26]
+with LAr, rely exclusively on scintillation. A big advantage of this approach is simplicity and scal-
+ability. Uniquely in LAr, pulse-shape discrimination of S1 signals provides a powerful electronic
+recoil discrimination power, on the level of 109 at threshold [27].
+2.4 Bubble chambers
+In bubble chambers process of nuclear recoil induced heat deposition, nucleation and bubble
+formation in overheated liquids is employed, with the thermodynamical conditions of the system
+optimized to suppress any events from electronic recoils.
+Fluorine-rich target liquids used by
+PICO [28] give it leading sensitivity for spin-dependent (SD) interactions. Scintillating Bubble
+Chamber (SBC) [29] has prototyped a detector combining the features of a LAr calorimeter and
+bubble chamber, with a potential to reach low energy thresholds.
+2.5 Paleodetectors
+Examining ancient minerals for traces of WIMP-nucleus interactions recorded over timescales
+as large as 1 Gyr may provide competitive exposure (and at least in principle, circumvent the limita-
+tions of the neutrino fog even without directional sensitivity). R&D and small-scale demonstrations
+of this approach are ongoing [30].
+3.
+Status of experimental searches
+3.1 DAMA/LIBRA detection claim
+Very significant efforts invested over the past decade into independent cross-check of the
+DAMA/LIBRA signal claim [9] are now beginning to bring fruits.
+The claim has been already challenged by modulation searches in other targets. In LXe it was
+excluded by XENON100, LUX, and XMASS [25]. Recently, DarkSide-50 [31] reported the first
+annual modulation search in LAr, with the lowest achieved energy threshold of 0.04 keV: compatible
+with no modulation, but neither confirming nor rejecting DAMA.
+Searches using the same target material as DAMA are quickly catching up. COSINE-100 [12]
+excluded most of the signal region with the model-dependent approach and reported a model-
+independent modulation search with 2.8 yr of data, consistent with both DAMA and no modulation;
+4
+
+Status of direct detection searches of heavy dark matter
+results from doubled exposure at a lower energy threshold are expected soon. ANAIS-112 [10]
+provided the first sensitive model-independent cross-check: incompatible with DAMA at >3.9σ,
+consistent with no modulation; it is expecting to reach 5σ sensitivity by the end of 2025.
+3.2 Low-mass WIMPs
+Recently improved S2-only DarkSide-50 analysis resulted in the leading spin-independent (SI)
+sensitivity in the 1.2 to 10 GeV/𝑐2 range [23], see Fig. 1 (top), with XENON1T, CDMSLite [15],
+CRESST-III and DAMIC up to 2 orders of magnitude worse. Taking advantage of the Migdal
+effect to reduce the considered energy threshold extends the leading sensitivity of DarkSide-50
+down to 0.04 GeV/𝑐2 [32]. Having said that, Migdal effect has not been experimentally confirmed
+yet [33] and its presence is, in principle, an open question investigated experimentally by multiple
+groups [34]. In the SD sector CRESST-III [17] holds the most stringent exclusion at 1 GeV/𝑐2
+mass, while CDMSLite [16] and PICASSO [35] at 3 GeV/𝑐2 for scattering on neutron and proton,
+respectively. Beyond 3 GeV/𝑐2 XENON1T [36] and PICO-60 [28] take over.
+3.3 Standard thermal WIMPs
+In the high-mass regime, exposure is the critical factor and noble liquid detectors, primarily LXe
+detectors are unchallenged, see Fig. 1. Early results from the new generation of LXe experiments,
+XENONnT [20], LZ [21] and PandaX-4T [22], have already pushed down the exclusion limits by
+more than a factor of 2 with respect to the previous generation of detectors. The only exception is the
+SD WIMP-proton scattering, where PICO-60 [28] has the leading edge, due to highly fluorinated
+target. In case of LAr, the DEAP-3600 experiment is targeting reducing the sensitivity gap, following
+the ongoing upgrade addressing the limiting backgrounds [26].
+3.4 Planck-scale DM
+Due to a very distinct expected event signature, with high deposited energy and a large number
+of nuclear recoils all along the dark matter particle track in the detector, this type of searches is
+essentially background-free, with the sensitivity driven by the cross-sectional area of a detector.
+This gives the leading SI sensitivity at Planck-mass scale to DEAP-3600 [2], while at lower masses
+and cross-sections, or overall for the SD case, to XENON1T [39].
+4.
+Future prospects
+Low-mass WIMP region and low-energy excess
+Cryogenic bolometers and LAr TPCs are
+currently best positioned to push towards the neutrino fog for WIMP masses <10 GeV/𝑐2. For
+bolometers, a limiting factor currently is a low-energy event excess observed by multiple techno-
+logically different experiments (including DAMIC, SuperCDMS, CRESST) [40]. The community
+has joined forces to address and resolve the issue in a collaborative manner. The mitigation strategy
+for such events and the exact origin of the excess remain open issues, with hints that energy release
+from long-lived metastable states is at play. A concept of DarkSide-LM, a tonne-scale LAr TPC
+optimized for S2-only operation and low mass sensitivity, has been proposed [41], inspired by
+DarkSide-50. Also in this case, a low-energy excess was observed in DarkSide-50, and at least in
+5
+
+Status of direct detection searches of heavy dark matter
+Figure 1: Status of direct detection searches: (top) spin-indepenent, (bottom left) spin-dependent WIMP-
+neutron scattering, (bottom right) spin-dependent WIMP-proton scattering. Generated with DM Limit Plotter
+part attributed to impurities, capturing electrons and releasing them with a delay. Success of this
+project depends on securing funding, and on the efficiency of the impurity removal and spurious
+electron event mitigation.
+Directional searches
+Directional sensitivity allows to distinguish the expected WIMP signal
+from neutrino backgrounds, although so far it was only demonstrated in gaseous detectors with
+low target mass, and far from competitive exposure. Possibility to employ the columnarity effect
+in LAr to, at least partly, gain directional sensitivity in a scalable medium has been recently
+excluded [42]. However, the community has converged into the CYGNUS collaboration, with the
+goal of scale-up. Particularly, in the very-low WIMP mass regime, for WIMP-electron scattering,
+or for spin-dependent scenarios interesting sensitivities could be reached [43].
+"Ultimate" large detectors
+Above 10 GeV/𝑐2, exposure of 200 tonne-year in LXe or 3000 tonne-
+year in LAr would be needed to reach the neutrino fog. Both communities have consolidated efforts,
+with LZ, XENON and DARWIN, merging into XLZD [44] with targeted 60 tonne LXe mass, and
+independently PandaX-xT [45] with >30 tonne mass. The LAr community has merged into the
+Global Argon Dark Matter Collaboration, aiming to build a 300 tonne fiducial mass detector,
+6
+
+Status of direct detection searches of heavy dark matter
+ARGO [1], following the commissioning of DarkSide-20k.
+While technological challenges to
+resolve remain for both targets (and the community, guided by ECFA, has organized to address
+them [46]), due to excellent pulse shape discrimination, in particular for events from elastic solar
+neutrino-electron scattering, LAr is in principle capable of achieving background-free exposure,
+which would result in a higher 5σ discovery sensitivity [1].
+5.
+Summary
+Despite the lack of uncontested WIMP signal, the field has made a tremendous progress over the
+past few years, with a new set of exclusion limits from the current generation of detectors recently
+published. In addition to this, many important efforts are progressing, with the columnarity in
+LAr recently excluded, and the conclusive verification of the Migdal effect and a cross-check of
+the DAMA/LIBRA claim already on the horizon. While the roadmap towards the neutrino floor
+remains sound, significant challenges remain ahead, particularly in the context of understanding
+and mitigating the low energy backgrounds. Growing consolidation of efforts in the community
+gives many reasons for optimism and hope that 40 years into direct detection searches we now hawe
+most of the distance to the neutrino fog already behind us.
+References
+[1] J. Billard et al., Rep. Prog. Phys. 85 (2022) 056201
+[2] P. Adhikari et al, Phys. Rev. Lett. 128 (2022) 011801
+[3] A. Drukier, L. Stodolsky, Phys. Rev. D 30 (1984) 2295
+[4] D. Akimov et al., Science 357 (2017) 1123
+[5] M. Goodman, E. Witten, Phys. Rev. D 31 (1985) 3059
+[6] A. K. Drukier et al., Phys. Rev. D 33 (1986) 3495
+[7] S. P. Ahlen et al., Phys. Lett. B 195 (1987) 603
+[8] C. O’Hare, Phys. Rev. Lett. 127 (2021) 251802
+[9] R. Bernabei et al., Nucl. Part. Phys. Proc 303–305 (2018) 74
+[10] I. Coarasa et al., arXiv:2311.03392 (2023)
+[11] E. Barberio et al., PoS(ICRC2023) 1370
+[12] G. Adhikari et al, Phys. Rev. D106 (2022) 052005
+[13] G. Angloher et al., arXiv:2307.11139 (2023)
+[14] J. Gascon, J. Phys.: Conf. Ser. 1468 (2020) 012018
+[15] R. Agnese et al., Phys. Rev. D 99 (2019) 062001
+7
+
+Status of direct detection searches of heavy dark matter
+[16] R. Agnese et al., Phys. Rev. D 97 (2018) 022002
+[17] G. Angloher et al., Phys. Rev. D 106 (2022) 092008
+[18] A. Aguilar-Arevalo et al., Phys. Rev. Lett. 125 (2020) 241803
+[19] L. Barak et al., Phys. Rev. Lett. 125 (2020) 171802
+[20] E. Aprile et al., Phys. Rev. Lett. 131 (2023) 041003
+[21] J. Aalbers et al., Phys. Rev. Lett.131(2023) 041002
+[22] Y. Meng et al., Phys. Rev. Lett. 127 (2021) 261802
+[23] P. Agnes et al., Phys. Rev. D 107 (2023) 063001
+[24] P. Agnes, EPJ Web of Conf. 280 (2023) 06003
+[25] K. Abe et al., Phys. Rev. D 108 (2023) 083022
+[26] M. Lai, JINST 18 (2023) C02046
+[27] P. Adhikari et al., Eur. Phys. J. C 81 (2021) 823
+[28] C. Amole et al., Phys. Rev. D 100 (2019) 022001
+[29] B. Broermann, SciPost Phys. Proc.12 (2023) 023
+[30] S. Baum et al., Instruments 5 (2021) 21
+[31] P. Agnes et al., arXiv:2307.07249 (2023)
+[32] P. Agnes et al., Phys. Rev. Lett. 130 (2023) 101001
+[33] J. Xu et al., arXiv:2307.12952 (2023)
+[34] H. M. Araújo, Astropart. Phys. 151 (2023) 102853
+[35] E. Behnke et al., Astropart. Phys. 90 (2017) 85
+[36] E. Aprile et al., Phys. Rev. Lett. 123 (2019) 251801
+[37] W. Ma et al., Phys. Rev. Lett. 130 (2023) 021802
+[38] Y. Meng et al., Phys. Rev. Lett. 130 (2023) 261001
+[39] E. Aprile et al., Phys. Rev. Lett. 130 (2023) 261002
+[40] P. Adari, SciPost Phys. Proc. 9 (2022) 001
+[41] P. Agnes et al., Phys. Rev. D 107 (2023) 112006
+[42] P. Agnes et al., arXiv:2307.15454 (2023)
+8
+
+Status of direct detection searches of heavy dark matter
+[43] S. Vahsen et al., Annu. Rev. Nucl. Part. Sci. 71 (2021) 189
+[44] J. Aalbers et al., J. Phys. G: Nucl. Part. Phys. 50 (2023) 013001
+[45] X. Wang et al., JINST 18 (2023) P05028
+[46] ECFA Detector R&D Roadmap Task Force 2: https://indico.cern.ch/event/1214404
+9

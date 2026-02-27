@@ -1,0 +1,15 @@
+{
+  "paper_title": "Experimental Search for Dark Matter in China",
+  "one_line": "Chinese physicists review their search for dark matter, presenting recent results and future directions.",
+  "problem": "The nature of dark matter remains a mystery in modern physics. Worldwide experiments are being conducted to find evidence of particle dark matter.",
+  "method": "Not stated",
+  "key_results": "Results from direct detection experiments like PandaX and CDEX, as well as indirect detection in space using the DAMPE satellite have been produced with high scientific impact.",
+  "limitations": "Limitations are not stated clearly",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 50,
+  "kid_explanation": "Scientists in China are looking for a type of invisible matter called dark matter. They have done experiments underground and with a satellite in space to search for it. The results from these experiments are important in understanding the universe better, but some information about the experiments is missing."
+}

@@ -1,0 +1,25 @@
+{
+  "rank": 7,
+  "score": 0.41810306906700134,
+  "paper_id": "2511_05536v1",
+  "title": "Gravity-Awareness: Deep Learning Models and LLM Simulation of Human Awareness in Altered Gravity",
+  "published": "2025-10-29T17:41:07Z",
+  "pdf_url": "https://arxiv.org/pdf/2511.05536v1",
+  "arxiv_id": "http://arxiv.org/abs/2511.05536v1",
+  "authors": [
+    "Bakytzhan Alibekov",
+    "Alina Gutoreva",
+    "Elisa Raffaella-Ferre"
+  ],
+  "categories": [
+    "q-bio.NC",
+    "cs.AI",
+    "cs.LG",
+    "eess.SP"
+  ],
+  "summary": "Earth's gravity has fundamentally shaped human development by guiding the brain's integration of vestibular, visual, and proprioceptive inputs into an internal model of gravity: a dynamic neural representation enabling prediction and interpretation of gravitational forces. This work presents a dual computational framework to quantitatively model these adaptations. The first component is a lightweight Multi-Layer Perceptron (MLP) that predicts g-load-dependent changes in key electroencephalographic (EEG) frequency bands, representing the brain's cortical state. The second component utilizes a suite of independent Gaussian Processes (GPs) to model the body's broader physiological state, including Heart Rate Variability (HRV), Electrodermal Activity (EDA), and motor behavior. Both models were trained on data derived from a comprehensive review of parabolic flight literature, using published findings as anchor points to construct robust, continuous functions. To complement this quantitative analysis, we simulated subjective human experience under different gravitational loads, ranging from microgravity (0g) and partial gravity (Moon 0.17g, Mars 0.38g) to hypergravity associated with spacecraft launch and re-entry (1.8g), using a large language model (Claude 3.5 Sonnet). The model was prompted with physiological parameters to generate introspective narratives of alertness and self-awareness, which closely aligned with the quantitative findings from both the EEG and physiological models. This combined framework integrates quantitative physiological modeling with generative cognitive simulation, offering a novel approach to understanding and predicting human performance in altered gravity",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

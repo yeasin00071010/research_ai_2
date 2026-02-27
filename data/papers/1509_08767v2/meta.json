@@ -1,0 +1,23 @@
+{
+  "rank": 7,
+  "score": 0.7060228586196899,
+  "paper_id": "1509_08767v2",
+  "title": "Dark matter direct-detection experiments",
+  "published": "2015-09-26T14:31:51Z",
+  "pdf_url": "https://arxiv.org/pdf/1509.08767v2",
+  "arxiv_id": "http://arxiv.org/abs/1509.08767v2",
+  "authors": [
+    "Teresa Marrodan Undagoitia",
+    "Ludwig Rauch"
+  ],
+  "categories": [
+    "physics.ins-det",
+    "astro-ph.IM",
+    "hep-ph"
+  ],
+  "summary": "In the past decades, several detector technologies have been developed with the quest to directly detect dark matter interactions and to test one of the most important unsolved questions in modern physics. The sensitivity of these experiments has improved with a tremendous speed due to a constant development of the detectors and analysis methods, proving uniquely suited devices to solve the dark matter puzzle, as all other discovery strategies can only indirectly infer its existence. Despite the overwhelming evidence for dark matter from cosmological indications at small and large scales, a clear evidence for a particle explaining these observations remains absent. This review summarises the status of direct dark matter searches, focussing on the detector technologies used to directly detect a dark matter particle producing recoil energies in the keV energy scale. The phenomenological signal expectations, main background sources, statistical treatment of data and calibration strategies are discussed.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

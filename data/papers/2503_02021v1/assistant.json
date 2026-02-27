@@ -1,0 +1,12 @@
+{
+  "paper_title": "Operational Feasibility Analysis of a Cryogenic Active Intake Device for Atmosphere-Breathing Electric Propulsion",
+  "one_line": "This study investigates the feasibility of a cryogenic active intake device (CRAID) for improving atmosphere-breathing electric propulsion systems in very-low-Earth orbit.",
+  "problem": "The paper aims to address the challenge of developing an efficient intake device for atmosphere-breathing electric propulsion systems in very-low-Earth orbit.",
+  "method": "The study presents a conceptual prototype model (CPM) and uses numerical analyses, including the direct simulation Monte Carlo (DSMC) method with a phase change model and a 0D analytical model for RF ion thrusters.",
+  "key_results": "A significant improvement in intake performance is estimated based on practical sequences, with compression performance at least 1000 times higher than that of prevalent intake devices. The capability for consistent propellant supply is observed regardless of atmospheric conditions.",
+  "limitations": "Not stated",
+  "missing_info": [],
+  "reliability_score": 85,
+  "kid_explanation": "The study uses a new device (CRAID) to improve the performance of electric propulsion systems. The improvement is significant and can work in any weather. A model was made to test this, and it works well.",
+  "status": "llm"
+}

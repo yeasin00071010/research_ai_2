@@ -1,0 +1,17 @@
+{
+  "paper_title": "Multi-Dimensional Phase Space Manipulation for Attosecond Electron Bunch Compression",
+  "one_line": "Attosecond electron beams are essential for investigating ultrafast structural and electronic dynamics in matter with atomic-scale resolution. We propose a nove",
+  "problem": "INTRODUCTION Electron beam-based ultrafast techniques, particu- larly ultrafast electron diffraction (UED), has become a vital tool for investigating atomic-scale structural dy- namics with femtosecond temporal and ˚angstr¨om spa- tial resolution [1–7]. The temporal resolution of UED is fundamentally constrained by the duration and shot-to- shot arrival-time jitter of the electron bunch [8]. Early",
+  "method": "METHODS The schematic layout of the proposed method is illus- trated in Fig. 1. Here we adopt the Angular Dispersion- Induced Microbunching (ADM) scheme [18] to perform the required transverse-to-longitudinal emittance parti- tioning. The ADM configuration comprises three stages: first, a magnetic dipole imparts angular dispersion to the electron beam; second, a modulator introduces a controlled energy chirp; and thi",
+  "key_results": "Attosecond electron beams are essential for investigating ultrafast structural and electronic dynamics in matter with atomic-scale resolution. We propose a novel method that enables robust attosecond-level electron bunch compression. This method employs THz-driven linear energy chirping and multidimensional phase-space manipulation, effectively compressing the electron bunch and suppressing its arrival timing jitter. Implemented in an MeV ultrafast electron diffraction beamline, this method comp",
+  "limitations": "Not clearly stated",
+  "missing_info": [
+    "Baselines or comparisons are missing",
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly"
+  ],
+  "reliability_score": 52,
+  "kid_explanation": "Attosecond electron beams are essential for investigating ultrafast structural and electronic dynamics in matter with atomic-scale resolution. We propose a novel method that enables robust attosecond-level electron bunch compression. This method employs THz-driven linear energy chirping and multidimensional phase-space manipulation, effectively compressing the electron bunch and suppressing its arrival timing jitter. Implemented in an MeV ultrafast electron diffraction beamline, this method compresses a 3~MeV, 0.1~pC electron beam from an initial duration of 50~fs to 810~as while retaining 6~fC of charge, with 850~as arrival-time jitter. This approach enables unprecedented timing resolution in ultrafast sciences and offers significant potential for other accelerator applications involving attosecond-scale electron beams.",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

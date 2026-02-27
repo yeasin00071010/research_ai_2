@@ -1,0 +1,483 @@
+{
+  "run_id": "d5db7bbe73",
+  "query_text": "ion thruster",
+  "arxiv_query": "(ti:\"ion thruster\" OR abs:\"ion thruster\")",
+  "created_at": "2026-02-07 16:55:24",
+  "wide_candidates": 23,
+  "top_k": 21,
+  "auto_parse_top_n": 21,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.7182823419570923,
+      "paper_id": "1312_5629v1",
+      "title": "On the microscopic mechanism of ion-extraction of a gridded ion propulsion thruster",
+      "published": "2013-12-19T16:45:04Z",
+      "pdf_url": "https://arxiv.org/pdf/1312.5629v1",
+      "arxiv_id": "http://arxiv.org/abs/1312.5629v1",
+      "authors": [
+        "Danny Kirmse"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "The following paper includes a physical microscopic particle-description of the phenomena and mechanisms that lead to the extraction of ions with the aim to generate thrust. This theoretical treatise arose from the intention to visualize the behavior of the involved particles under effect of the involved electrical fields. By this way, an underlying basis for experimental investigations of the work of an ion thruster should be formed. So a foundation was created, which explains the ion extracting and so thrust generating function of an ion thruster. The theoretical work was related to the Radio-frequency Ion Thruster (RIT). But the model worked out can be generalized for all thruster types that use electrostatic fields to extract positively charged ions.",
+      "parsed": true,
+      "saved_dir": "data/papers\\1312_5629v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 2,
+      "score": 0.6925534605979919,
+      "paper_id": "1411_1538v1",
+      "title": "Direction for the Future - Successive Acceleration of Positive and Negative Ions Applied to Space Propulsion",
+      "published": "2014-11-06T09:21:24Z",
+      "pdf_url": "https://arxiv.org/pdf/1411.1538v1",
+      "arxiv_id": "http://arxiv.org/abs/1411.1538v1",
+      "authors": [
+        "A. Aanesland",
+        "J. Bredin",
+        "L. Popelier",
+        "P. Chabert"
+      ],
+      "categories": [
+        "physics.acc-ph",
+        "physics.plasm-ph"
+      ],
+      "summary": "Electrical space thrusters show important advantages for applications in outer space compared to chemical thrusters, as they allow a longer mission lifetime with lower weight and propellant consumption. Mature technologies on the market today accelerate positive ions to generate thrust. The ion beam is neutralized by electrons downstream, and this need for an additional neutralization system has some drawbacks related to stability, lifetime and total weight and power consumption. Many new concepts, to get rid of the neutralizer, have been proposed, and the PEGASES ion-ion thruster is one of them. This new thruster concept aims at accelerating both positive and negative ions to generate thrust, such that additional neutralization is redundant. This chapter gives an overview of the concept of electric propulsion and the state of the development of this new ion-ion thruster.",
+      "parsed": true,
+      "saved_dir": "data/papers\\1411_1538v1",
+      "parse_error": "",
+      "preview_text": "Abstract\nElectrical space thrusters show important advantages for applications in outer\nspace compared to chemical thrusters, as they allow a longer mission lifetime\nwith lower weight and propellant consumption. Mature technologies on the\nmarket today accelerate positive ions to generate thrust. The ion beam is neu-\ntralized by electrons downstream, and this need for an additional neutralization\nsystem has some drawbacks related to stability, lifetime and total weight and\npower consumption. Many new concepts, to get rid of the neutralizer, have\nbeen proposed, and the PEGASES ion–ion thruster is one of them. This new\nthruster concept aims at accelerating both positive and negative ions to gener-\nate thrust, such that additional neutralization is redundant. This chapter gives\nan overview of the concept of electric propulsion and the state of the develop-\nment of this new ion–ion thruster.\n1"
+    },
+    {
+      "rank": 3,
+      "score": 0.605965256690979,
+      "paper_id": "2211_09364v1",
+      "title": "Analysis and Particle-in-Cell Simulation of Gridded ICRH Plasma Thruster",
+      "published": "2022-11-17T06:33:51Z",
+      "pdf_url": "https://arxiv.org/pdf/2211.09364v1",
+      "arxiv_id": "http://arxiv.org/abs/2211.09364v1",
+      "authors": [
+        "Ishaan Mishra"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "Large-payload deep space missions are impractical with current rocket propulsion technologies in use. Chemical thrusters yield a high thrust but low efficiency while ion thrusters are efficient but provide too little thrust for large satellites and manned spacecraft. Plasma propulsion is a viable alternative with a higher thrust than electric ion thrusters and specific impulse far exceeding those of chemical rocket engines. In this paper, a hybrid thruster is explored which affords the high mass flow rate of plasma thrusters while maximizing the specific impulse. The two primary processes of this system are the ion cyclotron resonance heating of plasma and subsequent electrostatic acceleration of ions with gridded electrodes. Through a particle-in-cell simulation of these two components, the exhaust velocities of Xenon, Argon, and Helium are compared. It has been found that while the combination of systems results in a far greater exhaust velocity, the acceleration is largely from the gridded electrodes, and thus Xenon is the most suitable propellant with a specific impulse upward of 4200 s. Advancements in nuclear fusion and fission technologies will facilitate the deployment of high-power plasma thrusters that will enable spacecraft to travel farther and faster in the solar system.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2211_09364v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 4,
+      "score": 0.5776469707489014,
+      "paper_id": "2303_07496v2",
+      "title": "Three-Dimensional Kinetic Simulation of an Ion Thruster Plume with Carbon Backsputtering in a Vacuum Chamber",
+      "published": "2023-03-13T22:11:49Z",
+      "pdf_url": "https://arxiv.org/pdf/2303.07496v2",
+      "arxiv_id": "http://arxiv.org/abs/2303.07496v2",
+      "authors": [
+        "Keita Nishii",
+        "Deborah A. Levin"
+      ],
+      "categories": [
+        "physics.plasm-ph",
+        "physics.comp-ph"
+      ],
+      "summary": "Gridded ion thrusters are tested in ground vacuum chambers to verify their performance when deployed in space. However, the presence of high background pressure and conductive walls in the chamber leads to facility effects that increase uncertainty in the performance of the thruster in space. To address this issue, this study utilizes a fully kinetic simulation to investigate the facility effects on the thruster plume. The in-chamber condition shows a downstream neutral particle density 100 times larger than the in-space case due to ion neutralization at the wall and limited vacuum pump capability, resulting in a significant difference in the density and distribution of charge-exchange ions. The flux, energy, and angle of charge-exchange ions incident on the chamber wall are found to be altered by the electron sheath, which can only be simulated by the fully kinetic approach, as opposed to the conventionally used quasi-neutral Boltzmann approach. We also examine the effect of backsputtering, another important facility effect, and find that it does not necessarily require a fully kinetic simulation as the incident flux and energy of the sampled charge-exchange ion are negligibly small. Finally, we demonstrate that the carbon deposition rate on the thruster is significantly influenced by the angular dependence of the sputtered carbon, with a nearly 50% effect.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2303_07496v2",
+      "parse_error": "",
+      "preview_text": "Abstract\nGridded ion thrusters are tested in ground vacuum chambers to verify their performance\nwhen deployed in space. However, the presence of high background pressure and conductive\nwalls in the chamber leads to facility eﬀects that increase uncertainty in the performance of the\nthruster in space. To address this issue, this study utilizes a fully kinetic simulation to investigate\nthe facility eﬀects on the thruster plume.\nThe in-chamber condition shows a downstream\nneutral particle density 100 times larger than the in-space case due to ion neutralization at the\nwall and limited vacuum pump capability, resulting in a signiﬁcant diﬀerence in the density\nand distribution of charge-exchange ions. The ﬂux, energy, and angle of charge-exchange ions\nincident on the chamber wall are found to be altered by the electron sheath, which can only be\nsimulated by the fully kinetic approach, as opposed to the conventionally used quasi-neutral\nBoltzmann approach. We also examine the eﬀect of backsputtering, another important facility\neﬀect, and ﬁnd that it does not necessarily require a fully kinetic simulation as the incident ﬂux\nand energy of the sampled charge-exchange ion are negligibly sma"
+    },
+    {
+      "rank": 5,
+      "score": 0.5737495422363281,
+      "paper_id": "2306_16693v1",
+      "title": "Kinetic Simulation of Ion Thruster Plume Neutralization in a Vacuum Chamber",
+      "published": "2023-06-29T05:31:08Z",
+      "pdf_url": "https://arxiv.org/pdf/2306.16693v1",
+      "arxiv_id": "http://arxiv.org/abs/2306.16693v1",
+      "authors": [
+        "Keita Nishii",
+        "Deborah Levin"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "The electrical environment of a ground vacuum testing chamber creates facility effects for gridded ion thrusters. For example, it is well known that the plume from the thruster generates current paths that are very different from what occurs in space, and the neutralization of this plume is also different. For reasons such as this, it is important to clarify how the experimental testing environment affects plasma flows, but understanding this effect solely through ground experiments is difficult. To that end, this study utilizes particle-in-cell and direct simulation Monte Carlo methods to simulate xenon beam ions and electrons emitted from a neutralizer. First, we compare simulations conducted within the chamber to those conducted in space, demonstrating that grounded chamber walls increase the electric potential and electron temperature. Next, we investigate the impact of the neutralizer's position and the background pressure on the plume in the vacuum chamber. We find that as the neutralizer position moves closer to the location of maximum potential, more electrons are extracted, resulting in increased neutralization of the plume. We also observe that high background pressure generates slow charge-exchange ions, creating ion sheaths on the side walls that alter ion current paths. Finally, we discuss how the potential at the thruster and neutralizer exits affects the plume. The relative potential of the neutralizer to the vacuum chamber wall is observed to significantly influence the behavior of the electrons, thereby altering the degree of plume neutralization. These findings are shown to be consistent with experimental results in the literature and demonstrate the promise of high-performance simulation.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2306_16693v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 6,
+      "score": 0.5710462331771851,
+      "paper_id": "2103_02328v2",
+      "title": "System Analysis and Test-Bed for an Atmosphere-Breathing Electric Propulsion System using an Inductive Plasma Thruster",
+      "published": "2021-03-03T11:13:47Z",
+      "pdf_url": "https://arxiv.org/pdf/2103.02328v2",
+      "arxiv_id": "http://arxiv.org/abs/2103.02328v2",
+      "authors": [
+        "Francesco Romano",
+        "Bartomeu Massutí-Ballester",
+        "Tilman Binder",
+        "Georg Herdrich",
+        "Stefanos Fasoulas",
+        "Tony Schönherr"
+      ],
+      "categories": [
+        "physics.space-ph"
+      ],
+      "summary": "Challenging space mission scenarios include those in low altitude orbits, where the atmosphere creates significant drag to the S/C and forces their orbit to an early decay. For drag compensation, propulsion systems are needed, requiring propellant to be carried on-board. An atmosphere-breathing electric propulsion system (ABEP) ingests the residual atmosphere particles through an intake and uses them as propellant for an electric thruster. Theoretically applicable to any planet with atmosphere, the system might allow to orbit for unlimited time without carrying propellant. A new range of altitudes for continuous operation would become accessible, enabling new scientific missions while reducing costs. Preliminary studies have shown that the collectible propellant flow for an ion thruster (in LEO) might not be enough, and that electrode erosion due to aggressive gases, such as atomic oxygen, will limit the thruster lifetime. In this paper an inductive plasma thruster (IPT) is considered for the ABEP system. The starting point is a small scale inductively heated plasma generator IPG6-S. These devices are electrodeless and have already shown high electric-to-thermal coupling efficiencies using O2 and CO2. The system analysis is integrated with IPG6-S tests to assess mean mass-specific energies of the plasma plume and estimate exhaust velocities.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2103_02328v2",
+      "parse_error": "",
+      "preview_text": "Abstract\nChallenging space mission scenarios include those in low altitude orbits, where\nthe atmosphere creates signiﬁcant drag to the S/C and forces their orbit to an\nearly decay. For drag compensation, propulsion systems are needed, requiring\npropellant to be carried on-board. An atmosphere-breathing electric propulsion\nsystem (ABEP) ingests the residual atmosphere particles through an intake and\nuses them as propellant for an electric thruster. Theoretically applicable to any\nplanet with atmosphere, the system might allow to orbit for unlimited time\nwithout carrying propellant. A new range of altitudes for continuous operation\nwould become accessible, enabling new scientiﬁc missions while reducing costs.\nPreliminary studies have shown that the collectible propellant ﬂow for an ion\nthruster (in LEO) might not be enough, and that electrode erosion due to\naggressive gases, such as atomic oxygen, will limit the thruster lifetime. In this\npaper an inductive plasma thruster (IPT) is considered for the ABEP system.\nThe starting point is a small scale inductively heated plasma generator IPG6-S.\nThese devices are electrodeless and have already shown high electric-to-thermal\ncoupling eﬃci"
+    },
+    {
+      "rank": 7,
+      "score": 0.5604100823402405,
+      "paper_id": "2509_10738v1",
+      "title": "Experimental Characterization and Simulation-Based Analysis of the RIT-2.5 Radiofrequency Ion Thruster",
+      "published": "2025-09-12T22:55:48Z",
+      "pdf_url": "https://arxiv.org/pdf/2509.10738v1",
+      "arxiv_id": "http://arxiv.org/abs/2509.10738v1",
+      "authors": [
+        "N. Joshi",
+        "O. Meusel"
+      ],
+      "categories": [
+        "physics.acc-ph",
+        "physics.app-ph"
+      ],
+      "summary": "We report on the experimental characterization of the RIT-2.5 radiofrequency ion thruster, complemented by particle-in-cell (PIC) simulations to establish correlations between plasma parameters and extracted beam properties. The thruster was operated in a dedicated vacuum facility and equipped with optical spectroscopy, Faraday cup, and retarding field energy analyzer (RFEA) diagnostics. Electron temperature was determined from optical emission line ratios (Te about 3-7 eV), while the energy distribution of extracted ions was measured using the RFEA. A comparative simulation campaign was performed to reproduce the experimentally observed energy spectra and to extract plasma density values otherwise inaccessible due to the lack of intrusive diagnostics, yielding best-fit estimates of ne about 1.2x10E16 m-3. The results demonstrate that the energy spread of the extracted beam is strongly dependent on plasma density and electron temperature. The combined experimental-numerical approach provides a non-intrusive yet robust pathway for performance optimization of RF ion thrusters, offers validation benchmarks for advanced plasma simulation codes, and is particularly well-suited to compact micro-N-class thrusters for nanosatellite attitude and orbit control.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2509_10738v1",
+      "parse_error": "",
+      "preview_text": "INTRODUCTION\nRadiofrequency ion thrusters (RITs) have been developed and deployed as efficient electric\npropulsion systems for space applications for more than four decades1–3. Their ability to generate\nhigh specific impulse with comparatively low propellant consumption has made them a corner-\nstone technology for long-duration satellite station-keeping and deep-space missions.\nMiniaturized thrusters with diameters of only a few centimeters, such as the RIT-2.5, deliver\nthrusts on the order of micro-Newtons (µN-RITs) and are critical for ultra-fine spacecraft posi-\ntioning and nanosatellite attitude control4–6. In this size class, precise control over beam current,\ndivergence, and energy spread is essential, since even small performance variations can impact\nformation flying, drag compensation, or rendezvous maneuvers.\nDespite their maturity, predictive modeling and quantitative performance characterization of\nRITs remain active areas of research. This is largely due to the complexity of radiofrequency\nplasma discharges, where plasma density, electron temperature, and sheath dynamics jointly de-\ntermine the extracted ion beam current and divergence7,8. Accurate measurements of thes"
+    },
+    {
+      "rank": 8,
+      "score": 0.5402142405509949,
+      "paper_id": "2003_00705v3",
+      "title": "Critical Review of the Scientific and Economic Efficacy of Lithium Lorentz Force Accelerators",
+      "published": "2020-03-02T08:16:07Z",
+      "pdf_url": "https://arxiv.org/pdf/2003.00705v3",
+      "arxiv_id": "http://arxiv.org/abs/2003.00705v3",
+      "authors": [
+        "Alec Angus"
+      ],
+      "categories": [
+        "physics.app-ph",
+        "physics.plasm-ph"
+      ],
+      "summary": "Electromagnetic propulsion technology has been thought to provide a potential form of future spacecraft propulsion for some time. In contrast to ion thrusters, which utilize the Coulomb force to accelerate positively charged species, electromagnetic propulsion systems utilize the Lorentz force to accelerate all species in a quasi-neutral state, providing significant technological benefits over ion thrusters. Several forms of electromagnetic propulsion have been researched and developed, such as the Variable Specific Impulse Magnetoplasma Rocket, pulsed inductive thrusters, and the electrodeless plasma thruster. One of the most promising forms of electromagnetic propulsion, however, has been the magnetoplasmadynamic thruster. Whereas other electromagnetic propulsion systems provide high specific impulse values but low thrust capabilities, magnetoplasmadynamic thrusters have demonstrated the potential for both high specific impulse values and high thrust densities. However, these thrusters are not without drawbacks and suffer from issues such as electrode erosion. A proposed subtype of these thrusters, known as the Lithium Lorentz Force Accelerator, has been shown to address some of these issues. As is demonstrated in this paper, mission duration is not notably improved by the use of Lithium Lorentz Force Accelerators except for mission distances beyond the capabilities of current propulsion technology. It is also shown that increasing the amount of batteries onboard a spacecraft does not necessarily decrease mission duration due to the specific power of current battery technology, which is on the order of 10^3 W/kg, but that new developments in nuclear energy technology may allow these thrusters to become efficacious for missions for which current propulsion technology is insufficient.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2003_00705v3",
+      "parse_error": "",
+      "preview_text": "INTRODUCTION\nSubstantial research on Lithium Lorentz Force Accelerators\n(LiLFAs) has been conducted during the past several decades,\nin particular by Edgar Y. Choueiri and several colleagues at\nthe Princeton University Electric Propulsion and Plasma Dy-\nnamics Laboratory (EPPDyL), as well as the Moscow Avia-\ntion Institute (MAI).1–23 As such, this paper will not serve as\na detailed technical treatment of LiLFAs, but rather as a re-\nview of the current efﬁcacy of their near-term implementation\nas a means of spacecraft propulsion.\nMagnetoplasmadynamic thrusters (MPDTs) were devised\nin the 1960s, before NASA had even reached the Moon.24\nMost of this early research was highly theoretical, and the\nlimits of energy technology during the era limited practical\ntesting of these devices. MPDTs operate by using the Lorentz\nforce to accelerate both the positively and negatively charged\nspecies of an ionized plasma through an exhaust nozzle at high\nvelocities, which in some cases can exceed 100 km/s.25 This\nis achieved by utilizing an annular anode and cylindrical cath-\node, whereby a current is transmitted through the anode to the\ncathode, creating a magnetic ﬁeld and a Lorentz force which\nhas"
+    },
+    {
+      "rank": 9,
+      "score": 0.5313343405723572,
+      "paper_id": "1102_1276v1",
+      "title": "Ion Beam Shepherd for Asteroid Deflection",
+      "published": "2011-02-07T11:24:26Z",
+      "pdf_url": "https://arxiv.org/pdf/1102.1276v1",
+      "arxiv_id": "http://arxiv.org/abs/1102.1276v1",
+      "authors": [
+        "C. Bombardelli",
+        "J. Pelaez"
+      ],
+      "categories": [
+        "physics.space-ph"
+      ],
+      "summary": "We present a novel concept to impart a continuous thrust to an Earth threatening asteroid from a hovering spacecraft without need for physical attachment nor gravitational interaction with the asteroid. The concept involves an ion thruster placed at a distance of a few asteroid diameters directing a stream of quasi-neutral plasma against the asteroid surface resulting into a net transferred momentum. As the transmitted force is independent of the asteroid mass and size the method allows deflecting subkilometer asteroids with a spacecraft much lighter when compared to a gravity tractor spacecraft of equal deflection capability. The finding could make low-cost asteroid deflection missions possible in the coming years.",
+      "parsed": true,
+      "saved_dir": "data/papers\\1102_1276v1",
+      "parse_error": "",
+      "preview_text": "Introduction\nAsteroid deﬂection is becoming a key topic in astrodynamics. Although no asteroid has been deﬂected\nso far, altering the trajectory of a small-size asteroid to avoid a catastrophic impact with the Earth has been\nshown to be, in principle, technically feasible [1] and diﬀerent techniques, ranging from nuclear detonation to\nkinetic impact and low-thrust methods, have been proposed [1],[2],[3]. Each of these methods shows advantages\nand drawbacks that in general depend on the mass and orbital characteristics of the particular asteroid to be\ndeﬂected as well as its physical property (porosity, composition, surface reﬂectivity, etc.) and rotation state.\nAmong the low-thrust methods, in which the asteroid trajectory is altered by a small and continuous push,\na very interesting solution was proposed in 2005 by Lu and Love[4]. The method, named “gravity tractor” or\n“gravity tugboat” exploits the gravitational interaction between an Earth-threatening asteroid and a spacecraft\nhovering above its surface to achieve a contactless deﬂection of the former. In the above article, it was shown\nthat a 20-tonne spacecraft could deﬂect a typical asteroid of about 200-m diameter within one"
+    },
+    {
+      "rank": 10,
+      "score": 0.5039929151535034,
+      "paper_id": "0912_0470v1",
+      "title": "Self consistent kinetic simulations of SPT and HEMP thrusters including the near-field plume region",
+      "published": "2009-12-02T17:33:50Z",
+      "pdf_url": "https://arxiv.org/pdf/0912.0470v1",
+      "arxiv_id": "http://arxiv.org/abs/0912.0470v1",
+      "authors": [
+        "K. Matyash",
+        "R. Schneider",
+        "A. Mutzke",
+        "O. Kalentev",
+        "F. Taccogna",
+        "N. Koch",
+        "M. Schirra"
+      ],
+      "categories": [
+        "physics.plasm-ph",
+        "physics.comp-ph"
+      ],
+      "summary": "The Particle-in-Cell (PIC) method was used to study two different ion thruster concepts - Stationary Plasma Thrusters (SPT) and High Efficiency Multistage Plasma Thrusters (HEMP-T), in particular the plasma properties in the discharge chamber due to the different magnetic field configurations. Special attention was paid to the simulation of plasma particle fluxes on the thrusters channel surfaces. In both cases, PIC proved itself as a powerful tool, delivering important insight into the basic physics of the different thruster concepts. The simulations demonstrated that the new HEMP thruster concept allows for a high thermal efficiency due to both minimal energy dissipation and high acceleration efficiency. In the HEMP thruster the plasma contact to the wall is limited only to very small areas of the magnetic field cusps, which results in much smaller ion energy flux to the thruster channel surface as compared to SPT. The erosion yields for dielectric discharge channel walls of SPT and HEMP thrusters were calculated with the binary collision code SDTrimSP. For SPT, an erosion rate on the level of 1 mm of sputtered material per hour was observed. For HEMP, thruster simulations have shown that there is no erosion inside the dielectric discharge channel.",
+      "parsed": true,
+      "saved_dir": "data/papers\\0912_0470v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 11,
+      "score": 0.5001324415206909,
+      "paper_id": "2511_14036v1",
+      "title": "Understanding In-Chamber Plasma Behavior Using a Dimensionally Scaled Gridded Ion Thruster in Three-Dimensional Kinetic Particle-in-Cell Simulations",
+      "published": "2025-11-18T01:40:56Z",
+      "pdf_url": "https://arxiv.org/pdf/2511.14036v1",
+      "arxiv_id": "http://arxiv.org/abs/2511.14036v1",
+      "authors": [
+        "Gyuha Lim",
+        "Deborah Levin"
+      ],
+      "categories": [
+        "physics.plasm-ph",
+        "physics.comp-ph"
+      ],
+      "summary": "We investigate facility effects on a reduced-scale gridded ion thruster plume using a fully kinetic, three-dimensional Particle-in-Cell/Monte Carlo Collision (PIC-MCC) solver coupled with a Direct Simulation Monte Carlo (DSMC) neutral background. This approach enables detailed examination of key plasma processes governing beam neutralization and wall interactions under ground-test conditions. We find that inelastic electron cooling is essential for achieving a physically consistent, neutralized beam. Increasing the background pressure enhances ion-neutral collisions, leading to more charge- and momentum-exchange events that reduce ion mean energies, broaden the beam, and increase sidewall losses. Including inelastic processes flattens the potential, sustains quasi-neutrality, and preserves beam collimation farther downstream. Single-particle trajectory analyses show that primary electrons undergo mixed escape and temporary trapping, while low energy post-inelastic electrons remain confined, sustaining the neutralization cloud. Sheath diagnostics reveal that at the beam dump, classical Child-Langmuir and Hutchinson models underpredict the sheath length due to residual electrons, while near the sidewall, the sheath is truncated by beam-sheath interference within the compact domain. Current-flow analysis indicates that higher background pressure conditions yield lower beam energies and increased sidewall currents.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2511_14036v1",
+      "parse_error": "",
+      "preview_text": "Abstract\nWe investigate facility effects on a reduced-scale gridded ion thruster plume using a fully kinetic, three-\ndimensional Particle-in-Cell/Monte Carlo Collision (PIC-MCC) solver coupled with a Direct Simulation\nMonte Carlo (DSMC) neutral background. This approach enables detailed examination of key plasma\nprocesses governing beam neutralization and wall interactions under ground-test conditions. We find that\ninelastic electron cooling is essential for achieving a physically consistent, neutralized beam. Increasing\nthe background pressure enhances ion-neutral collisions, leading to more charge- and momentum-exchange\nevents that reduce ion mean energies, broaden the beam, and increase sidewall losses. Including inelastic\nprocesses flattens the potential, sustains quasi-neutrality, and preserves beam collimation farther down-\nstream. Single-particle trajectory analyses show that primary electrons undergo mixed escape and tem-\nporary trapping, while low energy post-inelastic electrons remain confined, sustaining the neutralization\ncloud. Sheath diagnostics reveal that at the beam dump, classical Child-Langmuir and Hutchinson models\nunderpredict the sheath length due to residual "
+    },
+    {
+      "rank": 12,
+      "score": 0.49210214614868164,
+      "paper_id": "2412_04214v1",
+      "title": "New Methods for Computer Tomography Based Ion Thruster Diagnostics and Simulation",
+      "published": "2024-12-05T14:47:40Z",
+      "pdf_url": "https://arxiv.org/pdf/2412.04214v1",
+      "arxiv_id": "http://arxiv.org/abs/2412.04214v1",
+      "authors": [
+        "Jörn Krenzer",
+        "Felix Reichenbach",
+        "Jochen Schein"
+      ],
+      "categories": [
+        "physics.med-ph",
+        "physics.plasm-ph"
+      ],
+      "summary": "Non-destructive X-ray imaging of thruster parts and assemblies down to the scale of several micrometers is a key technology for electric propulsion research and engineering. It allows for thorough product assurance, rapid state acquisition and implementation of more detailed simulation models to understand the physics of device wear and erosion.\n  Being able to inspect parts as 3D density maps allows insight into inner structures hidden from observation. Generating these density maps and also constructing three dimensional mesh objects for further processing depends on the achievable quality of the reconstruction, which is the inverse of Radon's transformation connecting a stack of projections taken from different angles to the original object's structure. Reconstruction is currently flawed by strong mathematical artifacts induced by the many aligned parts and stark density contrasts commonly found in electric propulsion thrusters.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2412_04214v1",
+      "parse_error": "",
+      "preview_text": "Introduction\nA.\nMotivation\nNon-destructive X-ray imaging of thruster parts and assemblies down to the scale of several micrometers is a\nkey technology for electric propulsion research and engineering. It allows for thorough product assurance,\nrapid state acquisition and implementation of more detailed simulation models to understand the physics of\ndevice wear and erosion.\nBeing able to inspect parts as 3D density maps allows insight into inner structures hidden from observation.\nGenerating these density maps and also constructing three dimensional mesh objects for further processing\ndepends on the achievable quality of the reconstruction, which is the inverse of Radon’s transformation\nconnecting a stack of projections taken from different angles to the original object’s structure.\nReconstruction is currently flawed by strong mathematical artifacts induced by the many aligned parts and\nstark density contrasts commonly found in electric propulsion thrusters.\nFor the raw image acquisition today’s industrial X-ray Microscopic Computed Tomography Devices (µCTs)\noffer enough performance, but for the step of optimization, mathematical reconstruction and volume generation\n∗Research Assista"
+    },
+    {
+      "rank": 13,
+      "score": 0.47852957248687744,
+      "paper_id": "2102_10334v1",
+      "title": "Incident-angle dependence of deformation characteristics of aluminum surface under low-energy xenon-ion impact",
+      "published": "2021-02-20T12:51:52Z",
+      "pdf_url": "https://arxiv.org/pdf/2102.10334v1",
+      "arxiv_id": "http://arxiv.org/abs/2102.10334v1",
+      "authors": [
+        "Cheng Zhang",
+        "Jiang Zhou",
+        "Weihua Xie",
+        "Jiacong Yin",
+        "Hongjiao Zhao"
+      ],
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "physics.app-ph"
+      ],
+      "summary": "Ion thruster is a revolution technology with potential applications in space mission but the thrusters operation lifetime is limited by the sputtering from thruster components. In this work, molecular dynamic simulations are performed to explore the dependence of deformation characteristics of an aluminum surface on incident angle and kinetic energy under low-energy xenon-ion impact. The fraction of non-12-coordinated atoms is used to quantitatively characterize the microstructural evolution and defect density levels. It is found that defect density level has a linear relation with incident energy, and there exists a critical incident angle around 20 degrees, at which the aluminum surface has the maximum defect density level. In addition, a collision model is developed to theoretically reveal the physical mechanisms behind the dependence. Our findings may helpful in developing long endurance electric propulsion devices for practical applications.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2102_10334v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 14,
+      "score": 0.4563903212547302,
+      "paper_id": "1912_08201v1",
+      "title": "Microwave power absorption to high energy electrons in the ECR ion thruster",
+      "published": "2019-12-17T15:08:43Z",
+      "pdf_url": "https://arxiv.org/pdf/1912.08201v1",
+      "arxiv_id": "http://arxiv.org/abs/1912.08201v1",
+      "authors": [
+        "Giulio Coral",
+        "Ryudo Tsukizaki",
+        "Kazutaka Nishiyama",
+        "Hitoshi Kuninaka"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "The microwave power absorption efficiency of the mu10 ECR ion thruster, utilized in the Japanese asteroid explorers Hayabusa and Hayabusa2, is investigated in order to allow performance measurement and provide information for its improvement. A model detailing the local electron behavior in a real ECR plasma discharge, based the magnetic field characteristics, is presented. Three methods to evaluate the microwave power absorption efficiency are proposed: an estimation based on the chamber geometry and magnetic field characteristics, a measuremen based on performance parameters and a measurement performed with Langmuir probes. The equations used for each method are analytically derived. The local electron behavior model is confirmed with a Langmuir probe experiment. Measurement of the microwave power absorption efficiency is performed with the two independent methods proposed. Results from the two experiments show good agreement with each other and with the theory. Finally, a diffusion model explaining the different electron temperature distributions observed in the chamber is proposed. The model and experiments clarify the physics behind previously observed performance variations and give valuable hints for future chamber improvement.",
+      "parsed": true,
+      "saved_dir": "data/papers\\1912_08201v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 15,
+      "score": 0.43048202991485596,
+      "paper_id": "2412_03426v1",
+      "title": "CT-imaging in Electrostatic Thruster Ion-Optics",
+      "published": "2024-12-04T16:15:54Z",
+      "pdf_url": "https://arxiv.org/pdf/2412.03426v1",
+      "arxiv_id": "http://arxiv.org/abs/2412.03426v1",
+      "authors": [
+        "Jörn Krenzer",
+        "Felix Reichenbach",
+        "Jochen Schein"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "The ion-optic grid-system is the essential part of electrostatic ion thrusters governing performance and lifetime. Therefore reliable measurements of the grid and aperture geometry over the lifetime are necessary to understand and predict the behavior of the system. Many different methods of measurement were introduced over the years to tackle the challenges encountered when diagnosing single electrodes or the whole assembly at once.\n  Modern industrial X-ray micro-computer-tomographs (uCT) offer the possibility to obtain a three-dimensional density map of a grid-system or it's components down to microscopic scales of precision. This information allows a spectrum of new diagnostic opportunities, like complete verification of the manufactured parts against CAD models, detecting internal defects or density-changes or the inspection of the assembled ion-optics and its internal alignment, which is normally prohibited by the lack of optical access to all parts at once. Hence uCT imaging is a promising tool to complement established methods and open up new experimental possibilities, however it also has its own weaknesses and pitfalls. The methods developed for grid-erosion and -geometry measurement of a small state-of-the-art radio-frequency-ion-thruster, the obstacles encountered along the route will be discussed and possible solutions demonstrated.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2412_03426v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 16,
+      "score": 0.42474761605262756,
+      "paper_id": "2503_02021v1",
+      "title": "Operational Feasibility Analysis of a Cryogenic Active Intake Device for Atmosphere-Breathing Electric Propulsion",
+      "published": "2025-03-03T19:54:03Z",
+      "pdf_url": "https://arxiv.org/pdf/2503.02021v1",
+      "arxiv_id": "http://arxiv.org/abs/2503.02021v1",
+      "authors": [
+        "Geonwoong Moon",
+        "Youngil Ko",
+        "Minwoo Yi",
+        "Eunji Jun"
+      ],
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "summary": "Atmosphere-breathing electric propulsion (ABEP) systems are emerging for orbit maintenance in very-low-Earth orbit (VLEO) by capturing atmospheric propellant \\textit{in situ} using an intake device. A previous study proposed the cryocondensation-regeneration active intake device (CRAID) to significantly enhance intake performance. This study investigates the operational feasibility of CRAID. A conceptual prototype model (CPM) is presented to verify its feasibility, and numerical analyses demonstrate the practical operational sequences, required cryocooler capacity, intake performance, and flight envelope. The numerical analyses employ the direct simulation Monte Carlo (DSMC) method with a phase change model and a 0D analytical model for RF ion thrusters. A significant improvement in intake performance is estimated based on the practical sequences, with compression performance at least 1000 times higher than that of prevalent intake devices. The capability for consistent propellant supply is observed regardless of atmospheric conditions. A model satellite incorporating CPM confirms that CRAID enables complete drag compensation at altitudes above 190 km without limiting the upper boundary of the flight envelope.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2503_02021v1",
+      "parse_error": "",
+      "preview_text": "Abstract\nAtmosphere-breathing electric propulsion (ABEP) systems are emerging for or-\nbit maintenance in very-low-Earth orbit (VLEO) by capturing atmospheric\npropellant in situ using an intake device.\nA previous study proposed the\ncryocondensation-regeneration active intake device (CRAID) to significantly en-\nhance intake performance. This study investigates the operational feasibility of\nCRAID. A conceptual prototype model (CPM) is presented to verify its feasi-\nbility, and numerical analyses demonstrate the practical operational sequences,\nrequired cryocooler capacity, intake performance, and flight envelope. The nu-\nmerical analyses employ the direct simulation Monte Carlo (DSMC) method\nwith a phase change model and a 0D analytical model for RF ion thrusters. A\nsignificant improvement in intake performance is estimated based on the prac-\ntical sequences, with compression performance at least 1000 times higher than\nthat of prevalent intake devices. The capability for consistent propellant supply\nis observed regardless of atmospheric conditions. A model satellite incorporating\nCPM confirms that CRAID enables complete drag compensation at altitudes\nabove 190 km without limiting the"
+    },
+    {
+      "rank": 17,
+      "score": 0.36983320116996765,
+      "paper_id": "1601_00066v1",
+      "title": "Quasi-satellite dynamics in formation flight",
+      "published": "2016-01-01T09:30:09Z",
+      "pdf_url": "https://arxiv.org/pdf/1601.00066v1",
+      "arxiv_id": "http://arxiv.org/abs/1601.00066v1",
+      "authors": [
+        "Seppo Mikkola",
+        "Claudiu-Lucian Prioroc"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "summary": "The quasi-satellite (QS) phenomenon makes two celestial bodies to fly near each other (Mikkola et al. 2006) and that effect can be used also to make artificial satellites move in tandem. We consider formation flight of two or three satellites in low eccentricity near Earth orbits. With the help of weak ion thrusters it is possible to accomplish tandem flight. With ion thrusters it is also possible to mimic many kinds of mutual force laws between the satellites. We found that both a constant repulsive force or an attractive force that decreases with the distance are able to preserve the formation in which the eccentricities cause the actual relative motion and the weak thrusters keep the mean longitude difference small. Initial values are important for the formation flight but very exact adjustment of orbital elements is not important. Simplicity is one of our goals in this study and this result is achieved at least in the way that, when constant force thrusters are used, the satellites only need to detect the directions of the other ones to fly in tandem. A repulsive acceleration of the order of 10^-6 times the Earth attraction, is enough to effectively eliminate the disruptive effects of all the perturbations at least for a timescale of years.",
+      "parsed": true,
+      "saved_dir": "data/papers\\1601_00066v1",
+      "parse_error": "",
+      "preview_text": "ABSTRACT\nThe quasi-satellite (QS) phenomenon makes two celestial bodies to ﬂy near each other\n(Mikkola et al. 2006) and that eﬀect can be used also to make artiﬁcial satellites move\nin tandem. We consider formation ﬂight of two or three satellites in low eccentricity\nnear Earth orbits. With the help of weak ion thrusters it is possible to accomplish\ntandem ﬂight. With ion thrusters it is also possible to mimic many kinds of mutual\nforce laws between the satellites. We found that both a constant repulsive force or an\nattractive force that decreases with the distance are able to preserve the formation in\nwhich the eccentricities cause the actual relative motion and the weak thrusters keep\nthe mean longitude diﬀerence small. Initial values are important for the formation\nﬂight but very exact adjustment of orbital elements is not important. Simplicity is\none of our goals in this study and this result is achieved at least in the way that, when\nconstant force thrusters are used, the satellites only need to detect the directions of\nthe other ones to ﬂy in tandem. A repulsive acceleration of the order of 10−6 times\nthe Earth attraction, is enough to eﬀectively eliminate the disruptive eﬀec"
+    },
+    {
+      "rank": 18,
+      "score": 0.36031776666641235,
+      "paper_id": "1807_08608v1",
+      "title": "Pros and Cons of relativistic interstellar flight",
+      "published": "2018-07-12T21:45:14Z",
+      "pdf_url": "https://arxiv.org/pdf/1807.08608v1",
+      "arxiv_id": "http://arxiv.org/abs/1807.08608v1",
+      "authors": [
+        "Oleg G. Semyonov"
+      ],
+      "categories": [
+        "physics.pop-ph"
+      ],
+      "summary": "Two technological problems must be solved before daring to interstellar flight: fuel and propulsion. The highest energy-density fuel is antimatter in its solid or liquid state and this fuel is likely to be our primary choice for multi-ton relativistic rockets. High-energy ion thruster powered by annihilation reactor promises superior performance in comparison with direct propulsion by annihilation products. However the power generator on board can significantly increase the rocket dry mass thus limiting the achievable speed. Two physical factors that stand against our dream of the stars are thermodynamics and radiation hazard. Heat-disposing radiator also increases the rocket dry mass. Interstellar gas turns into oncoming flux of hard ionizing radiation at a relativistic speed of the rocket while the oncoming relativistic interstellar dust grains can cause mechanical damage. Economy and psychology will play a decisive role in voting for or against the manned interstellar flights",
+      "parsed": true,
+      "saved_dir": "data/papers\\1807_08608v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 19,
+      "score": 0.34519660472869873,
+      "paper_id": "0601047v1",
+      "title": "Formation flying for a Fresnel lens observatory mission",
+      "published": "2006-01-03T15:43:50Z",
+      "pdf_url": "https://arxiv.org/pdf/astro-ph/0601047v1",
+      "arxiv_id": "http://arxiv.org/abs/astro-ph/0601047v1",
+      "authors": [
+        "John Krizmanic",
+        "Gerry Skinner",
+        "Neil Gehrels"
+      ],
+      "categories": [
+        "astro-ph"
+      ],
+      "summary": "The employment of a large area Phase Fresnel Lens (PFL) in a gamma-ray telescope offers the potential to image astrophysical phenomena with micro-arcsecond angular resolution. In order to assess the feasibility of this concept, two detailed studies have been conducted of formation flying missions in which a Fresnel lens capable of focussing gamma-rays and the associated detector are carried on two spacecraft separated by up to 10$^6$ km. These studies were performed at the NASA Goddard Space Flight Center Integrated Mission Design Center (IMDC) which developed spacecraft, orbital dynamics, and mission profiles. The results of the studies indicated that the missions are challenging but could be accomplished with technologies available currently or in the near term. The findings of the original studies have been updated taking account of recent advances in ion thruster propulsion technology.",
+      "parsed": true,
+      "saved_dir": "data/papers\\0601047v1",
+      "parse_error": "",
+      "preview_text": "1 Introduction\nA unique feature of missions using Fresnel lenses for gamma-ray astronomy is the\nlarge distances over which precise station-keeping of two spacecraft is required.\nThe concept of a mission using a Fresnel lens for ultra-high angular resolution\nJ. Krizmanic\nNASA Goddard Space Flight Center,\nGreenbelt, Maryland 20771 USA\nTel.: +001-301-2866817\nFax: +001-301-2861682\nE-mail: jfk@cosmicra.gsfc.nasa.gov\n\n2\nTable 1 The parameters for the science payloads for the Full and Pathﬁnder Fresnel missions.\nPathﬁnder\nFull\nFocal length\n105\n106\nkm\nAngular Resolution\n∼10\n∼1\nµ′′\nFresnel Lens Diameter\n1\n4.5\nmeter\nFresnel Lens Mass\n30\n600\nkg\nCZT Detector Size\n1\n1\nmeter2\nDetector Mass\n200\n200\nkg\nDetector Power†\n200\n200\nwatts\nCZT Pixel Size\n2×2\n2×2\nmm2\nPixel Angular Resolution\n4\n0.4\nµ′′\nTelescope ﬁeld-of-view\n2000\n200\nµ′′\nTime on Target\n21\n21\ndays\nMean repointing time\nminimize\nminimize\n† The power available for detector operation will be much larger due to that\nneeded by the ion propulsion for target re-orientation.\ngamma-ray astronomy has been studied by the NASA GSFC Integrated Mission\nDesign Center (IMDC) [2]. The IMDC is a resource dedicated to developing space\nmission concepts into adva"
+    },
+    {
+      "rank": 20,
+      "score": 0.33943504095077515,
+      "paper_id": "1706_10129v1",
+      "title": "Electric propulsion reliability: statistical analysis of on-orbit anomalies and comparative analysis of electric versus chemical propulsion failure rates",
+      "published": "2017-06-09T21:18:56Z",
+      "pdf_url": "https://arxiv.org/pdf/1706.10129v1",
+      "arxiv_id": "http://arxiv.org/abs/1706.10129v1",
+      "authors": [
+        "Joseph Homer Saleh",
+        "Fan Geng",
+        "Michelle Ku",
+        "Mitchell L. R. Walker"
+      ],
+      "categories": [
+        "physics.space-ph",
+        "stat.AP"
+      ],
+      "summary": "With a few hundred spacecraft launched to date with electric propulsion (EP), it is possible to conduct an epidemiological study of EP on orbit reliability. The first objective of the present work was to undertake such a study and analyze EP track record of on orbit anomalies and failures by different covariates. The second objective was to provide a comparative analysis of EP failure rates with those of chemical propulsion. After a thorough data collection, 162 EP-equipped satellites launched between January 1997 and December 2015 were included in our dataset for analysis. Several statistical analyses were conducted, at the aggregate level and then with the data stratified by severity of the anomaly, by orbit type, and by EP technology. Mean Time To Anomaly (MTTA) and the distribution of the time to anomaly were investigated, as well as anomaly rates. The important findings in this work include the following: (1) Post-2005, EP reliability has outperformed that of chemical propulsion; (2) Hall thrusters have robustly outperformed chemical propulsion, and they maintain a small but shrinking reliability advantage over gridded ion engines. Other results were also provided, for example the differentials in MTTA of minor and major anomalies for gridded ion engines and Hall thrusters. It was shown that: (3) Hall thrusters exhibit minor anomalies very early on orbit, which might be indicative of infant anomalies, and thus would benefit from better ground testing and acceptance procedures; (4) Strong evidence exists that EP anomalies (onset and likelihood) and orbit type are dependent, a dependence likely mediated by either the space environment or differences in thrusters duty cycles; (5) Gridded ion thrusters exhibit both infant and wear-out failures, and thus would benefit from a reliability growth program that addresses both these types of problems.",
+      "parsed": true,
+      "saved_dir": "data/papers\\1706_10129v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 21,
+      "score": 0.33500003814697266,
+      "paper_id": "2109_00214v1",
+      "title": "The role of double ionization on the generation of doubly charged ions in copper vacuum arcs: insight from particle-in-cell/direct simulation Monte Carlo methods",
+      "published": "2021-09-01T07:10:18Z",
+      "pdf_url": "https://arxiv.org/pdf/2109.00214v1",
+      "arxiv_id": "http://arxiv.org/abs/2109.00214v1",
+      "authors": [
+        "Wei Yang",
+        "Qianhong Zhou",
+        "Qiang Sun",
+        "Wenyuan Yang",
+        "Zhiwei Dong"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "summary": "Metal vapour vacuum arcs are capable to generate multiply charged metallic ions, which are widely used in fields such as ion deposition, ion thrusters, and ion sources, etc. According to the stationary model of cathode spot, those ions are generated by electron-impact single ionization in a step-wise manner, which is M -> M+ -> M2+ -> ... mainly. This paper is designed to study quantitatively the role of double ionization M -> M2+ in the breakdown initiation of copper vacuum arcs. A direct simulation Monte Carlo (DSMC) scheme of double ionization is proposed and incorporated into a 2D particle-in-cell (PIC) method. The super-particles of Cu2+ ions generated from different channels are labelled independently in the PIC-DSMC modelling of vacuum arc breakdown. The cathode erosion rate based on PIC modelling is about 40μg/C in arc burning regime, which agrees well with previous experiments. The temporal discharge behaviours such as arc current, arc voltage, and ionization degree of arc plasma, are influenced with or without double ionization negligibly. However, additional Cu2+ ions are generated near the cathode in breakdown initiation from the double ionization channel, with a lower kinetic energy on average. Therefore, the results on spatial distribution and energy spectra of Cu2+ ions are different with or without double ionization. This paper provides a quantitative research method to evaluate the role of multiply ionization in vacuum arcs.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2109_00214v1",
+      "parse_error": "",
+      "preview_text": ""
+    }
+  ]
+}

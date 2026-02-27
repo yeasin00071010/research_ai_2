@@ -1,0 +1,15 @@
+{
+  "paper_title": "Periodic table for highly charged ions",
+  "one_line": "Mendeleev's periodic table successfully groups atomic elements according to their chemical and spectroscopic properties. However, it becomes less sufficient in ",
+  "problem": "Mendeleev's periodic table successfully groups atomic elements according to their chemical and spectroscopic properties. However, it becomes less sufficient in describing the electronic properties of highly charged ions (HCIs) in which many of the outermost electrons are ionized. In this work, we put forward a periodic table particularly suitable for HCIs. It is constructed purely based on the suc",
+  "method": "Not clearly stated",
+  "key_results": "Mendeleev's periodic table successfully groups atomic elements according to their chemical and spectroscopic properties. However, it becomes less sufficient in describing the electronic properties of highly charged ions (HCIs) in which many of the outermost electrons are ionized. In this work, we put forward a periodic table particularly suitable for HCIs. It is constructed purely based on the successive electron occupation of relativistic orbitals. While providing a much-simplified description ",
+  "limitations": "Not clearly stated",
+  "missing_info": [
+    "Limitations are not stated clearly"
+  ],
+  "reliability_score": 72,
+  "kid_explanation": "Mendeleev's periodic table successfully groups atomic elements according to their chemical and spectroscopic properties. However, it becomes less sufficient in describing the electronic properties of highly charged ions HCIs in which many of the outermost electrons are ionized. In this work, we put forward a periodic table particularly suitable for HCIs. It is constructed purely based on the successive electron occupation of relativistic orbitals. While providing a much-simplified description of the level structure of highly charged isoelectronic ions -- essential for laboratory and astrophysical plasma spectroscopies, such a periodic table predicts a large family of highly forbidden transitions suitable for the development of next-generation optical atomic clocks. Furthermore, we also identify universal linear $Z$ scaling laws $Z$ is the nuclear charge in the so-called ``Coulomb splittings'' between angular momentum multiplets along isoelectronic sequences, complementing the physics of electron-electron interactions in",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

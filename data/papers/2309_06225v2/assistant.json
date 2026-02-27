@@ -1,0 +1,15 @@
+{
+  "paper_title": "GRFolres: A code for modified gravity simulations in strong gravity",
+  "one_line": "An open-source code, GRFolres, is presented for simulating modified theories of gravity using the GRChombo numerical relativity code.",
+  "problem": "The paper aims to provide a tool for simulating modified gravity theories, which can help in understanding strong gravity scenarios.",
+  "method": "GRFolres is built upon the existing 3+1D numerical relativity code GRChombo. It modifies this code to accommodate simulations in various modified gravity theories.",
+  "key_results": "Not stated",
+  "limitations": "Limitations are not clearly stated",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly"
+  ],
+  "reliability_score": 62,
+  "kid_explanation": "GRFolres is a new tool that helps scientists study strong gravity situations using different types of gravity theories. It's like a special computer program built on an existing one (called GRChombo). This new program can simulate various modified gravity scenarios.",
+  "status": "llm"
+}

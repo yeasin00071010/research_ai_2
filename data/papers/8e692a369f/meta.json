@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "http://arxiv.org/abs/2601.17635v1",
+  "title": "Gravity Wave Interactions in the Stratocumulus-Topped Boundary Layer",
+  "summary": "This work studies the breakup propensity of the stratocumulus-topped boundary layer (STBL) interacting with gravity waves using large-eddy simulation with a uniform vertical grid of $5$ m and horizontal spacing of $30$ m. A radiative-convective equilibrium (RCE) state is constructed to enforce stationarity in the STBL, and the gravity waves are introduced via a vertical momentum forcing mimicking a packet of plane waves. A nondimensionalization involving the inversion height and mean horizontal base wind as length and velocity scales is proposed to provide a framework to analyze the forcing parameter space. The magnitude of the scaled forcing amplitude ($\\mathcal{A}$) is critical in understanding various STBL breakup conditions. Classification of breakup was based on the reduction of the liquid water path for each forced STBL case. We found that breakup did not occur for $\\mathcal{A}<1$ and observed modest reductions in cloud for $1<\\mathcal{A}<2$, but the deck recovered to the stationary state slowly after the single-period forcing ceased. Fixing $\\mathcal{A}\\sim 2$ showed that forcings with longer duration and wider locality promote breakup. However, when the forcing is a linear combination of waves of two different periods, the percentage of cleared cloud dramatically increases, though recovery of RCE is still observed in some cases. $\\mathcal{A}\\geq2.5$ marks a critical threshold by which the STBL breaks up entirely and remains patchy. We further explore the connection between these bulk breakup results and the turbulent state by examining energy budgets and the anisotropy induced by the forcing.",
+  "authors": [
+    "Arun Balakrishna",
+    "Hao Fu",
+    "Parviz Moin",
+    "Morgan O'Neill"
+  ],
+  "published": "2026-01-24T23:57:30Z",
+  "updated": "2026-01-24T23:57:30Z",
+  "categories": [
+    "physics.flu-dyn",
+    "physics.ao-ph"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2601.17635v1"
+}

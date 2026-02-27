@@ -1,0 +1,1124 @@
+Astronomische Nachrichten, 23 February 2017
+Chaos Control with Ion Propulsion
+J. Sl´ız1,⋆, T. Kov´acs2,3 and ´A. S¨uli1,3
+1 Department of Astronomy, E¨otv¨os University, P´azm´any P. s. 1A , Budapest, 1117, Hungary
+2 Institute for Theoretical Physics, E¨otv¨os University, P´azm´any P. s. 1A , Budapest, 1117, Hungary
+3 Institute for Astronomy and Earth Sciences, Hungarian Academy of Sciences, P.O. 67, H-1125, Budapest, Hungary
+Received XXXX, accepted XXXX
+Published online XXXX
+Key words
+chaos – celestial mechanics – Earth – Moon – methods: numerical
+The escape dynamics around the triangular Lagrangian point L5 in the real Sun–Earth–Moon–Spacecraft system is inves-
+tigated. Appearance of the ﬁnite time chaotic behaviour suggests that widely used methods and concepts of dynamical
+system theory can be useful in constructing a desired mission design. Existing chaos control methods are modiﬁed in
+such a way that we are able to protect a test particle from escape. We introduce initial condition maps in order to have
+a suitable numerical method to describe the motion in high dimensional phase space. Results show that the structure of
+initial condition maps can be split into two well-deﬁned domains. One of these two parts has a regular contiguous shape
+and is responsible for long time escape; it is a long-lived island. The other one shows a ﬁlamentary fractal structure in
+initial condition maps. The short time escape is governed by this object. This study focuses on a low-cost method which
+successfully transfers a reference trajectory between these two regions using an appropriate continuous control force. A
+comparison of the Earth–Moon transfer is also presented to show the eﬃciency of our method.
+Copyright line will be provided by the publisher
+1
+Introduction
+Finite time chaotic behaviour is a common phenomenon in
+simple as well as in complex dynamical systems. Transient
+chaos in Hamiltonian dynamics appears as chaotic scatter-
+ing (Bleher, Grebogi & Ott 1990) or half-scattering. This
+can later be thought as of escape or capture from or into a
+system. The ﬁnite time chaotic motion might proceed be-
+fore the particle leaves the systems, say interacting with a
+scatter object, after which the irregular motion might cease.
+Escape in simple dynamical systems has been exten-
+sively studied for roughly 25 years, for more details Ott
+(1993), Gaspard (1998), Contopulos (2004), Lai & T´el
+(2011). Theory of transient chaos states that ﬁnite time
+chaotic behaviour is related to the unstable periodic orbits
+and their stable and unstable manifolds in the phase space.
+In addition, one can construct numerically a well-deﬁned
+fractal set in the phase space containing all the heteroclinic
+and homoclinic intersections of these manifolds as well as
+the unstable periodic orbits themselves. This fractal set is re-
+sponsible for ﬁnite time chaotic behaviour. Some textbooks
+call this set the chaotic saddle, indicating its non-attracting
+nature.
+The large number of studies dealing with escape dynam-
+ics shows the importance of this issue in dynamical astron-
+omy. From the very simple systems such as the Hill approx-
+imation of the restricted three body problem(Sim´o & Stuchi
+2000) or the Sitnikov problem (Kov´acs & ´Erdi 2009) to
+⋆Corresponding author: sliz.judit@astro.elte.hu
+more complex dynamics, e.g. 3D model of barred galaxies
+(Contopoulos & Harsoula 2013; Jung & Zotos 2015; Maf-
+ﬁone et al. 2015) or open star clusters (Ernst et al. 2015),
+one can ﬁnd thorough investigations of ﬁnite time chaotic
+motion. Numerical simulations and also analytic computa-
+tions have pointed out that the stable and unstable mani-
+folds of the unstable periodic orbits play a crucial role in
+escape and capture (Ashtakov et al. 2004; Branicki & Wig-
+gins 2010; Harsoula, Contopoulos & Efthymiopoulos 2015;
+Efthymiopoulos 2012). In computing the unstable periodic
+orbits and their manifolds, two suitable analytical methods
+are commonly used, one of these two is called the hyper-
+bolic normal form (Moser 1958), and the other method is
+the normally hyperbolic invariant manifolds, introduced by
+Fenichel (1979). The chaotic saddle can also be constructed
+numerically by using the sprinkler method (T´el & Gruiz
+2006).
+At the end of the last century, researchers and engineers
+started to use the manifolds of periodic orbits to describe
+the dynamics of spacecraft manoeuvres and station keeping.
+The ﬁrst method of constructing trajectories from the Earth
+to the Moon with lunar ballistic capture using low thrust
+spiral orbit was published by Belbruno (1987). Determining
+the weak stability boundary around the Moon was a great
+leap forward in the study of the low thrust orbits (Kevin,
+Belbruno & Topputo 2012). Although they used methods
+similar to ours, but without the conception of transient chaos
+(survival probability, escape rate, chaotic saddle, etc.) they
+did not give the explication to the phenomena they experi-
+Copyright line will be provided by the publisher
+arXiv:1702.06581v1  [physics.space-ph]  17 Feb 2017
+
+2
+T. H. E. Editor & G. H. Ostwriter: Instructions for authors
+enced (e.g. the magnitude of the thrusting, the stabilization
+of the motion).
+The new dynamical system approach technique seemed
+to be an extremely useful application in space research,
+especially for precise orbit determination. Many recent
+space missions (Genesis (Howell et al. 1998), MAP (Ben-
+nett 1996) and Herschel-Planck (Rosa et al. 2005)) were
+designed using this so-called space manifold dynamics
+method (SMD) (Bell´o, G´omez & Masdemont 2010; Bel-
+bruno 2010).
+The basic purpose of this technique is to ﬁnd an orbit
+from one place to other, or keep a spacecraft at a given po-
+sition around an unstable periodic orbit as cheaply as possi-
+ble, i.e. with low energy/fuel requirements. SMD usually in-
+volves the approximation of the circular restricted problem
+of three bodies, say, for instance Sun-Earth-Spacecraft or
+Earth-Moon-Spacecraft systems, depending on current ap-
+plication.
+There are ﬁve equilibrium points in an orbital conﬁg-
+uration of two large bodies (in our case the Earth and the
+Moon), where the forces of gravity balance out; these are
+the Lagrangian points. There are ﬁve such points, labelled
+L1 to L5. The L1, L2 and L3 (collinear) points are unstable,
+the L4 and L5 (triangular) points are linearly stable equilib-
+rium points. The presence of a third large body, the Sun,
+destroys the stability of the Earth-Moon L4 and L5 points,
+but even though these points (L4 and L5) are unstable, there
+are bounded regions around these points for either shorter
+or longer periods of time.
+Although the attention in space manifold dynamics has
+been focused mainly in collinear points L1, L2, and L3 be-
+cause of their unstable nature (Celletti & Giorgili 1991) and
+vicinity to the Earth (L1, L2). It can also be shown that es-
+cape from the vicinity of a natively stable libration point
+(e.g. L4 or L5 in the circular restricted three body problem
+(CRTBP)) is also governed by the unstable manifold of the
+chaotic saddle (Sl´ız, S¨uli & Kov´acs 2015) which encloses
+the regular islands surrounding the stable periodic orbit.
+This domain of the phase space, where the saddle and the
+remnants of the outermost KAM torus form a ”fat” fractal
+set, is responsible for the stickiness eﬀect, one of the fun-
+damental phenomena in Hamiltonian escape dynamics with
+mixed phase space (Contopoulos & Harsoula 2008; T´el &
+Lai 2008).
+We started test particles close to the triangular libration
+point L5 of the restricted three body problem (RTBP) and
+analyzed their short and long time dynamics in the presence
+of a third large body (the Sun), (RFBP).
+As it has already been shown (´Erdi et al. 2007; Freis-
+tetter 2006; Schwarz et al. 2009), the size and the position
+of the regular domain around the triangular points depend
+on several parameters such as the mass, eccentricity and the
+orbital position.
+Starting a test particle from the vicinity of the L4, L5
+points in the RFBP is not a guarantee that this trajectory will
+be stable for a long time or that the particle will remain in
+the system. This is a consequence deriving from the general
+fact in Hamiltonian dynamics that the size of the regular
+tori in phase space decays exponentially with the degree of
+freedom of the system (Lichtenberg & Liebermann 1983;
+Altmann & Kantz 2007).
+Our primary goal is to avoid the escape and to keep the
+test particle in a ﬁnite volume of the conﬁguration space
+with minimal energy consumption. To do this we use the
+basic idea of chaos control where the main argument is
+that small changes along a chaotic orbit should be eﬃcient
+enough to reach a desired performance of the system ac-
+cording to some criteria. The focus is on the expression
+”small changes” that can be applied with success, since the
+chaos is naturally sensitive to small changes and therefore
+tiny perturbations are suitable for control and manipula-
+tion of the chaotic process (Boccaletti & Pucacco 2000). In
+this study, a slightly modiﬁed chaos control method is used
+which is suitable for our purposes. We construct the sta-
+ble manifold of the chaotic saddle numerically for a given
+state of the phase space, called initial condition map (ICM)
+(Utku, Hagen & Palmer 2015) and then try to adjust the test
+particle’s velocity (and consequently the position) to be as
+close as possible to the stable manifold.
+The paper is organized as follows: In Section 2 we give
+a description of the model and details of methods we used.
+Our results are presented in the next section, Section 3. Fi-
+nally, in Section 4 we summarize our ﬁndings and draw con-
+clusions.
+2
+Model and Methods
+Investigating the escape dynamics, we use a real planar
+RFBP consisting of three massive bodies, the primaries, and
+a mass-less test particle. To have a realistic application, the
+actual parameters of the massive objects in our own solar
+system are chosen. That is, the positions and velocities of
+the Sun, Earth, and Moon are taken from the freely avail-
+able NASA JPL database1 for the epoch JD = 2455999.5
+(2012 March 13 00:00 UT), see Table 1. Since we inves-
+tigate the Earth - Moon Lagrangian points, for the sake of
+better understanding we used a 2D geocentric model. A co-
+ordinate transformation is performed to have the originally
+in inertial frame described equations of motion in the geo-
+centric system (Fig. 1). The equations are implemented in
+dimensionless form where the characteristic length unit is
+4 × 105 km, and the time unit is 1 day. The computation
+method is an adaptive step size Runge-Kutta-Fehlberg 7(8)
+integrator (Fehlberg 1968) in which the actual step size is
+determined according to the desired accuracy, ϵ = 10−16.
+We also set the mass of the test particle at 1 kg in order to be
+able to compute the energy consumption with a real space-
+craft (Section 3.4). The reason for the choice the RFBP is to
+illustrate the Sun’s eﬀect to the size, position and essentially
+the escape dynamics from the regular domain around the L5
+1 http://ssd.jpl.nasa.gov/horizons.cgi
+Copyright line will be provided by the publisher
+
+asna header will be provided by the publisher
+3
+Fig. 1
+Schema of the system conﬁguration centred at the
+Earth. The position of the triangular point L5, and the Moon
+are at the correct scale, however, the Sun’s position is in-
+dicated by an arrow. The rectangle depicts the domain D
+where initial conditions are placed. All the quantities are
+dimensionless, the characteristic length unit is 4 × 105 km.
+The dimensionless nominal distance of the Moon from the
+Earth is r1 = 1. The dashed circle r2 =
+p
+x2 + y2 = 1.5
+around the Earth indicates the region within which we want
+to keep the spacecraft.
+Table 1
+The initial geocentric conditions of the Sun,
+Moon, and test particle taken from the JPL database. For
+units, see text.
+Sun
+Moon
+test particle
+close to L5
+(RTBP)
+x0
+368.666440265
+-0.51661666298
+-0.91418201074
+y0
+-47.600836868
+-0.75733769053
+0.06873430889
+vx0
+0.93068574512
+0.1853827247
+-0.02527332186
+vy0
+6.40398916643
+-0.13621388441
+-0.22865309127
+Lagrangian point. Since the Sun is included as a perturber
+to the Earth–Moon–test particle three body problem, the es-
+cape from the vicinity of a triangular Lagrangian point is
+more probable than in the case without the Sun.
+In order to monitor the ﬁnite time chaotic behaviour
+and escape dynamics, we place a large number (9 × 104 to
+1 × 106) of particles around the L5 point in the RFBP, see
+rectangle in Fig. 1. All particles start with the same velocity
+(vx0, vy0) which is equal to the velocity of the L5 point in
+the circular RTBP.
+As is mentioned in Section 1, we want to keep a test par-
+ticle in a pre-deﬁned region of conﬁguration space using a
+suitably designed chaos control method. Most of the avail-
+able chaos control methods, either feedback or delayed, use
+the fact that there is an accessible system parameter that can
+be adjusted. However, in our particular problem there are
+no such parameters. One can only vary the system states,
+for example the velocity of the spacecraft, during the mo-
+tion. Therefore, we brieﬂy summarize the basic idea of the
+two chaos control methods (Ott, Grebogi & York 1990; Lai
+1996) we used, and then review what changes we applied to
+have a suitable control procedure.
+The basic idea of OGY (from the name of Ott, Grebogi
+and York) method is to identify the unstable low-periodic
+orbits in the phase space embedded into a chaotic set (an at-
+tractor in dissipative case) and then applying a small control
+on a system parameter in such a way that the desired peri-
+odic orbit would be stabilized. The stabilization in this sense
+means practically to move the trajectory as close as possible
+to the stable manifold of the chosen unstable periodic or-
+bit (UPO). The other method, proposed by Lai (1996), deals
+with targeting and controlling fractal basin boundaries. This
+method uses small feedback control to drive trajectories to a
+pre-selected attractor. In performing the small perturbation
+to the system, one needs to have initial conditions close to
+the basin boundaries. This means that the magnitude of the
+control depends on how far the initial conditions lie from
+the desirable basin boundary. In other words, if there is a
+large contiguous domain associated to an undesirable attrac-
+tor and the trajectory originates well inside this region, no
+small controls can be applied to transfer the trajectory to the
+other (desirable) basin. Consequently, small perturbations
+lead to success, which are more likely in cases when the
+basin boundaries are fractal sets (box counting dimension
+D < 1), which is particularly common in high dimensional
+chaotic systems.
+In what follows, we describe how to use the above men-
+tioned methods to the RFBP. Although there are many pa-
+rameters (masses, eccentricities of primaries) in a real sit-
+uation we are not able to vary any of them. Therefore, we
+might want to adjust the velocity of the test particle in or-
+der to control its phase space position. This can be done by
+using a tangential force continuous in time. Initial condition
+maps can be suitable representations of the dynamics that
+tell us how to apply the control force. A brief description of
+the intervention procedure is given as follows:
+1. a pre-deﬁned region which we are interested in as a pos-
+sible domain of controlled motion, r < 1.5 is chosen
+around the Earth (Figure 1). If the trajectory leaves this
+part of the conﬁguration space, it is recorded as an es-
+caped trajectory;
+2. the motion of large number of particles originating
+around the L5 point (x0, y0) ∈D (including that one we
+want to control, i.e. the reference trajectory (RT)) is in-
+tegrated;
+3. a speciﬁc integration time, T, is set as long as the en-
+semble is followed. Hence, we can store the x0 and y0
+initial positions of the trajectories, associated with given
+vx0 and vy0, surviving until T. See example Fig. 2 – this
+procedure serves a well-deﬁned ICM;
+4. we follow the dynamics of the particles until the velocity
+of the RT fulﬁls the condition vx = 0, vy < 0 then repeat
+Copyright line will be provided by the publisher
+
+4
+T. H. E. Editor & G. H. Ostwriter: Instructions for authors
+step 3, i.e. we start the ensemble again from D but with
+the updated initial velocities (0, vy).
+Step 4 provides a series of the ICMs for those trajec-
+tories which start from domain D (Fig. 1) with velocity
+(vx = 0, vy < 0). The points drawing these maps correspond
+to the stable manifold of the chaotic saddle in the x −y sec-
+tion of the phase space. In other words, trajectories on these
+ICMs do not escape the system sooner than the integration
+time T.
+From another point of view, in Hamiltonian systems
+with escape, one can consider that the system has an at-
+tractor at inﬁnity. This means, there is a set of points on
+the ICMs whose end state is inﬁnity, or speciﬁcally in our
+case r >1.5 (white region in Figure 2). Consequently, the
+disjointed set of this basin of attraction (black structure in
+Fig. 2) yields the trajectories in the ICM not escaping be-
+fore time T. Therefore, if we wait to keep the test particle
+at least until T in the system, we should move it away from
+the inﬁnity’s basin boundary.
+3
+Results
+Lissauer & Chambers (2008); Sl´ız , S¨uli & Kov´acs (2015);
+P´aez & Efthymiopoulos (2015) showed that particles rela-
+tive close to the L5 Lagrangian point may leave the system
+both in RTBP and RFBP. The dynamics of the escaping tra-
+jectories can be described by the well-known formalism of
+transient chaos (Lai & T´el 2011).
+3.1
+The Eﬀect of the Sun’s Mass
+First we demonstrate the eﬀect of the Sun’s gravitational
+perturbation on the size and position of the domain contain-
+ing non-escaping trajectories for T = 1300 days ( ∼6.5τ),
+see Fig. 2. Panel (a) depicts the (ICM) (x0, y0) for RTBP in
+region x0 ∈[−0.95; −0.85], y0 ∈[−0.2; 0.2]. Initial veloci-
+ties for all trajectories equal to the Keplerian velocity of the
+L5 point, see Table 1. As is expected from classical celestial
+mechanics, the triangular Lagrangian point (white cross) is
+situated deep inside the area of long-lived trajectories. The
+ﬁlamentary structure around the extended region indicates
+the chaotic motion of escaping particles.
+Fig. 2 (b) shows the ICM for diﬀerent solar masses
+(M⊙). Black dots represent MSun = 0, e.g. RTBP, blue dots
+MSun = 0.6M⊙, and red dots MSun = 1M⊙. Two well-seen
+consequences can be observed due to the presence of the
+Sun. Firstly, the size of the domain of non-escaping trajec-
+tories diminishes in case of the larger Sun’s mass. Secondly,
+the position of this area is shifted outward from Earth. As
+a consequence of this drift, the location of the L5 point rel-
+ative to the stable island moves toward its border and be-
+yond. We note that the position of the equilibrium point in
+the RFBP is situated at a diﬀerent position as in the RTBP
+(Gabern & Jorba 2001). Considering this fact, it is worth
+monitoring the fate of the particle starting from the L5 point
+Fig. 2
+ICMs for 1300 days. (a) Black dots represent the
+initial conditions (x0, y0) for 90000 trajectories that do not
+escape the system (RTBP) until T. (b) Non-escaped trajec-
+tories for the diﬀerent mass of the Sun. Black, blue, and red
+dots correspond to 0 (i.e. RTBP), 0.6, and 1 solar mass, re-
+spectively. Initial velocities in both panels correspond to the
+velocity of the L5 point in RTBP. The white cross denotes
+the position of the triangular Lagrangian point L5.
+(x0 = −0.914, y0 = 0.068, vx0 = −0.025, vy0 = −0.228)
+and its neighbourhood.
+3.2
+The Eﬀect of the Integration Time
+In this section the size of the long-lived island is investi-
+gated for diﬀerent integration times. That is, we are inter-
+ested in the number (and also the position) of non-escaped
+trajectories, while the criterion for escape (r > 1.5) remains
+the same. The mass of the Sun is set to be 1M⊙. In order to
+perform this calculation we place N0 = 106 particles around
+the L5 point, x0 ∈[−0.98; −0.88], y0 ∈[−0.2; 0.2].
+The initial points of non-escaped trajectories for diﬀer-
+ent integration times (T = 400, 1300, 13000 days), are de-
+picted by black, red and blue points, respectively in Fig. 3
+(a). The longer the integration time the smaller the survival
+area. Consequently, we can identify a long-lived island as
+a subset of shorter time islands. Nevertheless, a robust ﬁl-
+amentary structure encloses the inner compact long-lived
+Copyright line will be provided by the publisher
+
+asna header will be provided by the publisher
+5
+Fig. 3
+RFBP. (a) Initial positions of non-escaped trajec-
+tories for T =400, 1300, and 13000 days, black, red, and
+blue dots, respectively. The mass of the Sun is 1 solar mass,
+the initial velocities are the same as in Fig. 2 and the white
+cross again shows the position of the L5 point in RTBP. The
+ﬁlamentary fractal structure indicates the complex dynam-
+ics. (b) Number of surviving particles in time. The log-lin
+inset indicates the exponential decay corresponding to fast
+escape with rate κ ≈0.005 while the linear ﬁt to the tale of
+the log-log plot shows the algebraic decay for longer times,
+z ≈0.9.
+island. Reﬁned numerical investigations show that the ﬁl-
+amentary structure has a self-similar nature and, therefore,
+one might expect chaotic behaviour in this part of the phase
+space.
+It is known that in Hamiltonian dynamics the number
+of non-escaped trajectories shows an exponential decay for
+shorter times and follows a power-law for longer times (see
+for example Lai & T´el (2011)). Short time escapes are re-
+lated to the transversal intersections of the stable and un-
+stable manifolds of the UPOs where the dynamics can be
+considered fully hyperbolic. Particles with longer life time
+are conﬁned to that region of phase space where the man-
+ifolds intersect tangentially. This phenomenon appears, in
+fact, close to the border of regular tori and is known as stick-
+iness. The crossover from exponential to power law decay
+can indeed be seen in Fig. 3 (b).
+Fig. 3 (b) shows the two segments. The straight line in
+the inset on semi-logarithmic scale indicates the exponen-
+tial decay (N(t) ∼e−κt), while the linear ﬁt provides for
+escape rate κ ≈0.005. One can estimate (Altmann, Portela
+& T´el 2013) the average lifetime of chaos (τ) from the es-
+cape rate, τ ≈1/κ ≈200 days. The exponent z in algebraic
+decay (N(t) ∼t−z) is found to be z ≈0.9 which is some-
+what smaller than the actual accepted, probably universal,
+value (∼1.5) of chaotic transport near the remnants of the
+last KAM torus (Meiss 2015).
+To ﬁnd analytically, and also numerically, the unsta-
+ble periodic orbits and their manifolds in high dimensional
+phase space is a challenging task. The motion in a 2N di-
+mensional phase space (N is the number of degrees of free-
+dom) proceeds on a 2N −M dimensional surface where
+M is the number of existing ﬁrst integrals. Constructing
+any Poincar´e surface of section in 2N −M dimensions, if
+2N −M > 3, yields a confused structure-less picture, since
+we see the projection of any remaining dimensions.
+Considering that in our model the phase space has 12
+dimensions, we are not able to construct and visualize a
+Poincar´e surface. More precisely, any 2D section of the
+phase space has a fuzzy structure which actually shows the
+projection of all the rest components of the positions and
+velocities. In contrast, the above deﬁned ICMs are suitable
+to visualize the escape dynamics even on Poincar´e surfaces
+of sections. This means, the initial conditions in general
+belong to a well-deﬁned conﬁguration of the system, i.e.
+Moon’s and Sun’s positions and all the velocities are ﬁxed.
+Therefore, the escape dynamics are fully characterized by
+the initial coordinates and velocities of the test particle for
+a given energy level. Using a statistical approach by means
+of an ensemble, the initial positions in x −y conﬁguration
+plane depict the ﬁlamentary fractal set corresponding to the
+ﬁnite time chaotic motion before escape. This object can be
+thought as of the intersection of the x−y plane and the stable
+manifold of a higher dimensional chaotic saddle. Therefore,
+we want to use the ICMs to apply the control to the space-
+craft’s motion.
+Interestingly, however, one might also ﬁnd regular struc-
+tures in the conﬁguration space. Very long calculations rep-
+resent that there are trajectories that form a torus in the x−y
+plane, see Fig. 4. These points represent test particles orbit-
+ing the Earth at t = 5 · 105 days, panel (b), and t = 106
+days panel (c), respectively. Higher dimensional (D > 2)
+tori can actually be identiﬁed and characterized according
+to various analytical and numerical methods (Jorba 2000;
+Lan, Chandre & Cvitanovi´c 2006; Laakso & Kaasalainen
+2014; Lange et al. 2014). As we already mentioned above,
+objects in the phase space, like the torus in Fig. 4, associ-
+ated to regular motions are responsible for algebraic decay
+of very long-lived trajectories.
+3.3
+The Eﬀect of the Initial Velocity
+So far in all our investigations, the test particles started with
+the same velocity (vx0; vy0) which is equal to the velocity of
+Copyright line will be provided by the publisher
+
+6
+T. H. E. Editor & G. H. Ostwriter: Instructions for authors
+Fig. 4
+RFBP. Existing for a very long time. (a) Blue dots draw the same pattern as in Fig. 3 (a), non-escaped trajectories
+for 13000 days. Black dots represent the initial conditions corresponding to particles that do not leave the system for
+106 days. Panels (b) and (c) show that the very long-lived trajectories form a permanent structure in conﬁguration space,
+indicating that the motion of these particles is regular.
+the L5 point in the circular RTBP, but it may be interesting
+to examine what happens to the long- lived island around
+the L5 point if we change the initial velocity.
+In this subsection we investigate how the structure of
+the ICMs changes for diﬀerent initial velocities. To do this,
+several ICMs are generated with given conditions. With this
+procedure one can scan the x−y plane for diﬀerent vy0 keep-
+ing vx0 constant. Fig. 5 shows three ICMs (T=1300 days) for
+diﬀerent velocities vy0.
+Panels (a), (b), and (c) show ICMs where initial condi-
+tions are chosen from the region x ∈[−1.15, −0.7], y ∈
+[−0.4, 0.2] including the exact position of L5 point in the
+RTBP (red cross). vx0 = −0.02527 in all three cases (vx0
+is the initial velocity component of the L5 point) while
+vy0 = −0.24692 −0.228, −0.2194 for panel (a), (b), and
+(c), respectively. Diﬀerent initial vy0 velocities correspond
+to smaller, equal, and larger values than that of the L5 point’s
+vy0. One can clearly see that, depending on the initial veloc-
+ity, the relative position of the long-lived island compared
+to the red cross changes. The smaller the vy0, the further the
+long-lived island from the origin.
+We can point out that small changes in vy0 results an
+outward/inward drift of the structures in x −y plane. This
+fact will be the base of our control method, as we shall see
+later.
+3.4
+How to Keep a Spacecraft in a Conﬁned Region
+In this section we present our strategy on how to keep a
+test particle in the system, i.e. preventing the scenario in
+which r exceeds 1.5. Though the orbit is well-deﬁned by the
+initial conditions, our method does not allow a strict station
+keeping, but a rather cheap control of the motion that allows
+for a bounded orbit around the initial one.
+The basic idea of the method is to construct ICMs for ap-
+propriate initial velocities similar to that what we have seen
+in Fig. 5. Fig. 6 (a) shows the ICM containing 3.6 · 105 test
+particles starting from the region x0 ∈[−1.15, −0.7], y0 ∈
+[−0.4, 0.3] with the velocity of the L5 Lagrangian point. The
+RT is selected in such a way that (x0, y0) = (−0.914, 0.068)
+and (vx0, vy0) = (−0.02527, −0.22865), see Table 1 third col-
+umn. These initial conditions correspond to the L5 point in
+RTBP. Test integrations show that the RT leaves the system
+at around 500 days. Therefore, the task is to keep this tra-
+jectory in the system for an arbitrary long period of time
+(t ≫τ). The ICM is constructed as usual, where black dots
+represent the trajectories not leaving the system until T=400
+days, and the red cross shows the RT on the map.
+The next step is to follow the RT until the criterion vx =
+0, vy < 0 is fulﬁlled. Then we check the actual vy = −0.229
+of the RT, and depict a new ICM again for T=400 days, with
+these velocities (vx0 = 0, vy0 = −0.229) as updated initial
+velocities, see Fig 6 (b).
+Since the initial velocity vx0 of the L5 point is very close
+to zero, we do not have to wait too long for the second ICM.
+As indicated in the above panel (b) 0.46 days were spent be-
+tween the 1st and 2nd ICMs and, therefore, the structure of
+panel (b) is very similar to the initial one, but some distor-
+tion (shift and skew) can be observed. It can be noticed that
+the red cross has left the contiguous domain and is situated
+exactly on a nearby ﬁlament.
+Now we repeat the procedure until the RT crosses the
+escape border r = 1.5 at roughly t ≈460 days. This will
+result in a series of ICMs for T = 400 days with diﬀerent vy0
+and zero horizontal velocity. Some of these maps are shown
+in Figure 6. As one would expect, the consecutive ICMs
+follow each other with fairly constant times which related
+to the Moon’s orbital period, ∼27 days. The corresponding
+epochs of various ICMs are shown above the panels.
+Nevertheless, there is a more robust and interesting phe-
+nomenon that can be observed if we look at carefully the dif-
+ferent ICMs. Namely, the RT moves along the ﬁlamentary
+structure until its escape. At the beginning of the integra-
+tion, as we have seen, the RT is on the ﬁlaments very close
+to the long-lived island (Fig. 6, panels (a) and (b)). Then it
+moves away, but still along the ﬁlaments 250 ≲t ≲450,
+Fig. 7 left column (panels a, c, and e). Finally the red cross
+lies in the white region which corresponds to an extremely
+fast escape, see Fig. 7 (g).
+Copyright line will be provided by the publisher
+
+asna header will be provided by the publisher
+7
+Fig. 5
+RFBP. Initial condition maps (T=1300) for diﬀerent velocities. The initial velocity component vx0 is equal to the
+velocity of the L5 point while vy0 in (a) larger, (b) equal , and (c) smaller than the vy0 of L5. While decreasing the initial
+velocity, the long-lived island drifts away from the Earth. The panels show ICMs for 360 000 test particles. The red cross
+denotes the position of L5 point in RTBP.
+Fig. 6
+RFBP. Initial condition maps (T=400 days) at diﬀerent times. Panel (a) shows the ICM associated to the starting
+t0 = 0, vx0 = −0.0228 (0. ICM). ICMs in other panels correspond to the condition vx0 = 0, vy0 < 0 related to the RT, (b)
+t=0.46 day (1st), (c) t=27.07 days (2nd), (d) t=107.79 days (5th), (e) t=189.43 days (7th), and (f) t=244.95 days (10th).
+The RT is marked by a red cross. No control is applied during the motion. Note that not all maps are presented between
+t=0 and t=244.95 days.
+The RT escapes without any intervention after t ≈450
+days, which is on the same magnitude as the average life-
+time (τ) introduced in Section 3.3. Having constructed all
+the ICMs until the escape (Fig. 6 and Fig. 7 left column),
+we can formulate the basic objective of the control proce-
+dure. That is, the RT should be shifted from ﬁlaments to a
+long-lived island with the lowest possible energy consump-
+tion.
+There are two essential questions arising: 1. How to do
+this? 2. When to do this?
+We start with the answer to the second question. Obvi-
+ously, the control must start before the RT leaves the ﬁla-
+mentary structure. A good indicator of this is the average
+lifetime of chaotic behaviour, τ ≈200 days. Let us consider
+the ICM corresponding to instance t =244.95, which is the
+10th ICM after t=0, Fig. 6 (f). We might want to start the
+control at this time and see whether the red cross lands in
+the long-lived island in the next ICM, at t =271.26 days
+(Fig. 7 a).
+At this point we should address the answer to the ﬁrst
+question. Since we know the system dynamics only at dis-
+crete times, at every single ICM, a natural choice is a
+Copyright line will be provided by the publisher
+
+8
+T. H. E. Editor & G. H. Ostwriter: Instructions for authors
+Fig. 7
+ICMs (T=400 days) showing the eﬀect of the intervention. The left column (a,c,e,g) depicts a continuation of
+Fig. 6 forward in time t=271.26–458.43 days (11,12,16,18th). Not all ICMs are shown. The red cross denotes the position
+of the RT without control. The right column (b,d,f,h) shows the ICMs (11,12,16,18th) after the intervention is performed.
+A slightly diﬀerent structure of individual maps appears at diﬀerent times, t=271.65–459.08 days. One can observe that
+the RT, red cross, remains inside the black long-lived island until t ≈460 days.
+Copyright line will be provided by the publisher
+
+asna header will be provided by the publisher
+9
+Fig. 8
+Panels (a) and (b) show the uncontrolled, while panels (c) and (d) display the controlled motion. The corresponding
+section points of the RT with vx = 0, vy < 0 depicted in x −y plane in panels (b) and (d). Numbers beside the points
+correspond to the serial numbers of ICMs in Figure 6 and 7. The control procedure applied between the 10th and 11th
+ICMs results in an ordered structure in x −y plane which remains for a very long time (t¿30000 days).
+continuous tangential force acting on the RT (or space-
+craft/satellite) between two ICMs in the following form,
+f =
+
+Fy · vy/|v| if t ∈[tn, tn + ∆t],
+Fx · vx/|v| if t ∈[tn, tn + ∆t],
+0
+otherwise,
+(1)
+where Fx and Fy are the magnitude of the applied force in
+directions vx and vy (where vx is the x component, vy is the
+y component of the velocity vector), tn is the instance when
+the control begins and ∆t describes the length of the control.
+In general, we switch on the propulsion at t (or equiv-
+alently when we reach the criterion vx =0 and vy <0) in
+order to manoeuvre the spacecraft to a given phase space
+position, (x, y, vx, vy). Therefore, we should have an approx-
+imate initial guess for the magnitude of the force (thrust or
+breaking). The energy conservation between two consecu-
+tive ICMs can serve a valuable choice for the force we need.
+(See the Appendix A for details.)
+However, there is a problem if we adjust the velocity
+of the satellite. Namely, the next ICM in the row will be
+at a diﬀerent time with a slightly diﬀerent structure than it
+should be without control.
+Let us consider a particular exercise to provide a bet-
+ter insight into the control. Fig. 6 and the left column of
+Fig. 7 (panels a,c,e, and g) show what happens if no con-
+trol is used. In brief, the red cross leaves the pre-deﬁned
+(r¡1.5) region after ∼450 days. As we know from previous
+simulations, the average lifetime of the chaotic behaviour
+before escape is roughly 200 days. So, we should try to ap-
+ply the control procedure around this time. For instance, we
+can choose the 10th ICM at t =244.95 (Fig. 6 f) to start the
+procedure, and then we want to reach the long-lived island
+appearing on the next ICM, 11th in the row at t =271.26,
+Fig. 7(a). However, as discussed earlier, this ICM will have
+a diﬀerent structure at diﬀerent time (t =271.65), due to
+the intervention applied between two maps, compare Fig. 7
+(a) and (b). Equation (A1) provides an approximate value
+to the tangential force that should be used for the control,
+F =
+q
+Fx2 + Fy2 ≈2.1 · 10−6 N. This force is valid in
+cases the satellite has a mass of 1 kg. This operation is per-
+formed between t10 and t11 for ∆t =26.9 days, see Eq. (1).
+The sign of the force, i.e. thrusting or pushing back, can be
+Copyright line will be provided by the publisher
+
+10
+T. H. E. Editor & G. H. Ostwriter: Instructions for authors
+Fig. 9
+ICMs for diﬀerent integration times, T=400, 1300, 13000 days. The longer the integration time, the smaller the
+size of the long-lived island (black, red, and blue regions, respectively), panels (a) and (c). Diﬀerent control forces result
+diﬀerent ICMs, i.e. the condition vx0 = 0, vy0 < 0 occurs at slightly diﬀerent times and, consequently, diﬀerent structures
+appear on the ICMs. Due to the diﬀerent force the position of the RT will also be diﬀerent. Therefore a ﬁne tuning of the
+control can be achieved by pushing the RT into a very small but very long-lived island (b). With a diﬀerent force, this
+fortunate place can be kept oﬀ(d). The cross shows the position of the RT.
+obtained from the relative position of the RT and the long-
+lived island. For example, if we want to push the RT (red
+cross in Fig. 7(a)) slightly outside, then we need a push back
+force. The smaller the velocity, the larger the distance to the
+central object. Table 2 summarizes the result of the control
+procedure. The ﬁrst row contains the coordinates of the RT,
+belonging to the 10th ICM vx = 0, vy < 0 section point and
+time. The second row shows the coordinates of the RT at
+the next, the 11th section point without chaos control. In the
+third row we can see the coordinates of the RT at the 11th
+section point after chaos control between the 10th and the
+11th section points.
+In fact, the approximation of the control force does not
+guarantee that we can reach the selected domain of the
+phase space. In this situation a successive iteration is needed
+to drive the trajectory precisely to the appropriate place. In
+our case, a factor of ∼2 is needed to have a perfect force,
+F ≈4.86·10−6 N. If the manoeuvre is successful (e.g. Fig. 7
+b), which means the RT pinpointed the desired long-lived
+island, we can be sure that the trajectory will not escape, at
+least during the next 400 days, i.e. it remains in the black
+long-lived region, see the right column of Fig. 7, panels( b),
+(d), (f) and (h). And if, after a while, it leaves that domain
+along a ﬁlament, just a simple repetition of the above con-
+trol procedure is needed to keep the particle in the system at
+least for ≈τ time.
+Fig. 8 depicts the result of the control considering the
+RT. The ﬁrst row illustrates the uncontrolled motion with an
+escape after several revolutions in the x −y plane. While
+the second row shows the motion after the control, we refer
+to Fig. 7 (a) and (b) and Table 2. We also note that Fig. 8
+(b) and (d) correspond to a section of the phase space de-
+ﬁned by conditions vx=0 and vy < 0 similarly to ICMs but
+show all the consecutive section points of RT (marked by
+numbers). It is clearly seen that after the intervention, the
+Copyright line will be provided by the publisher
+
+asna header will be provided by the publisher
+11
+Table 2
+Coordinates and velocities of the RT in the 10th and 11th ICMs with and without control.
+x[r0]
+vx[r0/day]
+y[r0]
+vy[r0/day]
+time of the ICM [day]
+-0.81724699846
+0
+0.15185082461
+-0.24849685052
+244.95 (before control, Fig. 6 (f))
+-0.90315303819
+0
+0.17493609008
+-0.22690346315
+271.26 (without control, Fig. 7 (a))
+-0.91770366237
+0
+0.18092762375
+-0.22450011830
+271.65 (after control, Fig. 7 (b))
+section points are aligned around a ”smooth” spiral indicat-
+ing that the motion becomes regular in some sense.
+However, as we have already seen in Fig. 2, there are
+subsets of a certain ICM corresponding to longer lifetimes.
+That is, if we know the position of such a sub-region, the
+control force can be ﬁne tuned in order to land in this
+smaller but long-lived island. To visualize this we present
+two ICMs for T=400, 1300, and 13000 days at slightly dif-
+ferent epochs, see Fig. 9. The ﬁrst row shows the ICM with
+the force (Fx = Fy = 4.89 · 10−6 N) that we used during
+the control process. This results in a trajectory bounded for
+more than 36000 days, Fig. 8 (a) and (b). Fig. 9 (b) indicates
+that the RT lies in the domain of longer life time. In contrast,
+using a somewhat smaller force , Fx = Fy = 4.29 · 10−6 N,
+we reach the ICM 0.05 days earlier, at t=271.6 days. In this
+map (Fig. 9 d) the destination of the RT is outside the blue
+region, consequently, the RT leaves the system earlier.
+In addition, we found that the energy consumption in
+case of a spacecraft with a mass of 1 kg is 11.3 kJ, while in
+a more realistic case, say, the SOHO satellite, which has a
+mass 1850kg, ∆E ∼20.9 MJ.
+3.5
+Transfer from Low Earth Orbit (LEO) to Low
+Lunar Orbit (LLO) through the L5 Point
+In the following we show a transfer from low Earth orbit
+(LEO: 189 km circular orbit above the ground) to a circular
+low Lunar orbit (LLO: 106 km above the Moon’s surface)
+through the L5 point’s long-lived island.
+In this subsection we demonstrate how to use the above
+mentioned chaos control method for low energy interplane-
+tary transfers between Earth and the Moon. If the dynamics
+are regular, i.e a two-body approach is valid, large correc-
+tions cannot be achieved by small parameter changes and,
+therefore, no signiﬁcant energy savings can be made com-
+pared to the classical methods (Hohmann transfer, weak sta-
+bility boundary method). In other words, the method works
+only in the chaotic phase space regime, (far from the Earth
+and Moon) where unstable dynamics govern the motion un-
+der the gravitational inﬂuence of both objects.
+Therefore, one needs to reach that domain of phase
+space where unstable dynamics dominates, and control can
+be easily realized. A good place to do this is the theoreti-
+cal position of the Lagrangian L5 point of the Earth-Moon-
+satellite RTB system. As shown before, the L5 point is not
+stable anymore if the Sun’s perturbation is taken into ac-
+count but (arbitrarily) long-lived islands can be found that
+are suitable for control and temporal parking the space craft
+at the Moon’s orbit. Moreover, several initial conditions
+near the L5 point lead to a Moon crashing orbit as we will
+see later in Fig. 11.
+We suppose an ion propulsion thrust. That is, a contin-
+uous acting low fuel-cost manoeuvre instead of an impulse
+like force. Our calculations are compared to the widely used
+weak stability boundary (WSB) method published by Bel-
+bruno & Miller (1993). Similar to the WSB method we fo-
+cus only on the transfer between LEO and LLO and ignore
+the energy cost of launch from the Earth basis and the break-
+ing at vicinity of the Moon.
+The ﬁrst stage of our transfer consists of the orbit from
+LEO to a long-lived island around the L5 point, similar
+to the ballistic capture method (Salazar, Macau & Winter
+2014). Due to the appropriate continuous thrust (F ∼vy),
+the spacecraft will spiral out from LEO until reaching the
+escape velocity and leaving the Earth’s range in an elon-
+gated elliptical orbit which has a turning point (apogeum)
+at the Moon’s orbit, Figure 10. This part of the manoeuvre
+is similar to the Hohmann transfer, with a diﬀerence that
+the spacecraft arrives at the Moon’s orbit exactly at the L5
+point, instead at the Moon itself. This fact allows us either
+to keep the satellite in the long-lived island with the above
+mentioned chaos control method or to eject it directly to the
+Moon after a while.
+This can later be done by a small control force which
+enables ﬁnding the initial conditions that lead to an LLO.
+Figure 11 shows the initial condition map in the vicinity
+of L5, similar to Fig. 2. The cross shows the reference tra-
+jectory after the ﬁrst manoeuvre, while the stripes denote
+the desired (x,y) co-ordinates in order to get LLO. Using a
+breaking force for t = 6.68 days, the reference trajectory
+can be pushed into the bottom stripe (Figure 11c), and after
+29.54 days it will reach the LLO. In detail, by ﬁne tuning
+the thrust we can get a reference trajectory that approaches
+the Moon at 106 km (cross in Fig. 11). The required energy
+is 58.38 kJ for a 1 kg space craft, which corresponds to ∆V
+= 0.0156 km/s. This intervention is the second control ma-
+noeuvre in Fig 10. After this control we need 29.54 days to
+reach the LLO.
+Table 3 gives the summary of the controls applied during
+the entire mission. The energy consumption of the ﬁrst ma-
+noeuvre, from the LEO to the L5-long-lived island, is 29.31
+MJ. This amount of energy is equals to that of the Hohmann
+transfer cost of 29.32 MJoule (∆V1 = 3.132 km/s).
+Manoeuvre 2 from L5-orbit to the low Lunar orbit needs
+a velocity adjustment of ∆V2= 0.6933 km/s (0.058MJ, see
+above). Comparing this result to the data of Table 3 (mnv.
+2) in Belbruno & Miller (1993), we ﬁnd that this is only
+slightly less than the desired ∆V = 0.695 km/s in weak sta-
+Copyright line will be provided by the publisher
+
+12
+T. H. E. Editor & G. H. Ostwriter: Instructions for authors
+Fig. 10
+Flight from a low Earth orbit (198 km above the
+Earth’s surface) to a low lunar orbit (106 km above the
+Moon’s surface) through the L5 long-lived island. Bold lines
+represent the orbit segments under control (mnv Nr. 1,2,3).
+The whole mission takes roughly 1 month and the energy
+consumption is compatible with other transfer methods. The
+corresponding data can be found in Table 3.
+bility boundary method, but the time of ﬂight is much less,
+∼1 month instead of 3-5 months (Belbruno & Miller 1993).
+Manouevre 3 is the velocity reduction to the circular Lu-
+nar orbit at an altitude of 106 km above the Moon’s surface.
+Table 3 contains only the required ∆V since the time of in-
+tervention can be chosen arbitrarily.
+4
+Summary and Conclusions
+We published our ﬁrst results in Sl´ız , S¨uli & Kov´acs (2015),
+where we presented our chaos control method for one spe-
+cial case: to keep a spacecraft (as a 1-kg test particle) near
+the Earth-Moon L5 point in the presence of the Sun (RFBP).
+Since then we realized that this method is generalisable, and
+also suitable for targeting a spacecraft. In this work we pre-
+sented a generally applicable method to keep a spacecraft in
+a conﬁned region or targeting it, when on the ICM there is a
+long-lived island in the ”nearby”. The applied force is very
+small, tangentially, proportional to the velocity, and pushes
+the RT onto this island. We presented two examples: 1. how
+to keep a spacecraft in a pre-deﬁned region, and 2. how to
+go to the Moon (from LEO to LLO). In both cases the ap-
+plied force is within the range of the ion thruster. We showed
+the inﬂuence of the Sun’s mass, the integration time and the
+initial velocity to the size, shift and shape of the long-lived
+islands around the Earth-Moon L5 point. Regarding the shift
+of L5 point for diﬀerent initial velocities, we found the same
+result as Schwarz & Eggl (2011) found in binary systems.
+Numerical simulations show that the presence of the
+Sun has dramatic eﬀects on the size and the position of
+bounded motion around the triangular equilibrium point L5.
+Hence, we pointed out that the question of keeping a par-
+ticle in the system is relevant, even if we start the RT very
+close to the long-lived island near the Lagrangian point L5,
+which is thought to be linearly stable in the restricted three
+body problem.
+Using the methodology of transient chaos, we can show
+that the ﬁlamentary structure of ICMs are related to the sta-
+ble manifold of the so called chaotic saddle. Moreover, the
+escape dynamics are found to be a classical phenomenon
+of the ﬁnite time chaotic behaviour and therefore, the well-
+known statistical description for non-escaping trajectories
+can be used. That is, for short times an exponential decay
+of surviving trajectories can be seen. The dynamics of this
+regime are governed by the fractal set obtained around the
+long-lived islands in ICMs. On the other hand, the num-
+ber of non-escaped trajectories shows an algebraic decay
+for longer times, which is a consequence of the stickiness
+eﬀect around the KAM tori embedded in the phase space.
+We have used a combination of two chaos control meth-
+ods in order to have a suitable method of avoiding the escape
+of a test particle. The results show that, interestingly, the
+RT leaves the system along the ﬁlamentary structure con-
+structed at diﬀerent times and at diﬀerent (vy) velocities.
+Taking advantage of this phenomenon, the essence of our
+control mechanism is pushing the RT back into a long-lived
+island whose future position is known from numerical inte-
+gration.
+Since we know the future dynamics of the satellite, this
+means, the structure of the subsequent ICMs are explored,
+and we are able to choose diﬀerent regions as a target do-
+main, depending on the survival time. In other words, ap-
+plying a slightly diﬀerent force in the control process, the
+spacecraft can land in that part of the phase space where
+the surviving time is much longer than the average life time
+of the escape dynamics. Consequently, the next intervention
+can be delayed by several thousands of orbits. Changing the
+force and the period of the control in equation (1) can serve
+multiple options, such as wether to optimize the mission fo-
+cusing either on the energy consumption or the period of
+planned interventions.
+The initial conditions we used could seem somewhat ar-
+bitrary. We would like to note that the ﬁnite time chaotic
+dynamics governed by the unstable periodic orbits and their
+manifolds is a robust phenomenon in general. Therefore, an
+obvious expectation is that diﬀerent initial conditions pro-
+vide similar fractal structures in ICMs than in the model
+we used. Our preliminary results show that Keplerian ini-
+tial conditions of test particles led to a qualitatively similar
+ﬁlamentary structure in phase space.
+Finally, we should mention that dynamical control of
+a test body does not always mean its prevention from es-
+cape. There might be situations when escape is a more de-
+sirable scenario than keeping something close to the Earth
+or Moon. Imagine we want to hijack an asteroid using the
+least amount of energy possible. A natural choice would
+be to push it away from the ﬁlament into the white region
+Copyright line will be provided by the publisher
+
+asna header will be provided by the publisher
+13
+Fig. 11
+ICMs for 1 000 000 trajectories. The starting region is the same as in Fig 1. Black stripes represent the initial
+conditions leading to low Lunar orbits (∼100 km to the Moon). The initial velocity is (a) equal to the velocity of the L5
+point. Panels (b) and (c) depict the initial condition maps after 7 days without and with the control. The cross shows the
+reference trajectory.
+Table 3
+Data of the transfer from low Earth circular to low lunar circular orbit. ti signs the beginning of the ith manoeuvre
+(i = 1, 2, 3 respectively), ∆t is the duration of the control, ϵ is the invested energy.
+manoeuvre
+ti [day]
+∆t [day]
+Fx [N]
+Fy [N]
+from
+to
+ϵ [MJ]
+∆V [km/s]
+1.
+0
+8.9
+0
+0.0258
+LEO
+L5 orbit
+29.3
+2.
+9.9
+6.68
+-0.0001
+-0.0001
+L5 orbit
+to the Moon
+0.05838
+0.0156
+3.
+29.54
+–
+–
+–
+106 km above the Moon
+LLO
+0.6777
+where fast escape takes place (Fig. 6 and 7). Our simula-
+tions (not presented here) show that particles ejected from
+the vicinity of the Moon’s L5 point terminated to near-Earth
+orbits around the Sun. Initial condition maps and chaos con-
+trol method we used for our study can also be useful to
+model these scenarios, either in planar or in spatial Sun-
+Earth-Moon-asteroid systems. However, such computations
+are beyond the scope of recent work.
+We also showed that the required energy for a transfer
+from LEO to LLO is about the same amount as the weak
+stability boundary method predicts, but the time of ﬂight is
+signiﬁcantly smaller.
+The method described in this paper is realisable with
+- even solar powered - electric ion propulsion producing
+very low (milli-newtons) thrust. It is true that in this case,
+the journey requires a higher delta-v and usually there is a
+large increase in time compared to a chemical rocket, but
+the best eﬃciency of electrical thrusters may signiﬁcantly
+reduce the cost of the ﬂight. In relation to the Earth-Moon,
+the increased ﬂying time is not suitable for human space
+ﬂight, but the situation is quite diﬀerent in the case of inter-
+planetary ﬂight where the diﬀerence matters less. (Brophy
+& Rogers 2000).
+This chaos control method can be applied not only for
+celestial mechanics problems, but also other ﬁelds of sci-
+ence, and can be used even in engineering practice or bio-
+physics, wherever behind the chaotic phenomenon there is
+a time dependent mathematic model. In celestial mechanics
+it can be applied planning the mission to Mars or to other
+planets and/or to ﬁnd an ” interplanetary superhighway”.
+Acknowledgements
+This work was partially supported by the Hungarian OTKA
+Grant Nr. NK 100296. The authors want to thank Dr. T. T´el
+his valuable suggestions and helpful discussions.
+References
+Altmann E.G., Kantz H., 2007, EL, 78, 10008
+Altmann E.G., Portela J.S.E. & T´el T., 2013, RvMP, 85, 869
+Astakhov S., Burbanks A., Wiggins S. & Farrelly D., 2004, ASPC,
+316, 80
+Belbruno E., Space Manifold Dynamics, Springer, NY, 133-148
+Belbruno E.A., 1987, AIAA’87
+Belbruno E.A. & Miller J.K., 1993, JGCD, 16, 770
+Bell´o G., G´omez G. & Masdemont J., 2010, Space Manifold Dy-
+namics, Springer, NY, 1-96
+Bennett C.L., 1996, AAS, 28, 1391
+Bleher S., Grebogi C. & Ott E., 1990, PhyD, 46, 87
+Boccaletti D. & Pucacco G., 2000, AdSAC, 10, 540
+Brophy J. R. & Rodgers D. H., 2000, AIAA-2000-3142
+Branicki M. & Wiggins S., 2010, NPGeo, 17, 1
+Celletti A. & Giorgilli A., 1991, CeMDA, 50, 31
+Contopoulos G., 2004, Order and Chaos in Dynamical Astronomy,
+Springer-Verlag, NY
+Contopoulos G. & Harsoula M., 2008, IJBC, 18, 2929
+Contopoulos G. & Harsoula M., 2013, MNRAS, 436, 1201
+Efthymiopoulos C., 2012, SerAJ, 184, 1
+´Erdi B., Nagy I., S´andor Z., S¨uli ´A. & Fr¨ohlich G., 2007, MNRAS,
+381, 33
+Ernst A., Berczik P., Just A. & Noel T., 2015, AN, 336, 577
+Fehlberg E., 1968, Classical ﬁfth-, sixth-, seventh-, and eight-order
+Runge-Kutta formulas with stepsize control, NASA TR R-287
+Fenichel N., 1979, J. Diﬀ. Eqn., 31, 53-98
+Freistetter F., 2006, A&A, 453, 353
+Copyright line will be provided by the publisher
+
+14
+T. H. E. Editor & G. H. Ostwriter: Instructions for authors
+Gabern F. & Jorba `A., 2001, Discrete and Continuous Dynamical
+Systems – Series B, 1, 143
+Gaspard P., 2005, Chaos, Scattering and Statistical Mechanics,
+Cambridge University Press, New York
+Harsoula M., Contopoulos G. & Efthymiopoulos C., 2015, JPhA,
+48, 135102
+Howell K. C., Barden B. T., Wilson R S. & Lo M. W., Advances
+in the Astronautical Sciences 97, 1665-1684
+Jorba `A., 2000, A&A, 364, 327
+Jung C. & Zotos E. E., 2015, PASA, 32, e042
+Kevin E. Post, Belbruno E. & Topputo F., 2012, GLEX-
+2012.02.3.6x12248
+Kov´acs T. & ´Erdi B., 2009, CeMDA, 105, 289
+Laakso T.& Kaasalainen M., 2014, arXiv, arXiv:1403.0395
+Lai Y.-C., 1996, Phys. Lett. A, 221, 375-383
+Lai Y. & T´el T. 2011, Transient Chaos, Springer, NY
+Lan Y., Chandre C. & Cvitanovi´c P., 2006, PhRvE, 74, 046206
+Lange S., Richter M., Onken F., B¨acker A. & Ketzmerick R., 2014,
+Chaos, 24, 024409
+Lichtenberg A. J. & Liebermann M. A.,1983, Regular and Chaotic
+Dynamics, Springer, NY
+Lissauer J.J. & Chambers J.E., 2008, Icar, 195, 16
+Maﬃone N. P., G´omez F. A., Cincotta P. M., Giordano C. M.,
+Cooper A. P. & O’Shea B. W., 2015, MNRAS, 453, 2830
+Meiss J. D., 2015, Chaos, 25, 097602
+Moser J., 1958, AJ, 63, 439
+Ott E., 1993, Chaos in Dynamical Systems, Cambridge University
+Press, New York
+Ott E., Grebogi C. & Yorke J.A., 1990, PhRvL, 64, 1196
+P P´aez R.I. & Efthymiopoulos C., 2015, CeMDA, 121, 139
+Rosa F., Miniscalco R., Rame F. & Torchia F., 2005, ESASP, 602,
+37
+Salazar F.J.T., Macau E.E.N. & Winter O.C., 2014, AdSpR, 53,
+543
+Schwarz, R., & Eggl, S., 2011, Publications of the Astronomy De-
+partment of the Eotvos Lorand University, 20, 135
+Schwarz R., S¨uli ´A., Dvorak R. & Pilat-Lohinger E., 2009,
+CeMDA, 104, 69
+Sim´o C., Stuchi T. J., 2000, PhyD, 140, 1
+Sl´ız J., S¨uli ´A. & Kov´acs T., 2015, AN, 336, 23
+T´el T. & Gruiz M., 2006, Chaotic Dybamics, Cambridge Univer-
+sity Press
+T´el T.& Lai Y.-C., 2008, PhR, 460, 245
+Utku A., Hagen L. & Palmer P., 2015, CeMDA, 123, 387
+A
+Estimation of the control force
+Figure 6 (f) and Figure 7(a) indicate that the aim of a control
+is to achieve a desired small ∆r displacement in order to
+land into that part of the x−y ICM, where a long-lived island
+is situated. It is also pointed out that if we perform a tiny but
+long control force, the structure of the next ICM depends
+on the force applied itself. Therefore, an initial guess as to
+the magnitude of the intervention is required. To have this
+information, we can use a simple calculation based on the
+energy conservation in two-body problem.
+∆E = 0.5m∆v2 −GM(∆r)−1 =
+Z
+Fds,
+(A1)
+where ∆v2 = v2
+n+1 −v2
+n and ∆r = rnrn+1/(rn + rn+1) can be
+obtained from the nth and (n + 1)th ICMs, m and M are the
+mass of the satellite and the Moon, respectively, G denotes
+the Newtonian gravitational constant. In equation (A1) in-
+dex n + 1 indicates the velocity and position of the desired
+point on the ICM, while index n refers to the starting point
+on the preceding ICM. Applying equation (A1) in case of
+Fig. 6 (f) and Fig. 7 (a), we get the estimation the absolute
+value to the control force F ≈10−6N when the satellite has
+the mass 1kg and assuming a circular orbit. The later means
+that the r.h.s. of equation (A1) is F ·2πr where r denotes the
+Moon’s orbital distance to the Earth while F is the absolute
+value of the control force.
+Copyright line will be provided by the publisher

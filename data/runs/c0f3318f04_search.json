@@ -1,0 +1,508 @@
+{
+  "run_id": "c0f3318f04",
+  "query_text": "sun",
+  "arxiv_query": "(ti:\"sun\" OR abs:\"sun\")",
+  "created_at": "2026-02-07 15:09:32",
+  "wide_candidates": 1200,
+  "top_k": 20,
+  "auto_parse_top_n": 3,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.5319587588310242,
+      "paper_id": "2602_02609v1",
+      "title": "R{é}flexions sur la puissance motrice du Soleil",
+      "published": "2026-02-02T09:28:28Z",
+      "pdf_url": "https://arxiv.org/pdf/2602.02609v1",
+      "arxiv_id": "http://arxiv.org/abs/2602.02609v1",
+      "authors": [
+        "Daniel Suchet",
+        "Nathan Roubinowitz",
+        "Jean-François Guillemoles"
+      ],
+      "categories": [
+        "physics.pop-ph"
+      ],
+      "summary": "A quintessential source of heat, the Sun radiates toward the Earth a power ten thousand times greater than humanity's energy needs. Harnessing this energy bounty, however, requires capturing and converting sunlight. Today, this conversion can be achieved through several families of technologies at varying stages of maturity: photovoltaic solar, thermal, concentrated solar power, and more. While their applications differ, all these technologies must meet common fundamental constraints, and as Carnot proposed, one can 'consider in all its generality the principle of producing motion through heat' from the Sun. However, unlike traditional 'heat engines,' the coupling with the hot source here is radiative, introducing specific constraints that must be accounted for. In this presentation dedicated to radiative machines, you will encounter familiar terms as well as particular expressions that will provide the keys to understanding solar technologies",
+      "parsed": true,
+      "saved_dir": "data/papers\\2602_02609v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 2,
+      "score": 0.513611376285553,
+      "paper_id": "2506_19473v1",
+      "title": "The evolution of chromospheric quiet-sun bright points during their lifetime",
+      "published": "2025-06-24T09:59:40Z",
+      "pdf_url": "https://arxiv.org/pdf/2506.19473v1",
+      "arxiv_id": "http://arxiv.org/abs/2506.19473v1",
+      "authors": [
+        "Llŷr Humphries",
+        "Huw Morgan",
+        "David Kuridze"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "Bright points (BPs) are ubiquitous, small-scale energetic events with multithermal signatures, typically observed in the chromosphere and linked to both photospheric structure and coronal composition. Their evolution is influenced by various physical processes, including plasma dynamics and magnetic interactions. This paper examines BP evolution using a large statistical sample, focusing on when they reach maximum values for key attributes, and explores differences between BPs in the \"Active Quiet Sun\" (AQS, above the network) and the \"True Quiet Sun\" (TQS, above the internetwork). Observed attributes include maximum brightness (total and intrinsic), plane-of-sky (POS) speed, travel distance, acceleration, and apparent size (POS area). BPs can reach maximum brightness and size at almost any time during their lifetime, likely due to complex chromospheric interactions. AQS and TQS BPs show similar behaviour overall and tend to reach maximum POS speed around the midpoint of their lifetimes. Positive acceleration usually occurs early, while negative acceleration is more common near the end. Preliminary results suggest two distinct BP regimes with differing relationships between intrinsic brightness and area. We interpret these trends as evidence that BPs, whether due to plasma motion or a heating event, follow arched paths -- likely along short magnetic loops. In this model, the midpoint of a BP's life corresponds to the crest of the arch, producing the greatest POS speeds. Reconnection may occur at a footpoint, with the BP moving along the loop before returning to the photosphere. Deviations from this expected evolution may result from complex chromospheric interactions or BPs with highly non-linear POS motions.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2506_19473v1",
+      "parse_error": "",
+      "preview_text": "ABSTRACT\nBright points (BPs) are ubiquitous, small-scale energetic events with a multithermal nature, typically\nobserved in the chromosphere and closely linked to both the photospheric structure and the composition\nof the corona. Their evolution throughout their lifetimes is inﬂuenced by various physical processes,\nincluding plasma dynamics and magnetic interactions. This paper aims to gain information on the\nevolution of BPs through a large statistical sample, with a focus on identifying when they reach\nthe maximum values of various attributes, and investigates whether there are statistical diﬀerences\nbetween BPs in the ”Active Quiet Sun” (AQS, above the network) and ”True Quiet Sun” (TQS,\nabove the internetwork). The observed attributes are maximum brightness (both total and intrinsic),\nplane-of-sky (POS) speed, POS travel distance, POS acceleration, and apparent size (POS area). BPs\ncan reach their maximum brightness and size at nearly any point during their lifetime, and this is\nlikely the result of complex interactions between the BP and the surrounding chromosphere. AQS\nand TQS BPs are similar in most attributes and are most likely to reach their maximum POS speed\nhalfway thr"
+    },
+    {
+      "rank": 3,
+      "score": 0.5116026401519775,
+      "paper_id": "2510_16241v1",
+      "title": "The Sun's magnetic midlife crisis",
+      "published": "2025-10-17T22:06:23Z",
+      "pdf_url": "https://arxiv.org/pdf/2510.16241v1",
+      "arxiv_id": "http://arxiv.org/abs/2510.16241v1",
+      "authors": [
+        "Travis S. Metcalfe"
+      ],
+      "categories": [
+        "physics.gen-ph"
+      ],
+      "summary": "The Sun is just one of a hundred billion stars in the Milky Way galaxy. Our front-row seat on Earth allows us to observe it in much greater detail than we can for other stars. However, those observations provide only one snapshot in the life story of stars like the Sun. To piece together the entire tale, astronomers need to study other stars that are younger and older. Their observations have revealed something unexpected that never could have come to light from studies of our Sun in isolation.",
+      "parsed": true,
+      "saved_dir": "data/papers\\2510_16241v1",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 4,
+      "score": 0.4730023443698883,
+      "paper_id": "2506_18990v1",
+      "title": "28 Years of Sun-as-a-star Extreme Ultraviolet Light Curves from SOHO EIT",
+      "published": "2025-06-23T18:00:16Z",
+      "pdf_url": "https://arxiv.org/pdf/2506.18990v1",
+      "arxiv_id": "http://arxiv.org/abs/2506.18990v1",
+      "authors": [
+        "Emily Sandford",
+        "Frédéric Auchère",
+        "Annelies Mortier",
+        "Laura A. Hayes",
+        "Daniel Müller"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP"
+      ],
+      "summary": "The Solar and Heliospheric Observatory (SOHO) Extreme-ultraviolet Imaging Telescope (EIT) has been taking images of the Solar disk and corona in four narrow EUV bandpasses (171Å, 195Å, 284Å, and 304Å) at a minimum cadence of once per day since early 1996. The time series of fully-calibrated EIT images now spans approximately 28 years, from early 1996 to early 2024, covering solar cycles 23, 24, and the beginning of cycle 25. We convert this extensive EIT image archive into a time series of `Sun-as-a-star' light curves in EIT's four bandpasses, providing a long-term record of solar EUV variability. These Sun-as-a-star light curves, available for download from https://doi.org/10.5281/zenodo.15474179, trace the Sun as if it were a distant point source, viewed from a fixed perspective. We find that our EUV light curves trace the $\\sim$ 11-year solar activity cycle and the $\\sim$ 27-day rotation period much better than comparable optical observations. In particular, we can accurately recover the solar rotation period from our 284Ålight curve for 26 out of 28 calendar years of EIT observations (93% of the time), compared to only 3 out of 29 calendar years (10% of the time) of the VIRGO total solar irradiance time series, which is dominated by optical light. Our EIT light curves, in conjunction with Sun-as-a-star light curves at optical wavelengths, will be valuable to those interested in inferring the EUV/UV character of stars with long optical light curves but no intensive UV observations, as well as to those interested in long-term records of solar and space weather.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 5,
+      "score": 0.4719224274158478,
+      "paper_id": "2504_02401v1",
+      "title": "Comparing the Sun to Sun-like stars. On the importance of addressing faculae/spot domination",
+      "published": "2025-04-03T08:51:00Z",
+      "pdf_url": "https://arxiv.org/pdf/2504.02401v1",
+      "arxiv_id": "http://arxiv.org/abs/2504.02401v1",
+      "authors": [
+        "Konstantin Herbst",
+        "Eliana M. Amazo-Gómez",
+        "Athanasios Papaioannou"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "Whether the Sun is an ordinary G-type star is still an open scientific question. Stellar surveys by Kepler and TESS, however, revealed that Sun-like stars tend to show much stronger flare activity than the Sun. This study aims to reassess observed flare and spot activity of Sun-like Kepler stars by fine-tuning the criteria for a more robust definition of Sun-like conditions and better comparability between the current Sun and Sun-like stars. We update one of the recent stellar Sun-like star samples by applying new empirical stellar relations between the starspot size and the effective stellar temperature to derive more reliable starspot group sizes. From the 265 solar-type stars, we could select 48 stars supporting the Kepler 30-minute cadence light curves. These were analyzed by implementing the gradient of the power spectra method to distinguish between spot- and faculae-dominated stars. We employed the $α$-factor to quantify the area ratio of bright and dark features on the stellar surface. We were able to group the 48 stars as being spot- or faculae-dominated, revealing a preferential distribution of the Kepler Sun-like stars towards the spot-dominated (44 stars) and transitional (four stars) regimes. As the current Sun is faculae-dominated, only the transitional stars were utilized for further evaluation. Additionally, accounting for comparability in stellar mass, radius, and rotation period, we show that only one of the utilized 265 Sun-like stars in the Kepler sample (i.e., KIC 11599385) allows for direct comparison to the current Sun. We further show that the single flare observed on KIC 11599385 falls right within the flare energy range estimated for the AD774/775 event observed in the cosmogenic radionuclide archives of $^{10}$Be, $^{14}$C, and $^{36}$Cl.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 6,
+      "score": 0.46868962049484253,
+      "paper_id": "2503_15891v1",
+      "title": "Multi-scale Energy Release Events in the Quiet Sun: A Possible Source for Coronal Heating",
+      "published": "2025-03-20T06:36:24Z",
+      "pdf_url": "https://arxiv.org/pdf/2503.15891v1",
+      "arxiv_id": "http://arxiv.org/abs/2503.15891v1",
+      "authors": [
+        "Rui Wang",
+        "Yiming Jiao",
+        "Xiaowei Zhao",
+        "Chong Huang"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "The coronal heating problem remains one of the most challenging questions in solar physics. The energy driving coronal heating is widely understood to be associated with convective motions below the photosphere. Recent high-resolution observations reveal that photospheric magnetic fields in the quiet Sun undergo complex and rapid evolution. These photospheric dynamics are expected to be reflected in the coronal magnetic field. Motivated by these insights, our research aims to explore the relationship between magnetic energy and coronal heating. By combining observations from Solar Orbiter and SDO with a magnetic field extrapolation technique, we estimate the magnetic free energy of multi-scale energy release events in the quiet Sun. Interestingly, our results reveal a strong correlation between the evolution of free energy and the integrated intensity of extreme ultraviolet emission at 171 Å~in these events. We quantitatively assess the potential energy flux budget of these events to evaluate their contribution to coronal heating. Our study implies a link between photospheric magnetic field evolution and coronal temperature variations, paving the way for further research into similar phenomena.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 7,
+      "score": 0.4615933299064636,
+      "paper_id": "2601_02153v1",
+      "title": "Constraints on sunspot group lifetimes from far-side Sun-as-a-star helioseismology with BiSON",
+      "published": "2026-01-05T14:31:25Z",
+      "pdf_url": "https://arxiv.org/pdf/2601.02153v1",
+      "arxiv_id": "http://arxiv.org/abs/2601.02153v1",
+      "authors": [
+        "William J. Chaplin",
+        "Rachel Howe",
+        "Sarbani Basu",
+        "Yvonne Elsworth",
+        "Steven J. Hale",
+        "Emily J. Hatt",
+        "Eleanor Murray",
+        "Martin B. Nielsen"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "Frequencies of low-degree solar p modes are sensitive to activity over the entire Sun, including the unobservable far-side hemisphere. When frequency shifts extracted from week-long BiSON datasets are fitted to a linear combination of observed near-side activity and a far-side proxy made from the near-side measures shifted by half the solar rotation period, the solution favours a slightly higher weighting from the far-side contribution. Here, we demonstrate that this unphysical mismatch is due to the inherent inaccuracy of the far-side proxy, which fails to capture active regions that evolve fully on the solar far side, or that evolve (or have evolved) significantly as they rotate off (or onto) the visible disc. By simulating the evolution of sunspot group areas over time, which act as a suitable measure of solar activity, we show that the solution is sensitive to the lifetime of the activity. Assuming an underlying mapping from maximum group areas $A_{\\rm max}$ (measured in millionths of the solar hemispheric area, MSH) to group lifetimes $τ$ (measured in days) of the form $τ= αA_{\\rm max}$, we find that $α\\simeq 0.025^{+0.055}_{-0.016}\\,\\rm d\\,MSH^{-1}$ gives results consistent with the BiSON finding. This is to be compared with the value of $α= 0.1\\,\\rm d\\,MSH^{-1}$ implied by the well-known Gnevyshev-Waldmeier rule. While our best-fitting $α$ maps to an average group lifetime of $τ\\simeq 5^{+10}_{-3}\\,\\rm d$, the best-fitting distribution includes a reasonable fraction of groups with lifetimes longer than the solar rotation period, which is essential to reproducing the mismatch.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 8,
+      "score": 0.45792895555496216,
+      "paper_id": "2504_08463v1",
+      "title": "Modelling Stellar Irradiances II: Correlations of solar irradiances with proxies of activity along a cycle",
+      "published": "2025-04-11T11:50:50Z",
+      "pdf_url": "https://arxiv.org/pdf/2504.08463v1",
+      "arxiv_id": "http://arxiv.org/abs/2504.08463v1",
+      "authors": [
+        "E. Deliporanidou",
+        "G. Del Zanna",
+        "T. N. Woods",
+        "D. Woodraska"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "There is a pressing need to model X-ray Ultra-Violet (XUV: 1-30 nm) stellar irradiances, given the scarcity of current measurements. One of the measurable effects of a stellar cycle is the significant (more than one order of magnitude) variation in XUV irradiance. As a first step in modelling stellar irradiances, we present EUV irradiances in a sample of strong spectral lines formed in different layers and regions of the solar atmosphere, obtained from Solar Dynamics Observatory Extreme Ultraviolet Variability Experiment (SDO EVE). These irradiances span half a solar cycle. We present correlations with several proxies of solar activity, such as the Mg II index, sunspot numbers, and cm radio fluxes. Among these, the sunspot number proves to be the poorest proxy, whereas the Mg II index is a very good proxy for coronal lines (hotter temperature lines). We find a relatively strong linear relationship, which enables us to build a model essential for various applications. Additionally, we compare our results with the previous EUV standard solar irradiances reported by Del Zanna and Andretta 2014, derived from Solar and Heliospheric Observatory Coronal Diagnostic Spectrometer (SOHO CDS) data, as well as historical records from the literature. We have also run a DEM analysis on Quiet Sun (QS) and Active Regions (AR) and list the blends and formation temperatures for the strong lines. Finally we provide a simple routine for deriving the irradiances of the strong lines based on proxy values.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 9,
+      "score": 0.4563470780849457,
+      "paper_id": "2510_20988v1",
+      "title": "Relation between sunspots and solar EUV irradiance changes during the Gleissberg cycle",
+      "published": "2025-10-23T20:31:16Z",
+      "pdf_url": "https://arxiv.org/pdf/2510.20988v1",
+      "arxiv_id": "http://arxiv.org/abs/2510.20988v1",
+      "authors": [
+        "Kalevi Mursula"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "physics.space-ph"
+      ],
+      "summary": "Sunspots are the standard measure of solar magnetic activity, which are also used to estimate solar spectral irradiance over centennial time scales. However, because of the lack of homogeneous, century-long spectral measurements, the long-term relation of sunspots and spectral irradiance has not been independently validated.\n  Here we aim to study the relation between sunspots and solar extreme ultra-violet (EUV) irradiance during the last 130 years, over the latest Gleissberg cycle, also called the Modern Maximum, when sunspot cycle heights varied by a factor of 2.5.\n  We calculate the daily variation of the geomagnetic declination at six reliable, long-running stations, whose amplitude (or range) can be used as a centennial proxy of solar EUV irradiance. We also compare this geomagnetic proxy to the solar MgII index of EUV irradiance over the 40-year interval of overlap.\n  We find that sunspot activity dominated over EUV irradiance when cycle heights increased in the early 20th century during the growth and maximum of the Modern Maximum, but EUV irradiance dominated over sunspots during the decay of the MM, when cycle heights decreased in the late 1900s.\n  Our results suggest that the spot-facula ratio varies during Gleissberg cycle -type large oscillations of solar/stellar activity. This modifies the estimated stellar evolution of the relation between brightness and chromospheric activity of the Sun and Sun-like stars.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 10,
+      "score": 0.45212942361831665,
+      "paper_id": "2508_08801v1",
+      "title": "Unraveling the Secrets of the lower Solar Atmosphere: One year of Operation of the Solar Ultraviolet Imaging Telescope (SUIT) on board Aditya-L1",
+      "published": "2025-08-12T09:57:13Z",
+      "pdf_url": "https://arxiv.org/pdf/2508.08801v1",
+      "arxiv_id": "http://arxiv.org/abs/2508.08801v1",
+      "authors": [
+        "Rahul Gopalakrishnan",
+        "Soumya Roy",
+        "Deepak Kathait",
+        "Janmejoy Sarkar",
+        "Nived V. N.",
+        "Durgesh Tripathi",
+        "A. N. Ramaprakash",
+        "Sami K. Solanki",
+        "Sreejith Padinhatteeri",
+        "Mahesh Burse",
+        "Rushikesh Deogaonkar",
+        "Sakya Sinha",
+        "Adithya H. N.",
+        "K. Sankarasubramanian",
+        "Dipankar Banerjee",
+        "Dibyendu Nandy",
+        "Srikant Motamarri",
+        "Amit Purohit",
+        "Rethika T",
+        "Sreenath K R",
+        "Priyanka Upadhyay",
+        "Prapti Mittal"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.IM"
+      ],
+      "summary": "The Solar Ultraviolet Imaging Telescope (SUIT) is an instrument onboard Aditya--L1, the first solar space observatory of the Indian Space Research Organization (ISRO), India, launched on September 2, 2023. SUIT is designed to image the Sun in the 200--400 nm wavelength band in eight narrowband and three broadband filters. SUIT's science goals start with observing the solar atmosphere and large-scale continuum variations, the physics of solar flares in the NUV region, and many more. The paper elucidates the functioning of the instrument, software packages developed for easier calibration, analysis, and feedback, calibration routines, and the regular maintenance activity of SUIT during the first year of its operation. The paper also presents the various operations undergone by, numerous program sequences orchestrated to achieve the science requirements, and highlights some remarkable observations made during the first year of observations with SUIT.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 11,
+      "score": 0.4505907893180847,
+      "paper_id": "2509_16477v2",
+      "title": "Constraining the Mass Loss and the Kinetic Energy of Solar Coronal Mass Ejections with Far-Ultraviolet Flares",
+      "published": "2025-09-20T00:22:50Z",
+      "pdf_url": "https://arxiv.org/pdf/2509.16477v2",
+      "arxiv_id": "http://arxiv.org/abs/2509.16477v2",
+      "authors": [
+        "Nuri Park",
+        "Evgenya L. Shkolnik",
+        "Joe Llama"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "Stellar eruptive events, such as flares and coronal mass ejections (CMEs), can affect planetary habitability by disturbing the stability of their atmospheres. For instance, strong stellar flares and CMEs can trigger atmospheric escape and, in extreme cases, may strip away the atmosphere completely. While stellar flares have been observed and explored at a wide range of wavelengths, the physical properties of stellar CMEs remain unconstrained due to the difficulty in observing them. In this context, the Sun provides our only window on the potential characteristics of CMEs on Sun-like stars. A correlation between solar X-ray flare peak flux and the mass of flare-associated solar CMEs has been reported using solar data collected during Solar Cycle 23 (Aarnio et al. 2011). Here, we build upon that work. We extend the correlation into the far-UV (FUV), where stellar flares are, and will continue to be, routinely detected with existing and future FUV observatories by incorporating data spanning two entire Solar Cycles (23 and 24; 1996-2019). Using three different space missions (CMEs from LASCO/SOHO, X-ray flare events from XRS/GOES, and FUV flares from AIA/SDO), we report a correlation between FUV flare peak flux and energy centered at 1600 Å and mass, kinetic energy, and linear speed of flare-associated CMEs. These empirical relations enable estimates of CME masses and kinetic energies from FUV flares on Sun-like stars. While direct stellar CME detections remain elusive, the correlations derived here are likely applicable to Sun-like stars and provide a working framework for evaluating exoplanet atmospheric erosion.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 12,
+      "score": 0.44656050205230713,
+      "paper_id": "2501_08190v1",
+      "title": "Farside helioseismology with Sun-as-a-star data: the solar cycle as seen with 7-day-long BiSON timeseries",
+      "published": "2025-01-14T15:13:15Z",
+      "pdf_url": "https://arxiv.org/pdf/2501.08190v1",
+      "arxiv_id": "http://arxiv.org/abs/2501.08190v1",
+      "authors": [
+        "R. Howe",
+        "W. J. Chaplin",
+        "Y. P. Elsworth",
+        "S. J. Hale",
+        "E. Hatt",
+        "M. B. Nielsen"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "We present results from fitting $p$-mode spectra derived from 7-d segments of Sun-as-a-star helioseismic observations from the Birmingham Solar Oscillations Network covering 32 yr. The results show a clear dependence of the mode frequencies on solar activity, and the frequency dependence of the sensitivity to activity can also be seen. Because we use data segments that cover less than half of a solar rotation, we are able to test for the effect of activity on the solar far side. By fitting with a model that takes into account activity on the far side of the Sun, we show that the frequency shifts are sensitive to activity from the whole Sun, not just the side facing the observer. Our results suggest that there is potential to investigate activity-related asteroseismic frequency shifts in solar-like oscillators using short time series of observations.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 13,
+      "score": 0.4433556795120239,
+      "paper_id": "2503_02560v1",
+      "title": "Photometric Calibration & Spectral Validation of the Solar Ultraviolet Imaging Telescope onboard Aditya-L1",
+      "published": "2025-03-04T12:38:49Z",
+      "pdf_url": "https://arxiv.org/pdf/2503.02560v1",
+      "arxiv_id": "http://arxiv.org/abs/2503.02560v1",
+      "authors": [
+        "Janmejoy Sarkar",
+        "Soumya Roy",
+        "A N Ramaprakash",
+        "Rushikesh Deogaonkar",
+        "Sreejith Padinhatteeri",
+        "Durgesh Tripathi",
+        "Avyarthana Ghosh",
+        "Raja Bayanna Ankala",
+        "Gazi Ameen Ahmed"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "summary": "The Solar Ultraviolet Imaging Telescope (SUIT) is one of the seven payloads on board Aditya-L1 mission of the Indian Space Research Organization (ISRO). SUIT provides full and partial disk images of the Sun in the 200-400 nm wavelength range. This would help us probe the solar atmosphere at different heights and understand the mass and energy transfer process between its layers. For the first time, SUIT will also help us measure spatially resolved solar spectral irradiance at this wavelength band, which is significant for studying the sun-climate relationships. To perform these studies, it is necessary to photometrically calibrate the payload and validate the spectral coverage of the various bandpasses. We perform the photometric calibration and spectral validation of 8 bandpasses using light of known intensity and spectral coverage. For photometric calibration, the telescope throughput is modeled using sun-as-a-star spectrum from SOLSTICE and SOLSPEC. The modeled throughput is compared with in-lab measurements taken with light of known intensity. The ratio of measured photoelectrons gathered with the modeled prediction agree within 20%. For spectral validation, readings are taken across the transmission spectrum of each filter, keeping adjacent readings independent of each other. The relative intensity measured at each wavelength is seen to trace the modeled telescope bandpass for that filter. These tests could not be performed for filters with bandpasses operating below 250 nm (NB01, BB01 and BB02), primarily due to heavy atmospheric attenuation in these wavelengths leading to decreased SNR of the data. The experimentally measured results agree closely with the modeled values, validating SUIT's optical performance and presenting the reliability of the developed throughput model.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 14,
+      "score": 0.44312238693237305,
+      "paper_id": "2503_05076v1",
+      "title": "Temporal Variations in Asteroseismic Frequencies of KIC 6106415: Insights into the Solar-Stellar Activity from GOLF and Kepler Observations",
+      "published": "2025-03-07T01:42:34Z",
+      "pdf_url": "https://arxiv.org/pdf/2503.05076v1",
+      "arxiv_id": "http://arxiv.org/abs/2503.05076v1",
+      "authors": [
+        "Christopher J. Lombardi",
+        "Alexander G. Kosovichev",
+        "Keitarou Matsumoto"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "The Global Oscillations at Low Frequencies instrument aboard the Solar and Heliospheric Observatory has provided over two decades of continuous, high-precision data, enabling detailed measurements of the Sun's oscillation frequencies. These oscillations, analyzed through Doppler velocity shifts, offer invaluable insights into the Sun's internal structure and dynamics using the methods of helioseismology. This methodology has been extended beyond the Sun to the study of other stars, leveraging data from various space missions. Notably, NASA's Kepler mission, in operation from 2009 until 2018, observed over 500,000 stars, analyzing brightness variations over time and generating a vast database for asteroseismic studies. This investigation focuses on the solar-type star KIC 6106415, comparing its oscillation frequencies with those derived from GOLF data. By analyzing frequency patterns and mode lifetimes, we explore the similarities and differences in internal structures, stellar evolution, and magnetic activity cycles between KIC 6106415 and the Sun. Our analysis reveals that KIC 6106415 exhibits starspot numbers similar to the Sun, peaking at an estimated 175, which is consistent with its faster rotation rate. The data suggest that KIC 6106415 may have shorter magnetic activity cycles than the Sun, reinforcing the established link between stellar rotation and magnetic field generation in solar-type stars.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 15,
+      "score": 0.4409145414829254,
+      "paper_id": "2507_19198v1",
+      "title": "First coordinated observations between Solar Orbiter and the Daniel K. Inouye Solar Telescope",
+      "published": "2025-07-25T12:08:21Z",
+      "pdf_url": "https://arxiv.org/pdf/2507.19198v1",
+      "arxiv_id": "http://arxiv.org/abs/2507.19198v1",
+      "authors": [
+        "Krzysztof Barczynski",
+        "Miho Janvier",
+        "Chris J. Nelson",
+        "T. Schad",
+        "A. Tritschler",
+        "Louise Harra",
+        "Daniel Müller",
+        "Susanna Parenti",
+        "Gherardo Valori",
+        "Gianna Cauzzi",
+        "Yingjie Zhu"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "Solar Orbiter and the Daniel K. Inouye Solar Telescope (DKIST) are two of the newest facilities available to the solar physics community. The first coordinated observations of the Sun by these two facilities occurred over the course of one week in October 2022. The returned data are open-access and will provide a valuable resource to researchers in the field.\n  We provide an overview of the datasets collected by Solar Orbiter and DKIST through this coordination and discuss their scientific potential. Our aim is to demonstrate how these unique high-resolution coordinated observations, as well as similar observations obtained through subsequent campaigns, can help tackle important science questions in the field.\n  Between 18 and 24 October 2022, Solar Orbiter and DKIST observed a decayed active region simultaneously. During this period, Solar Orbiter's separation angle with Earth decreased from 77° to 51°, enabling stereoscopic observations with DKIST. From Solar Orbiter, observations are provided by the Extreme Ultraviolet Imager (EUI), Polarimetric and Helioseismic Imager (PHI), and the Spectral Imaging of the Coronal Environment (SPICE) instruments. Meanwhile, DKIST observed using the Cryogenic Near Infrared Spectropolarimeter (CryoNIRSP), the Visible Broadband Imager (VBI), and the Visible Spectropolarimeter (ViSP).\n  The first coordinated Solar Orbiter and DKIST campaign was a success, collecting observations multiple times over the week. We focus on three specific topics as representative examples, namely, coronal loop physics, the formation and evolution of the small-scale active region brightenings, and coronal rain dynamics.\n  These open-access observations, and others like them, should help the solar physics community tackle key questions in the field. Such stereoscopic coordinated observations open up a new era in the analysis of the solar atmosphere.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 16,
+      "score": 0.4383313059806824,
+      "paper_id": "2505_03656v1",
+      "title": "Extreme-ultraviolet transient brightenings in the quiet-Sun corona : Closest-perihelion observations with Solar Orbiter/EUI",
+      "published": "2025-05-06T16:01:40Z",
+      "pdf_url": "https://arxiv.org/pdf/2505.03656v1",
+      "arxiv_id": "http://arxiv.org/abs/2505.03656v1",
+      "authors": [
+        "Nancy Narang",
+        "Cis Verbeeck",
+        "Marilena Mierla",
+        "David Berghmans",
+        "Frédéric Auchère",
+        "Sergei Shestov",
+        "Véronique Delouille",
+        "Lakshmi Pradeep Chitta",
+        "Eric Priest",
+        "Daye Lim",
+        "Laurent R. Dolla",
+        "Emil Kraaikamp"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "The extreme-ultraviolet (EUV) brightenings identified by Solar Orbiter, commonly known as campfires, are the smallest transient brightenings detected to date outside active regions in the solar corona. We investigate the spatio-temporal distribution of a large ensemble of the finest-scale EUV transient brightenings observed by the Extreme Ultraviolet Imager (EUI) aboard Solar Orbiter. We perform a statistical analysis of the EUV brightenings by using quiet-Sun observations at the highest possible spatial resolution ever obtained by EUI. We use observations in the 17.4 nm passband of the High Resolution EUV Imager (HRIEUV) of EUI acquired during the closest perihelia of Solar Orbiter in 2022 and 2023. Solar Orbiter being at a distance 0.293 AU from the Sun, these observations have an exceptionally high image scale of 105 km, recorded at a fast cadence of 3 seconds. We use a wavelet-based automatic detection algorithm to detect and characterise the events of interest, and study their morphological and photometrical properties. We report the detection of smallest and shortest lived EUV brightenings to date in the quiet-Sun. The size and lifetime of the detected EUV brightenings appear power-law distributed down to a size of 0.01 Mm$^{2}$ and a lifetime of 3 seconds. In general their sizes lie in the range of 0.01 Mm$^{2}$ to 50 Mm$^{2}$ , and their lifetimes vary between 3 seconds and 40 minutes. We find an increasingly high number of EUV brightenings at smaller spatial and temporal scales. We estimate that about 3600 EUV brightenings appear per second on the whole Sun. The HRIEUV brightenings thus represent the most prevalent, localised and finest-scale transient EUV brightenings in the quiet regions of the solar corona.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 17,
+      "score": 0.43753165006637573,
+      "paper_id": "2502_17719v1",
+      "title": "Detectability of Solar Rotation Period Across Various Wavelengths",
+      "published": "2025-02-24T23:22:44Z",
+      "pdf_url": "https://arxiv.org/pdf/2502.17719v1",
+      "arxiv_id": "http://arxiv.org/abs/2502.17719v1",
+      "authors": [
+        "Valeriy Vasilyev",
+        "Timo Reinhold",
+        "Alexander I. Shapiro",
+        "Theodosios Chatzistergos",
+        "Natalie Krivova",
+        "Sami K. Solanki"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "The light curves of old G-dwarfs obtained in the visible and near-infrared wavelength ranges are highly irregular. This significantly complicates the detectability of the rotation periods of stars similar to the Sun in large photometric surveys, such as Kepler and TESS. In this study, we show that light curves collected in the ultraviolet wavelength range are much more suitable for measuring rotation periods. Motivated by the observation that the Sun's rotational period is clearly discernible in the UV part of the spectrum, we study the wavelength dependence of the rotational period detectability. We employ the Spectral and Total Solar Irradiance Reconstructions model, SATIRE-S, to characterize the detectability of the solar rotation period across various wavelengths using the autocorrelation technique. We find that at wavelengths above 400 nm, the probability of detecting the rotation period of the Sun observed at a random phase of its activity cycle is approximately 20\\%. The probability increases to 80\\% at wavelengths shorter than 400 nm. These findings underscore the importance of ultraviolet stellar photometry.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 18,
+      "score": 0.434100866317749,
+      "paper_id": "2508_09030v1",
+      "title": "The Effects of Sunspots on Spectral Line Shapes in the Visible",
+      "published": "2025-08-12T15:53:19Z",
+      "pdf_url": "https://arxiv.org/pdf/2508.09030v1",
+      "arxiv_id": "http://arxiv.org/abs/2508.09030v1",
+      "authors": [
+        "Claire Komori",
+        "John M. Brewer",
+        "Lily L. Zhao"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP"
+      ],
+      "summary": "We present a comparative spectral analysis to explore the ability of a cooler Sun model to accurately capture the spectral line shape changes caused by Sunspots. In the search for small Earth-like planets, the effects of stellar surface activity can overwhelm the $\\sim$10 cm/s planetary RV signal. This necessitates the development of new stellar modeling methods and a greater understanding of the impact of surface activity on stellar spectra. Some attempts to model out noise from Sunspot activity, in particular, have used a sum of a stellar model with a model of a cooler, but otherwise identical star. From our analysis, we find that a cooler effective temperature alone cannot capture the numerous spectral line shape variations seen in a Sunspot observation. The cooler temperature of a Sunspot not only deepens the cores of atomic lines, it also increases and strengthens molecular lines that are not fully represented in our line list. Furthermore, our LTE models and a comparison cool star also fail at capturing line strengthening, broadening, blending, and splitting induced by the magnetic field in the Sunspot.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 19,
+      "score": 0.43404778838157654,
+      "paper_id": "2512_11160v3",
+      "title": "The magnetic origin of the outer boundaries of sunspots",
+      "published": "2025-12-11T22:46:15Z",
+      "pdf_url": "https://arxiv.org/pdf/2512.11160v3",
+      "arxiv_id": "http://arxiv.org/abs/2512.11160v3",
+      "authors": [
+        "Markus Schmassmann",
+        "Nazaret Bello González",
+        "Jan Jurčák",
+        "Rolf Schlichenmaier"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "Context. Sunspot boundaries are commonly outlined by contours of the continuum intensity. However, their magnetic nature has not yet been fully characterised.\n  Aims. We investigate the properties of the outer boundary of a long-lived sunspot to identify the magnetic property that defines it.\n  Methods. We analysed the magnetic properties of AR NOAA11591 spot during its two passages across the solar disc, using SDO/HMI continuum intensity and magnetic field, and determined their contours to outline the outer boundary.\n  Results. During the 1st disc passage, in which the sunspot is in its stable phase, the intensity contours at 0.9 of the mean quiet Sun intensity and isocontours of the magnetic field strength of 625G provide an almost perfect match between the two contours. With these thresholds, the time-averaged area of mismatch is minimised, yielding an average distance between the contours of 0.58 pixel, corresponding to less than 0.26 arcsec. During the 2nd disc passage, the spot shows clear signs of decay, and we find that the 0.9 intensity and 625G magnetic isocontours detach from each other, coupled to the disappearance of penumbra. In this super-equipartition area, granulation still operates.\n  Conclusions. Based on a comparison with simulation data from our previous work, and in agreement with findings of other authors, we conclude that the outer boundary of stable sunspots is defined by an invariant magnetic field: the equipartition field. From the discrepancy between intensity and magnetic contours during the decaying phase of the sunspot, we surmise that alongside the well-established (magneto-)convective regimes of the photosphere - granular, penumbral, and umbral - a super-equipartition granular regime can be identified. In this regime, bright, but smaller granules occur where the magnetic field exceeds equipartition but remains sub-critical for convection suppression.",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    },
+    {
+      "rank": 20,
+      "score": 0.4338477551937103,
+      "paper_id": "2507_02111v1",
+      "title": "How the Solar Dynamics Observatory Revolutionized our Physical Understanding of the Sun",
+      "published": "2025-07-02T19:49:10Z",
+      "pdf_url": "https://arxiv.org/pdf/2507.02111v1",
+      "arxiv_id": "http://arxiv.org/abs/2507.02111v1",
+      "authors": [
+        "Markus J. Aschwanden"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "summary": "We review solar studies using AIA, HMI, and EVE data from the SDO spacecraft that revolutionized our physical understanding of the Sun. The relevant SDO studies cover the entire 15-year lifetime of SDO, from 2010 May 1 to 2025 May 1. The discussed phenomena and their physical interpretations include (in chronological order):\n  (1) MHD Waves and Oscillations (AIA, HMI);\n  (2) Propagating MHD Waves (AIA);\n  (3) Coronal Loop Cross-Sectional Temperatures (AIA);\n  (4) Size Distributions of Solar Flare Parameters (AIA);\n  (5) Spatio-Temporal Evolution and Diffusion (AIA);\n  (6) The Rosner-Tucker-Vaiana (RTV) Scaling Law (AIA);\n  (7) The Fractal-Diffusive Self-Organized Criticality Model (AIA);\n  (8) Automated Temperature and Emission Measure Maps (AIA);\n  (9) Automated Pattern Recognition Codes (AIA);\n  (10) Kelvin-Helmholtz Instability in Reconnetion Outflows (AIA);\n  (11) Hydrodstatics of Coronal Loops (AIA);\n  (12) Magnetic Energy Dissipation (HMI);\n  (13) Global Energetics of Solar Flares (AIA).",
+      "parsed": false,
+      "saved_dir": "",
+      "parse_error": "",
+      "preview_text": ""
+    }
+  ]
+}

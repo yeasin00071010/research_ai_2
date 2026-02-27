@@ -1,0 +1,10 @@
+{
+  "run_id": "741ec931ad",
+  "query_text": "gravity in earth",
+  "arxiv_query": "(ti:\"gravity in earth\" OR abs:\"gravity in earth\")",
+  "created_at": "2026-02-07 16:39:37",
+  "wide_candidates": 0,
+  "top_k": 21,
+  "auto_parse_top_n": 0,
+  "results": []
+}

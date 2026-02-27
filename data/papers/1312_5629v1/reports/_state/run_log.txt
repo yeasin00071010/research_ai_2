@@ -1,0 +1,26 @@
+[2026-02-07 22:37:12] start mode=full
+[2026-02-07 22:37:12] summary start
+[2026-02-07 22:37:25] summary chapter ok: Assistant summary (expanded) sec=12.5
+[2026-02-07 22:37:36] summary chapter ok: Problem explained sec=11.3
+[2026-02-07 22:37:51] summary chapter ok: Method explained sec=15.1
+[2026-02-07 22:38:02] summary chapter ok: Key results explained sec=10.5
+[2026-02-07 22:38:17] summary chapter ok: Limitations and missing info sec=15.0
+[2026-02-07 22:38:32] summary chapter ok: What the paper claims vs what is unclear sec=15.4
+[2026-02-07 22:38:32] summary done
+[2026-02-07 22:38:44] kid chapter ok: What this paper is about sec=11.2
+[2026-02-07 22:38:56] kid chapter ok: Big ideas you must understand first sec=12.3
+[2026-02-07 22:39:09] kid chapter ok: Key terms explained simply sec=13.1
+[2026-02-07 22:39:21] kid chapter ok: What problem the authors are solving sec=11.5
+[2026-02-07 22:39:32] kid chapter ok: How the method works step by step sec=11.1
+[2026-02-07 22:39:44] kid chapter ok: What results mean and why they matter sec=11.9
+[2026-02-07 22:39:54] kid chapter ok: What could be wrong or missing sec=10.6
+[2026-02-07 22:40:06] kid chapter ok: What you can do next sec=11.7
+[2026-02-07 22:40:18] expert chapter ok: Executive scientist summary sec=11.7
+[2026-02-07 22:40:29] expert chapter ok: Problem framing and novelty sec=11.2
+[2026-02-07 22:40:44] expert chapter ok: Method details and why it works sec=14.9
+[2026-02-07 22:40:57] expert chapter ok: Results, evidence strength, and uncertainty sec=13.2
+[2026-02-07 22:41:11] expert chapter ok: Comparisons, baselines, and what is better here sec=13.9
+[2026-02-07 22:41:23] expert chapter ok: Limitations, risks, and failure modes sec=12.5
+[2026-02-07 22:41:35] expert chapter ok: What becomes possible now sec=11.6
+[2026-02-07 22:41:51] expert chapter ok: Next experiments and near term upgrades sec=16.3
+[2026-02-07 22:41:51] done full

@@ -1,0 +1,1365 @@
+Modification of the uniform electron gas polarizational stopping power
+due to the interaction of the projectile with new collective modes at moderate and strong coupling
+S.A. Syzganbayeva1, A.V. Filinov1,2⋆, Jes´us Ara 3, A.B. Ashikbayeva1, A. Askaruly1, L.T. Yerimbetova1,
+M.D. Barriga-Carrasco4, Y.V. Arkhipov1, I.M. Tkachenko5,1⋆
+1Al-Farabi Kazakh National University, Almaty, Kazakhstan
+2Institut f¨ur Theoretische Physik und Astrophysik, Christian-Albrechts-Universit¨at zu Kiel, Germany
+3Instituto de Tecnolog´ıa Qu´ımica, Universitat Polit`ecnica de Val`encia,Spain
+4 ETSI Industrial de Ciudad Real Universidad de Castilla-La Mancha, Ciudad Real, Spain and
+5 Departament de Matem`atica Aplicada, Universitat Poli`ecnica de Val`encia, Valencia, Spain∗
+(Dated: 02.05.2025)
+This paper presents a detailed study of the polarizational stopping power of a homogeneous electron gas
+in moderate and strong coupling regimes using the self-consistent version of the method of moments as the
+key theoretical approach capable of expressing the dynamic characteristics of the system in terms of the static
+ones, which are the moments. We develop a robust framework that relies on nine sum rules and other exact
+relationships to analyze electron-electron interactions and their impact on energy-loss processes. We derive an
+expression for the stopping power that takes into account both quantum statistical effects and electron correlation
+phenomena. Our results demonstrate significant deviations from classical stopping power predictions, especially
+under the strong coupling conditions when electron dynamics is highly dependent on collective behavior and a
+projectile interacts with the system collective modes revealed in Phys. Rev. B 107, 195143 (2023). This work
+not only advances the theoretical understanding of the homogeneous electron gas but also has implications for
+practical applications in fields such as plasma physics and materials science.
+I.
+INTRODUCTION
+The uniform electron gas (UEG) serves as a fundamental
+model in many-body physics, providing important insights
+into the behavior of electrons in systems ranging from plas-
+mas to metals. Understanding the UEG polarizational stop-
+ping power, defined as the energy loss per unit length expe-
+rienced by charged particles passing through a medium that
+neglects the projectile’s feedback to the latter, is vital for ap-
+plications in nuclear and plasma physics, astrophysics, and
+materials science. Much of the work has been done, especially
+using the abinitio Quantum Monte-Carlo method, on the UEG
+dynamic properties in the weak-coupling regime, but a signifi-
+cant gap remains in our understanding of this system behavior
+in moderate to strong coupling conditions, where electronic
+interaction becomes more pronounced and collective effects
+play a critical role. Recent achievements are reflected in [1–3]
+and references therein, to name a few.
+Alternatively, we use the non-perturbative self-consistent
+method of moments, taking into account nine sum rules and
+other exact relations, a powerful theoretical tool that permits
+to investigate the UEG dynamic properties in general. The
+moment approach allows us to systematically explore the sta-
+tistical and dynamic properties of the electron gas by exam-
+ining the moments of a tailored distribution function, which
+makes it easier to analyze complex interactions in a more un-
+derstandable way. By focusing on the interaction strength,
+we aim to derive expressions that capture the rich interplay
+between electron density, temperature, and quantum and cor-
+relation effects, going beyond the random-phase, Mermin, or
+FCDF (Full Conserving Dielectric Function) approximations
+∗imtk@upv.edu.es, al.filinov@gmail.com
+proved, at least under some specific conditions, to lead to very
+similar conclusions with respect to the UEG stopping power
+and straggling; see [4, 5] and references therein. Our study is
+motivated by the need to link theoretical predictions with sim-
+ulation results and even experimental observations, especially
+in regimes where standard models are unable to capture the in-
+tricacies of electron dynamics. We provide a comprehensive
+framework that not only improves theoretical understanding,
+but also has practical implications for the design and analy-
+sis of materials in various technological and scientific fields.
+This paper presents our findings, contributing to a deeper un-
+derstanding of the behavior of electrons in many-body sys-
+tems and predicting the plasma stopping and friction function
+under extreme conditions otherwise difficult to attain by alter-
+native methods and approaches used nowadays in the field of
+plasma physics and condensed matter.
+II.
+THE PROBLEM SET-UP
+The present approach is used to calculate the dynamic char-
+acteristics of non-perturbative systems, taking into account
+nine sum rules and other exact relations like the Kramers-
+Kronig relations and the Cauchy-Bunyakovsky-Schwarz in-
+equalities. Unlike other theoretical approaches, this method
+does not rely on a small parameter, is quite simple to use,
+and is universal in the sense that it can be employed in non-
+Coulomb statistical systems as well [6? ]. It is applicable
+to a wide class of plasma parameters in models of one- and
+two-component plasmas, electron gas, etc. The basis of the
+method is, of course, purely mathematical, and the specifics
+of the system are reflected only in the moments; in this sense,
+the approach is model-free. Being self-consistent, it expresses
+the dynamic properties of Coulomb and non-Coulomb sys-
+tems [7], regardless of their geometry [8–13], in terms of their
+arXiv:2505.17229v1  [physics.plasm-ph]  22 May 2025
+
+2
+static characteristics, namely, the moments or the sum rules.
+The coupling parameter used to describe classical systems
+is used in the present work as a mere reference; it is the ratio
+of the potential interaction energy of two elementary charges
+at a distance of the Wigner-Zeitz radius a = (3/4πn)1/3, to the
+characteristic kinetic energy or the system temperature:
+Γ = (βe2) a−1 ,
+(1)
+where β = (kBT)−1 is the inverse temperature in energy units;
+kB and n being the Boltzmann constant and the number density
+of the particles.
+To characterize a quantum system we need two dimension-
+less parameters. These are the degeneracy parameter θ,
+θ−1 = βEF = 1.84159 Γ · r−1
+s
+,
+(2)
+which is the ratio of the system Fermi energy to its thermal
+energy, and the density Brueckner parameter
+rs = a/aB = (ame2)/ℏ2 ,
+(3)
+(aB is the first Bohr radius). When these two parameters take
+values around unity, we deal with the warm dense matter [14],
+more dilute quantum systems are characterized by higher cou-
+pling with higher values of rs [15–17].
+Consideration of the phenomenon of plasma stopping abil-
+ity is usually based on two theoretical approaches: i) the di-
+electric function formalism; ii) the formalism of pair colli-
+sions. Here, the first approach is applied; cf. the plasma stop-
+ping is related to the longitudinal dielectric function of the
+medium [18]:
+S (3) ≡−dE
+dx = 2(Ze)2
+π32
+Z ∞
+0
+dk
+k
+Z k3
+0
+ω [−Im ϵ−1(k, ω)] dω .
+(4)
+Here ϵ(k, ω) is the medium dielectric function, and (Ze) and 3
+are the charge and velocity of the incoming particle, k is the
+wavenumber. This expression contains a direct proportion-
+ality of the magnitude of the polarizational energy loss to the
+square of the projectile charge, thereby indicating the relation-
+ship between the linear response and the first-order perturba-
+tion.
+We can observe that the polarizational stopping power is
+determined by the (positive) loss function, which we define
+here as
+L(k, ω) = −Im ϵ−1(k, ω)
+πω
+(5)
+so that
+S (3) = 2(Ze)2
+32
+Z ∞
+0
+dk
+k
+Z k3
+0
+ω2 L(k, ω) dω .
+(6)
+In this work, we take into account nine power moments of
+the loss function calculated as follows:
+µs(k) =
+Z ∞
+−∞
+ωsL(k, ω)dω ,
+s = 0, 1, 2, . . . 8.
+(7)
+What matters is that these moments, if they converge, are
+strictly positive, at least in the physical context, and are known
+independently together with the characteristic frequencies
+ωj (q) =
+s
+µ2 j (q)
+µ2 j−2 (q) ,
+j = 1, 2, 3, 4.
+(8)
+Here and in what follows,
+we use the dimensionless
+wavenumber q = ka. The calculations will be carried out
+with the frequencies normalized to the plasma one, ωp =
+p
+4πne2/m.
+III.
+THE MATHEMATICAL BACKGROUND
+The inverse dielectric function being a genuine response
+or Nevanlinna [19] function is analytical in the (open) up-
+per half-plane of the complex frequency z = ω + iδ. It pos-
+sesses there a non-negative imaginary part, and satisfies the
+Kramers-Kronig relations,
+ϵ−1(q, z) = 1+ 1
+π
+Z ∞
+−∞
+Im ϵ−1(q, ω)
+ω −z
+dω,
+z = ω+iδ ,
+δ > 0.
+(9)
+On the other hand, the Nevanlinna theorem [19–21] of the
+theory of moments (Hamburger’s moment problem) [22, 23]
+establishes a one-to-one correspondence between the Cauchy
+transform of the loss function and the unknown phenomeno-
+logical parameter function belonging to the same class of
+Nevanlinna functions:
+Z ∞
+−∞
+L(q, ω)
+z −ω dω = Eℓ+1 (z; q) + Qℓ(z; q) Eℓ(z; q)
+Dℓ+1 (z; q) + Qℓ(z; q) Dℓ(z; q) .
+(10)
+In addition, the function Qℓ(z; q), which we call the Nevan-
+linna parameter function (NPF), must be such that as z →∞
+in any angular sector ϑ < arg z < π −ϑ (0 < ϑ < π) in the
+upper half-plane Im z = δ > 0, it decays faster than 1/z. It
+is obvious that NPF cannot be determined within the method
+of moments, and we need a physical considerations to model
+it. The coefficients of the linear-fractional transformation (10)
+are orthogonal, with the weight L(q, ω), polynomials Dℓ(z; q)
+and their conjugate ones are
+Eℓ(z; q) =
+Z ∞
+−∞
+Dℓ(q, z) −Dℓ(q, ω)
+z −ω
+L(q, ω)dω , ℓ= 0, 1, . . . 5.
+It is easy to establish a bridge between the inverse dielectric
+function and the NPF:
+ϵ−1(q, z) = 1 −
+Z ∞
+−∞
+ω L(q, ω)
+ω −z
+dω =
+(11)
+= 1 −µ0 (q) + z Eℓ+1 (z; q) + Qℓ(z; q) Eℓ(z; q)
+Dℓ+1 (z; q) + Qℓ(z; q) Dℓ(z; q) .
+(12)
+The standard Gram-Schmidt procedure allows one to express
+the above polynomials in terms of frequencies (8), see Sec. 7.
+We have taken into account that the odd-order moments
+vanish due to the parity of the loss function. It immediately
+
+3
+follows from the Kramers-Kronig relations (9) or (11)-(12)
+that the lowest order moment µ0 (q) is determined by the zero-
+frequency value of the (inverse) dielectric function,
+ϵ−1(q, 0) = lim
+δ↓0 ϵ−1(q, iδ) :
+µ0 (q) = 1 −ϵ−1(q, 0) .
+(13)
+The rest of the involved moments determine the asymptotic
+expansion of (11) along any ray in the upper half-plane Im z >
+0 from the origin to infinity,
+ϵ−1(q, z →∞) ≃1+µ0 (q)
+
+ω2
+1
+z2 + ω2
+1ω2
+2
+z4
++ ω2
+1ω2
+2ω2
+3
+z6
++ ω2
+1ω2
+2ω2
+3ω2
+4
+z8
+
++O
+
+z−9
+.
+(14)
+The same expansion can be obtained from (12):
+ϵ−1(q, z →∞) ≃1+µ0 (q)
+
+ω2
+1
+z2 + ω2
+1ω2
+2
+z4
++ ω2
+1ω2
+2ω2
+3
+z6
++ ω2
+1ω2
+2ω2
+3ω2
+4
+z8
++
++C0 (q) A (q) Q4 (z; q)
+z9
+!
++ O
+
+z−10
+,
+(15)
+where
+A (q) = ω2
+1ω2
+2
+ω2
+3ω2
+4 +
+ω2
+1ω2
+2
+
+ω2
+3 −ω2
+2
+
+−ω2
+2ω2
+3
+
+ω2
+3 −ω2
+1
+
+ω2
+2 −ω2
+1
+.
+The intrinsically complex correction of the order z−9 implies
+that the Nevanlinna linear-fractional representation of the in-
+verse dielectric function (12) guarantees the verification of
+the moment sum rules {µ2, 0, µ4 (q) , 0, µ6 (q) , 0, µ8 (q)} auto-
+matically, independently of our mathematically correct model
+of the NPF Q4 (z; q), which is set here to be frequency-
+independent:
+Q4 (z; q) = Q4 (0; q) = ih4 (q) .
+The moments and additional details of our NPF model are
+provided in the Appendix.
+Notice that the f−sum rule
+µ2 = ω2
+p = 3e2
+ma3
+(16)
+reduces the expansion (14) to the familiar form,
+ϵ−1(q, z →∞) ≃1+
+ω2
+p
+z2
+1 + ω2
+2
+z2 + ω2
+2ω2
+3
+z4
++ ω2
+2ω2
+3ω2
+4
+z6
++O
+
+z−9
+.
+(17)
+Finally, to point out that the Cauchy-Bunyakovsky-Schwarz
+inequality explicitly implies that for any wavenumber the
+characteristic frequencies satisfy the inequalities
+ω1 (q) ≤ω2 (q) ≤ω3 (q) ≤ω4 (q) ,
+(18)
+and that the equality options here are obviously never satisfied
+in physical systems. Nevertheless, these inequalities guaran-
+tee the possibility of the realization of the exact simple asymp-
+totic transformation of the nine-moment construction in (12)
+into the five-moment one by the following successive limiting
+steps: ω4 (q) /ω3 (q) →∞, followed by ω3 (q) /ω2 (q) →∞.
+0
+1
+2
+3
+4
+0 1 2 3 4 5 6 7 8
+µ0
+F4
+F6
+F8
+0 1 2 3 4 5 6 7 8 0 1 2 3 4 5 6 7 8
+0
+0.5
+1
+1
+2
+3
+4
+ωn(q)
+0
+0.5
+1
+1
+2
+3
+4
+ωn(q)
+0
+0.5
+1
+1
+2
+3
+4
+ωn(q)
+9MA
+LFC
+µ0(q), Fn(q) = µn(q)1/n · ω−1
+p
+· (q/qF)−1
+q/qF
+rs = 1, θ = 1
+q/qF
+rs = 2, θ = 1
+q/qF
+rs = 4, θ = 1
+0
+0.5
+1
+1.5
+2
+2.5
+0 1 2 3 4 5 6 7 8
+µ0
+F4
+F6
+F8
+0 1 2 3 4 5 6 7 8 0 1 2 3 4 5 6 7 8
+0
+0.5
+1
+1
+1.5
+ωn(q)
+0
+0.5
+1
+1
+1.5
+ωn(q)
+0
+0.5
+1
+1
+1.5
+ωn(q)
+9MA
+LFC
+µ0(q), Fn(q) = µn(q)1/n · ω−1
+p
+· (q/qF )−1
+q/qF
+rs = 10, θ = 1
+q/qF
+rs = 16, θ = 1
+q/qF
+rs = 28, θ = 1
+FIG. 1. The wavenumber dependence of the rescaled power moments
+Fn(q) and µ0(q) estimated in the 9-moment approach: {µ0, F4} by
+QMC and {F6, F8} by Shannon entropy maximization. The insert
+figures demonstrate the behavior in the long wavelength limit. For
+comparison, the ESA results [24, 25] combined with the QMC-LFC
+(rs ≥22) (solid blue lines) are provided (cited in the text as LFC). For
+rs ≳16 formation of the roton mode [26], which can be identified as
+a local minimum in F8(q) and F6(q) within the wavenumber interval
+1.5 ≤q/qF ≤3 (cf. the panels with rs = 16; 28), was explicitly
+revealed in [17].
+IV.
+NUMERICAL RESULTS
+We have carried out extensive calculations of the polariza-
+tional stopping power of a uniform moderately and strongly
+coupled electronic gas as a function of the projectile velocity
+3 and the dimensionless parameters {rs, θ}. The expression for
+the loss function is obtained directly from (12) and the NPF
+model as described in Sec. 7:
+L (ω; q) =
+ω2
+pR2
+
+ω2
+2 −ω2
+1
+
+
+ω
+
+ω2 −ω2
+2
+
++ R1
+
+ω2 −ω2
+1
+2 + R2
+2
+
+ω2 −ω2
+1
+2 .
+(19)
+
+4
+We note that this loss function satisfies the nine sum rules au-
+tomatically, by construction, according to the Nevanlinna the-
+orem [19].
+The fundamental ingredient of this approach, cf. the char-
+acteristic frequencies ω1(2)(q) [defined by the power moments
+µ0(q), µ2, µ4(q)] have been provided by the fermionic QMC
+code [17], while the higher-order frequencies ω3(4)(q) were
+determined by the Shannon information entropy maximiza-
+tion procedure; see Sec. V B for details.
+Our numerical results (filled symbols) are displayed in
+Fig. 1 along with the ESA data [24, 25] for rs ≤20 (solid blue
+lines). The latter have been obtained in our calculations using
+the machine learning representation of the static local field
+correction (LFC) for UEG [27]. For larger rs(≥22) we use
+the static local field correction reconstructed from the QMC
+data [17], G(q) = 1 −q2/4π[χ−1
+0 (q) −χ−1(q)], and the cor-
+rected short-wavelength limiting form, lim
+q→∞G(q) = 1 −g(0),
+with g(0) being the on-top pair distribution function [28].
+For better visibility, the moments µn(q) (n ≥4) are rescaled
+to Fn(q) = µ1/n
+n (q) ω−1
+p (q/qF)−1. This allows us to accurately
+analyze the discrepancies between our approach and the LFC
+theory. The latter, in general, does not guarantee the correct
+values of spectral moments with n ≥4 since the electron cor-
+relations are treated only in the static approximation equiva-
+lent to the introduction of an effective interaction potential.
+As the value of the density parameter rs increases (from
+left to right in Fig. 1) the values of the higher moments ap-
+proach each other.
+The Cauchy-Bunyakovsky-Schwarz in-
+equalities (18) remain always satisfied, even at the lowest
+available wave numbers (see inserts). The 9MA power mo-
+ments are labeled successively: zero (red), fourth (blue), sixth
+(black), and eighth (green). The LFC predictions are indicated
+by the solid blue lines.
+First, we can validate that both theories demonstrate re-
+markable agreement at moderate to high densities (4 ≥rs ≥1)
+for the lowest moments µn(q) (n ≤4). However, as we ap-
+proach the dilute phase (rs ≥10), some noticeable deviations
+are always present in F8(q) and systematically arise in F6(q),
+becoming less pronounced in F4(q). The physical reason for
+this discrepancy has been analyzed in detail in [17] and should
+be attributed to a bimodal structure of the excitation spectrum
+consisting of a low-frequency roton-like and a high-frequency
+branches exactly in the same interval 1.5 ≤q/qF ≤3, where
+the deviations in Fn(q) between both theories are the largest.
+Finally, we note that by its construction, the LFC should accu-
+rately satisfy the zero-order moment µ0(q), and from our data
+we confirm this property.
+Next, in Fig. 2 we demonstrate how different theories re-
+solve the frequency dependence of the loss function L(q, ω).
+This spectral density is a central quantity which defines both
+the stopping power and the dynamic structure factor.
+The RPA theory, which neglects the electronic correlation
+effects, shows its inconsistency for L(q, ω) already at mod-
+erate coupling (rs ∼4) and its results deviate significantly
+from those of more sophisticated theoretical approaches. The
+STLS [29] and LFC include correlation effects in the static ap-
+proximation and demonstrate quite a reasonable mutual agree-
+ment for rs ≤10.
+0.63
+1.25
+1.88
+2.35
+2.94
+0
+5
+10
+15
+20 0
+4
+8
+12
+16 0
+2
+4
+6
+8 10 12
+9MA
+LFC
+STLS
+RPA
+q/qF
+ω/ωP
+rs = 1, θ = 1
+ω/ωP
+rs = 2, θ = 1
+ω/ωP
+rs = 4, θ = 1
+0.63
+1.25
+1.88
+2.35
+2.94
+0
+1
+2
+3
+4
+5
+6 0
+1
+2
+3
+4
+5
+6 0
+1
+2
+3
+4
+9MA
+LFC
+STLS
+RPA
+q/qF
+ω/ωP
+rs = 10, θ = 1
+ω/ωP
+rs = 22, θ = 1
+ω/ωP
+rs = 28, θ = 1
+FIG. 2.
+The frequency dependence of the loss function L(ω; q),
+Eq. (19), estimated in different approximations (RPA, STLS, LFC:
+ESA (rs ≤20) & QMC-LFC (rs ≥22) and the 9-moment approach).
+The dashed horizontal lines specify the selected wavenumbers in the
+range 0.63 ≤q/qF ≤2.94. With the increase of the coupling strength
+(larger rs values) all theories predict the formation of a sharp plasmon
+resonance for q/qF ≤0.63.
+Now we compare these results to our 9MA reconstruction
+which satisfies a wide class of exact relations and physical
+limitations known either analytically or from ab initio QMC
+simulations [17].
+At moderate couplings (rs ≤10) the observed discrepan-
+cies with STLS and LFC are only quantitative; they do not
+lead to qualitative differences in the form of the loss function.
+However, the higher coupling (rs ≥16, θ = 1) significantly af-
+fects the spectrum: we predict that the projectiles interact with
+two modes or quasiparticles revealed in the bimodal spectrum
+of density fluctuations [17] in distinct ways, and two maxima
+appear instead of the traditional unique one located near the
+thermal velocity of electrons.
+The results for the loss function in Fig. 2 have been used
+to evaluate the stopping power S (3) via Eq. (6). The latter
+
+5
+is presented in Fig. 3 and Fig. 4. As before, we conducted
+three types of calculations for 9MA, RPA, and the LFC-based
+approach [27].
+In addition to the stopping power we have estimated the
+friction function (see the right panels in Fig. 3, 4)
+Q(3) =
+S (3)
+(Ze)2 3.
+(20)
+First, in the WDM regime (θ = 1 and rs = 1, 2, 4) the de-
+rived conclusions are similar to those provided for the loss
+function data. In fact, we performed calculations of both the
+stopping power and the friction function using the 9MA and
+LFC approaches and observed good quantitative agreement
+with the results of [30]. The asymptotic behavior at low and
+high projectile velocity nearly coincides, and some minor de-
+viations are revealed only near the maximum of the stopping
+curve, but they increase systematically in the velocity interval
+2 ≤3/3th ≤3.5. In general, we find that the LFC overesti-
+mates the energy losses around the maximum, and underes-
+timates the friction coefficient for projectile velocities below
+the thermal gas velocity (3 ≲3th).
+Next, we analyze the dependence of the stopping power ve-
+locity at higher couplings (θ = 1 and rs = 10, 22, 28), when
+there is a significant discrepancy between the predictions of
+9MA and LFC due to different spectra of density fluctua-
+tions [17]. Precisely, though the stopping asymptotic behavior
+is maintained at low and high projectile velocities, the two-
+peak structure of the absorption spectrum (present in two right
+most panels in Fig. 2) substitutes the well-known stopping
+peak at roughly 33th: this unique Bragg peak first converts
+into a shelf between approximately 23th and 43th, and then it
+splits into two lower peaks. This fine structure of the stopping
+power is reflected also in a novel behavior of the friction func-
+tion: i) at rs = 22(28) it maintains the limiting low-velocity
+value up to the thermal velocity; ii) at rs = 28 we even observe
+how the friction function, instead of the traditional decrease,
+is slightly enhanced when the projectile velocity approaches
+the thermal velocity of the electrons. This novel effect is not
+captured by the LFC, and, moreover, the LFC scheme in this
+regime does not conserve the linear scaling between the en-
+ergy losses and the projectile velocity. In contrast, the RPA
+conserves this linear scaling, but strongly underestimates the
+stopping power for 3 ≤4.53th. Interestingly enough, at higher
+velocities, the 9MA and the RPA demonstrate a nearly perfect
+agreement for S (3) and Q(3), and both deviate from the LFC.
+This important observation can be better resolved in Fig. 4.
+V.
+CONCLUSIONS
+The present novel results are based on two recent devel-
+opments: the fermionic propagator path integral quantum
+Monte-Carlo method and the nine-moment version of the self-
+consistent method of moments with both accomplishments
+described in detail in [17], see also the corresponding ref-
+erences cited therein. These improvements have allowed us
+to reveal the dynamic properties of the UEG under strong
+coupling conditions, i.e., at the Bruckner parameter values
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0.35
+0
+1 2 3
+4 5
+6 7 8
+9
+UEG (θ = 1)
+0
+1
+2
+3
+40
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0.35
+rs = 1 (T = 50 eV)
+rs = 2 (12.5 eV)
+rs = 4 (3 eV)
+S(v)/(Z2e2k2
+F )
+Velocity, v/vth
+9MA
+RPA
+LFC
+Friction function, Q(v)/(k2
+F /vth)
+Velocity, v/vth
+FIG. 3. Left: Stopping power at θ = 1 and rs = 1, 2 and 4 vs. the ion
+velocity. Right: Friction function Q(3). At small velocities, 3/3th < 1,
+the stopping power is linear in the ion velocity. The label indicates
+the absolute temperature of UEG in eV estimated for a given {rs, θ =
+1}-combination.
+0
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+1.6
+0
+1
+2
+3
+4
+5
+6
+7
+8
+UEG (θ = 1)
+0
+1
+2
+3
+4
+5
+60
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+1.6
+rs = 10 (T = 0.5 eV)
+rs = 22 (0.1 eV)
+rs = 28 (0.06 eV)
+S(v)/(Z2e2k2
+F )
+Velocity, v/vth
+9MA
+RPA
+LFC
+Friction function, Q(v)/(k2
+F /vth)
+Velocity, v/vth
+FIG. 4. Left: Stopping power at θ = 1 and rs = 10, 22 and 28 vs.
+the ion velocity. Right: Friction function Q(3). At small veloci-
+ties, 3/3th < 1, the stopping power remains linear in the ion velocity
+(which is physically reasonable) only within the 9MA and the RPA
+theories.
+rs = a/aB ≳10. New features of the low density electron
+gas stopping power together with the friction function directly
+reflect our recently disclosed bimodal structure of the density
+fluctuation spectrum for rs ≥16. The latter manifests itself as
+a shelf-like structure near the stopping power maximum, and
+a nearly constant friction coefficient Q(3) for 3 ≤3th.
+We suggest that this new structure of the UEG stopping
+power and friction function projectile velocity dependence
+must be accompanied by other peculiarities of the UEG dy-
+namic properties. But the investigation of these novel features
+goes beyond the scope of the present work.
+Majority of currently available alternative computational
+approaches to the analysis of the UEG dynamic properties in-
+trinsically violate all the sum rules accounted for here, except
+
+6
+the f−sum rule. Electrons in real strongly coupled Coulomb
+liquids play decisive role in their fast-projectile stopping ca-
+pacity [31]. Thus, we hope that future direct measurements in
+dense plasmas would qualitatively confirm our predictions of
+both theoretical and practical importance.
+Preliminary results in this direction might be obtained
+within the DFT approach, see the recent developments pre-
+sented in [32–39] and [40].
+ACKNOWLEDGMENTS
+The authors acknowledge the support via the grants
+AP09260349 of the Ministry of Education and Science, Kaza-
+khstan and PID2021-127381NB-I00 of the Ministry of Sci-
+ence and Innovation, Spain.
+APPENDIX: SPECTRAL MOMENTS
+A.
+The moment µ4 (q).
+The explicit expression for this sum rule has been known
+since long [41]. It can be obtained, e.g., directly from the sys-
+tem Hamiltonian within the theory of linear response and us-
+ing the second quantization procedures [21]. The fourth mo-
+ment,
+µ4 (q) = ω4
+p
+(
+1 + 2q2
+3Γ β ⟨Ekin⟩+ q4
+12rs
++ U (q)
+)
+, (21)
+U (q) = 1
+3π
+Z ∞
+0
+S (p) −1 f (p, q) p2dp ,
+(22)
+contains the average interacting-system kinetic energy ⟨Ekin⟩
+reduced in the case of an ideal gas to the Fermi integral
+I3/2(η): ⟨Ekin⟩= 3θ3/2I3/2 (η) /2β, the one-particle contri-
+bution q4/12rs, and the correlation contribution U (q) deter-
+mined by the system static structure factor S (q) provided, e.g.,
+by the ab initio QMC simulations [17, 42]. The angular aver-
+aging in the momentum vector is reflected by the factor
+f (p, q) = 5
+6 −p2
+2q2 +
+
+p2 −q22
+4q3p
+ln
+
+q + p
+q −p
+ .
+(23)
+It follows from our expression for the loss function that if we
+neglect the energy dissipation, the dispersion of the plasma
+optical collective mode will be determined by the fourth mo-
+ment (21) which, in the long-wavelength limiting case repro-
+duces the ideal gas Vlasov dispersion form and in the warm-
+dense regime provides the rich picture of the plasma collective
+modes deduced in [17].
+B.
+The frequencies ω2
+3 (q) and ω2
+4 (q).
+We understand that the higher-order non-vanishing mo-
+ments and the frequencies ω3(q) and ω4(q) are determined by
+the virtually unknown three- and four-body static correlation
+functions. As ab initio QMC data for them are not yet avail-
+able, we determine them here by means of the Shannon infor-
+mation entropy maximization procedure [43–45]. Precisely,
+we employ the two-parameter Shannon entropy functional:
+Σ (ω3, ω4; q) = −
+∞
+Z
+−∞
+L (q, ω) ln L (q, ω) dω .
+(24)
+Since the loss function in the nine-moment approximation de-
+pends on the additional characteristic frequencies ω3(q) and
+ω4(q), we find the entropy critical points from the following
+system of equations,
+
+−
+∞
+Z
+−∞
+n ∂L(q,ω)
+∂ω3
+ln eL (q, ω)o
+dω = 0 ,
+−
+∞
+Z
+−∞
+n ∂L(q,ω)
+∂ω4
+ln eL (q, ω)o
+dω = 0 ,
+(25)
+using the Newton-Raphson method. In the gradient descent,
+as the starting points {ω30(q), ω40(q)} we chose the ratios of
+the corresponding frequency moments of an ideal Fermi gas
+distribution:
+ω2
+30 (q) = I5/2(η)
+I3/2(η)ω2
+20 (q; η) ,
+ω2
+40 (q) = I7/2(η)
+I5/2(η)ω2
+20 (q; η) ,
+where
+ω2
+20 (q; η) = I1/2(η)
+I3/2(η)ω2
+2 (q) ,
+Iℓ(η) =
+Z ∞
+0
+xℓdx
+1 + exp (x −η),
+ℓ= 1
+2, 3
+2, 5
+2, 7
+2.
+The Hessian of the entropy (24) was studied to warrant its
+maximization at the solution of the system (25).
+C.
+The Nevanlinna parameter function model.
+It was shown [11, 12] that in classical Coulomb and Yukawa
+dense plasmas within the five-moment version of the self-
+consistent moment approach the static approximation for the
+Nevanlinna function,
+Q2 (z; q) = Q2 (z; q) = ih2 (q) ,
+(26)
+with h2 (q; ω1, ω2) = ω2
+2 (q) /
+ √
+2ω1 (q)
+
+was sufficient to de-
+scribe dynamic properties of those statistical systems. The lat-
+ter value for the static Nevanlinna parameter h2 (q; ω1, ω2) >
+0 was obtained [11] from the observation that the zero-
+frequency Rayleigh mode was absent in those systems. It is
+curious enough that in the electron gas we deal with here, this
+mode is equally absent. Nevertheless, an accurate descrip-
+tion of complicated collective processes in a UEG is possible
+only beyond the static local-field approximation [24, 25], as it
+was demonstrated in detail in [17]. To transfer this method-
+ology to the stopping power calculation, we adopt here the
+
+7
+nine-moment Nevanlinna formula as well, and equalize the
+five-moment and nine-moment expressions for the dielectric
+function:
+E3 (z; q) + Q2 (z; q) E2 (z; q)
+D3 (z; q) + Q2 (z; q) D2 (z; q) = E5 (z; q) + Q4 (z; q) E4 (z; q)
+D5 (z; q) + Q4 (z; q) D4 (z; q).
+This leads to a direct linear-fractional expression for the five-
+moment NPF in terms of the nine-moment one. The coeffi-
+cients of this transformation are the orthogonal polynomials
+provided below. Then, by virtue of the same physically moti-
+vated consideration [11], we employ the static approximation
+for the nine-moment NPF:
+Q4 (z; q) = Q4 (0; q) = h4 (q) .
+(27)
+Thus we constructed the dynamic five-moment Nevanlinna
+function:
+Q2 (q, ω) = −
+Ω2
+3 (ω + ih4)
+ω (ω + ih4) −Ω2
+4
+= R1 + iR2 ,
+(28)
+h4 (q) =
+ω2
+3
+
+ω2
+4 −ω2
+3
+ 
+ω2
+2 −ω2
+1
+
+ω1
+q
+2
+
+ω2
+3 −ω2
+1
+ 
+ω2
+3 −ω2
+2
+3 .
+(29)
+Notice that the Cauchy-Bunyakovsky-Schwarz inequalities
+(18) guarantee the fulfillment of the required properties of the
+Nevanlinna and the inverse dielectric functions.
+For completeness, we provide here the explicit expressions
+for the orthogonal polynomials as well:
+D2 (z; q) = z2 −ω2
+1 ,
+D3 (z; q) = z
+
+z2 −ω2
+2
+
+,
+D4 (z; q) = z4 + a2 (q) z2 + a4 (q) ,
+D5 (z; q) = z
+
+z4 + c1 (q) z2 + c3 (q)
+
+;
+E2 (z; q) = µ0 (q) z ,
+E3 (z; q) = µ0 (q)
+h
+z2 −
+
+ω2
+2 −ω2
+1
+i
+,
+E4 (z; q) = µ0 (q)
+
+z3 + b3 (q) z
+
+,
+E5 (z; q) = µ0 (q)
+
+z4 + d2 (q) z2 + d0 (q)
+
+;
+where
+a2 = −ω2
+2
+ω2
+1 −ω2
+3
+ω2
+1 −ω2
+2
+,
+a4 = ω2
+1ω2
+2
+ω2
+2 −ω2
+3
+ω2
+1 −ω2
+2
+,
+b3 = −ω2
+3ω2
+2 −2ω2
+2ω2
+1 + ω4
+1
+ω2
+2 −ω2
+1
+;
+c1 = −ω2
+2ω2
+3 −ω2
+3ω2
+4
+ω2
+2 −ω2
+3
+,
+c3 = ω2
+2ω2
+3
+ω2
+3 −ω2
+4
+ω2
+2 −ω2
+3
+;
+d2 =
+ω2
+1
+
+ω2
+2 −ω2
+3
+
++ ω2
+3
+
+ω2
+4 −ω2
+2
+
+ω2
+2 −ω2
+3
+,
+d0 = ω2
+1ω2
+2 + ω2
+3
+ω2
+1
+
+ω2
+4 −ω2
+2
+
++ ω2
+2
+
+ω2
+3 −ω2
+4
+
+ω2
+2 −ω2
+3
+,
+and for other parameters of the NPF we employ:
+R1 =
+−ωΩ2
+3
+
+ω2 −Ω2
+4 + h2
+4
+
+
+ω2 −Ω2
+4
+2 + (ωh4)2 ,
+(30)
+R2 =
+Ω2
+3Ω2
+4h4
+
+ω2 −Ω2
+4
+2 + (h4ω)2 ,
+(31)
+Ω2
+3 =
+ω2
+2
+
+ω2
+3 −ω2
+2
+
+ω2
+2 −ω2
+1
+> 0,
+(32)
+Ω2
+4 =
+ω2
+3
+
+ω2
+4 −ω2
+3
+
+
+ω2
+3 −ω2
+2
+
+−
+ω2
+1
+
+ω2
+3 −ω2
+2
+
+
+ω2
+2 −ω2
+1
+
+> 0.
+(33)
+[1] T. Chuna, N. Barnfield, J. Vorberger, M. P. Friedlander, T. Ho-
+heisel,
+and T. Dornheim, “Estimates of the dynamic struc-
+ture factor for the finite temperature electron liquid via ana-
+lytic continuation of path integral monte carlo data,” (2025),
+arXiv:2503.20433 [cond-mat.str-el].
+[2] T. Dornheim, P. Tolias, F. Kalkavouras, Z. Moldabekov, and
+J. Vorberger, “Dynamic exchange-correlation effects in the
+strongly coupled electron liquid,”
+(2024), arXiv:2405.08480
+[cond-mat.str-el].
+[3] H. M. Bellenbaum, B. Bachmann, D. Kraus, T. Gawne,
+M. P. B¨ohme, T. D¨oppner, L. B. Fletcher, M. J. Mac-
+Donald,
+Z.
+A.
+Moldabekov,
+T.
+R.
+Preston,
+J.
+Vor-
+berger,
+and
+T.
+Dornheim,
+Applied
+Physics
+Letters
+126,
+044104
+(2025),
+https://pubs.aip.org/aip/apl/article-
+pdf/doi/10.1063/5.0248230/20365613/044104 1 5.0248230.pdf.
+[4] M. D. Barriga-Carrasco, Laser and Particle Beams 29, 81–86
+(2011).
+[5] M. D. Barriga-Carrasco, Phys. Rev. E 82, 046403 (2010).
+[6] A. J. Filinov A. V. and T. I. M., Phil. Trans. R. Soc.
+A.38120220324 (2023), 10.1098/rsta.2022.0324.
+[7] J. Ortner, Physica Scripta 2000, 69 (2000).
+[8] Y. Arkhipov, A. Ashikbayeva, A. Askaruly, A. Davletov,
+S. Syzganbaeva, A. Davletov, and I. M. Tkachenko, Contri-
+butions to Plasma Physics 55, 381 (2015).
+[9] Y. V. Arkhipov, A. B. Ashikbayeva, A. Askaruly, A. E. Davle-
+tov, and I. M. Tkachenko, Phys. Rev. E 90, 053102 (2014).
+[10] Y. V. Arkhipov, A. B. Ashikbayeva, A. Askaruly, A. E. Davle-
+tov, and I. M. Tkachenko, Phys. Rev. E 91, 019903 (2015).
+[11] Y. V. Arkhipov, A. Askaruly, A. E. Davletov, D. Y. Dubovt-
+sev, Z. Donk´o, P. Hartmann, I. Korolov, L. Conde, and I. M.
+Tkachenko, Phys. Rev. Lett. 119, 045001 (2017).
+[12] Y. V. Arkhipov, A. Ashikbayeva, A. Askaruly, A. E. Davle-
+tov, D. Y. Dubovtsev, K. S. Santybayev, S. A. Syzganbayeva,
+L. Conde,
+and I. M. Tkachenko, Phys. Rev. E 102, 053215
+
+8
+(2020).
+[13] S. A. Syzganbayeva, J. Ara, A. Askaruly, A. B. Ashikbayeva,
+I. M. Tkachenko, and Y. V. Arkhipov, Europhysics Letters 140,
+11001 (2022).
+[14] T. Dornheim, S. Groth,
+and M. Bonitz, Phys. Rep. 744, 1
+(2018).
+[15] J. Ara, L. Coloma, and I. M. Tkachenko, Physics of Plasmas
+28, 112704 (2021).
+[16] J. Ara, A. Filinov, and I. Tkachenko, Journal of Physics: Con-
+ference Series 2270, 012041 (2022).
+[17] A. V. Filinov, J. Ara, and I. M. Tkachenko, Phys. Rev. B 107,
+195143 (2023).
+[18] J. Lindhard, On the properties of a gas of charged particles
+(Matematisk-fysiske Meddelelser, 1954).
+[19] M. Krein and A. Nudel’man, The Markov moment problem
+and extremal problems, Trans. of Math. Monographs 50, Amer.
+Math. Soc. (Providence, R.I., 1977).
+[20] R. Nevanlinna, Asymptotische Entwicklungen beschr¨ankter
+Funktionen und das Stieltjessche Momentenproblem, STK
+(Helsinki, 1922).
+[21] I. Tkachenko, Y. Arkhipov, and A. Askaruly, The Method of
+Moments and its Applications in Plasma Physics (Lambert,
+Saarbr¨ucken, 2012).
+[22] J. Shohat and J. Tamarkin, The Problem of Moments, Amer.
+Math. Soc. (Providence, R.I., 1943).
+[23] N. Akhiezer, The Classical Moment Problem (Hafner Publish-
+ing Company, New York, 1965).
+[24] T. Dornheim, A. Cangi, K. Ramakrishna, M. B¨ohme, S. Tanaka,
+and J. Vorberger, Phys. Rev. Lett. 125, 235001 (2020).
+[25] T. Dornheim, Z. A. Moldabekov, and P. Tolias, Phys. Rev. B
+103, 165102 (2021).
+[26] G. J. Kalman, P. Hartmann, K. I. Golden, A. Filinov,
+and
+Z. Donk´o, Europhysics Letters 90, 55002 (2010).
+[27] T. Dornheim, J. Vorberger, S. Groth, N. Hoffmann, Z. A. Mold-
+abekov, and M. Bonitz, The Journal of Chemical Physics 151,
+194104 (2019).
+[28] S. Tanaka and S. Ichimaru, Journal of the Physical Society of
+Japan 55, 2278 (1986).
+[29] K. Singwi, M. Tosi, R. Land, and A. Sj¨olander, Phys. Rev. 176,
+589 (1968).
+[30] Z. A. Moldabekov, T. Dornheim, M. Bonitz,
+and T. Ra-
+mazanov, Phys. Rev. E 101, 053203 (2020).
+[31] T. W. Hentschel, A. Kononov, A. Olmstead, A. Cangi, A. D.
+Baczewski, and S. B. Hansen, Physics of Plasmas 30 (2023),
+10.1063/5.0143738.
+[32] L. Ward, B. Blaiszik, C.-W. Lee, T. Martin, I. Foster,
+and A. Schleife, npj Computational Materials 10 (2024),
+10.1038/s41524-024-01374-8.
+[33] A. J. White, O. Certik, Y. H. Ding, S. X. Hu, and L. A. Collins,
+Phys. Rev. B 98, 144302 (2018).
+[34] J. F. Ziegler, M. Ziegler, and J. Biersack, Nuclear Instruments
+and Methods in Physics Research Section B: Beam Interactions
+with Materials and Atoms 268, 1818 (2010), 19th International
+Conference on Ion Beam Analysis.
+[35] A. Schleife, Y. Kanai,
+and A. A. Correa, Phys. Rev. B 91,
+014306 (2015).
+[36] A. Kononov, T. W. Hentschel, S. B. Hansen,
+and A. D.
+Baczewski, npj Computational Materials 9, 205 (2023).
+[37] V. U. Nazarov, J. M. Pitarke, C. S. Kim, and Y. Takada, Phys.
+Rev. B 71, 121106 (2005).
+[38] A. Kononov, A. J. White, K. A. Nichols, S. X. Hu, and A. D.
+Baczewski, Physics of Plasmas 31, 043904 (2024).
+[39] A. Sarasola, R. Ritchie, E. Zaremba, and P. Echenique, in The-
+ory of the Interaction of Swift Ions with Matter. Part 2, Ad-
+vances in Quantum Chemistry, Vol. 46 (Academic Press, 2004)
+pp. 1–28.
+[40] P. M. Echenique and M. E. Uranga, “Density functional theory
+of stopping power,” in Interaction of Charged Particles with
+Solids and Surfaces, edited by A. Gras-Marti, H. M. Urbassek,
+N. R. Arista, and F. Flores (Springer US, Boston, MA, 1991)
+pp. 39–71.
+[41] R. D. Puff, Phys. Rev. 137, A406 (1965).
+[42] T. Dornheim, S. Groth, J. Vorberger, and M. Bonitz, Phys. Rev.
+Lett. 121, 255001 (2018).
+[43] C. E. Shannon, Bell System Technical Journal 27, 379 (1948).
+[44] A. Y. Khinchin, Uspekhi Mat. Nauk 8, 3 (1953).
+[45] D. Zubarev, Nonequilibrium Statistical Mechanics (Consultants
+Bureau, London, 1974).

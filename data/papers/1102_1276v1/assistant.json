@@ -1,0 +1,16 @@
+{
+  "paper_title": "Ion Beam Shepherd for Asteroid Deflection",
+  "one_line": "A new method for deflecting asteroids using an ion thruster and quasi-neutral plasma is proposed.",
+  "problem": "The problem addressed in this paper is the deflection of Earth-threatening asteroids, which could potentially cause catastrophic impacts.",
+  "method": "The method involves an ion thruster directing a stream of quasi-neutral plasma against the asteroid surface, resulting in a net transferred momentum. This method allows for deflecting subkilometer asteroids with a lighter spacecraft compared to a gravity tractor spacecraft.",
+  "key_results": "The proposed method could make low-cost asteroid deflection missions possible in the coming years.",
+  "limitations": "Limitations are not stated clearly in the paper.",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 50,
+  "kid_explanation": "This paper talks about a new way to move big space rocks (asteroids) that could hit Earth. They use a special kind of engine (ion thruster) and a stream of plasma (a mix of charged particles). This method might be cheaper than other ways we know of, but we don't have all the details yet.",
+  "status": "llm"
+}

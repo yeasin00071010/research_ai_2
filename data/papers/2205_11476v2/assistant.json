@@ -1,0 +1,16 @@
+{
+  "paper_title": "An analogical model for the stationary black holes by the flow field of space-time fluid around a 3-dimensional point sink",
+  "one_line": "This paper proposes a new model that compares gravitational phenomena to fluid mechanics, leading to insights about stationary black holes and equivalence of inertial and gravitational masses.",
+  "problem": "Understanding the properties of space-time and gravitational phenomena through an analogy between general relativity and fluid dynamics.",
+  "method": "Using the analogy method to obtain gravity fields from the flow field of a compressible, inviscid space-time fluid (STF) around static and rotating point sinks.",
+  "key_results": "The model defines event horizons and ergosphere of stationary black holes based on STF. Hydrodynamic forces are shown to be equivalent to gravitational forces in the gravitoelectromagnetic approximation of general relativity. Inertial and gravitational masses are found to be equivalent.",
+  "limitations": "Limitations are not stated clearly.",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 52,
+  "kid_explanation": "This research compares gravity to a fluid, like water. They call this special fluid space-time fluid (STF). In their model, black holes are similar to strong sinks in the STF. They found that the way things move around these sinks is the same as how things move near black holes in space. This helps us understand black holes better.",
+  "status": "llm"
+}

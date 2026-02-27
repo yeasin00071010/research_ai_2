@@ -1,0 +1,24 @@
+{
+  "rank": 5,
+  "score": 0.4247414171695709,
+  "paper_id": "2208_14016v1",
+  "title": "Gravity assist as a test of relativistic gravity",
+  "published": "2022-08-30T06:42:42Z",
+  "pdf_url": "https://arxiv.org/pdf/2208.14016v1",
+  "arxiv_id": "http://arxiv.org/abs/2208.14016v1",
+  "authors": [
+    "S. V. Bolokhov",
+    "K. A. Bronnikov",
+    "M. V. Skvortsova"
+  ],
+  "categories": [
+    "gr-qc",
+    "astro-ph.EP",
+    "physics.space-ph"
+  ],
+  "summary": "We consider the gravity assist maneuver, that is, a correction of spacecraft motion at its passing near a planet, as a tool for evaluating the Eddington post-Newtonian parameters $β$ and $γ$, characterizing vacuum spherically symmetric gravitation fields in metric theories of gravity. We estimate the effect of variation in $β$ and $γ$ on a particular trajectory of a probe launched from the Earth's orbit and passing closely near Venus, where relativistic corrections slightly change the impact parameter of probe scattering in Venus's gravitational field. It is shown, in particular, that a change of $10^{-4}$ in $β$ or $γ$ leads to a shift of about 50 km in the probe's aphelion position.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

@@ -1,0 +1,14 @@
+{
+  "paper_title": "Dark matter direct-detection experiments",
+  "one_line": "A review of experimental methods for detecting dark matter particles with recoil energies in the keV scale.",
+  "problem": "The problem is the lack of a clear understanding of the nature and composition of dark matter, which constitutes about 85% of the universe's matter but remains unobserved directly.",
+  "method": "Not stated",
+  "key_results": "Not stated",
+  "limitations": "Limitations are not stated clearly",
+  "missing_info": [
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 62,
+  "kid_explanation": "This study looks for dark matter particles that may collide with regular matter and cause a small amount of movement (recoil). Many instruments have been made to find these collisions. However, we still don't know what dark matter actually is, and the information needed to repeat this work or understand it fully is not all provided."
+}

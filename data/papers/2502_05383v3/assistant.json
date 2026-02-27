@@ -1,0 +1,15 @@
+{
+  "paper_title": "Is attention all you need to solve the correlated electron problem?",
+  "one_line": "The attention mechanism has transformed artificial intelligence research by its ability to learn relations between objects. In this work, we explore how a many-",
+  "problem": "INTRODUCTION Solving the many-electron Schr¨odinger equation for solids is an exceedingly difficult problem due to the expo- nential growth of the Hilbert space dimension. Various techniques based on the variational principle have long been developed to approximate the ground state of inter- acting electron systems using trial wavefunctions. The Hartree-Fock method based on independent electron ap",
+  "method": "Not clearly stated",
+  "key_results": "Results from these standard numerical methods will provide the benchmark for NN-VMC in the following sections. Throughout this work we study periodic solids. Nu- merical simulation of a periodic solid requires to divide the space into periodic supercells of finite size and re- quire periodic boundary conditions on the wavefunction. With periodic boundary conditions, the Coulomb inter- action needs to be carefully calculated to account for in- teractions of particles within the supercell with all",
+  "limitations": "Mentions limitations or future work",
+  "missing_info": [
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 77,
+  "kid_explanation": "The attention mechanism has transformed artificial intelligence research by its ability to learn relations between objects. In this work, we explore how a many-body wavefunction ansatz constructed from a large-parameter self-attention neural network can be used to solve the interacting electron problem in solids. By a systematic neural-network variational Monte Carlo study on a moiré quantum material, we demonstrate that the self-attention ansatz provides an accurate and efficient solution without human bias. Moreover, our numerical study finds that the required number of variational parameters scales roughly as $N^2$ with the number of electrons, which opens a path towards efficient large-scale simulations.",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

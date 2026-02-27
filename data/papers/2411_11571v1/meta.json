@@ -1,0 +1,23 @@
+{
+  "rank": 3,
+  "score": 0.4431062936782837,
+  "paper_id": "2411_11571v1",
+  "title": "Measuring Regolith Strength in Reduced Gravity Environments in the Laboratory",
+  "published": "2024-11-18T13:48:26Z",
+  "pdf_url": "https://arxiv.org/pdf/2411.11571v1",
+  "arxiv_id": "http://arxiv.org/abs/2411.11571v1",
+  "authors": [
+    "Christopher Duffey",
+    "Michael Lea",
+    "Julie Brisset"
+  ],
+  "categories": [
+    "astro-ph.EP",
+    "astro-ph.IM"
+  ],
+  "summary": "This paper presents the design and development of a Shear and Compression Cell (SCC) for measuring the mechanical properties of granular materials in low-gravity environments. This research is motivated by the increasing interest in planetary exploration missions that involve surface interactions, such as those to asteroids and moons. The SCC is designed to measure key mechanical properties, including Young's modulus, angle of internal friction, bulk cohesion, and tensile strength, under both reduced gravity and microgravity conditions. By utilizing a drop tower with interchangeable configurations, we can simulate the gravitational environments of celestial bodies like the Moon and Titan. The SCC, coupled with the drop tower, provides a valuable tool for understanding the behavior of regolith materials and their implications for future space exploration missions.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

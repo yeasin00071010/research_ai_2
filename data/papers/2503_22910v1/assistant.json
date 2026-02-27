@@ -1,0 +1,15 @@
+{
+  "paper_title": "Concept and Demonstration of a Low-cost Compact Electron Microscope Enabled by a Photothermionic Carbon Nanotube Cathode",
+  "one_line": "The scanning electron microscope (SEM) delivers high resolution, high depth of focus and an image quality as if microscopic objects are seen by the naked eye. T",
+  "problem": "The scanning electron microscope (SEM) delivers high resolution, high depth of focus and an image quality as if microscopic objects are seen by the naked eye. This makes it not only a powerful scientific instrument, but a tool inherently applicable to nearly all fields of study and curiosity involving the small scale. However, SEMs have remained complex, expensive, and beyond the reach of many. To",
+  "method": "METHODS Optically excited thermionic electron source based on CNT forest As mentioned in the main text, we have previously reported that heat remains localized at the illuminated spot on a CNT forest47,1–we have characterized this heat localization in detail using both simulations and thermographic and hyperspectral temperature mapping experiments52,84. As a result, the thermionic electron emission spot is defined by",
+  "key_results": "The scanning electron microscope (SEM) delivers high resolution, high depth of focus and an image quality as if microscopic objects are seen by the naked eye. This makes it not only a powerful scientific instrument, but a tool inherently applicable to nearly all fields of study and curiosity involving the small scale. However, SEMs have remained complex, expensive, and beyond the reach of many. To broaden access, we demonstrate an SEM using simple, low-cost, off-the-shelf components, and hobby-l",
+  "limitations": "Mentions limitations or future work",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing"
+  ],
+  "reliability_score": 74,
+  "kid_explanation": "The scanning electron microscope SEM delivers high resolution, high depth of focus and an image quality as if microscopic objects are seen by the naked eye. This makes it not only a powerful scientific instrument, but a tool inherently applicable to nearly all fields of study and curiosity involving the small scale. However, SEMs have remained complex, expensive, and beyond the reach of many. To broaden access, we demonstrate an SEM using simple, low-cost, off-the-shelf components, and hobby-level electromechanics; this has been enabled by a unique thermionic electron source based on a carbon nanotube array excited by low optical power. The instrument offers sub-micrometer resolution, a depth of focus of several hundred micrometers, and an image quality comparable to commercial SEMs; it also tolerates poor vacuum and moist specimens, making it broadly applicable. It has a flexible design that lends",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

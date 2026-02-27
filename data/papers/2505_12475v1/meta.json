@@ -1,0 +1,22 @@
+{
+  "rank": 11,
+  "score": 0.4175855815410614,
+  "paper_id": "2505_12475v1",
+  "title": "Multi-Dimensional Phase Space Manipulation for Attosecond Electron Bunch Compression",
+  "published": "2025-05-18T15:52:36Z",
+  "pdf_url": "https://arxiv.org/pdf/2505.12475v1",
+  "arxiv_id": "http://arxiv.org/abs/2505.12475v1",
+  "authors": [
+    "Yuxin Cheng",
+    "Chao Feng",
+    "Qiang Gu"
+  ],
+  "categories": [
+    "physics.acc-ph"
+  ],
+  "summary": "Attosecond electron beams are essential for investigating ultrafast structural and electronic dynamics in matter with atomic-scale resolution. We propose a novel method that enables robust attosecond-level electron bunch compression. This method employs THz-driven linear energy chirping and multidimensional phase-space manipulation, effectively compressing the electron bunch and suppressing its arrival timing jitter. Implemented in an MeV ultrafast electron diffraction beamline, this method compresses a 3~MeV, 0.1~pC electron beam from an initial duration of 50~fs to 810~as while retaining 6~fC of charge, with 850~as arrival-time jitter. This approach enables unprecedented timing resolution in ultrafast sciences and offers significant potential for other accelerator applications involving attosecond-scale electron beams.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

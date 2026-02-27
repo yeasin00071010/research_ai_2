@@ -1,0 +1,18 @@
+{
+  "paper_title": "Three dimensional black bounces in $f(R)$ gravity",
+  "one_line": "Research investigates the existence of black bounce solutions in three dimensions within the framework of $f(R)$ gravity.",
+  "problem": "Explores issues related to geodesic singularities in general relativity and searches for more general theories of gravity that can address these problems, focusing on black hole (BH) models.",
+  "method": "Not stated",
+  "key_results": "Identifies matter sources capable of supporting black bounce solutions, constructs a new class of solutions with vanishing curvature scalar, examines the viability conditions of $f(R)$ models, and studies associated energy conditions.",
+  "limitations": "Limitations are not stated clearly",
+  "missing_info": [
+    "Method section is unclear or missing",
+    "Baselines or comparisons are missing",
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 30,
+  "kid_explanation": "This paper looks at a new theory of gravity called $f(R)$ to find solutions for black holes that have problems in the current theory. They found some matter sources that can support these solutions and built new solutions with no curvature. They also checked if these solutions are viable and studied their energy conditions.",
+  "status": "llm"
+}

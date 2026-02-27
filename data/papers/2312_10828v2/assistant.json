@@ -1,0 +1,16 @@
+{
+  "paper_title": "Status of direct detection searches of heavy dark matter",
+  "one_line": "A review on the current status and challenges in experimental searches for WIMPs and other heavy non-WIMP dark matter candidates.",
+  "problem": "The nature and origins of dark matter, which accounts for 26% of the Universe's mass-energy density, remain unknown. One popular candidate is Weakly Interacting Massive Particles (WIMPs), but their exact properties are yet to be determined.",
+  "method": "Not stated",
+  "key_results": "The paper discusses the status and prospects of leading experimental searches for high-mass and low-mass WIMP scenarios, as well as other non-WIMP dark matter candidates.",
+  "limitations": "Limitations are not stated clearly",
+  "missing_info": [
+    "Baselines or comparisons are missing",
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 40,
+  "kid_explanation": "This paper talks about a mystery in physics called dark matter. One idea for what dark matter could be is tiny particles called WIMPs. Scientists are trying to find these particles in experiments, but they face challenges and uncertainties. The paper discusses the current progress in these searches."
+}

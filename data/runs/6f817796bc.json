@@ -1,0 +1,54 @@
+{
+  "run_id": "6f817796bc",
+  "topic": "ion thruster",
+  "query": "(ti:\"ion thruster\" OR abs:\"ion thruster\") AND (cat:physics.plasm-ph OR cat:physics.app-ph OR cat:physics.flu-dyn OR cat:physics.acc-ph OR cat:physics.space-ph OR cat:astro-ph.IM OR cat:eess.SP OR cat:eess.SY OR cat:cs.RO OR cat:cs.AI)",
+  "created_at": "2026-02-05 18:33:14",
+  "saved": [
+    {
+      "paper_id": "c9e25b5577",
+      "title": "Understanding In-Chamber Plasma Behavior Using a Dimensionally Scaled Gridded Ion Thruster in Three-Dimensional Kinetic Particle-in-Cell Simulations",
+      "pdf_url": "https://arxiv.org/pdf/2511.14036v1",
+      "published": "2025-11-18T01:40:56Z"
+    },
+    {
+      "paper_id": "6040e18fcd",
+      "title": "Experimental Characterization and Simulation-Based Analysis of the RIT-2.5 Radiofrequency Ion Thruster",
+      "pdf_url": "https://arxiv.org/pdf/2509.10738v1",
+      "published": "2025-09-12T22:55:48Z"
+    },
+    {
+      "paper_id": "4f9135a1a1",
+      "title": "Operational Feasibility Analysis of a Cryogenic Active Intake Device for Atmosphere-Breathing Electric Propulsion",
+      "pdf_url": "https://arxiv.org/pdf/2503.02021v1",
+      "published": "2025-03-03T19:54:03Z"
+    },
+    {
+      "paper_id": "6f73877802",
+      "title": "New Methods for Computer Tomography Based Ion Thruster Diagnostics and Simulation",
+      "pdf_url": "https://arxiv.org/pdf/2412.04214v1",
+      "published": "2024-12-05T14:47:40Z"
+    },
+    {
+      "paper_id": "2afdc9a4ec",
+      "title": "CT-imaging in Electrostatic Thruster Ion-Optics",
+      "pdf_url": "https://arxiv.org/pdf/2412.03426v1",
+      "published": "2024-12-04T16:15:54Z"
+    },
+    {
+      "paper_id": "6bbf99abe2",
+      "title": "Analysis and Particle-in-Cell Simulation of Gridded ICRH Plasma Thruster",
+      "pdf_url": "https://arxiv.org/pdf/2211.09364v1",
+      "published": "2022-11-17T06:33:51Z"
+    }
+  ],
+  "failed": [
+    {
+      "title": "Kinetic Simulation of Ion Thruster Plume Neutralization in a Vacuum Chamber",
+      "error": "HTTPSConnectionPool(host='arxiv.org', port=443): Read timed out."
+    },
+    {
+      "title": "Three-Dimensional Kinetic Simulation of an Ion Thruster Plume with Carbon Backsputtering in a Vacuum Chamber",
+      "error": "HTTPSConnectionPool(host='arxiv.org', port=443): Read timed out."
+    }
+  ]
+}

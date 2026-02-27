@@ -1,0 +1,19 @@
+{
+  "paper_title": "Réflexions sur la puissance motrice du Soleil",
+  "one_line": "This paper discusses the principles of harnessing solar energy for motion, focusing on radiative machines.",
+  "problem": "The problem addressed in this paper is the need to understand and optimize the conversion of sunlight into motion, a key challenge in developing sustainable energy technologies.",
+  "method": "Not stated",
+  "key_results": "Not stated",
+  "limitations": "Limitations are not stated clearly",
+  "missing_info": [
+    "Method section is unclear or missing",
+    "Data or experimental setup details are missing",
+    "Baselines or comparisons are missing",
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 23,
+  "kid_explanation": "This paper talks about using the Sun's heat to make things move. It explains that this is done through special machines called radiative machines. The paper tells us about some types of these machines and their common rules, but it doesn't tell us exactly how they work or give examples of experiments.",
+  "status": "llm"
+}

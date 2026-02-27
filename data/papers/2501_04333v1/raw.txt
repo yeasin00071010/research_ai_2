@@ -1,0 +1,790 @@
+arXiv:2501.04333v1  [astro-ph.IM]  8 Jan 2025
+J. Astrophys. Astr. (0000) 000: ####
+DOI
+Gravitational physics in the context of Indian astronomy: A vision docu-
+ment
+P. Ajith 1, K. G. Arun 2, Sukanta Bose 3, Sumanta Chakraborty 4, Shantanu Desai 5, A.
+Gopakumar 6, Sanved Kolekar 7, Rajesh Nayak 8, Archana Pai 9, Sudipta Sarkar 10, Jasjeet
+Singh Bagla 11,17, Patrick Das Gupta 12, Rahul Kashyap 13, Prashant Kocherlakota 14, 15, Prayush
+Kumar 1, Banibrata Mukhopadhyay 16
+1 International Centre for Theoretical Sciences, Tata Institute of Fundamental Research, Bangalore 560089, India.
+2Chennai Mathematical Institute, Siruseri, 603103, Tamilnadu, India.
+3Inter-University Centre for Astronomy and Astrophysics, Post Bag 4, Ganeshkhind, Pune 411 007, India
+4School of Physical Sciences, Indian Association for the Cultivation of Science, Kolkata 700032, India.
+5Department of Physics, IIT Hyderabad, Kandi, Telangana 502284, India.
+6Department of Astronomy and Astrophysics, Tata Institute of Fundamental Research, Mumbai 400005, India
+7Indian Institute of Astrophysics, Bangalore, India.
+8Indian Institute of Science Education And Research Kolkata, Mohanpur, Nadia - 741 246 West Bengal, India
+9Department of Physics, IIT Bombay, Powai, Mumbai 400076, India.
+10Indian Institute of Technology, Gandhinagar, Gujarat 382355.
+11Indian Institute of Science Education and Research (Mohali), Department of Physical Sciences, Sector 81,
+Sahibzada Ajit Singh Nagar, Punjab 140306, India
+12Department of Physics and Astrophysics, University of Delhi, Delhi 110007
+13Institute for Gravitation and the Cosmos and Physics Department, Penn State University, University Park PA
+16802, USA
+14Black Hole Initiative at Harvard University, 20 Garden St., Cambridge, MA 02138, USA
+15Center for Astrophysics, Harvard & Smithsonian, 60 Garden St., Cambridge, MA 02138, USA
+16Astronomy & Astrophysics Group, Department of Physics, Indian Institute of Science, Bangalore 560012
+17National Centre for Radio Astrophysics, Tata Institute of Fundamental Research, Ganeshkhind, Pune 411007,
+India
+Abstract.
+Contributions from the Indian gravity community have played a signiﬁcant role in shaping several
+branches of astronomy and astrophysics. This document reviews some of the most important contributions and
+presents a vision for gravity research in the context of astronomy & astrophysics in India. This is an expanded
+version of one of the chapters in the recently released Vision Document of the Astronomical Society of India.
+Keywords.
+gravitation— black holes—neutron stars.
+1. Introduction
+The ﬁeld of gravitational physics has undergone
+revolutionary changes over the past decade and that
+has led to three Nobel Prizes Nobel Press Release
+(2018, 2019, 2020) over the past ﬁve years.
+Grav-
+itational Physics is now widely recognized as a
+branch of observational astronomy that has signiﬁ-
+cantly inﬂuenced almost every branch of astronomy.
+The detection of gravitational waves (GWs) by
+the LIGO and Virgo observatories (Abbott et al.,
+2016a), evidence for nHz gravitational waves from
+Pulsar
+Timing
+Arrays
+(including
+Indian
+Pulsar
+Timing
+Array
+Consortium)
+(Agazie et al.,
+2023;
+Antoniadis et al., 2023),
+the high-resolution radio
+imaging of the shadow regions of supermassive black
+holes (SMBHs) by the Event Horizon Telescope
+(EHT;
+Event Horizon Telescope Collaboration et al.
+(2019a)), and probes of the supermassive BH at the
+center of our galaxy using precise tracking of stellar
+orbits (Ghez et al., 2008; Gillessen et al., 2009) are
+some of the path-breaking discoveries of the past
+decade.
+All of these observational frontiers are expected to
+improve their science capabilities in the next decade
+by increasing sensitivity and coverage, providing new
+powerful probes of fundamental physics, astrophysics
+and cosmology. These observational quests are closely
+connected to theoretical research in gravity and related
+ﬁelds, such as magneto-hydrodynamics, high-energy
+© Indian Academy of Sciences
+1
+
+#### Page 2 of 1
+J. Astrophys. Astr. (0000) 000: ####
+physics, nuclear physics, etc.
+Thus, future research
+in gravity requires synergy between large experimen-
+tal and computational facilities as well as individual-
+driven theoretical research.
+This document aims to
+present a vision for gravity research in the next two
+decades in the context of Indian astronomy.
+2. Global Status
+The ﬁrst detection of GWs by LIGO Abbott et al.
+(2016a) in 2015 opened up a new branch of astronomy.
+GW observations provided a new tool (Abbott et al.,
+2016b) to probe the genuinely strong-ﬁeld dynamics
+associated with mergers of black holes (BHs) and neu-
+tron stars (NSs), and hence enabled powerful tests of
+general relativity (GR) (Abbott et al., 2016b). They un-
+covered a new population of heavy BHs and provided a
+new means to characterize binary BH populations in the
+universe. Another ground-breaking discovery from this
+ﬁeld is the multi-messenger observation of a binary NS
+merger (Abbott et al., 2017a) GW170817 and an asso-
+ciated gamma-ray burst GRB170817A (Abbott et al.,
+2017b), followed by a kilonova Coulter et al. (2017),
+which was observed in almost every band of the electro-
+magnetic spectrum. This gave us key insights into the
+central engine of gamma-ray bursts and the structure of
+their relativistic jets. The ﬁrst measurement of the Hub-
+ble constant independent of the cosmic distance ladder,
+hints of the origin of heavy elements, a constraint on
+the dense nuclear equation of state and tests of modi-
+ﬁed gravity theories in the infrared are among the most
+prominent scientiﬁc outcomes of this discovery.
+LIGO and Virgo detectors continue to improve
+their sensitivities and recently the Japanese KAGRA
+detector has joined the global GW detector network.
+LIGO-India, a project to build a third LIGO detector
+in India (Iyer et al., 2011; Saleem et al., 2022), is in
+progress. There are planned upgrades of the ground-
+based detectors such as A# and Voyager (Abbott et al.,
+2018), and proposed third-generation detectors such
+as Cosmic Explorer (Reitze et al., 2019) and Einstein
+Telescope (Punturo et al., 2010) that will elevate GW
+detectors to a novel and precise astrophysical tool in
+the next 15 years.
+Complementing the ground-based detectors, the In-
+ternational Pulsar Timing Array (IPTA) consortium is
+expected to inaugurate the nano Hz (nHz) GW astron-
+omy era in the coming years as the current data sets are
+showing the ﬁrst evidence for nHz GWs (Agazie et al.,
+2023). The Indian Pulsar Timing Array (InPTA), a con-
+stituent of IPTA, employs the upgraded Giant Meter
+Wave Radio Telescope (uGMRT; Gupta et al. (2017)
+for contributing to various nHz GW astronomy-related
+eﬀorts. The IPTA consortium is expected to detect ﬁrst
+a stochastic nHz GW background from a population o
+merging supermassive BHs that weigh billions of so-
+lar masses and later from individual sources with high
+statistical signiﬁcance. Complementing the earth and
+galaxy-based GW observatories will be the Laser Inter-
+ferometer Space Antenna (LISA), a mHz GW detector
+in space that is expected to be launched by the middle of
+the next decade. Among other things, LISA would be
+sensitive to mergers of supermassive BHs with masses
+of millions of solar masses. There are interesting pro-
+posals to build deci-Hz GW detectors in space or on the
+moon that will bridge the gap between mHz LISA and
+ground-based detectors that operate in the audio fre-
+quencies (∼10 −103 Hz). Missions that will search
+for imprints of very low-frequency GWs in the polar-
+isation of the cosmic microwave background (CMB)
+are also being explored actively. In summary, the next
+decades is slated to witness the extension of GW astron-
+omy to multiple bands, apart from deeply probing the
+high-frequency window. These will have major impacts
+on our understanding of the cosmos in several ways.
+Similarly, observation of the supermassive compact
+object at the center of our galaxy has been a chal-
+lenge that has been carried over the past decades ﬁ-
+nally giving us conclusive evidence for its presence
+predominantly via infrared telescopes. High-resolution
+radio imaging of the central compact objects in our
+galaxy as well as M87 by Event Horizon Telescope
+Collaboration provided us with the ﬁrst horizon-scale
+image of the compact object and its accretion disc
+(Event Horizon Telescope Collaboration et al., 2019a,
+2022a).
+Though these supermassive compact ob-
+jects are consistent with being BHs (BHs) in GR
+(Event Horizon Telescope Collaboration et al., 2019b,
+2022b), more detailed observations should be re-
+quired to conﬁrm this with a high level of preci-
+sion (Psaltis et al., 2020; Kocherlakota et al., 2021;
+Event Horizon Telescope Collaboration et al.,
+2022b;
+Vagnozzi et al., 2023; Ayzenberg et al., 2023). Next-
+generation ground-based very long baseline interfer-
+ometry (VLBI) facilities such as the next-generation
+EHT (ngEHT; Doeleman et al. 2023) aim to improve
+UV coverage, ﬂux-sensitivity, dynamic range, num-
+ber of observing radio bands, and to introduce a new
+long-term monitoring mode. These upgrades will en-
+able capturing movies of the horizon-scale accretion
+phenomena and also of the base of the large-scale jet
+in M87 (Johnson et al., 2023).
+This would directly
+enable probing the physics of ﬂaring events that are
+thought to be caused by magnetic reconnection in the
+accretion ﬂow (Ripperda et al., 2022) as well as to test
+the Blandford & Znajek (1977) mechanism that is be-
+lieved to generate powerful relativistic outﬂows in ac-
+
+J. Astrophys. Astr. (0000)000: ####
+Page 3 of 1 ####
+tive galactic nuclei.
+Since the latter is an electro-
+magnetic version of the Penrose process (Lasota et al.,
+2014), it would provide direct evidence for spin en-
+ergy extraction from the ergoregions of astrophysical
+BHs. Observations of electromagnetic counterparts of
+nHz-GW emitting massive BH binary candidates like
+OJ 287 will also become possible. Furthermore, space-
+based VLBI extensions to ground arrays will provide
+access to extremely high-resolution images and movies
+of M87* and Sgr A*, and thus enable us to resolve
+the photon rings of supermassive BHs, which com-
+prise the higher-order images of the horizon-scale ac-
+cretion ﬂow, caused due to extreme gravitational lens-
+ing (Johnson et al., 2020). Measurement of the diame-
+ter and ellipticity of the ﬁrst-order image would provide
+a ≲10% measurement of the mass and spin of M87*
+and Sgr A*.
+Inferring the equation of state of NSs is among the
+most interesting topics in gravitational physics which
+has implications for astrophysics and nuclear physics.
+Traditional probes using radio (Lattimer & Prakash,
+2001) and X-rays (Steiner et al., 2013) have played a
+vital role in our current understanding of the topic. The
+discovery of heavy NSs from radio observations of bi-
+nary pulsars and the measurement of NS radius from x-
+ray observations have provided very useful constraints
+on the nuclear equation of state. GW observations also
+allow us to measure directly the elastic property of
+NSs (Agathos et al., 2015; Foucart, 2020), hence, pro-
+viding us with a new window into the same physical
+system. More recently, transients, such as kilonovae,
+associated with NS mergers have proven to be a handy
+tool to probe the dense state of NSs (Margalit, 2019).
+Such joint multimessenger inference of nuclear mat-
+ter requires precise modelling of gravitational waves,
+high-energy and electromagnetic transients from the
+same system around the same time when undergoing
+the merger process in the source’s rest frame. A syn-
+ergy between these methods is likely to play a crucial
+role in solving fundamental questions in this ﬁeld in the
+future.
+Theoretical
+development
+on
+the
+gravitational
+physics front, analytical and numerical, has a very cru-
+cial role to play in terms of achieving all the above-
+mentioned goals. The fact that the Physics Nobel Prize
+for 2020 was shared by R. Penrose, who made pioneer-
+ing contributions towards the understanding of BHs and
+their formation, underscores the role theoretical physics
+can play in major astrophysical discoveries. GW ob-
+servations need accurate theoretical models of the ex-
+pected signals, VLBI observations require models of
+shadows of compact objects, and models of stellar or-
+bits around the galactic center have been used to con-
+strain deviations from GR. There is a vast theoretical
+physics community, which is involved in the modeling
+of BH dynamics within GR and in modiﬁed theories of
+gravity. The results should be of immense importance
+in achieving the above-mentioned scientiﬁc objectives.
+3. Open Questions
+1. Discovering and understanding new GW sources
+and phenomena: Upcoming GW observations
+have the potential to discover spinning NSs,
+stochastic GW background, core-collapse su-
+pernovae, SMBH binaries, extreme mass ra-
+tio inspirals, gravitationally lensed GW signals,
+etc. Some of these can be observed as multi-
+messenger sources. These observations can also
+help us to understand the formation, evolution
+and demography of stellar-, intermediate-mass-
+and supermassive BH binaries, structure of ultra-
+relativistic jets, etc.
+2. Probing extreme gravity and extreme matter:
+This includes testing GR in the relativistic strong
+ﬁeld regime, identifying BH horizons and in-
+ferring the state of extremely dense matter and
+structure of NSs.
+3. Understanding the nature of dark matter and
+dark energy:
+Through CMB, Type Ia super-
+novae, galaxy surveys, gravitational lensing and
+GW observations, and complimenting them with
+theoretical studies including alternative theories
+of gravity.
+4. Discovering and constraining exotic physics:
+Existence of cosmic strings, domain walls, pri-
+mordial black holes, exotic compact objects and
+extra space-time dimensions through a variety of
+astronomical observations.
+4. Research and status of the ﬁeld in India
+Starting from the seminal work of N. R. Sen, B. Datt,
+V. V. Narlikar, P. C. Vaidya, A. K. Raychaudhuri and
+C. V. Vishveshwara, Indian scientiﬁc community has
+made substantial contributions to theoretical research
+in gravitation (Raychaudhuri, 1955; Kar & SenGupta,
+2007;
+Vaidya,
+1999a,b;
+Vishveshwara,
+1970b,a;
+Sen & Eddington, 1934; Narlikar, 1980).
+The work
+of Raychaudhuri opened up the development of BH
+physics, including singularity theorems.
+Dynamical
+BH solutions can be attributed to P.C. Vaidya, while
+the study involving the stability of BHs was pioneered
+by C.V. Vishveshwara. In astrophysics and cosmology
+
+#### Page 4 of 1
+J. Astrophys. Astr. (0000) 000: ####
+also, Indian science community had contributed sig-
+niﬁcantly, e.g., in the context of the magnetic Penrose
+process, quasars, and steady-state cosmology, among
+others (Wagh et al., 1985; Kembhavi & Narlikar, 1999;
+Hoyle et al., 1993).
+Indian scientists have made seminal contribu-
+tions to developing GW signal detection techniques
+(Sathyaprakash & Dhurandhar, 1991) and to construct-
+ing accurate theoretical models of expected signals
+from inspiralling compact binaries using high-order
+post-Newtonian calculations (Blanchet et al., 1995).
+This body of work has played a foundational role in
+enabling the recent detection of GWs and the begin-
+ning of the ﬁeld of GW astronomy. Early contributions
+to the study of gravitational lensing include the devel-
+opment of modeling tools, analysis of lensing by sin-
+gle and multiple lenses, and developing a theoretical
+framework to combine strong lensing and microlensing
+images.
+Subsequently, the Indian community also embarked
+upon the study of the quantum nature of gravity, and
+there have been works on formal developments of quan-
+tum ﬁeld theory, quantum cosmology, string theory, as
+well as on loop quantum gravity. Besides, there has
+been steady growth in the study of astrophysics, cos-
+mology and inﬂationary scenario.
+The last few decades observed developments in
+both theoretical and observational avenues and the In-
+dian science community expanded its horizons as well.
+This is when Indian scientists started joining and con-
+tributing signiﬁcantly to big projects, e.g., the LIGO
+Collaboration, the Planck Mission and International
+Pulsar Timing Array Consortium. There have also been
+developments in constructing indigenous Indian obser-
+vatories, e.g., the Astrosat.
+The detection of GWs
+by the LIGO detectors, CMB being mapped to un-
+precedented details by the Planck satellite and multi-
+wavelength of observations by Astrosat, etc., con-
+tributed to the development of a thriving new gravity
+community in India.
+Currently, the Indian science community is actively
+involved in theoretical research related to various as-
+pects of GW astronomy. In particular, there have been
+interesting work on tests of GR and the nature of BHs
+through GWs. Extracting observables from alternative
+gravity theories and implications for the quantum na-
+ture of BHs is another active area of research pursued
+by several Indian scientists. Indian scientists have also
+contributed to the construction of shadows by ultra-
+compact objects in GR and also in modiﬁed theories of
+gravity. Various mathematical properties of the photon
+sphere, necessary for the construction of BH shadow
+have also been explored. Application of alternative the-
+ories of gravity in the cosmological sector, in partic-
+ular, the explanation behind the late time acceleration
+is something Indian researchers are signiﬁcantly con-
+tributing. Indian contributions to the ﬁelds of early uni-
+verse cosmology, inﬂation and bounce, and quantum
+cosmology have been persistent over the years, includ-
+ing at current times. Confronting both early and late-
+time cosmology with the CMB and supernovae mea-
+surements is another active area of research.
+Presently, the Indian community has an active pres-
+ence in the international LIGO-Virgo-KAGRA Collab-
+oration. Notable contributions of Indian scientists in-
+clude the development of accurate theoretical models of
+expected signals from coalescing compact binaries, im-
+proved signal detection algorithms for poorly modeled
+transient GW signals, search methods for anisotropic
+stochastic GW backgrounds, tests of GR using GW ob-
+servations, developing theoretical models of NS equa-
+tion of state, constraints of the nuclear equation of state,
+search for continuous waves from spinning NSs in bi-
+naries, searches for gravitational lensing of GWs, mul-
+timessenger follow-ups for GW events, astrophysics of
+gamma-ray bursts, etc. Indian groups also have con-
+tributed to aspects of enhancing the science capabilities
+of the upcoming Laser Interferometer Space Antenna
+(LISA) and in a reformulation of the time-delay inter-
+ferometry.
+The ongoing LIGO-India project aims to build a
+third LIGO observatory on Indian soil.
+Apart from
+providing a signiﬁcant enhancement of the science ca-
+pabilities of the international GW detector network
+(such as the sky localization of GW events, extrac-
+tion of polarization, etc.), this challenging project will
+bring in expertise in several aspects of precision metrol-
+ogy and instrumentation to the Indian community. Its
+scientiﬁc impact extends far beyond GW astrophysics
+to fundamental physics, particle physics and nuclear
+physics. Further, the presence of LIGO-India in the
+next-generation ground-based GW network will play
+an important role for multi-messenger astronomy.
+The InPTA Consortium is pursuing eﬀorts to estab-
+lish persistent multi-messenger nano-Hz GW astron-
+omy using the uGMRT. The InPTA experiment has
+been operational with the upgraded GMRT since 2018,
+and has become part of IPTA since 2021. The InPTA
+collaboration has been monitoring about two dozen pul-
+sars for precision timing and dispersion measurement
+estimates. InPTA had its ﬁrst data release in 2022 con-
+sisting of pulse arrival times and dispersion measures
+of 14 millisecond pulsars (Tarafdar et al., 2022). The
+one part in 5 precision of dispersion measure in this
+data release is unprecedented in any constituent PTA
+experiment of IPTA so far and promises to signiﬁcantly
+enhance the signal-to-noise ratio of detected GW in the
+upcoming combination of IPTA Data release 3. The
+
+J. Astrophys. Astr. (0000)000: ####
+Page 5 of 1 ####
+low-frequency sensitivity of the uGMRT telescope pro-
+vides a unique niche in the search for nHz GWs. The
+InPTA data is being combined with data from other es-
+tablished PTAs for the ﬁrst detection of nHz GWs. The
+InPTA observation strategies and experience will also
+be relevant for the upcoming square kilometer array
+(SKA) era (Joshi et al., 2022).
+5. Key science questions and goals from an Indian
+perspective
+5.1 kHz GW observations using ground-based interfer-
+ometric detectors:
+Indian community’s continued active participation in
+the LIGO-Virgo-KAGRA collaboration will ensure its
+ability to contribute to the big discoveries awaited.
+LIGO-India detector will play a very important role in
+the localization of GW sources and thereby play a pi-
+oneering role in multimessenger astronomy. The pro-
+posed Indian high-energy space telescope Daksha will
+be an excellent addition to this frontier, complementing
+GW astronomy and enhancing the prospects of multi-
+messenger astronomy. These eﬀorts should naturally
+extend to the science of next-generation GW detectors
+such as Voyager, Einstein Telescope and Cosmic Ex-
+plorer.
+5.2 Nano-Hz GW observations using PTAs:
+The InPTA consortium will continue to establish ef-
+forts towards multi-messenger nHz GW astronomy dur-
+ing the SKA era. InPTA data is now being combined
+with data from other PTAs, which will help enhance
+the statistical signiﬁcance of the recent evidence of nHz
+GWs. An ongoing focus is on modeling the expected
+PTA timing residuals from SMBH binaries in relativis-
+tic eccentric orbits and developing approaches to ex-
+tract observational implications of SMBH binaries in
+high-frequency radio observations. These eﬀorts are in-
+ﬂuenced by the possibility that a unique blazar OJ 287
+may be hosting a SMBH binary that inspirals due to
+the emission of nHz GWs. To strengthen these eﬀorts,
+it will be important to develop close collaboration be-
+tween researchers working on AGNs, radio, and neu-
+trino astronomy and PTAs.
+5.3 Milli-Hz GW observations using space-based in-
+terferometric detectors:
+While continuing its active role in the kHz and nHz GW
+science, the Indian community should enhance its in-
+volvement in the mHz science with LISA, which will be
+taking data in the next decade. Though there is a small
+community that contributes to LISA science, this can
+easily be enhanced. LISA data analysis presents new
+challenges, and the expertise of the Indian GW com-
+munity can play an important role in this area. Further,
+early involvement of the Indian astrophysics commu-
+nity working on SMBHs, galaxy evolution, AGNs, etc,
+in LISA science is highly desirable.
+5.4 Deci-Hz GW observations using space or Lunar
+detectors:
+In the next decade, GW detectors will be observing
+in the very low frequency (nHz – mHz) and high-
+frequency (Hz – kHz) bands. The missing deci-Hz band
+that lies between LISA and ground-based detectors is of
+signiﬁcant astrophysical importance. Deci-Hz GW ob-
+servations can provide early warning of binary mergers
+observable by ground-based detectors as well as detect
+new sources such as intermediate-mass BHs and white
+dwarf mergers. The international GW community is
+actively looking at possible concepts (both space and
+moon-based) for deci-Hz detectors. There is an oppor-
+tunity for the Indian scientiﬁc community to make an
+early start and to be a leading player in this ﬁeld. This
+is also closely aligned with the interest of the Indian
+Space Program. A detailed study of the feasibility and
+the science case will be a good starting point.
+5.5 VLBI imaging of BH shadows:
+Another important area where India’s gravity com-
+munity needs to invest more is the strong-ﬁeld tests
+of gravity using present and next-generation EHT-like
+imaging instruments.
+Besides data analysis, EHT-
+related science crucially needs theoretical develop-
+ment, especially that of models that invoke BH mim-
+ickers and BHs in alternative theories. A healthy inter-
+face with the theoretical gravity community here should
+help the Indian community in leading this area of re-
+search internationally. Despite the challenges involved,
+it might be also worth for the Indian community to get
+involved in the millimeter/sub-millimeter radio astron-
+omy eﬀorts.
+5.6 Theoretical modelling of gravitational phenom-
+ena:
+Analytical and numerical modeling of gravitational
+phenomena is crucial for addressing the open issues
+in the ﬁeld. India has traditionally had a strong pres-
+ence in analytical gravity. Recently, Indian groups have
+also been involved in numerical simulations, thanks to a
+new pool of young researchers. Upcoming ground- and
+space-based GW detectors will require the expected
+GW signals to be modeled with very high accuracy.
+This requires a combination of analytical and numer-
+ical techniques in GR, including post-Newtonian meth-
+
+#### Page 6 of 1
+J. Astrophys. Astr. (0000) 000: ####
+ods, self-force calculations, BH perturbation theory and
+numerical relativity.
+Modeling of some of the more
+complex astrophysical sources such as NS mergers and
+core-collapse supernovae or SMBH binaries in gas-rich
+environments requires general relativistic magnetohy-
+drodynamics in conjunction with sophisticated radia-
+tion transfer, nuclear physics models, etc.
+Accurate
+modeling of shadows of BHs and ultracompact objects
+for the next-generation VLBI experiments also poses
+similar challenges and opportunities. A key compo-
+nent of the theoretical modeling for interpreting VLBI
+images and movies will also require developing exper-
+tise in general relativistic magnetohydrodynamics and
+general relativistic radiative transfer codes in the Indian
+community.
+5.7 Novel data analysis and modelling techniques:
+In the above-mentioned areas, development of novel
+algorithms for theoretical modelling and/or data anal-
+ysis is extremely important. As Artiﬁcial Intelligence
+and Machine Learning is going to revolutionize the
+the computing paradigm, it is important that the In-
+dian community is up-to-date about these novel tech-
+niques and takes part in pushing these frontiers fur-
+ther. A detailed discussion on this can be found in the
+Computational Astrophysics chapter of the Vision Doc-
+ument (Sharma et al., 2025).
+6.
+Recommendations and priorities
+1. LIGO-India is a golden opportunity for the In-
+dian physics and astronomy community to be a
+major player in a rapidly growing frontier. Ded-
+icated eﬀorts should be made towards the con-
+struction, commissioning and timely operation of
+LIGO-India to maximize its impact on the world-
+wide network of GW detectors. At the same time,
+there should be a special research funding pro-
+gram to create a sizeable user community in In-
+dia to extract science from the upcoming LIGO-
+India data and to enable the contribution of the
+wider Indian scientiﬁc community to the devel-
+opment of high-end technologies for LIGO-India
+upgrades and next-generation GW detectors.
+2. Adequate uGMRT observing time should be pro-
+vided to ensure continued critical InPTA con-
+tributions to the IPTA consortium. Further, up-
+grading of current facilities to fulﬁll PTA science
+potential during the era of the SKA should be
+encouraged. This can, for example, include an
+Asian VLBI eﬀort that employs uGMRT as an
+anchoring station.
+3. In the next decade, LISA will inaugurate mHz
+GW observations, oﬀering a new window for as-
+trophysics. Indian GW/astrophysics communities
+should step up their involvement in the LISA data
+analysis and astrophysics.
+4. Some of the proposed space-based detector con-
+cepts for deci-Hz GW astronomy are closely
+aligned with the interests of the Indian Space
+Program. Since these eﬀorts are in the nascent
+stages, there is an opportunity for the Indian
+community to be a major player in deci-Hz GW
+astronomy.
+5. High-performance/high-throughput computing is
+an essential part of modern astronomy. Compu-
+tational challenges involve the analysis of large
+volumes of data and the computation of com-
+plex theoretical models to interpret the observa-
+tions. Signiﬁcant computing resources will have
+to be generated within India for playing lead-
+ership roles in these activities.
+A transparent
+and user-friendly approach towards creating and
+sharing computing resources within the country
+is badly needed.
+6. Theoretical modeling of gravitational phenom-
+ena using analytical and numerical tools will
+play a central role in GW observations, VLBI
+imaging, etc.
+Indian community’s historical
+strength in theoretical gravity research should
+be sustained and nurtured.
+There should be
+a dedicated funding mechanism for organizing
+regular pedagogical schools for attracting and
+training students at diﬀerent levels (similar to
+the SERC schools in Theoretical High Energy
+Physics).
+These should be supplemented with
+workshops, symposia and networking meetings
+for researchers.
+7. An attractive and internationally competitive
+postdoctoral program is crucial for establishing
+a dynamic research community, and for arrest-
+ing the brain drain (similar to, e.g., NASA Ein-
+stein/Hubble fellowships).
+7. Outlook
+Gravitational physics has become a highly inter-
+disciplinary ﬁeld that connects with several ar-
+eas of physics such as high energy physics, nu-
+clear physics and cosmology, and to almost all
+branches of astronomy.
+This interplay means
+
+J. Astrophys. Astr. (0000)000: ####
+Page 7 of 1 ####
+that developments in these areas directly inﬂu-
+ence research in gravitational physics and the re-
+sults of this ﬁeld signiﬁcantly impact all these
+branches of physics. In addition, frontier astron-
+omy projects often develop state-of-the-art tech-
+nology that can be directly borrowed by the in-
+dustry. As this century marks the era of multi-
+messenger astronomy, most of the astronomy
+mega-projects address research problems in a
+broad spectrum of astrophysics and gravitational
+physics. Further, there are huge technology spin-
+oﬀs from these projects and large-scale training
+of highly skilled human resources which can be
+directly borrowed in the industry. Therefore, a
+close connection with society in terms of the ex-
+change of knowledge and skills is highly desir-
+able for the beneﬁt of society at large.
+The community must actively seek to estab-
+lish connections with students from undergrad-
+uate colleges and schools, through workshops
+and training programs. By engaging with these
+young, enthusiastic individuals early in their aca-
+demic careers, the community can foster a deeper
+interest in gravitational physics, provide mentor-
+ship and guidance, and create pathways for these
+students to pursue advanced studies and research
+in the ﬁeld. The broad appeal of the topics may
+also be utilized to generate funds, say from pri-
+vate donors, to support building the community,
+especially supporting young researchers in the
+early phase of their careers.
+One cannot stress enough the importance of di-
+versity and inclusion in science. Groups contain-
+ing researchers from diverse backgrounds (so-
+cial, gender, ethnicity, economic class, etc) have
+the potential to make scientiﬁc breakthroughs
+and in a country like ours, known for diversity,
+it is only natural to expect that these key aspects
+are part of every research group.
+References
+Abbott, B. P., et al. 2016a, Phys. Rev. Lett., 116,
+061102
+—. 2016b, Phys. Rev. Lett., 116, 221101, [Erratum:
+Phys.Rev.Lett. 121, 129902 (2018)]
+—. 2017a, Phys. Rev. Lett., 119, 161101
+—. 2017b, Astrophys. J. Lett., 848, L12
+—. 2018, Living Rev. Rel., 21, 3
+Agathos, M., Meidam, J., Del Pozzo, W., et al. 2015,
+Phys. Rev. D, 92, 023012
+Agazie, G., et al. 2023, Astrophys. J. Lett., 951, L8
+Antoniadis, J., et al. 2023, Astron. Astrophys., 678,
+A50
+Ayzenberg, D., Blackburn, L., Brito, R., et al. 2023,
+arXiv e-prints, arXiv:2312.02130
+Blanchet, L., Damour, T., Iyer, B. R., Will, C. M., &
+Wiseman, A. G. 1995, Phys. Rev. Lett., 74, 3515
+Blandford, R. D., & Znajek, R. L. 1977, MNRAS , 179,
+433
+Coulter, D. A., et al. 2017, Science, 358, 1556
+Doeleman, S. S., Barrett, J., Blackburn, L., et al. 2023,
+Galaxies, 11, 107
+Event Horizon Telescope Collaboration, et al. 2019a,
+Astrophys. J. Lett., 875, L1
+—. 2019b, Astrophys. J. Lett., 875, L6
+—. 2022a, Astrophys. J. Lett., 930, L12
+—. 2022b, Astrophys. J. Lett., 930, L17
+Foucart, F. 2020, Front. Astron. Space Sci., 7, 46
+Ghez, A. M., et al. 2008, Astrophys. J., 689, 1044
+Gillessen, S., Eisenhauer, F., Trippe, S., et al. 2009,
+Astrophys. J., 692, 1075
+Gupta, Y., et al. 2017, Current Science, 113, 707
+Hoyle, F., Burbidge, G., & Narlikar, J. V. 1993, Astro-
+phys. J. , 410, 437
+Iyer, B., Souradeep, T., Unnikrishnan, C., et al. 2011,
+LIGO Technical Document LIGO-M1100296-v2
+Johnson, M. D., Lupsasca, A., Strominger, A., et al.
+2020, Science Advances, 6, eaaz1310
+Johnson, M. D., Akiyama, K., Blackburn, L., et al.
+2023, Galaxies, 11, 61
+Joshi, B., et al. 2022, J. Astrophys. Astron., 43, 98
+Kar, S., & SenGupta, S. 2007, Pramana, 69, 49
+Kembhavi, A. K., & Narlikar, J. V. 1999, Quasars and
+active galactic nuclei : an introduction
+Kocherlakota, P., et al. 2021, Phys. Rev. D, 103,
+104047
+
+#### Page 8 of 1
+J. Astrophys. Astr. (0000) 000: ####
+Lasota, J. P., Gourgoulhon, E., Abramowicz, M.,
+Tchekhovskoy, A., & Narayan, R. 2014, Phys. Rev.
+D. , 89, 024041
+Lattimer, J. M., & Prakash, M. 2001, Astrophys. J.,
+550, 426
+Margalit, B. 2019, Annals Phys., 410, 167925
+Narlikar, V. V. 1980, in Einstein Centenary Sympo-
+sium, 3–17
+Nobel
+Press
+Release.
+2018,
+Grav-
+itational
+waves
+ﬁnally
+captured,
+https://www.nobelprize.org/prizes/physics/2017/press-release/
+—.
+2019,
+New
+perspectives
+on
+our
+place
+in
+the
+universe
+,
+https://www.nobelprize.org/prizes/physics/2019/press-release/
+—.
+2020,
+Black
+holes
+and
+the
+Milky
+Way’s
+darkest
+secret,
+https://www.nobelprize.org/prizes/physics/2020/press-release//
+Psaltis, D., et al. 2020, Phys. Rev. Lett., 125, 141104
+Punturo, M., et al. 2010, Class. Quant. Grav., 27,
+194002
+Raychaudhuri, A. 1955, Phys. Rev., 98, 1123
+Reitze, D., et al. 2019, Bull. Am. Astron. Soc., 51, 035
+Ripperda, B., Liska, M., Chatterjee, K., et al. 2022, As-
+trophys. J. Lett , 924, L32
+Saleem, M., et al. 2022, Class. Quant. Grav., 39,
+025004
+Sathyaprakash, B. S., & Dhurandhar, S. V. 1991, Phys.
+Rev. D, 44, 3819
+Sen, N. R., & Eddington, A. 1934, Monthly Notices of
+the Royal Astronomical Society, 94, 550
+Sharma, P., Vaidya, B., Wadadekar, Y., et al. 2025,
+Computational Astrophysics, Data Science & AI/ML
+in Astronomy: A Perspective from Indian Commu-
+nity, arXiv:2501.03876
+Steiner, A. W., Lattimer, J. M., & Brown, E. F. 2013,
+Astrophys. J. Lett., 765, L5
+Tarafdar, P., et al. 2022, Publ. Astron. Soc. Austral., 39,
+e053
+Vagnozzi, S., Roy, R., Tsai, Y.-D., et al. 2023, Class.
+Quantum Grav., 40, 165007
+Vaidya, P. C. 1999a, Gen. Rel. Grav., 31, 119
+—. 1999b, Gen. Rel. Grav., 31, 121
+Vishveshwara, C. V. 1970a, Nature, 227, 936
+—. 1970b, Phys. Rev. D, 1, 2870
+Wagh, S. M., Dhurandhar, S. V., & Dadhich, N. 1985,
+Astrophys. J. , 290, 12

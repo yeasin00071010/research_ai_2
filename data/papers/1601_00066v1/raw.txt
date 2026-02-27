@@ -1,0 +1,1210 @@
+arXiv:1601.00066v1  [astro-ph.EP]  1 Jan 2016
+Mon. Not. R. Astron. Soc. 000, 1–8 ()
+Printed 28 August 2018
+(MN LATEX style ﬁle v2.2)
+Quasi-satellite dynamics in formation ﬂight
+Seppo Mikkola1⋆& Claudiu-Lucian Prioroc1,2†
+1Department of Physics and Astronomy, University of Turku,
+Tuorla Observatory, V¨ais¨al¨antie 20, Piikki¨o , FI 21500, Finland
+2GMV, Calea Victoriei 145, Bucuresti 010072, Romania
+28 August 2018
+ABSTRACT
+The quasi-satellite (QS) phenomenon makes two celestial bodies to ﬂy near each other
+(Mikkola et al. 2006) and that eﬀect can be used also to make artiﬁcial satellites move
+in tandem. We consider formation ﬂight of two or three satellites in low eccentricity
+near Earth orbits. With the help of weak ion thrusters it is possible to accomplish
+tandem ﬂight. With ion thrusters it is also possible to mimic many kinds of mutual
+force laws between the satellites. We found that both a constant repulsive force or an
+attractive force that decreases with the distance are able to preserve the formation in
+which the eccentricities cause the actual relative motion and the weak thrusters keep
+the mean longitude diﬀerence small. Initial values are important for the formation
+ﬂight but very exact adjustment of orbital elements is not important. Simplicity is
+one of our goals in this study and this result is achieved at least in the way that, when
+constant force thrusters are used, the satellites only need to detect the directions of
+the other ones to ﬂy in tandem. A repulsive acceleration of the order of 10−6 times
+the Earth attraction, is enough to eﬀectively eliminate the disruptive eﬀects of all the
+perturbations at least for a timescale of years.
+Key words: celestial mechanics – planets and satellites
+1
+INTRODUCTION
+In an attempt to understand better the quasi-satellite phe-
+nomenon (Mikkola et al. 2006) we tested what would hap-
+pen if the force between two co-orbital bodies were diﬀerent
+from the normal Newtonian gravity. We found that many
+forces can produce similar relative motion of the bodies.
+Even repulsive forces result in tandem motion of the bodies.
+At that point it became clear that constant weak repulsive
+force could be used to keep artiﬁcial satellites ﬂying near
+each other. This paper studies that phenomenon mainly nu-
+merically but we also present some simple analytical consid-
+erations.
+In quasi satellite motion an asteroid moves around the
+Sun co-orbitally with a planet and remains near the planet
+such that in the rotating coordinate system it looks like mov-
+ing around the planet in a retrograde orbit. In that system
+the mutual force of the bodies is attractive. On the other
+hand it is well known that a spacecraft chasing a satellite in
+the same orbit must brake to catch it up. Thus, somewhat
+counter intuitively, tandem ﬂight of two satellites moving
+around a central body in its gravitational ﬁeld seems to be
+possible both with attractive or repulsive mutual acceler-
+⋆E-mail:seppo.mikkola@utu.ﬁ
+† E-mail:cprioroc.ext@gmv.com
+ation. In the case of two satellites the force between the
+satellites can been mimicked using ion thrusters. Both an
+attractive force ∝1/∆2 and repulsive constant force pro-
+duce similar eﬀects, which may look somewhat unexpected.
+Above ∆means the distance of the satellites which we as-
+sume to be quite small compared with the size of the orbit.
+We restrict our consideration to low eccentricity orbits. High
+eccentricity orbits are generally more complicated for forma-
+tion ﬂying (Roscoe et al. 2013).
+The simplest of all methods to make satellites to ﬂy in
+tandem is to put them into precisely same orbit to some
+distance from each other. An example of such a real system
+is NASA’s Grail mission in which two spacecrafts are ﬂying
+in tandem orbits around the Moon to measure its gravity
+ﬁeld in detail.
+This works perfectly as long as one can consider the
+gravitational ﬁeld to be rotationally symmetrical (like the
+Earth’s ﬁeld modeled without tesseral harmonics) in which
+case the distance between the satellites varies only due to
+eccentricity caused speed diﬀerences. The simplest way to
+achieve tandem ﬂight in that situation is possibly making
+ion thrusters to point towards, or away from, the other satel-
+lite(s) and this seems to work according to our simulations.
+One can keep the satellites to move in the same fashion
+as the natural quasi-satellites. Even near triangle conﬁgura-
+tion for three satellites is possible without any complicated
+
+2
+Mikkola and Prioroc
+control, just constant acceleration or an acceleration that
+depends on the distance of the satellites. No other informa-
+tion is necessary but the relative directions (and distances
+if the acceleration needs to depend on the distance). Long
+lasting thrusters are necessary, but such exist as shown e.g.
+by ESA’s SMART-1 mission from a near Earth orbit to the
+Moon.
+The very basic method to consider satellite relative
+motions near each other and/or rendezvous is naturally
+the Clohessy-Wiltshire equations (Clohessy and Wiltshire
+1960). To get satellites ﬂying in tandem has been consid-
+ered in numerous publications e.g. precise orbital elements
+adjustments have been discussed in e.g. (Alfriend et al.
+2001;
+Beichman et al.
+2004;
+Schaub and Alfriend
+2001;
+Gim and Alfried 2005).
+Kristiansen et al. (2010) considered the formation ﬂight
+using diﬀerential approximations of the pure Kepler motion,
+also Prioroc and Mikkola (2015) discuss the computation of
+relative motion using simple methods. Roscoe et al. (2013)
+discuss formation ﬂight in highly eccentric orbits using dif-
+ferential mean orbital elements as design variables and the
+Gim and Alfried (2005) state transition matrix for relative
+motion propagation. Use of a coordinate transformation was
+consider by Vallado and Alfano (2014).
+We ﬁrst consider the problem in terms of a simple ap-
+proximate analytical theory. The assumptions in that theory
+are based on simulation results since a complete analytical
+solution seems laborious. After the analytical considerations
+we present results from numerical simulation. The gravity
+ﬁeld that we used in the tests was the spherical function
+expansion, following Mikkola, Palmer and Hashida (2002),
+plus Luni-Solar terms, but we also studied the simple J2
+ﬁeld model. The ion thruster eﬀects we model using diﬀer-
+ent model potentials could be engineered with adjustable
+thrusts. However, the constant force model is the simplest
+one and it seems to work.
+Finally we remark that this is not an engineering paper,
+we just study the dynamics.
+2
+ANALYTICAL CONSIDERATIONS
+2.1
+Units and orbital elements
+We choose the units such that
+G = 1, R⊕= 1, m⊕= 1
+where G=the gravitational constant, R⊕=radius of the
+Earth (actually 6378.137 km) and m⊕= the mass of the
+Earth. The unit of time becomes such that the formal
+period of a satellite with semi-major-axis a = 1 would
+be = 2π. In this system one time unit in seconds is =
+806.811064922699 sec and the length of a day is = 107.088.
+Despite these choices we write in some formulae the radius
+of the Earth and its mass explicitly visible. In illustration,
+to make them easier to understand, we use also other units,
+e.g. kilometers.
+For orbital elements we use the standard
+notations
+a, e, i, ω , Ω, M,
+which are the semi-major axis, eccentricity, inclination, ar-
+gument of perihelion, longitude of the ascending node and
+the mean anomaly, respectively. For the position vector we
+use r and for velocity v. In the used units the velocity and
+momentum are the same i.e. v = p. The semi-major-axes
+of the satellites are only very slightly diﬀerent (and equal
+on the average) and therefore we can in most consideration
+take them to be practically same although the diﬀerence δa
+has an important role in some analytical considerations.
+We need also the diﬀerence of the mean longitudes λ =
+M + ω + Ω. We consider (almost) coplanar orbits which
+means that Ω1 = Ω2 to high precision and therefore the
+diﬀerence of λ’s is essentially the same as the diﬀerence of
+the angles M +ω. This quantity is one of the most important
+ones in our analytical consideration of the stability of the
+tandem ﬂight. We use for it the notation
+θ = λ2 −λ1 = M2 −M1 + ω2 −ω1,
+(1)
+where
+˙Mk = nk = 1/
+p
+(a3
+k/m⊕) are the mean motions. An
+other important quantity is the eccentricity vector
+e = v×(r×v)/m⊕−r/r,
+(2)
+and especially their diﬀerence
+e = e2 −e1,
+(3)
+which is a kind of relative eccentricity vector.
+2.2
+C-W/Hill theory
+Clohessy and Wiltshire (1960) presented a theory of satel-
+lite rendezvous (C-W hereafter). This theory used the vari-
+ational equations of the two-body problem
+˙x = w,
+˙w = −m⊕(x/r3 −3r · x r/r5),
+(4)
+where x is the variation of the position and w = ˙x is the
+variation of velocity. For a circular orbit in the rotating co-
+ordinate system, where r is constant, the equations become
+linear and easily solvable. Much earlier Hill had studied the
+Lunar orbit in a somewhat similar way (Hill 1878). The dif-
+ference in these treatments is that in the latter one there are
+additional nonlinear terms in the equations (4) of motion. As
+shown e.g. by Prioroc and Mikkola (2015) the C-W-solution
+and in fact a somewhat more general one can be obtained by
+diﬀerentiating the two-body equations with respect to the
+orbital elements. Let qk
+k =, 1, 2.., 6 be a set of elements
+e.g. q = (M0, i, Ω, ω, a, e), which are the mean anomaly M at
+epoch, inclination, ascending node, argument of pericentre,
+semi-major-axis and eccentricity, respectively. The solution
+for the variational equation takes the form
+x =
+X ∂r
+∂qk δqk and w =
+X ∂v
+∂qk δqk.
+(5)
+The constants δqk represent the element variations. A par-
+ticular solution of equation (4) is
+xa = 2r −3 t v,
+(6)
+which is related to the variation of the semi-major-axis. Be-
+cause the time t appears as a factor of v it is clear that
+without some regulating additional force the distance be-
+tween the bodies would increase continuously unless the
+semi-major-axis diﬀerence is precisely zero.
+Additional information about the stability of the Hill-
+type and distant retrograde orbits can also be found in
+Jackson (1913), Scheeres, (1998) and Mikkola et al. (2006).
+
+Quasi-satellite dynamics in formation ﬂight
+3
+2.3
+Secular dynamics
+2.3.1
+Assumptions based on numerical results
+Here we present some numerically obtained facts that can
+be used as assumptions in our analytical considerations. The
+force model we used consisted Earth potential model with
+the J2 terms and a weak ion thruster acceleration that was
+either a repulsive constant acceleration or, for comparison,
+an attraction that had the 1/∆2 distance dependence. Also
+other models were brieﬂy consider (see below).
+The following was found to be true in our simulations:
+-The orbital elements vary periodically but their mean
+values remain the same and the J2 (and higher order) eﬀects
+have minor inﬂuence in the relative motion of the satellites
+(see also Prioroc and Mikkola (2015)).
+-Inclinations i and longitudes of ascending node Ωremain
+very close to each other if they are so initially. This is due to
+similar precession rates. Thus the satellites remain almost
+co-planar. Also the ω’s precess at the same rate.
+-The diﬀerence of the eccentricity vectors e remains al-
+most constant in length. This is important in the theory
+and in accordance with the results obtained in Mikkola et al.
+(2006). See Fig.6 in this paper.
+-When the initial semi-major-axes are nearly the same
+they remain so as long as the satellites ﬂy in tandem. Due to
+the thruster eﬀect the values ﬂuctuate such that the mean
+angular speeds remain the same. Thus in an approximate
+theory we can take the (mean) semi-major-axes to be the
+same, only their diﬀerence varies periodically.
+Those observations can be used as assumptions in the
+next section where the analytical treatment is discussed.
+2.3.2
+Analytical approximations
+Consider ﬁrst a simple case in which we assume the motions
+to be pure two-body motions and of low eccentricity. Further
+we assume the motions to be co-planar.
+As a ﬁrst simple example we consider the case in which
+one of the orbits is circular and the other one has a small ec-
+centricity. In the rotating coordinate system in which the cir-
+cular orbit satellites coordinates are simply = a(0, 1) when
+the distance is consider to be the y-coordinate, the eccentric
+orbit has approximately the coordinates 1
+a(2e sin(M) + θ, 1 −e cos(M)),
+when eccentricity and θ are consider to be quantities of the
+same order of magnitude (we call this order O(ε)) and so
+small that the linearized approximation is valid.
+The diﬀerences of the coordinates of the satellites are
+thus
+(∆x, ∆y) = a(2e sin(M) + θ, −e cos(M)) + ⃗O(ε2),
+(7)
+from which we see that the relative motion is mainly caused
+by the eccentricity as long as the mean longitude diﬀerence
+θ remains small. The eﬀect of θ is illustrated in Fig.1. From
+the above coordinate diﬀerences we have for the distance
+between the satellites the form
+1 The corresponding formulae in Mikkola et al. (2006) are in er-
+ror but not used.
+-50
+ 0
+ 50
+ 100
+ 150
+-300
+-200
+-100
+ 0
+ 100
+ 200
+ 300
+∆Y 
+∆X 
+Figure 1. The relative motion of the satellites for the cases when
+θ = ±2e, θ = ±e and θ = 0 in the coordinate system that rotates
+with one of the satellites(=the central dot=satellite 1). Here the
+eccentricity of satellite 2 is e = 0.01, while the satellite 1 has ec-
+centricity 0. The distances were converted to kilometers assuming
+that a = 7000 km.
+∆2 = a2((θ + 2e sin(M))2 + e2 cos2(M)) + O(ε2).
+(8)
+The generalization of this to the case of two eccentric orbits
+is quite simple (see below).
+For stable tandem ﬂights it is clearly necessary that the
+mean longitude diﬀerence θ indeed remains small. This is
+what we study now.
+If both satellites are supposed to use the ion thrusters
+with equal accelerations, it is possible to model the system
+mathematically in terms of a Hamiltonian
+H = K1 + K2 −R1 −R2 −R12,
+(9)
+where
+Kν = p2
+ν/2 −m⊕
+rν ,
+(10)
+and Rk’s are the perturbing force functions with high order
+spherical harmonics, including tesseral ones and the rotation
+of the Earth, were included. The force function for both
+satellites was
+R =
+Nx
+X
+n=1
+n
+X
+m=0
+P m
+n (cos(θ))
+rn+1
+(Cm
+n cos(mψ)+Sm
+n sin(mψ))+Rls.(11)
+Here ψ = φ−nEt−η0, φ is the longitude, read eastwards, in
+the Earth ﬁxed coordinates, t is time, nE is Earths rotational
+frequency, η0 initial phase, while Nx deﬁnes the order up to
+which terms are taken into account (we used Nx = 36, like
+Mikkola, Palmer and Hashida (2002)). The numerical coef-
+ﬁcients Cn and Sn deﬁne the gravitational potential. P m
+n ’s
+are the associated Legendre polynomials. The term Rls nat-
+urally signiﬁes the eﬀect due to the Sun and Moon (ls =
+Luni-Solar).
+If we include only the leading term, the J2 term, then
+Rν = m⊕
+rν (J2R2
+⊕
+2r2ν
+(1 −3(zν
+rν )2),
+(12)
+are the J2 terms (J2 = 0.0010826299890519 in this nota-
+tion). The ‘perturbing’ thruster acceleration is in the term
+R12 = R12(∆) (which thus depends only on ∆), where
+∆= |r2 −r1|.
+(13)
+The secular (averaged over one period) form of the Kν
+Hamiltonians in the J2 approximation are
+
+4
+Mikkola and Prioroc
+⟨Kν −Rν⟩= −m⊕
+2aν −
+J2R2
+⊕m⊕
+ 2 −3 sin2(iν)
+4a3ν (1 −e2ν)3/2 .
+(14)
+The perturbing function R12 tells how the thrusters are used.
+For example if constant acceleration is used, then
+R12(∆) = ǫ∆,
+(15)
+where the constant ǫ is the satellites acceleration due to the
+ion thruster. We assume this to be constant (unless other-
+wise indicated).
+Following Mikkola et al. (2006) for co-planar orbits one
+can derive the approximation
+∆2 ≈a2(ee2 cos(w)2 + (θ + 2ee sin(w))2)
+(16)
+where
+ee = |e2 −e1|,
+w = M + constant.
+(17)
+Thus this more general approximation diﬀers from the sim-
+ple equation (8) only in the way that the eccentricity is re-
+placed by the ‘relative eccentricity’ ee and the angle w diﬀers
+from M by a constant (of two-body motion).
+2.4
+Equations of motion
+The secular perturbing function for the two-satellite motion
+is
+R =
+2
+X
+ν=1
+J2m⊕R2
+⊕
+ 2 −3 sin2(iν)
+4a3ν (1 −e2ν)3/2
++ ǫ < ∆> .
+(18)
+The usual Lagrange equations for the orbital elements
+a, e, i, ̟, Ωand mean anomaly M can be written in the
+form
+˙a
+=
+2
+na
+∂R
+∂M
+,
+˙e
+=
+−
+√
+1 −e2
+na2e
+∂R
+∂ω + 1 −e2
+na2e
+∂R
+∂M
+˙i
+=
+−1
+na2√
+1 −e2 sin(i)
+∂R
+∂Ω+
+cos(i)
+na2√
+1 −e2 sin(i)
+∂R
+∂ω
+˙Ω
+=
+1
+na2√
+1 −e2 sin(i)
+∂R
+∂i
+˙ω
+=
+√
+1 −e2
+na2e
+∂R
+∂e −
+cos(i)
+na2√
+1 −e2 sin(i)
+∂R
+∂i
+˙M
+=
+n −2
+na
+∂R
+∂a −1 −e2
+na2e
+∂R
+∂e
+(19)
+(20)
+Since the semi-major-axes a1 and a2 are equal on the aver-
+age, we write a for this average, and n = 1/(a
+p
+a/m⊕) for
+the corresponding mean motion.
+The derivative of θ reads
+˙θ = ˙λ2 −˙λ1 = ˙M2 + ˙ω2 −˙M1 −˙ω1.
+(21)
+Due to the smallness (O(J2)) and similarity ( ˙ω2 ≈˙ω1) of
+the perturbations the main term in the equation for ˙θ can
+be taken as
+˙θ ≈n2 −n1 ≈−3
+2nα
+(22)
+where α = (a2−a1)/a and because of the expression (above)
+for ˙a and the fact that M is present only in θ = M2 −M1 +
+ω2 −ω1, we have
+¨θ ≈−3
+a2 ( ∂R
+∂M2 −∂R
+∂M1 ) = −6
+a2
+∂R
+∂θ ,
+(23)
+in which the last equality follows from the fact that
+∂R
+∂M1 =
+−∂R
+∂M2 = ∂R
+∂θ . Note that the inclusion of the
+∂R
+∂M1 -term is due
+to our assumption that both satellites have a thruster. At
+this point one sees that the J2 term has no eﬀect in the mo-
+tion of θ. However it has a small indirect eﬀect because the
+orbits are not Keplerian and the secular theory is not accu-
+rate enough. These facts are illustrated in Fig. 2 in which
+one can see the eﬀect of J2 as compared with the pure two-
+body motion. In these experiments the thrusters perturbed
+the satellite motions in the same way.
+In addition we really have the term ¨ω2 −¨ω1, but here
+the terms nearly cancel each other and they are very small
+=O(J2
+2 ), so that the equation (23) is a good approximation.
+The secular perturbation due to the thruster eﬀect can
+now be obtained by averaging ∆over the angle w as
+⟨R12⟩= 1
+2π
+Z 2π
+0
+R12(∆(w)) dw
+(24)
+As said above, for constant mutual force R12 = ǫ∆. Due to
+the structure of the expression for ∆2 it is clear that ⟨R⟩is
+an even function of θ, i.e.
+⟨R12⟩= R(0)
+12 + R(2)
+12 θ2/2 + ..,
+(25)
+Averaging over the angle w in Eq.(16) and expanding in
+powers of θ one gets the secular approximation
+⟨R12⟩
+≈
+ǫa(1.542ee + 0.1426θ2/ee + O(θ4)),
+(26)
+These equations are naturally valid only to second order in
+θ since that is the case for Eq.(16). For the equation of θ-
+motion we have
+¨θ = −6
+a2
+∂R12
+∂θ
+≈−1.711ǫ
+aee
+θ,
+(27)
+which shows that the θ-motion is harmonic oscillation in this
+approximation. In Fig. 4 the periods are compared for the
+diﬀerent models ( using Eq.(11), the J2 only model and pure
+two-body motion) and the results are quite close to each
+other, with only a few percent diﬀerences. Thus one may
+conclude that the R12 = ǫ∆perturbation mainly determines
+the motion of the mean longitude diﬀerence θ.
+In general it is interesting to consider the eﬀect of dif-
+ferent kinds of mutual interactions. For a general power n
+of the distance one may write the average of R = ǫn∆n as
+⟨R⟩= ǫn 1
+2π
+Z 2π
+0
+∆n(w) dw.
+(28)
+The sign of the second derivative of ⟨R⟩, with respect
+to θ, tells if the mean longitude diﬀerence θ can stay small.
+In fact is turned out, somewhat unexpectedly, that the sec-
+ond derivative is a positive number for all nonzero powers n,
+positive or negative. This result is illustrated in Fig.7. Thus
+the tandem ﬂight seems possible with any mutual accelera-
+tion of the satellites if the force is derivable from a potential
+of the form ǫn∆n for (n ̸= 0) where ǫn > 0. In passing we
+mention that the perturbing function can in general be any-
+thing of the form R = P+∞
+n=−∞cn∆n, which may be a ﬁnite,
+or at least convergent, expression still giving positive second
+derivative [R(2)
+12 in (25)] at θ = 0. This happens at least if
+the coeﬃcients cn are non negative.
+
+Quasi-satellite dynamics in formation ﬂight
+5
+-1.5
+-1
+-0.5
+ 0
+ 0.5
+ 1
+ 1.5
+ 2
+ 95000
+ 95500
+ 96000
+ 96500
+ 97000
+ 97500
+ 98000
+ 98500
+ 99000
+ 99500
+ 100000
+θ   (theta in degrees) 
+Time 
+Figure 2. Oscillation of the angle θ in two models: with the
+entire Earth potential and with J2-term only. After about 2.5
+years (which corresponds near the middle of this ﬁgure, in which
+the total time-span is about 1.5 months) the oscillations are still
+almost the same within plotting precision. Here i = 30o, δa0 =
+1km.
+3
+NUMERICAL EXPERIMENTS
+In this section we ﬁrst discuss the results with two-satellite
+experiments and later this is extended to three satellites
+moving essentially in a (ﬂattened) triangle conﬁguration.
+Our numerical experiments conﬁrm clearly the main
+point of the theory part: the mean longitude diﬀerence θ
+ﬂuctuates around zero and remains small. The amplitude
+depends on the diﬀerence in the initial values of the semi-
+major-axis, but the eﬀect of the thruster makes this diﬀer-
+ence ﬂuctuate around zero according to the equation (27)
+and so the mean values are same. Due to the fact that the
+two orbits are very similar, all the perturbations in them are
+similar and do not aﬀect noticeably the relative motion of
+the satellites.
+The initial values in the numerical experiments were
+produced using two-body formulae. We set initially the in-
+clinations i = 10◦, 30◦, 50◦, 70◦, 90◦and longitudes of as-
+cending nodes Ωto same value for the satellites. For the
+semi-major-axes we used typically one kilometer diﬀerence
+in the initial axis value. The initial eccentricities were set to
+the values of e = 0.01. The diﬀerences in the initial po-
+sitions of the satellites were obtained by adding 180◦to
+the value of ω and subtracting that amount from the mean
+anomaly M. For the experiments with three satellites we
+used (k −1) ∗120◦(k = 1, 2, 3) ω diﬀerences and removed
+an equal amount from M. These operations made the mean
+longitudes equal in the beginning.
+3.1
+Two satellites
+The approximate analytical theory suggest that to study
+the relative motion of the satellites and the correctness of
+the theory, it is enough to select some small eccentricity
+and a small thruster power. Scaling for other values is easy
+using the theory. In this section we present some results of
+numerical experiments and display them graphically.
+We used for eccentricity the value e = .01 and initial
+semi-major-axis diﬀerence of 1km. The size of the radial
+oscillation is about 2ea as one derives from the two-body
+motion and the along-orbit motion is twice this in the coor-
+dinate system in which one of the satellites is in the origin
+and the coordinate system rotates with that satellite.
+-2
+-1.5
+-1
+-0.5
+ 0
+ 0.5
+ 1
+ 1.5
+ 2
+ 0
+ 2000
+ 4000
+ 6000
+ 8000
+ 10000
+θ   (theta in degrees) 
+Time 
+Figure 3. Oscillation of the angle θ in two models: with the
+entire Earth potential and with pure two-body model. Here the
+time-span is about three months and the inclination and semi-
+major-axis diﬀerence are correspondingly i = 30o, δa0 = 1km.
+-2
+-1.5
+-1
+-0.5
+ 0
+ 0.5
+ 1
+ 1.5
+ 2
+ 0
+ 200
+ 400
+ 600
+ 800
+ 1000
+ 1200
+ 1400
+θ degrees 
+Time 
+True
+2B
+anal
+Figure 4. In the diﬀerent approximations the θ periods are some-
+what diﬀerent, but no more than one could expect. The ’True’
+curve is from our most accurate modelling (all perturbations in-
+cluded), the ’2B’ means two-body motion model without any of
+the Earth harmonics and ’anal’ points to the result computed us-
+ing the above equation (27). The diﬀerences in the period length
+are only a few percent.
+In Fig.(2) we compare the oscillations of the θ angle in a
+system with all the Earth potential term [Eq.(11)] with the
+model that includes only the J2-term. The time span shown
+in the ﬁgure corresponds approximately to 1.5 months in the
+end of a total interval of nearly 2.6 years. We see that the
+θ motion is still very similar in both models after this long
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Y km, J36, J0, two thrusters
+∆X km
+i=30 ;  δa=1 km
+red=J36, blue=J0
+Figure 5. Comparison of relative orbits at extreme θ-values for
+the case of full perturbations (red) and in the two-body model.
+Here i = 30o, δa0 = 1km.
+
+6
+Mikkola and Prioroc
+ 0.006
+ 0.008
+ 0.01
+ 0.012
+ 0.014
+ 0.016
+ 0.018
+ 0.02
+ 0.022
+ 0
+ 10000
+ 20000
+ 30000
+ 40000
+ 50000
+ 60000
+ 70000
+ 80000
+ 90000
+ 100000
+e_1, e_2,  |e_1-e_2| 
+Time 
+Figure 6. Evolution of individual eccentricities and the relative
+eccentricity. While the individual eccentricities ek ﬂuctuate con-
+siderably, the relative one ee = |e1 −e2| remains almost constant.
+In this example the initial semi-major axis diﬀerence was one
+kilometer, ek = .01 and ω-diﬀerence was set to be = 180o.
+ 1e-05
+ 0.0001
+ 0.001
+ 0.01
+ 0.1
+ 1
+ 10
+-3
+-2
+-1
+ 0
+ 1
+ 2
+ 3
+d2R/ θ2 
+n
+Figure 7. Second derivative of e2−n⟨∆n⟩with respect to θ (at
+θ = 0) as function of the power n. One sees that it is positive
+for all non-zero powers n, thus predicting possibility for stable
+motion near each other.
+integration. Thus the eﬀect of the potential terms higher
+than J2 seems minor at least in the θ angle.
+Figure (3) we compare the θ motion in the full Earth
+potential and pure two-body motion for about three moths.
+There is clear diﬀerence in amplitude and also a phase diﬀer-
+ence. Due to the similarity of the motions one may conclude
+that these diﬀerences are mainly due to the J2 term that
+makes the energy values of the satellites diﬀerent and the
+initial derivative values, as computed using the two-body
+formulae, somewhat erroneous. In any case the diﬀerences
+are not very large and thus the two-body motion based es-
+timates remain qualitatively correct.
+The Fig.(4) compares θ behavior for a shorter time in
+the two models as above with the analytical results following
+from the Eq.(27). One can see that the analytical approx-
+imation predicts the period with a few percent accuracy.
+One concludes that the analytical estimates, although based
+only on the Keplerian motion formulae, are useful approxi-
+mations.
+The diﬀerence in the relative motion curves in the
+full perturbation and the two-body model are compared in
+Fig.(5). Again the diﬀerences remain acceptably small.
+In the theory the relative eccentricity ee = |e1 −e2| is
+an important quantity. In Fig.(6) we demonstrate that this
+quantity is almost constant all the time although the indi-
+vidual eccentricities in the satellite orbits vary considerably.
+-6
+-4
+-2
+ 0
+ 2
+ 4
+ 6
+-15
+-10
+-5
+ 0
+ 5
+ 10
+ 15
+Y km
+X km
+Earth
+Orbital motion
+Figure 8. Three satellites keep an almost triangle conﬁguration
+from the start to the end of this simulation after about 2.6 years.
+In this system the motion perpendicular to the mean orbital plane
+is only ⩽1% of the size of the system. The colors show the identity
+of the satellites and size of dots go from small to bigger according
+to time.
+This result is the same what was observed long ago in quasi-
+satellite orbits (Mikkola et al. 2006). This numerical result
+is quite complicated to prove analytically and we ignore such
+considerations.
+We computed the second derivative of ⟨∆n⟩with respect
+to θ for diﬀerent powers n. The result is that this quantity
+is positive for any value of n, positive or negative. Thus
+one may conclude that any mutual force between the satel-
+lites that are derivable from a power-potential could result
+into stable quasi-satellite like motion. In fact there are many
+other such forces since at least any sum of power-potentials
+with positive coeﬃcients would do here. In practice, how-
+ever, the simple constant force is probably the most useful
+for real satellites. The only interesting point here is that in
+the case of real world quasi-satellite motion the force is r−2
+(plus the indirect term which has only a small eﬀect). Thus
+the dynamics with mutual forces, derivable from any power
+potential, has similar features.
+In Figures (9) – (12) the relative motions of the satel-
+lites are illustrated by plotting it at every maximum of |θ|
+for one period around the Earth. The integration lasted over
+the time interval up to 105 time units in our system. This
+corresponds to about 2.6 years for near Earth satellites. The
+results look like just one plotted curve, but are actually more
+that 1400 curves. Thus one sees the stability of the sys-
+tem. The results are very similar in the full potential model
+(marked J36, which includes also Luni-Solar terms) and the
+J2 models with one or two thrusters. (One thruster meaning
+that only one of the satellites has a thruster). In the Fig.(12).
+the motion with respect to the osculating orbital plane is
+illustrated for the full-potential two-thruster computation.
+Here clearly (like in fact in all the cases) this xz-motion
+motion is very small compared with the xy-motion.
+
+Quasi-satellite dynamics in formation ﬂight
+7
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Y km,   J36, two thrusters
+∆X km
+i=10,30,50,70,90;  δa=0
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Y km,   J36, two thrusters
+∆X km
+i=10,30,50,70,90;  δa=0.5 km
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Y km,   J36, two thrusters
+∆X km
+i=10,30,50,70,90;  δa=1.0 km
+Figure 9. Potential up to J36, xy-motion, two thrusters. The number of curves is larger than 1400.
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Y km,   J2, two thrusters
+∆X km
+i=10,30,50,70,90;  δa=0
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Y km,   J2, two thrusters
+∆X km
+i=10,30,50,70,90;  δa=0.5 km
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Y km,   J2, two thrusters
+∆X km
+i=10,30,50,70,90;  δa=1.0 km
+Figure 10. Potential only to J2, xy-motion, two thrusters. The number of curves is larger than 1400.
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Y km,   J36, one thruster
+∆X km
+i=10,30,50,70,90;  δa=0
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Y km,   J36, one thruster
+∆X km
+i=10,30,50,70,90;  δa=0.5 km
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Y km,   J36, one thruster
+∆X km
+i=10,30,50,70,90;  δa=1.0 km
+Figure 11. Potential up to J36, xy-motion, one thruster. The number of curves is larger than 1400.
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Z km,   J36, two thrusters
+∆X km
+i=10,30,50,70,90;  δa=0
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Z km,   J36, two thrusters
+∆X km
+i=10,30,50,70,90;  δa=0.5 km
+-150
+-100
+-50
+ 0
+ 50
+ 100
+ 150
+ 200
+ 250
+ 300
+-600
+-400
+-200
+ 0
+ 200
+ 400
+ 600
+∆Z km,   J36, two thrusters
+∆X km
+i=10,30,50,70,90;  δa=1.0 km
+Figure 12. Potential up to J36, xz-motion, two thrusters. The number of curves is larger than 1400.
+
+8
+Mikkola and Prioroc
+3.2
+More satellites
+For three satellite experiments we used the initial values as
+explained in the beginning of this section. The thruster ac-
+celerations for all the satellites were directed according to
+the mean direction of the two other satellites. In some ex-
+periments we randomized these by modifying the direction
+cosines randomly by 10% (and then we renormalized the
+direction vector). These operations did not have any notice-
+able eﬀect.
+The result was that the satellites move in a kind of
+triangle conﬁguration. Actually the orbits with respect to
+the center of the triple are approximately ellipses, but if the
+scale of the variation of the distance from the Earth is scaled
+by a factor of 2 the conﬁguration looks like a circle. This is
+illustrated in Fig. 8 where the smaller dots represent the
+situation in the beginning and the larger ones show it after
+about 2.6 years.
+Very similar results were obtained also with more satel-
+lites, for example systems of six satellites seems to behave
+in a similar way. Thus it seems possible to keep a cluster
+of satellites close to each other just by using constant re-
+pulsive forces. This is probably simpler and other thinkable
+ways for formation ﬂight of satellites. However this method
+just provides a way to keep satellites in a kind of elliptic like
+conﬁguration.
+4
+DISCUSSION AND CONCLUSION
+The motions of the satellites in low Earth orbits are essen-
+tially just elliptic motions so that the relative motions are
+due to diﬀerences in two-body motion. Our numerical ex-
+periments demonstrate that the tandem ﬂight has the eﬀect
+that the perturbations from the Earth harmonics, which are
+orders of magnitude larger than the needed thruster force,
+aﬀect the motions of the satellites in the same way and do
+not make much diﬀerence in their relative motion. This was
+also conﬁrmed to be the case when high order expansion for
+the Earth gravitational potential (equation (11)) is used. In
+other words the relative motion of satellites is mainly due to
+eccentricities so that in the orbital coordinate system they
+seem to move approximately along a small ellipse in which
+the axis ratio is 1 : 2. The only thing the thrusters must do
+is to keep the mean longitudes nearly same. For this purpose
+very small thrusts are enough when the orbits of the satel-
+lites are close to each other. Little diﬀerences in the orbits
+are, however, not important as we found with simulations.
+The method woks as well for two or three or even more
+satellites.
+Surprisingly even near triangle conﬁguration (in case
+of three satellites) is stable in the sense that the relative
+motion of the satellites keep the same conﬁguration for very
+long times.
+In our experiments, with the constant acceleration
+model, the value of relative acceleration of order ǫ
+=
+10−6g [g=the standard gravity value (∼
+10m/sec2)] is
+enough. Writing this in physical units we can say that
+ǫ ∼10−5m/sec2 = .01mm/sec2 is enough, but even smaller
+values may do. Only if the initial diﬀerence in semi-major-
+axis is more than a kilometer or so, a somewhat stronger
+force is required, but even in such cases the forces needed
+are surprisingly small. In any case, the required acceleration
+is easy to ﬁnd by numerical simulations. The experiments
+with the high order expansions, which contains the relevant
+perturbations for the satellite motion, leads to same results
+as the ones with only the J2 term, at least within the preci-
+sion of our illustrations. This result suggests that the relative
+motion under the action of the thruster force is not sensitive
+to perturbations. As mentioned in section 3.2, even some-
+what randomized directions of the thruster force does not
+have an eﬀect in the relative motion of the satellites.
+One advantage of this method is that the satellites need
+only information about the directions of other satellite(s).
+Acknowledgments: Claudiu Prioroc’s research has
+been funded by the European Commission through the As-
+trodynamics Network AstroNet-II, under Marie Curie con-
+tract PITN-GA-2011-289240.
+REFERENCES
+Alfriend, K. T., Vadali, S. R., Schaub, H. 2001. Celestial
+Mechanics and Dynamical Astronomy 81, 57-62.
+Beichman, C., G´omez, G., Lo, M., Masdemont, J., Romans,
+L. 2004. Advances in Space Research 34, 637-644.
+Clohessy, W. H. and Wiltshire, R. S., Journal of the
+Aerospace Sciences, Vol. 27, No. 5, 1960, pp. 653658, 674.
+Hill G.W.,American Journal of Mathematics. 1, 1878, 5-26.
+Gim, Dong-Woo and Alfriend, K.T. 2005
+Celestial Me-
+chanics and Dynamical Astronomy 92, 295336. ghEcc
+Jackson, J. 1913, MNRAS, 74, 62-82.
+Kristiansen, K. U., Palmer, P. L., Roberts, M. 2010. Celes-
+tial Mechanics and Dynamical Astronomy 106, 371-390.
+Prioroc, C-L., Mikkola, S. 2015 New Astronomy 34, 41-46.
+Mikkola, S., Innanen, K., Wiegert, P., Connors, M.,
+Brasser, R. 2006. Monthly Notices of the Royal Astro-
+nomical Society 369, 15-24.
+Mikkola, S., Palmer, P., Hashida, Y. 2002. Celestial Me-
+chanics and Dynamical Astronomy 82, 391-411.
+Roscoe, C.W.T., Vadali, S.R., Alfriend, K.T., Desai, U.P.
+2013 Acta Astronautica 82, 1624.
+Schaub, H., Alfriend, K. T. 2001. Celestial Mechanics and
+Dynamical Astronomy 79, 77-95.
+Scheeres, D.J.
+1998. Celestial Mechanics and Dynamical
+Astronomy 70: 7598.
+Vallado, D. A., Alfano, S. 2014. Celestial Mechanics and
+Dynamical Astronomy 118, 253-271.

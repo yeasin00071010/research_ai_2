@@ -1,0 +1,16 @@
+{
+  "paper_title": "Discrete Electron Emission",
+  "one_line": "Analysis of space-charge effects on electron emission typically makes some assumption of continuity and smoothness, whether this is continuity of charge as in t",
+  "problem": "INTRODUCTION The effects of space-charge on electron emission have been the subject of intense study for over a century [3–6]. From considerations of one dimensional space-charge lim- ited flow in a planar diode, the theoretical framework has been extended to include various important features, e.g. different geometries [7–10], finite emission energy [11], relativistic diodes [12], quantum effects",
+  "method": "Not clearly stated",
+  "key_results": "Analysis of space-charge effects on electron emission typically makes some assumption of continuity and smoothness, whether this is continuity of charge as in the classical derivation of the Child-Langmuir current, or the mean-field approximation used in particle-in-cell simulations. However, when studying the physics of electron emission and propagation at the mesoscale it becomes necessary to consider the discrete nature of electronic charge to account for the space-charge effect of each indiv",
+  "limitations": "Not clearly stated",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly"
+  ],
+  "reliability_score": 62,
+  "kid_explanation": "Analysis of space-charge effects on electron emission typically makes some assumption of continuity and smoothness, whether this is continuity of charge as in the classical derivation of the Child-Langmuir current, or the mean-field approximation used in particle-in-cell simulations. However, when studying the physics of electron emission and propagation at the mesoscale it becomes necessary to consider the discrete nature of electronic charge to account for the space-charge effect of each individual point charge. In this paper we give an extensive analysis of some previous work on the distribution of electrons under space-charge limited conditions. We examine the spacing of electrons as they are emitted from a planar surface, We present simplified models for analysis of such conditions to derive scaling laws for emission and compare them to computer simulations.",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

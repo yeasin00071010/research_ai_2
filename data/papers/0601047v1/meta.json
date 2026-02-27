@@ -1,0 +1,22 @@
+{
+  "rank": 19,
+  "score": 0.34519660472869873,
+  "paper_id": "0601047v1",
+  "title": "Formation flying for a Fresnel lens observatory mission",
+  "published": "2006-01-03T15:43:50Z",
+  "pdf_url": "https://arxiv.org/pdf/astro-ph/0601047v1",
+  "arxiv_id": "http://arxiv.org/abs/astro-ph/0601047v1",
+  "authors": [
+    "John Krizmanic",
+    "Gerry Skinner",
+    "Neil Gehrels"
+  ],
+  "categories": [
+    "astro-ph"
+  ],
+  "summary": "The employment of a large area Phase Fresnel Lens (PFL) in a gamma-ray telescope offers the potential to image astrophysical phenomena with micro-arcsecond angular resolution. In order to assess the feasibility of this concept, two detailed studies have been conducted of formation flying missions in which a Fresnel lens capable of focussing gamma-rays and the associated detector are carried on two spacecraft separated by up to 10$^6$ km. These studies were performed at the NASA Goddard Space Flight Center Integrated Mission Design Center (IMDC) which developed spacecraft, orbital dynamics, and mission profiles. The results of the studies indicated that the missions are challenging but could be accomplished with technologies available currently or in the near term. The findings of the original studies have been updated taking account of recent advances in ion thruster propulsion technology.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

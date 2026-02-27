@@ -1,0 +1,15 @@
+{
+  "paper_title": "Dark Matter Searches",
+  "one_line": "Review of current status and controversies in Dark Matter search experiments.",
+  "problem": "The nature and existence of dark matter remains unknown, making it a challenge to detect or prove its presence.",
+  "method": "Not stated",
+  "key_results": "Some experiments report positive signals, while others set strong limits. However, the specific details of these results are not provided.",
+  "limitations": "Limitations are not clearly stated in the text.",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 50,
+  "kid_explanation": "Scientists are searching for something called 'dark matter' which we can't see but think exists because of its gravitational pull. Some experiments show signs of dark matter, while others don't find anything. However, we don't know the exact details about these results or how certain they are."
+}

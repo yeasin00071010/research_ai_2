@@ -1,0 +1,17 @@
+{
+  "paper_title": "Clean energy from dark matter?",
+  "one_line": "This paper proposes a concept for extracting energy from dark matter, inspired by the work of physicist Frank Wilczek.",
+  "problem": "Exploring the possibility of extracting energy from dark matter, a mysterious substance that makes up approximately 27% of the universe.",
+  "method": "Not stated",
+  "key_results": "No specific results are provided in this paper. It sets out the idea and potential benefits, but does not offer experimental evidence or calculations.",
+  "limitations": "Limitations are not explicitly stated in the text.",
+  "missing_info": [
+    "Method section is unclear or missing",
+    "Data or experimental setup details are missing",
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 30,
+  "kid_explanation": "Frank Wilczek is a physicist who has made many discoveries, including one about dark matter. This paper suggests that we might be able to make electricity from dark matter, but it doesn't tell us exactly how or if this could work."
+}

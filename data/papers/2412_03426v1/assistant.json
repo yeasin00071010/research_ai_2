@@ -1,0 +1,15 @@
+{
+  "paper_title": "CT-imaging in Electrostatic Thruster Ion-Optics",
+  "one_line": "Modern X-ray micro-computer-tomographs (uCT) offer a promising tool for diagnosing electrostatic ion thrusters, but have their own weaknesses.",
+  "problem": "Reliable measurements of the grid and aperture geometry over the lifetime are necessary to understand and predict the behavior of electrostatic ion thrusters. Traditional methods have limitations.",
+  "method": "Modern X-ray micro-computer-tomographs (uCT) for obtaining a three-dimensional density map of a grid-system or its components.",
+  "key_results": "uCT imaging allows complete verification of manufactured parts, detection of internal defects or density-changes, and inspection of assembled ion-optics. It complements established methods and opens up new experimental possibilities.",
+  "limitations": "uCT imaging has its own weaknesses and pitfalls.",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 65,
+  "kid_explanation": "The paper discusses the use of modern X-ray micro-computer-tomographs (uCT) for diagnosing electrostatic ion thrusters. This method offers new opportunities like verifying parts and detecting defects but also has weaknesses. The paper does not provide information about the uncertainty or statistical evidence, nor the code or reproducibility details.",
+  "status": "llm"
+}

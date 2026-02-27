@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "http://arxiv.org/abs/2602.02421v1",
+  "title": "Nonlinear interaction between dynamo-generated magnetic fields, mean flows and internal gravity waves in stellar stably-stratified layers: From 3D to 1D",
+  "summary": "Magnetic fields have been constrained at the surface of several massive and intermediate-mass stars, but their origin and properties in deep stellar radiative interiors are still debated, despite recent detections in the core of some red giant stars. Therefore, the modelling of AM transport in stellar radiative layers only relies on theoretical and numerical estimates of magnetic fields. Recent 3D numerical simulations show that a dynamo could occur in deep radiative regions. A realistic setup for understanding AM transport in such layers thus requires to take into account the mutual interactions of IGW and dynamo-generated magnetic field. We model the dynamics induced by IGW and dynamo in rotating radiative stellar layers using a simple description applicable to various evolutionary stages. As dynamo action and the propagation of IGW are 3D processes that have characteristic timescales short compared to periods associated with structural evolution of stars, we propose a mean-field 1D model by taking advantage of the dynamo coefficients computed from 3D spherical simulations. In this model, the necessary mean shear flow to trigger the dynamo results from the dissipation of monochromatic IGW generated in existing adjacent convective layers, which are expected to drive the formation of an oscillating rotational shear layer, the so-called Shear Layer Oscillation (SLO). In turn, magnetic effects can act on the mean flow through the Lorentz force. We show that the inclusion of magnetic fields adds up to the already very complex nonlinear problem and gives rise to the emergence of new dynamical regimes. Particularly, the fast SLO generated very close to the place where IGW are generated is perturbed by magnetic fields. This dynamical change can filter the wave energy spectrum transmitted towards further layers, with potential influence on the long-term evolution of the inner rotation.",
+  "authors": [
+    "Florentin Daniel",
+    "Ludovic Petitdemange",
+    "Charly Pinçon",
+    "Kévin Belkacem",
+    "Bruno Longo",
+    "Christophe Gissinger"
+  ],
+  "published": "2026-02-02T18:24:23Z",
+  "updated": "2026-02-02T18:24:23Z",
+  "categories": [
+    "astro-ph.SR",
+    "physics.flu-dyn"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2602.02421v1"
+}

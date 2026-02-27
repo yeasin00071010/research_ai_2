@@ -1,0 +1,15 @@
+{
+  "paper_title": "Electric propulsion reliability: statistical analysis of on-orbit anomalies and comparative analysis of electric versus chemical propulsion failure rates",
+  "one_line": "A study comparing the reliability of electric and chemical propulsion systems based on data from 162 satellites launched between 1997 and 2015.",
+  "problem": "Assessing the reliability of electric propulsion (EP) systems compared to chemical propulsion, using data from on-orbit anomalies and failures.",
+  "method": "Statistical analysis of EP track record, including Mean Time To Anomaly (MTTA), anomaly rates, and stratification by severity, orbit type, and EP technology.",
+  "key_results": [
+    "Post-2005, EP reliability outperformed chemical propulsion",
+    "Hall thrusters performed better than chemical propulsion and had a small but shrinking reliability advantage over gridded ion engines"
+  ],
+  "limitations": "Not stated",
+  "missing_info": [],
+  "reliability_score": 85,
+  "kid_explanation": "This study shows that electric propulsion systems have been more reliable than chemical propulsion since 2005. Hall thrusters have performed particularly well compared to other types of EP and chemical propulsion.",
+  "status": "llm"
+}

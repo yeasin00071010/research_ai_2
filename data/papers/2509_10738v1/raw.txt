@@ -1,0 +1,417 @@
+RIT-2.5 Radiofrequency Ion Thruster
+AIP/123-QED
+Experimental Characterization and Simulation-Based Analysis of the RIT-2.5
+Radiofrequency Ion Thruster
+N. Joshi1 and O. Meusel1
+Institut für Angewandte Physik, Goethe Universität, Frankfurt am Main,
+Germanya)
+(*Electronic mail: email@ninadjoshi.de.)
+(Dated: 16 September 2025)
+We report on the experimental characterization of the RIT-2.5 radiofrequency ion thruster,
+complemented by particle-in-cell (PIC) simulations to establish correlations between
+plasma parameters and extracted beam properties. The thruster was operated in a dedi-
+cated vacuum facility and equipped with optical spectroscopy, Faraday cup, and retarding
+field energy analyzer (RFEA) diagnostics. Electron temperature was determined from op-
+tical emission line ratios (Te ≈3–7 eV), while the energy distribution of extracted ions
+was measured using the RFEA. A comparative simulation campaign was performed to re-
+produce the experimentally observed energy spectra and to extract plasma density values
+otherwise inaccessible due to the lack of intrusive diagnostics, yielding best-fit estimates of
+ne ≈1.2×1016 m−3. The results demonstrate that the energy spread of the extracted beam
+is strongly dependent on plasma density and electron temperature. The combined experi-
+mental–numerical approach provides a non-intrusive yet robust pathway for performance
+optimization of RF ion thrusters, offers validation benchmarks for advanced plasma simu-
+lation codes, and is particularly well-suited to compact µN-class thrusters for nanosatellite
+attitude and orbit control.
+a)http://www.ninadjoshi.de.
+1
+arXiv:2509.10738v1  [physics.acc-ph]  12 Sep 2025
+
+RIT-2.5 Radiofrequency Ion Thruster
+I.
+INTRODUCTION
+Radiofrequency ion thrusters (RITs) have been developed and deployed as efficient electric
+propulsion systems for space applications for more than four decades1–3. Their ability to generate
+high specific impulse with comparatively low propellant consumption has made them a corner-
+stone technology for long-duration satellite station-keeping and deep-space missions.
+Miniaturized thrusters with diameters of only a few centimeters, such as the RIT-2.5, deliver
+thrusts on the order of micro-Newtons (µN-RITs) and are critical for ultra-fine spacecraft posi-
+tioning and nanosatellite attitude control4–6. In this size class, precise control over beam current,
+divergence, and energy spread is essential, since even small performance variations can impact
+formation flying, drag compensation, or rendezvous maneuvers.
+Despite their maturity, predictive modeling and quantitative performance characterization of
+RITs remain active areas of research. This is largely due to the complexity of radiofrequency
+plasma discharges, where plasma density, electron temperature, and sheath dynamics jointly de-
+termine the extracted ion beam current and divergence7,8. Accurate measurements of these param-
+eters are crucial both for thruster optimization and for the validation of numerical plasma models,
+such as particle-in-cell (PIC) or collisional–radiative (CR) approaches.
+Direct probing of the discharge plasma is often restricted by the presence of strong RF fields and
+limited physical access, particularly in small-scale thrusters. As a result, indirect diagnostic tech-
+niques such as optical emission spectroscopy (OES) and retarding field energy analysis (RFEA)
+have become indispensable. While OES allows for non-intrusive determination of the electron
+temperature, RFEA provides insight into the longitudinal energy distribution of the extracted ion
+beam.
+In this work, we address this diagnostic gap by combining OES and RFEA with dedicated PIC
+simulations to infer otherwise inaccessible plasma parameters, in particular the electron density
+inside the discharge chamber. We present a comprehensive experimental study of the RIT-2.5,
+describe the diagnostic setup, discuss the extraction of plasma parameters, and establish a quan-
+titative link between the measured energy spread of the beam and the underlying plasma density.
+The methodology developed here not only supports the performance optimization of µN-class
+RITs but also provides benchmark data for the validation and further development of advanced
+numerical tools.
+2
+
+RIT-2.5 Radiofrequency Ion Thruster
+FIG. 1. A 3-Dimensional CAD model and a 2-dimensional drawing of the RIT-2.5 ion thruster.
+II.
+GEOMETRY OF RIT-2.5
+The RIT-2.5 features a diameter of 2.5 cm, designed with precision for optimal performance. Its
+discharge chamber boasts an innovative combination of a dome shape on one side and a cylindrical
+section on the extraction side. The dome, a half-sphere with a radius of 12.5 mm, aligns perfectly
+with the radius of the cylindrical part, ensuring seamless integration. The cylindrical section itself
+measures 9.9 mm in length, embodying efficiency in design.
+To enhance plasma coupling, a sophisticated coil system consists of eight individual coils that
+surround the plasma chamber with rotational symmetry. This setup, with four coils around the
+cylindrical portion and four around the dome, maximizes RF power transfer, making the system
+more effective.
+The extraction section is engineered for precision, featuring two grids separated by a gap of
+20.85 mm. The first grid, with a thickness of 0.25 mm, and the second grid, measuring 1.5 mm,
+host 37 extraction holes arranged in an elegant six-fold symmetry. The first grid’s holes have a
+radius of 0.95 mm, while the second grid’s holes are 0.6 mm, designed to optimize extraction
+efficiency. Finally, the RIT-2.5 is equipped with a strategically located gas inlet on the periph-
+ery, providing enhanced functionality near the extraction zone. This design not only maximizes
+performance but also showcases advanced engineering principles in plasma technology.
+III.
+EXPERIMENTAL SETUP
+The experiments were carried out using a dedicated vacuum facility designed to characterize
+the performance of the RIT-2.5 radiofrequency ion thruster. A schematic of the setup is shown in
+Fig. 2. The thruster was mounted inside a cylindrical stainless-steel vacuum chamber (diameter:
+150 mm, length: 270 mm), which was evacuated by a turbomolecular pump backed by a dry scroll
+3
+
+RIT-2.5 Radiofrequency Ion Thruster
+FIG. 2. Schematics showing experimental setup with ion thruster mounted inside a vacuum chamber and a
+tank fitted with diagnostics equipments.
+pump, reaching a base pressure of < 5×10−6 mbar. During operation with xenon propellant, the
+working pressure was typically in the range of (2˘5) × 10−5 mbar, depending on the mass flow
+rate.
+The discharge chamber of the RIT-2.5 was powered by a radiofrequency (RF) generator op-
+erated at a fixed driving frequency of 2.2 MHz. The forward power was adjusted by varying the
+applied RF voltage between 14 and 20 V in increments of 2 V, corresponding to an input power
+range of 22–46 W. Xenon mass flow rates were controlled using a calibrated mass flow controller,
+and varied between 0.12 and 0.24 sccm. These operating conditions were chosen to cover the typi-
+cal working regime of the RIT-2.5 while ensuring reproducibility across measurement campaigns.
+Downstream of the thruster, a diagnostics chamber was coupled to the vacuum tank to host a
+suite of non-intrusive and intrusive plasma diagnostics. The extracted ion current was measured
+using a Faraday cup placed on the thruster axis at a distance of L = 150 mm. The ion energy
+distribution was characterized using a retarding field energy analyzer (RFEA) positioned at the
+same axial location. Additionally, optical emission spectroscopy (OES) was employed to estimate
+the electron temperature inside the discharge chamber. For this purpose, light emitted from the
+plasma through an optical viewport was collected using a lens system and directed into a fiber-
+coupled Czerny–Turner spectrometer (resolution ∆λ ≈0.1 nm).
+This configuration enabled simultaneous monitoring of plasma generation within the discharge
+chamber and characterization of the extracted ion beam, thereby providing a consistent dataset for
+comparison with numerical simulations.
+4
+
+RIT-2.5 Radiofrequency Ion Thruster
+IV.
+ELECTRON TEMPERATURE DETERMINATION FROM OPTICAL EMISSION
+SPECTROSCOPY
+It is possible to determine the electron temperature of a plasma from measurements of elec-
+tron–atom interactions. In this work, optical emission spectroscopy (OES) was employed for this
+purpose, using the line-ratio method to extract the electron temperature from selected xenon emis-
+sion lines.
+A full and accurate description of the plasma radiation processes would require a colli-
+sional–radiative (CR) model. However, if two transitions originate from levels that are populated
+and decay primarily through direct electron impact excitation and spontaneous emission, the sim-
+pler line-ratio technique described by J. Boffard can be applied9. In the framework of the coronal
+model, the photon flux of a spectral line arising from a transition i →j is given by
+Φ = nen0
+∞
+Z
+0
+Q(i j)(E)f(E)
+2E
+me
+1/2
+dE
+(1)
+where ne is the electron density, n0 is the neutral atom density, Q(i j)(E) is the electron impact
+excitation cross-section, and f(E) is the electron energy distribution function (EEDF)10. For a
+Maxwellian EEDF,
+f(E,Te) =
+2
+√
+E
+√π(kTe)3/2 exp
+
+−E
+kTe
+
+,
+(2)
+where Te is the electron temperature.
+In practice, the ratio of photon fluxes from two spectral lines is often used, since it eliminates
+the dependence on electron density and depends only on Te :
+ΦObs
+ij
+ΦObs
+ab
+=
+∞R
+E1
+Qi j(E)exp(−E/kTe)E dE
+∞R
+E2
+Qab(E)exp(−E/kTe)E dE
+,
+(3)
+where E1 and E2 are the excitation threshold energies of the respective transitions. In this study,
+two emission lines corresponding to different excited states were selected to determine Te.
+The CR model implemented in the LPP0D code11 was used to compute the dependence of
+electron temperature on the measured line intensity ratio. This model was previously validated
+in a master’s thesis at Laboratoire de Physique des Plasmas, École Polytechnique, where it was
+5
+
+RIT-2.5 Radiofrequency Ion Thruster
+FIG. 3. Representative optical emission spectrum of xenon plasma, indicating the selected diagnostic lines.
+shown that the 823–828 nm line pair provided good agreement with experimental results. Fig.3
+shows a representative optical spectrum obtained with 38 W RF power deposition and a neutral
+xenon mass flow rate of 0.22 sccm. The selected xenon lines at 823 and 828 nm were chosen
+for their distinct excitation thresholds (11.8 and 12.2 eV) and minimal cascade contributions; the
+CR model accounts for direct electron impact excitation and radiative decay but neglects stepwise
+ionization and metastable quenching.
+For the examined operating conditions, the plasma electron temperature remains nearly con-
+stant in the range of 3–7 eV for a fixed set of input parameters. However, the extracted ion beam
+current exhibits significant variation with changes in mass flow rate and deposited RF power.
+V.
+ENERGY ANALYSIS AND DENSITY ESTIMATION USING A RETARDING FIELD
+ENERGY ANALYZER (RFEA)
+The energy distribution of the extracted ion beam was characterized using a retarding field en-
+ergy analyzer (RFEA). The analyzer employed in this study follows the classical design consisting
+6
+
+RIT-2.5 Radiofrequency Ion Thruster
+of two concentric cylindrical electrodes and a downstream collector12. The first electrode was kept
+at ground potential, while a variable negative bias was applied to the second electrode to establish
+a retarding potential barrier for ions. Ions with kinetic energy lower than the applied potential
+were rejected, while higher-energy ions passed through to be collected.
+The collector current, measured as a function of retarding voltage, represents the integrated ion
+flux with energies above the barrier. The differential energy distribution function (EDF) of the
+beam can then be obtained from the derivative dI/dV, where I is the measured ion current and
+V the retarding voltage. An example of a measured current-voltage trace and its corresponding
+reconstructed EDF is shown in Fig. 4. In this particular case, the extraction voltage was set to
+1300 V, and the EDF exhibits a clear peak corresponding to the accelerated ion population.
+FIG. 4. Measured retarding field energy analyzer (RFEA) signal and the reconstructed energy spectrum of
+the extracted ion beam at 1300 eV extraction voltage.
+The retarding potential was swept in 1 V increments over a 0–1500 V range with a sweep
+rate of 0.5 V/ms; the resulting I–V curves were smoothed using a Savitzky–Golay filter prior to
+numerical differentiation to obtain the EDF. Estimated uncertainty in energy resolution was ±3 eV.
+A.
+Comparison with simulations
+To interpret the measured EDFs, particle-in-cell (PIC) simulations were performed using the
+PlasmaPIC code13–15. The simulation domain is illustrated in Fig. 5, comprising both a reduced
+minimal domain (for discharge plasma characterization) and an extended domain (for ion extrac-
+tion studies). A virtual detector plane of 1 mm thickness was placed upstream of the computational
+boundary to record ion trajectories and velocities. This allowed reconstruction of longitudinal en-
+ergy distributions and transverse phase-space diagrams of the extracted ions.
+7
+
+RIT-2.5 Radiofrequency Ion Thruster
+FIG. 5. Two-dimensional projection of the simulation domain. The minimal domain was used for plasma
+characterization, while the extended domain enabled modelling of ion extraction and beam diagnostics. A
+planar detector was defined downstream to record energy and phase-space distributions.
+Representative results are shown in Fig. 6. Figures 6a-b illustrate the simulated ion density and
+electron temperature distributions within the plasma chamber. A plasma sheath is observed near
+the extraction apertures, with accelerated ions forming a well-defined beam. The extracted ion
+current was recorded and the ion phase space was reconstructed. Figure 6c displays the energy
+distribution at a detector plane located close to the grid, where a narrow peak with minimal spread
+is observed. At farther downstream locations (Figure 6d), the transverse phase-space distribution
+reflects the multi-aperture geometry of the grid system.
+In this example, a plasma with density ne ∼1014 m−3 and electron temperature Te = 2 eV was
+simulated. From these results, average plasma parameters were extracted and compared against
+the experimental EDFs.
+The PIC simulations employed absorbing boundary conditions at the walls, a Maxwellian elec-
+tron population with fixed Te. The code was previously benchmarked against 1D sheath models
+and a capacitively coupled plasma discharge
+B.
+Plasma density estimation from EDFs
+Direct density measurements inside the discharge chamber could not be performed due to the
+lack of intrusive diagnostics (e.g., Langmuir probes). Instead, EDF broadening measured with the
+RFEA was correlated with plasma density through comparison with simulations. Fig. 7 presents
+simulated EDFs for different densities and electron temperatures. Both the peak position and
+the spectral width were found to depend on ne and Te, with higher densities producing broader
+distributions and slight peak shifts.
+8
+
+RIT-2.5 Radiofrequency Ion Thruster
+FIG. 6. Simulation results obtained using PlasmaPIC. (a) Ion density distribution, (b) electron temperature
+distribution, (c) energy spectrum just after the extraction grid, and (d) downstream phase-space distribution.
+FIG. 7. Simulated ion energy spectra for different plasma densities and electron temperatures, showing the
+dependence of peak position and energy spread.
+Fig. 8 compares the experimentally measured EDF with simulated distributions. The experi-
+mental plasma temperature, estimated from optical emission spectroscopy (Te ≈4.5 eV), was used
+as an input to the simulation. While low-density cases reproduced the peak position but underes-
+timated the width, high-density cases exhibited excessive broadening and peak shifts. The best
+9
+
+RIT-2.5 Radiofrequency Ion Thruster
+agreement with experiment was obtained for a plasma density of approximately 1.2 × 1016 m−3.
+This correlation enables indirect estimation of plasma density inside the discharge chamber under
+different operating conditions.
+FIG. 8. Comparison between measured EDF and simulated spectra for different plasma densities at an
+extraction voltage of 1200 V. The best match corresponds to ne ≈1.2×1016 m−3.
+In summary, the combined use of RFEA diagnostics and kinetic simulations provides a ro-
+bust method for estimating plasma density in regimes where direct probe measurements are not
+feasible. The approach also highlights the sensitivity of EDF broadening to both density and tem-
+perature, which can serve as valuable validation benchmarks for numerical thruster models.
+TABLE I. Summary of parameter sweep: simulated plasma densities (ne), electron temperatures (Te), and
+corresponding full-width at half-maximum (FWHM) of the extracted ion energy distributions (EDF). The
+cases highlighted in bold correspond to best agreement with experiment.
+Case ne (×1016 m−3) Te (eV) Extraction Voltage (V) EDF Peak (eV) EDF FWHM (eV)
+A
+0.5
+3.0
+1200
+1192
+18
+B
+0.8
+3.0
+1200
+1191
+24
+C
+1.0
+4.0
+1200
+1188
+36
+D
+1.2
+4.5
+1200
+1185
+42
+E
+1.4
+5.0
+1200
+1182
+53
+F
+1.6
+6.0
+1200
+1178
+66
+A parameter sweep was carried out to investigate the sensitivity of the extracted ion energy
+distributions (EDFs) to the upstream plasma conditions. Table I summarizes the tested combina-
+tions of plasma density (ne) and electron temperature (Te), along with the corresponding EDF peak
+10
+
+RIT-2.5 Radiofrequency Ion Thruster
+FIG. 9. Dependence of the extracted ion energy distribution (EDF) full-width at half-maximum (FWHM)
+on plasma density from the parameter sweep. The red point marks the case (D) that best matches the
+experimentally measured EDF.
+positions and full-width at half-maximum (FWHM). The results reveal a clear broadening of the
+EDF with increasing ne and Te. The trend is illustrated in Fig. 9, where the FWHM grows approx-
+imately linearly with ne. The case highlighted in bold (Case D) provides the closest agreement
+with the experimentally observed EDF width, indicating that this parameter set most accurately
+represents the plasma conditions during operation.
+VI.
+DISCUSSION
+While the combined diagnostic–simulation methodology presented here provides valuable in-
+sight into RIT-2.5 operation, several limitations and sensitivities should be considered.
+First, the electron temperature derived from OES relies on a simplified coronal approximation
+and a CR model with assumptions regarding metastable states, cascading effects, and Maxwellian
+electron energy distributions. Deviations from these assumptions could introduce systematic un-
+certainties of order 10–20%. Spectrometer calibration, line blending, and optical collection geom-
+etry also contribute to the error, warranting a future uncertainty quantification study.
+Second, the energy distribution measurements obtained with the RFEA are sensitive to step
+size, sweep rate, and noise filtering. Fine resolution is needed to resolve sub-eV broadening ef-
+fects, and small misalignments or local plasma potential fluctuations near the grids may influence
+the measured spectra. Beam divergence and angular spread, which were not directly measured in
+11
+
+RIT-2.5 Radiofrequency Ion Thruster
+this study, could further broaden the apparent EDF.
+Finally, the methodology could be extended in several directions. Including diagnostics of
+beam divergence and total extracted current would allow a more complete thruster performance
+map. Applying laser-induced fluorescence (LIF) would provide independent velocity distribution
+measurements for validation. Coupling the kinetic simulations with self-consistent neutral gas dy-
+namics or electromagnetic field solvers could reveal additional optimization pathways, for instance
+in grid design or RF power deposition strategies.
+Overall, this study demonstrates that non-intrusive plasma diagnostics, when combined with
+validated kinetic simulations, can resolve key internal parameters of compact RF ion thrusters.
+The same approach could be generalized to other propulsion concepts, including larger RITs,
+Hall-effect thrusters, and even non-space plasma sources where intrusive probes are impractical.
+VII.
+CONCLUSIONS
+In this work, the key operational parameters of the RIT-2.5 radio-frequency ion thruster were
+successfully measured using a combination of plasma diagnostics and numerical modelling. Op-
+tical emission spectroscopy provided reliable estimates of electron temperature, while retarding
+field energy analysis enabled reconstruction of the ion energy distribution. Through kinetic sim-
+ulations, a clear correlation was established between plasma density and the energy spread of the
+extracted ion beam, providing an indirect method for density estimation in cases where direct
+probe diagnostics are not feasible.
+The experimental results, together with the simulation framework, constitute a comprehensive
+dataset for validating and refining numerical models of plasma generation and ion extraction in
+radio-frequency ion thrusters. Moreover, the insights gained from the density–energy spread rela-
+tionship can be directly applied to optimize thruster performance by guiding adjustments in mass
+flow, RF power deposition, and extraction conditions. The combined diagnostic and modelling
+approach presented here thus not only advances the understanding of RIT-2.5 operation but also
+provides a foundation for further performance optimization, numerical code validation, and future
+thruster development.
+12
+
+RIT-2.5 Radiofrequency Ion Thruster
+DATA AVAILABILITY STATEMENT
+Raw data were generated at the large scale facility HPC Core Facility and the HRZ of the Justus-
+Liebig-University Giessen. The derived data and the experimental data supporting the findings of
+this study are available from the corresponding author upon reasonable request.
+Appendix A: Photographs
+FIG. 10. Photographs of a ) the experimental setup, b) mounting and feed throughs of the RIT-2.5, c) the
+extraction aperture arrangement, and the plasma glow of the RIT-2.5.
+REFERENCES
+1H. R. Kaufman and P. D. Reader, Amer. Rocket Soc. (1960).
+2H. Loeb, “Recent work on radio frequency ion thrusters,” J. Spacecraft and Rockets (2002).
+3H. Loeb, K. H. Schartner, S. Weis, D. Feili, and B. Meyer, “Development of rit- microthrusters,”
+proceedings of 55th International Astronautical Congress (2004).
+4S. A. Samples and R. E. Wirz, “Development status of the miniature xenon ion thruster,” Pro-
+ceedings of 36th International Electric Propulsion Conference (2019).
+5X. Yang and et al, “Numerical simulation of the start-up process of a miniature ion thruster,”
+Plasma Sci. Technol. 24 (2022).
+6H. Koizumi, K. Komurasaki, J. Aoyama, and K. Yamaguchi, “Engineering model of the minia-
+ture ion propulsion system for the nano-satellite: Hodoyoshi-4,” Trans. JSASS Aerospace Tech
+, 19–24 (2014).
+7Y. Okawa and et al, Proc. of 40th AIAA/ASME/SAE/ASEE Joint Propulsion Conference and
+Exhibit (2004).
+13
+
+RIT-2.5 Radiofrequency Ion Thruster
+8W. Ott and F. Penningsfeld, “Beam divergence and ion current in multiaperture ion sources,”
+Max-Planck-Institut fuer Plasmaphysik, Garching (Germany) (1992).
+9J. B. Boffard, C. C. Lin, and C. A. J. DeJoseph, “Application of excitation cross sections to
+optical plasma diagnostics,” Journal of Physics D: Applied Physics 37 (2004).
+10R. W. P. McWhirter, “Plasma diagnostic techniques,” (Academic Press, 1965) pp. 201–261.
+11T. B. Slimane, A Xenon Collisional Radiative Model for Electric Propulsion Application- De-
+termining the electron temperature in a Hall-effect Thruster, M.S. thesis, New York University,
+LPP, Ecole Polytechnique (2020).
+12K. Schulte, Studies on the Focusing Performance of a Gabor Lens Depending on Nonneutral
+Plasma Properties, Ph.D. thesis, Goethe Universität, Frankfurt am Main (2013).
+13N. Joshi and C. Heiliger, “Particle-in-cell simulation of radio-frequency ion thruster rit-1.0,” J
+Electr Propuls 3 (2024).
+14N. Joshi and C. Heiliger, “Fluid-kinetic-hybrid simulation for ion thruster using polymorphic
+particles,” J Electr Propuls 2 (2023).
+15R. Henrich, Development of a plasma simulation tool for radio frequency ion thrusters, Ph.D.
+thesis, Justus-Liebig-Universität, Giessen (2013).
+16K. Holste, “Ion thrusters for electric propulsion: Scientific issues developing a niche technology
+into a game changer,” Rev. Sci. Instrum. 91 (2020).
+17M. J. Patterson and J. E. Foster, “Ion energy diagnostics using retarding potential analyzers,”
+Review of Scientific Instruments 62 (1991).
+18P. Chabert and N. Braithwaite, “Physics of radio-frequency plasmas,” (Cambridge University
+Press, 2011).
+19D. M. Goebel and I. Katz, Tech. Rep. AL944 (JPL Space Science and Technology Series, 2008)
+fundamentals of Electric Propulsion: Ion and Hall Thrusters.
+14

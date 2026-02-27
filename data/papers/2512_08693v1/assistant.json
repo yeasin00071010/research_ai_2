@@ -1,0 +1,17 @@
+{
+  "paper_title": "Electron Emission Yield Datasets Under Electron Impact From Surfaces Characterized In Situ by XPS or AES",
+  "one_line": "We present the measurement, characterization, and calibration procedures used to produce a series of datasets for various conductive and semiconductive material",
+  "problem": "We present the measurement, characterization, and calibration procedures used to produce a series of datasets for various conductive and semiconductive materials. The data, provided, include emission yields as a function of incident electron energy together with surface composition obtained from X-Ray Photoelectron Spectroscopy or Auger Electron Spectroscopy analyses. Initial datasets cover copper",
+  "method": "Not clearly stated",
+  "key_results": "We present the measurement, characterization, and calibration procedures used to produce a series of datasets for various conductive and semiconductive materials. The data, provided, include emission yields as a function of incident electron energy together with surface composition obtained from X-Ray Photoelectron Spectroscopy or Auger Electron Spectroscopy analyses. Initial datasets cover copper and gold, with additional materials to be released on arXiv.",
+  "limitations": "Not clearly stated",
+  "missing_info": [
+    "Baselines or comparisons are missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 53,
+  "kid_explanation": "We present the measurement, characterization, and calibration procedures used to produce a series of datasets for various conductive and semiconductive materials. The data, provided, include emission yields as a function of incident electron energy together with surface composition obtained from X-Ray Photoelectron Spectroscopy or Auger Electron Spectroscopy analyses. Initial datasets cover copper and gold, with additional materials to be released on arXiv.",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

@@ -1,0 +1,12 @@
+{
+  "paper_title": "System Analysis and Test-Bed for an Atmosphere-Breathing Electric Propulsion System using an Inductive Plasma Thruster",
+  "one_line": "This paper proposes a system that uses the residual atmosphere as propellant for an electric thruster, potentially allowing unlimited orbit time and reducing costs.",
+  "problem": "The challenge is to compensate for significant drag in low altitude orbits without carrying propellant on-board.",
+  "method": "An Inductive Plasma Thruster (IPT) is considered for an Atmosphere-Breathing Electric Propulsion System (ABEP).",
+  "key_results": "Preliminary studies suggest that the collectible propellant flow might not be sufficient and electrode erosion could limit thruster lifetime. This paper focuses on an IPT as a potential solution.",
+  "limitations": "Theoretical studies indicate that the collectible propellant flow may not be enough, and electrode erosion due to aggressive gases could limit the thruster's lifespan.",
+  "missing_info": [],
+  "reliability_score": 85,
+  "kid_explanation": "This paper discusses a new way to power spacecraft in low altitude orbits. It uses the atmosphere as fuel for an electric thruster, which could allow for unlimited time in orbit and lower costs. However, there are concerns about whether there will be enough fuel and how long the thruster might last due to erosion.",
+  "status": "llm"
+}

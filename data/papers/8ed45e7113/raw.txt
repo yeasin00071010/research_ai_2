@@ -1,0 +1,2534 @@
+Constructing a gravitational wave analysis pipeline for extremely large mass ratio
+inspirals
+Tian-Xiao Wang ,1 Yan Wang ,2, ∗Alejandro Torres-Orjuela ,3 Yi-Ren
+Lin ,4 Hui-Min Fan ,5 Ver´onica V´azquez-Aceves ,4 and Yi-Ming Hu
+1, †
+1MOE Key Laboratory of TianQin Mission, TianQin Research Center for Gravitational Physics
+& School of Physics and Astronomy, Frontiers Science Center for TianQin, CNSA Research
+Center for Gravitational Waves, Sun Yat-sen University (Zhuhai Campus), Zhuhai 519082, China
+2National Gravitation Laboratory, MOE Key Laboratory of Fundamental Physical Quantities Measurements, Department of
+Astronomy and School of Physics, Huazhong University of Science and Technology, Wuhan 430074, China
+3Beijing Institute of Mathematical Sciences and Applications, Beijing 101408, China
+4The Kavli Institute for Astronomy and Astrophysics, Peking University, Beijing 100871, China
+5Department of Physics, Hebei Key Laboratory of High-precision Computation and Application of Quantum Field Theory &
+Hebei Research Center of the Basic Discipline for Computational Physics, Hebei University, Baoding, 071002, China
+(Dated: February 2, 2026)
+Extremely large mass-ratio inspirals (XMRIs), consisting of a brown dwarf orbiting a supermassive
+black hole, emit long-lived and nearly monochromatic gravitational waves in the millihertz band and
+constitute a promising probe of strong-field gravity and black-hole properties. However, dedicated
+data-analysis pipelines for XMRI signals have not yet been established. In this work, we develop,
+for the first time, a hierarchical semi-coherent search pipeline for XMRIs tailored to space-based
+gravitational-wave detectors, with a particular focus on the TianQin mission. The pipeline combines
+a semi-coherent multi-harmonic F-statistic with particle swarm optimization, and incorporates a
+novel eccentricity estimation method based on the relative power distribution among harmonics. We
+validate the performance of the pipeline using simulated TianQin data for a Galactic center XMRI
+composed of a brown dwarf and Sgr A*. For a three-month observation, the pipeline successfully
+recovers the signal and achieves high-precision parameter estimation, including fractional uncertain-
+ties of < 10−6 in the orbital frequency, ≲10−3 in the eccentricity, ≲2 × 10−3 in the black-hole
+mass, and ≲10−3 in the black-hole spin. Our framework establishes a practical foundation for fu-
+ture XMRI searches with space-based detectors and highlights the potential of XMRIs as precision
+probes of stellar dynamics and strong-field gravity in the vicinity of supermassive black holes.
+I.
+INTRODUCTION
+Extremely large mass-ratio inspirals (XMRIs) consist
+of a brown dwarf (BD) orbiting a supermassive black
+hole, such as Sgr A*, on a tight relativistic trajec-
+tory [1–7].
+Owing to the extreme mass ratio (q ∼
+108), the orbital evolution is exceptionally slow, allow-
+ing an XMRI to complete up to ∼108 cycles and re-
+main observable for millions of years before merger. As
+a result, XMRIs emit long-lived, quasi-monochromatic
+gravitational wave (GW) with frequencies in the milli-
+hertz band, well matched to the sensitivity of space-based
+GW detectors [1, 2]. The clean dynamical nature of these
+systems makes XMRIs an ideal laboratory for precision
+tests of general relativity, and for measuring the mass and
+spin of the central black hole [7, 8]. Observations of mul-
+tiple XMRIs can further probe the stellar environment
+around the central black hole and provide insights into
+stellar dynamics and evolution in galactic nuclei [2, 9–12].
+Theoretical studies based on stellar dynamics [13–17]
+in the Galactic center suggest that the intrinsic formation
+rate of XMRIs is as low as 10−5/yr. However, owing to
+their exceptionally long inspiral timescales, the expected
+∗Corresponding author: ywang12@hust.edu
+† Corresponding author: huyiming@sysu.edu.cn
+number of simultaneously observable XMRI can reach
+the level of tens. In particular, it is predicted that around
+the Galactic centre, it may include around ∼15 eccentric
+XMRIs and ∼5 quasi-circular ones [1, 4].
+Space-based GW detectors enable direct observations
+in the millihertz frequency band by combining drag-free
+control of test masses with long-baseline laser interfer-
+ometry. Several space missions have been proposed to
+explore this band, most notably the Laser Interferometer
+Space Antenna (LISA) [18, 19] and the TianQin [20–22]
+mission, both of which target launch opportunities in the
+2030s. These detectors are expected to observe a wealth
+of GW signals over years of operation [23–31], creating
+a unique observational platform for studying compact-
+object dynamics in the strong-gravity regime [32, 33].
+Given the limited reach of space-based detectors, stud-
+ies of XMRIs are predominantly focused on systems asso-
+ciated with the Milky Way’s central black hole Sgr A*. It
+is predicted that individual XMRI signals can be detected
+with exceptionally high signal-to-noise ratio (SNR), typi-
+cally ranging from O(10) up to O(104), depending on the
+BD mass and the orbital separation [1, 2]. These high
+signal strengths imply that XMRI waveforms encode a
+wealth of information about the source parameters and
+the underlying strong-field dynamics. Indeed, theoretical
+forecasts suggest that key properties of the central mas-
+sive black hole, including its mass and spin, can in prin-
+arXiv:2601.22464v1  [astro-ph.HE]  30 Jan 2026
+
+2
+ciple be measured with extremely high precision[3, 4].
+Paradoxically, this very promise poses a fundamental
+challenge for data analysis: the combination of a high-
+dimensional parameter space and stringent accuracy re-
+quirements renders traditional template-based searches
+an impractical “needle-in-a-haystack” problem.
+With-
+out dedicated data-analysis methodologies, the theoret-
+ical precision promised by XMRIs remains unattainable
+in practice.
+At present, the mass and spin of Sgr A* are constrained
+through a combination of electromagnetic observations
+[34], most notably stellar dynamics [35–37] and horizon-
+scale imaging by Event Horizon Telescope (EHT) [38–
+43]. While these approaches have delivered remarkable
+insights into the nature of Sgr A*, their ability to pre-
+cisely determine black hole spin and to break parame-
+ter degeneracies remains fundamentally limited by astro-
+physical systematics and modelling uncertainties [44]. In
+contrast, GW from XMRIs provides a direct probe of the
+spacetime geometry, so that it has the potential to place
+unprecedented constraints on the properties of Sgr A*,
+enabling precision tests of strong gravity that are inac-
+cessible to existing electromagnetic techniques.
+In this work, for the first time, we developed a hierar-
+chical semi-coherent search pipeline of anticipated XMRI
+signals, assuming the TianQin detector.
+The method
+combines F-statistic, particle swarm optimization (PSO)
+search algorithm, with a novel multi-harmonic eccentric-
+ity estimation method. This paper is organized as fol-
+lows. In Section II, we describe the theoretical model-
+ing of XMRI systems, including the waveform and the
+relevant properties of space-based gravitational-wave de-
+tectors, as well as their noise characteristics. Section III
+introduces the data-analysis methodology, covering the
+statistical basics, the fully-coherent and semi-coherent
+F-statistic, the eccentricity estimation strategy, and the
+PSO algorithm adopted in the pipeline.
+Section IV
+presents the implementation of the search pipeline, in-
+cluding data simulation, template construction, and the
+hierarchical semi-coherent search procedure. The results
+of our analysis are presented in Section V, and we discuss
+the implications of our findings in Section VI. Finally, we
+summarize our conclusions in Section VII.
+II.
+THEORETICAL MODELING
+In this section, we aim to establish the signal and noise
+model adopted throughout this work for the analysis of
+XMRI signals in space-based gravitational-wave detec-
+tors. We first describe the gravitational-wave waveform
+of XMRIs, then introduce the detector and time-delay
+interferometry (TDI) observables, and finally specify the
+instrumental noise model used in our data analysis.
+A.
+XMRI waveform model
+Throughout this manuscript, we consider an XMRI
+system that consists of a brown dwarf inspiraling around
+the supermassive black hole Sgr A* at the Galactic cen-
+ter. We illustrate the configurations in Fig. 1. To char-
+acterize the geometry of the system, we introduce two
+reference frames: a black-hole frame (X, Y, Z) (in black)
+aligned with the spin of Sgr A*, and an orbital frame
+(X′, Y ′, Z′) (in blue) attached to the instantaneous or-
+bital plane of the inspiraling BD. For the sake of gener-
+ality, we allow the orbital angular momentum ⃗L of the
+BD to be misaligned with the massive black-hole spin
+⃗S [4]. The relative orientation between these two orbits
+is described by the inclination angle ι between ⃗L and ⃗S,
+while the direction of GW propagation toward the Earth,
+denoted by the unit vector ⃗k, forms an angle δ with re-
+spect to the black-hole spin. We also express ⃗k in the
+orbital frame by the polar angle θ and the azimuth angle
+ϕ.
+The orbital configuration is further specified by α,
+or the longitude of the ascending node A, and γ, or the
+argument of pericenter P. α and γ encode the preces-
+sion of the orbital plane and the argument of pericenter,
+respectively.
+O(Sgr A*)
+A
+P
+Z (−→
+S )
+Z′(−→
+L )
+−→k
+X′
+X
+Earth
+Brown dwarf
+ι
+δ
+α
+γ
+θ
+ϕ
+FIG. 1.
+Geometry of an eccentric XMRI system in the
+black-hole spin–aligned frame (X, Y, Z) and the orbital frame
+(X′, Y ′, Z′). Z-axis is parallel to the spin of Sgr A* (⃗S), while
+Z′-axis aligned with the orbital angular momentum ⃗L, where
+the X′-axis points towards the pericenter P. The misalign-
+ment between ⃗L and ⃗S is characterized by the inclination
+angle ι. The unit vector ˆk denotes the propagation direction
+of the GWs toward Earth, with (θ, ϕ) being its corresponding
+polar and azimuthal angles in the orbital frame, and δ being
+its angle relative to ⃗S. The geometry is further specified by
+the longitude of the ascending node (point A) α and the ar-
+gument of pericenter γ.
+
+3
+The orbital dynamics of an inspiraling BD can be pri-
+marily characterized by two parameters: the orbital fre-
+quency f0 and the eccentricity e. Under the assumption
+that the motion is dominated by the gravitational field
+of the central massive black hole, these quantities are re-
+lated to the orbital geometry through Kepler’s third law
+[2, 45]
+f0 = 1
+2π
+s
+GM
+r3a
+,
+(1)
+where G is the gravitational constant, M denotes the
+mass of Sgr A*, and ra denotes the semi-major axis. For
+an eccentric orbit, the geometry is further specified by
+the semi-minor axis rb and the periapsis distance rp
+rb = ra
+p
+1 −e2,
+rp = ra(1 −e).
+(2)
+The presence of orbital eccentricity leads to a rich
+multi-harmonic structure in the emitted GW signal [46].
+In the orbital frame, the GW waveform from an eccen-
+tric XMRI can therefore be expressed as a superposition
+of harmonics of the orbital frequency [47]. For a given
+harmonic index n, the plus and cross polarizations take
+the form [45–48]
+hn,+(t; θ, ϕ)
+= −µω2
+n
+dL
+G
+c4
+
+An(cos2 ϕ −sin2 ϕ cos2 θ) cos Φn(t)
++ Bn(sin2 ϕ −cos2 ϕ cos2 θ) cos Φn(t)
+−Cn sin 2ϕ(1 + cos2 θ) sin Φn(t)
+
+,
+hn,×(t; θ, ϕ)
+= −µω2
+n
+dL
+G
+c4
+
+(An −Bn) sin 2ϕ cos θ cos Φn(t)
++ 2Cn cos 2ϕ cos θ sin Φn(t)
+
+.
+(3)
+Here c denotes the speed of light, ωn,0 = 2πnf0 de-
+notes the angular frequency of the n-th harmonic, and
+the phase evolution is given by Φn(t) = ωn,0t + 1
+2 ˙ωnt2 +
+nΦ0 + O(¨ω), where ˙ωn (¨ω) represents the first (second)
+order time derivative of the harmonic angular frequency
+and Φ0 is the initial orbital phase. For Sgr A*, we adopt
+a luminosity distance of dL = 8 kpc [49, 50]. The reduced
+mass of the system is defined as
+µ =
+Mm
+M + m ≈m,
+(4)
+where we adopt M = 4 × 106 M⊙[35, 51] and m =
+0.05 M⊙[3, 4] corresponding to the masses of Sgr A*
+and the inspiraling BD, respectively.
+The coefficients An, Bn, and Cn encode the depen-
+dence of the waveform on the orbital eccentricity e and
+determine how the GW power is distributed among dif-
+ferent harmonics. They are expressed in terms of Bessel
+functions as [45]
+An =r2
+a
+n [Jn−2(ne) −Jn+2(ne) −2eJn−1(ne)
++ 2eJn+1(ne)],
+Bn =r2
+b
+n [Jn+2(ne) −Jn−2(ne)],
+Cn =rarb
+n [Jn−2(ne) + Jn+2(ne) −eJn−1(ne)
+−eJn+1(ne)].
+(5)
+The orbital parameters of the XMRI system, includ-
+ing the orbital frequency f0 and eccentricity e, are not
+constant over time as the BD inspirals toward Sgr A*.
+These parameters are subject to secular evolution due
+to the combined effects of gravitational radiation reac-
+tion and the spin of the central black hole s. Specifically,
+the orbital frequency f0(t) and eccentricity e(t) change
+as a result of GW emission [52], while the orientation of
+the orbit, characterized by the longitude of the ascending
+node α(t) and the argument of pericenter γ(t), is affected
+by relativistic precession induced by the black hole’s spin
+[47].
+df0
+dt = 48
+5π
+GMc
+c3
+5/3
+(2πf0)11/3(1 −e2)−7/2
+×
+
+1 + 73
+24e2 + 37
+96e4
+
+,
+(6a)
+de
+dt = −304
+15 e
+GMc
+c3
+5/3
+(1 −e2)−5/3(2πf0)8/3
+×
+
+1 + 121
+304e2
+
+,
+(6b)
+dγ
+dt = 6πf0
+2πGMf0
+c3
+2/3
+(1 −e2)−1
+×
+"
+1 + 1
+4
+2πGMf0
+c3
+2/3 26 −15e2
+1 −e2
+#
+−12πf0s cos ι
+2πGMf0
+c3
+
+(1 −e2)−3/2,
+(6c)
+dα
+dt = 4πf0s
+2πGMf0
+c3
+
+(1 −e2)−3/2,
+(6d)
+where Mc = (Mm)3/5/(M + m)1/5 denotes the chirp
+mass.
+Given the slow evolution of XMRI systems, the time
+dependence of the orbital parameters can be well de-
+scribed by a linear approximation[53],
+x(t) = x0 + ˙x t,
+x ∈{f0, e, α, γ}.
+(7)
+This approximation enables an efficient construction of
+search templates without compromising the level of ac-
+curacy required in this work.
+
+4
+B.
+Space-based gravitational-wave detectors
+XMRI systems emit long-lived GW signals predomi-
+nantly in the millihertz frequency band, which can be
+detected by space-based GW observatories [1, 8]. Cur-
+rent and planned missions targeting this frequency range
+include the geocentric TianQin mission [20, 21, 33] and
+the heliocentric LISA [18, 32].
+In this work, we focus
+on TianQin as a representative example and develop an
+XMRI data-analysis pipeline tailored to its detector con-
+figuration and observational strategy.
+TianQin is a space-based gravitational-wave detec-
+tor consisting of three satellites arranged in a regular-
+triangular constellation on a geocentric orbit with an or-
+bital altitude of ∼105 km and an arm length of L =
+√
+3 × 108 m.
+It is designed to be sensitive in the fre-
+quency band from 0.1 mHz to 1 Hz. The detector config-
+uration adopts a geocentric orbit in conjunction with a
+fixed orientation of the detector plane relative to the ref-
+erence source J0806 (also known as HM Cancri), an ultra-
+compact verification binary that serves as a calibration
+source for space-based GW detectors due to its precisely
+known sky location and orbital period [54]. Moreover,
+TianQin adopts a “3+3” operational scheme, alternat-
+ing between three months of scientific observation and
+three months of maintenance to ensure thermal and or-
+bital stability [20, 21]. The nominal mission lifetime is 5
+years, corresponding to an effective observation time of
+approximately 2.5 years.
+C.
+Time delay interferometry and noise model
+For space-based GW detectors, the dominant contri-
+bution to the raw phasemeter measurements arises from
+intrinsic laser-frequency fluctuations [55, 56]. These laser
+frequency noises are many orders of magnitude larger
+than the target GW signals. TDI suppresses this noise by
+forming linear combinations of data streams with appro-
+priate light-travel-time delays. This procedure effectively
+constructs a virtual equal-arm interferometer, in which
+the laser frequency noise from different arms cancels out
+[57, 58].
+In this work, we adopt the first-generation TDI ob-
+servables, which assume quasi-static armlengths.
+The
+explicit construction of the corresponding TDI link com-
+binations can be found in Refs. [58, 59] and is not re-
+peated here. This approximation is adequate for our pur-
+poses, since our analysis focuses on the statistical prop-
+erties of the detection statistic, and higher-generation
+TDI effects are not expected to qualitatively affect the
+conclusions. In the first-generation TDI framework, the
+unequal-arm Michelson-type observables are commonly
+denoted as X, Y , and Z, which are constructed from
+appropriately time-delayed one-way inter-satellite laser
+links [57–60].
+By assuming that the instrumental noise in each in-
+terferometer arm has identical statistical properties and
+is uncorrelated between different arms, these Michelson-
+like observables can be further combined into noise-
+orthogonal channels
+A = 2X −Y −Z
+3
+,
+E = Z −Y
+√
+3
+,
+T = X + Y + Z
+3
+,
+(8)
+which are convenient for sensitivity estimates and data
+analysis because the A and E channels capture most of
+the signal power in the mHz band while the T channel is
+largely insensitive to GW signals [58, 59]. In the following
+analysis, for the sake of convenience, we focus on the A
+and E channels and ignore the T channel.
+The residual instrumental noise in space-based detec-
+tors is primarily attributed to two sources: test-mass ac-
+celeration noise that dominates at low frequencies, and
+interferometer position or displacement noise that be-
+comes more significant at higher frequencies [20]. We as-
+sume the noise to be stationary and Gaussian [57, 58, 60].
+In this work, we adopt the power spectral densities
+(PSDs) for the noise-orthogonal TDI channels (A, E, T)
+defined by GWSpace [59], and generate the correspond-
+ing noise realizations for our analysis. For completeness,
+the explicit expressions of the TianQin noise PSDs are
+summarized in Ref. [59] and are not repeated here.
+III.
+METHODOLOGY
+In this section, we describe the methodology used in
+this work, which includes the fully-coherent and semi-
+coherent F-statistic [61–68], and the PSO technique ap-
+plied to the optimization problem [69, 70].
+The PSO
+method could encounter difficulty in optimizing certain
+parameters like the orbital eccentricity e. Therefore, we
+also develop a method to determine the eccentricity of
+the XMRIs based on the relative powers of different har-
+monics.
+A.
+Statistical basics
+The detector output can be modeled as
+x(t) = h(t) + n(t),
+(9)
+where h(t) is a possible GW signal and n(t) is assumed
+to be a zero-mean, stationary Gaussian noise process.
+Under the null hypothesis H0 (noise only), the proba-
+bility density of observing x(t) is [64]
+P(x | H0) ∝exp
+h
+−1
+2⟨x | x⟩
+i
+,
+(10)
+
+5
+while under the alternative hypothesis H1 (signal plus
+noise), it is
+P(x | H1) ∝exp
+h
+−1
+2⟨x −h | x −h⟩
+i
+.
+(11)
+The likelihood ratio, defined as
+Λ(x; h) ≡P(x | H1)
+P(x | H0) = exp
+h
+⟨x | h⟩−1
+2⟨h | h⟩
+i
+,
+(12)
+provides the optimal test statistic according to the
+Neyman-Pearson lemma.
+This leads to the standard
+expression for the log-likelihood ratio used in matched
+filtering[71]
+ln Λ(x; h) = ⟨x | h⟩−1
+2⟨h | h⟩,
+(13)
+where the inner product is defined by
+⟨a | b⟩≡4 Re
+Z +∞
+0
+˜a(f)˜b∗(f)
+Sn(f)
+df.
+(14)
+Here, ˜a(f) and ˜b(f) denote the Fourier transforms of a(t)
+and b(t); Sn(f) is the one-sided PSD; ∗denotes complex
+conjugation; and Re indicates the real part. This noise-
+weighted inner product induces a natural norm on the
+signal space, which allows one to define the SNR of a
+GW signal.
+For a signal h(t), the optimal SNR [72] is given by
+ρ ≡
+p
+⟨h | h⟩.
+(15)
+The inner product further allows us to define the fitting
+factor (FF) [73], which quantifies the maximum similarity
+between a signal h(θ) and a template h(θ′)
+FF(θ) ≡max
+θ′
+⟨h(θ) | h(θ′)⟩
+p
+⟨h(θ) | h(θ)⟩⟨h(θ′) | h(θ′)⟩
+.
+(16)
+The FF provides a quantitative measure of the template’s
+fidelity. It represents the fractional loss in the recoverable
+SNR due to model inaccuracies or parameter offsets.
+B.
+Fully-coherent and semi-coherent F-statistic
+For XMRI signals, where each harmonic can be treated
+as quasi-monochromatic, the GW power is concentrated
+in a narrow frequency band around the n−th harmonic
+frequency f0,n. In this narrow band, the noise PSD can
+be approximated as constant, Sn(f) ≈Sn(f0,n). Accord-
+ing to Parseval’s theorem, the inner product then reduces
+to
+⟨a | b⟩≈
+2
+Sn(f0,n)
+Z Tobs
+0
+a(t)b(t) dt,
+(17)
+where Tobs is the observation time of the source.
+Since the harmonics of XMRI signals are quasi-
+monochromatic, it is convenient to rewrite the signal with
+detector response so that the extrinsic and intrinsic pa-
+rameters can be explicitly separated. In particular, the
+strain contribution from the n-th harmonic can be ex-
+pressed as
+hn(t; An, λ) =
+2
+X
+µ=1
+Aµ
+nhµ,n(t; λ),
+(18)
+where Aµ
+n collects the extrinsic amplitude parameters,
+while hµ,n(t; λ) depends only on the intrinsic parameters
+λ.
+Inserting the factored expression Eq. (18) into Eq. (13)
+gives the log-likelihood for the n−th harmonic,
+ln Λn(x; An, λ) = Aµ
+nxµ,n −1
+2Aµ
+nAν
+nMµν,n ,
+(19)
+with implicit summation over µ, ν = 1, 2, where we have
+defined
+xµ,n ≡⟨x | hµ,n⟩,
+Mµν,n ≡⟨hµ,n | hν,n⟩.
+(20)
+Maximizing ln Λn with respect to the extrinsic ampli-
+tude parameters Aµ
+n leads to
+∂ln Λn
+∂Aµ
+n
+= 0
+⇒
+Aµ
+ML,n = Mµν
+n xν,n,
+(21)
+where Mµα
+n Mn,αν = δµν.
+Here, Aµ
+ML,n represent the
+maximum-likelihood estimators for the n-th harmonic
+[64]. Substituting Aµ
+ML,n back into Eq. (19) yields the
+detection statistic (the F-statistic) on a single harmonic
+2Fn(x; λ) ≡2 ln Λn(x; AML,n, λ) = xµ,n Mµν
+n xν,n. (22)
+In order to obtain the overall detection statistic, one
+needs to combine contributions from all harmonics and
+all TDI channels.
+For the three noise-orthogonal TDI
+channels (A, E, T), both A/E signal-sensitive channels
+can independently contribute to the likelihood ratio.
+Therefore, the corresponding inner products are additive.
+For each harmonic n we define
+xAE,µ;n = xA,µ;n + xE,µ;n,
+(23)
+MAE,µν;n = MA,µν;n + ME,µν;n,
+(24)
+and the combined AE statistic for harmonic n reads [63]
+2FAE,n = xAE,µ;n Mµν
+AE;n xAE,ν;n.
+(25)
+Similarly, as different harmonics contribute to the de-
+tection statistic independently, the total coherent F-
+statistic for a given segment is obtained by summing over
+all detectable harmonics n ∈[nmin, nmax]:
+2FAE,tot =
+nmax
+X
+n=nmin
+2FAE,n,
+(26)
+where nmax = nmin + N −1, and N denotes the total
+number of harmonics included in the calculation. The
+
+6
+specific criteria for choosing nmin and nmax are discussed
+in Sec. IV C.
+In principle, one can apply the above statistic to the
+entire data fully coherently.
+However, the hardware
+cost of the fully coherent search becomes computation-
+ally prohibitive for large parameter spaces and narrow-
+template-bank mismatch requirements.
+Semi-coherent
+methods mitigate this by dividing the full dataset into
+K shorter coherent segments, computing the coherent
+F-statistic in each segment, and then incoherently com-
+bining these segment-wise statistics. The semi-coherent
+approach broadens the effective search peaks in param-
+eter space (reducing sensitivity to template mismatch)
+while retaining much of the coherent sensitivity gain; in
+this work, we form the semi-coherent statistic simply as
+the sum of segment-wise 2F AE,tot values over all seg-
+ments,
+2F semi
+AE =
+K
+X
+k=1
+2F(k)
+AE,tot =
+K
+X
+k=1
+nmax
+X
+n=nmin
+2F(k)
+AE,n.
+(27)
+Under the assumption of Gaussian noise, the semi-
+coherent statistic 2Fsemi
+AE
+follows a χ2 distribution.
+In
+the absence of a signal, it is distributed as a central χ2,
+whereas in the presence of a perfectly matched signal,
+it follows a non-central χ2 distribution. The number of
+degrees of freedom is determined by the fact that the A
+and E TDI channels constitute two statistically indepen-
+dent data streams, each contributing two extrinsic (am-
+plitude) degrees of freedom per harmonic and per semi-
+coherent segment. Summing over N harmonics and K
+independent semi-coherent segments, therefore, yields a
+total of 4KN degrees of freedom. The expectation value
+and variance of the semi-coherent statistic are then given
+by
+
+2Fsemi
+AE
+
+= 4KN + ρ2
+tot,
+(28a)
+Var
+ 2Fsemi
+AE
+
+= 8KN + 4ρ2
+tot,
+(28b)
+where ρ2
+tot denotes the total non-centrality parameter,
+defined as the sum of the squared signal-to-noise ratios
+over all harmonics and all semi-coherent segments. The
+special case K = 1 corresponds to the fully coherent F-
+statistic.
+Before proceeding further, it is useful to examine the
+behavior of the F-statistic in a controlled setting in or-
+der to validate its mathematical construction.
+Such a
+test provides a direct consistency check of the analytical
+derivation, independent of any specific search strategy or
+optimization method. A particularly simple and trans-
+parent limit is the noise-free case, where the matched-
+filtering formalism predicts an exact relation between the
+F-statistic and the optimal signal-to-noise ratio.
+In the absence of noise, the F-statistic for the nth
+harmonic reduces to the squared signal-to-noise ratio,
+2Fn = ρ2
+n, as implied by its statistical construction.
+Fig. 2 compares the numerically evaluated 2Fn (red dots)
+with the corresponding theoretical values ρ2
+n (blue open
+circles) across all harmonics. The exact agreement ob-
+served in the noiseless case confirms both the internal
+consistency of the F-statistic formalism and the correct-
+ness of its numerical implementation.
+In practical ap-
+plications, the statistic is evaluated on data containing
+instrumental noise, yielding a single realization of the
+underlying random variable.
+0
+10
+20
+30
+40
+Harmonic Index n
+0
+200
+400
+600
+800
+1000
+1200
+Detection Statistic
+Optimal 
+2
+n
+2
+n (Noiseless)
+2
+n (Noisy)
+FIG. 2. The detection statistic 2Fn versus harmonic index
+n. Noiseless results (red dots) coincide with the optimal SNR
+squared ρ2
+n (blue open circles), while noisy realizations are
+shown as green crosses.
+C.
+Multi-harmonic eccentricity estimation
+In principle, one can count on the F-statistic-based
+searches to identify the best-matched signal parameters.
+In practice, however, we find that for certain parame-
+ters—most notably the orbital eccentricity e—direct op-
+timization using the F-statistic alone can be inefficient
+and prone to large biases. In this work, we propose a no-
+val method to estimate e through the comparing relative
+powers among different harmonics, which we elaborate in
+this subsection.
+Notice that the eccentricity enters the waveform pri-
+marily through the relative distribution of signal power
+among different harmonics.
+On the other hand, the
+signal-to-noise ratio is deeply linked to the F-statistic
+value.
+As illustrated in Fig. 2, while the 2Fn values
+in the presence of noise (green crosses) inevitably devi-
+ate from the optimal ρ2
+n (blue open circles), their overall
+distribution across the harmonic index n remains consis-
+tent. This structural similarity ensures that the harmonic
+power profile, captured by the F-statistic, provides a ro-
+bust signature for eccentricity estimation even in noisy
+data.
+Therefore, we utilize the relative values of 2Fn
+measured across different harmonics as a probe of the
+
+7
+underlying e.
+As discussed in Section II A, for an ec-
+centric compact object inspiraling into a massive black
+hole, the GW signal can be decomposed into harmonics
+of the orbital frequency. Under the stationary-phase ap-
+proximation, the squared SNR accumulated by the n−th
+harmonic can be written as [74]
+ρ2
+n = 1
+4
+h2
+nTobs
+Sn(fn),
+(29)
+where Sn(fn) is evaluated at the harmonic frequency
+fn = nf0. The strain amplitude of the n-th harmonic
+hn is given by [75]
+hn = 228/3
+5
+(GMc)10/3
+c8d2
+L
+g(n, e)
+n2
+(πf0)4/3,
+(30)
+where g(n, e) [46] encodes the eccentricity dependence
+of the harmonic power. Combining Eqs. (29) and (30),
+the expected SNR contribution of each harmonic can be
+expressed as
+ρ2
+n = 228/3
+20
+(GMc)10/3Tobs
+c8d2
+L
+(πf0)4/3
+g(n, e)
+n2Sn(nf0).
+(31)
+We notice that for different harmonics, the variation
+of the ρ2
+n is entirely determined by the harmonic index
+n and the orbital eccentricity e. All remaining parame-
+ters, including the chirp mass, luminosity distance, and
+observation time, enter only as an overall multiplicative
+factor common to all harmonics. We therefore rewrite
+the expected SNR contribution of the n-th harmonic as
+ρ2
+n(e) = C qn(e),
+(32)
+where
+qn(e) ≡
+g(n, e)
+n2Sn(nf0)
+(33)
+encodes the relative harmonic power distribution, and
+C is a normalization constant absorbing all eccentricity-
+independent factors.
+Then we try to determine the constant C. For each
+harmonic, according to Eq. (28a), the fully coherent F-
+statistic satisfies
+⟨2Fn⟩= 4 + ρ2
+n,
+(34)
+which motivates the definition
+Rn ≡2Fn −4,
+(35)
+with expectation value ⟨Rn⟩= ρ2
+n. For a given eccen-
+tricity e, the normalization factor C can be estimated
+by matching the observed {Rn} to the model prediction
+ρ2
+n(e). Here, for simplicity, we adopt an unweighted es-
+timator for the normalization factor C, which is then
+profiled out in the subsequent weighted fit,
+ˆC(e) =
+1
+n2 −n1 + 1
+n2
+X
+n=n1
+Rn
+qn(e).
+(36)
+Substituting ˆC(e) back into Eq. (32), we construct a
+weighted least-squares statistic,
+χ2(e) =
+n2
+X
+n=n1
+h
+ˆC(e) qn(e) −Rn
+i2
+8 + 4Rn
+,
+(37)
+where the weights account for the variance of the non-
+central χ2 distribution of 2Fn, Var(2Fn) ≃8+4Rn. The
+eccentricity estimate ˆe is finally obtained by minimizing
+χ2(e)
+ˆe = argmin
+e
+χ2(e).
+(38)
+The key advantage of this multi-harmonic eccentricity
+estimator is that it relies exclusively on the relative dis-
+tribution of signal power among harmonics, rather than
+on the absolute signal amplitude. As a result, the eccen-
+tricity is constrained primarily by the shape of qn(e) as
+a function of the harmonic index n, rendering the esti-
+mate largely insensitive to uncertainties in the intrinsic
+parameters.
+Furthermore, this property significantly reduces the
+degeneracy between the eccentricity and other intrinsic
+parameters (such as M and s) that commonly affect semi-
+coherent and fully-coherent searches.
+By providing an
+accurate and robust pre-estimate of e, the method sub-
+stantially reduces the effective parameter range explored
+in subsequent searches, thereby improving both the effi-
+ciency and robustness of the overall detection pipeline.
+D.
+Particle swarm optimization
+The search for XMRI signals involves a 10-dimensional
+parameter space with a complicated detection-statistic
+landscape, characterized by multiple local maxima. To
+efficiently identify the global maximum of the detection
+statistic, we employ PSO as the core global optimization
+tool in our search pipeline [70, 76, 77].
+In the PSO framework, a swarm of candidate solutions,
+referred to as particles, explores the parameter space.
+Each particle i is characterized by a position xi and a
+velocity vi, which evolve over successive iterations ac-
+cording to the following kinematic equations
+#—v k+1
+i
+= w#—v k
+i + c1r1(#—p best,i −#—x k
+i )
++ c2r2(#—g best −#—x k
+i ),
+(39a)
+#—x k+1
+i
+= #—x k
+i + #—v k+1
+i
+.
+(39b)
+where ⃗pbest,i denotes the best position historically at-
+tained by particle i, and ⃗gbest represents the global best
+position discovered by the entire swarm. The coefficients
+c1 and c2 are the cognitive and social acceleration con-
+stants, respectively, while w is the inertia weight designed
+to regulate the trade-off between global exploration and
+local refinement. The terms r1 and r2 are independent
+
+8
+random variables sampled from a uniform distribution
+U(0, 1), introducing the stochasticity necessary to escape
+local sub-optima.
+In our hierarchical search pipeline, PSO is applied it-
+eratively to maximize the semi-coherent or fully-coherent
+F-statistic over the intrinsic source parameters at differ-
+ent stages of the analysis. Each particle in the swarm
+represents a candidate point in the parameter space, and
+its fitness is evaluated by the corresponding value of the
+F-statistic.
+The optimization objective is therefore to
+locate the global maximum of 2F, which corresponds to
+the maximum-likelihood estimate of the signal parame-
+ters after analytical maximization over the extrinsic pa-
+rameters.
+To handle the periodic nature of the angular param-
+eters such as λs, βs, ι, α0 and γ0, we implement periodic
+boundary conditions in the position update step [70].
+Furthermore, given the high dimensionality (D = 10)
+and the multi-modal structure of the 2F landscape, we
+employ a linear-decaying inertia weight strategy [69, 78]
+to ensure that the swarm explores the entire parame-
+ter space extensively in the early stages and refines the
+search around the global maximum in the later stages.
+IV.
+IMPLEMENTATION
+In this section, we describe the implementation of the
+proposed analysis framework. We first generate and con-
+dition simulated TianQin TDI data, including a down-
+sampling procedure designed to improve computational
+efficiency. We then construct F-statistic–based TDI tem-
+plates using an efficient analytical approach, enabling
+high-throughput searches.
+Finally, we introduce a hi-
+erarchical semi-coherent search pipeline, in which the co-
+herent integration time is progressively increased to en-
+hance the localization of the global maximum in param-
+eter space.
+A.
+Data simulation and conditioning
+As the first step, we generate simulated TianQin data,
+which serve as the input for the subsequent search. The
+source parameters are specified as follows. For the cen-
+tral supermassive black hole, we adopt representative val-
+ues of the mass M, luminosity distance dL, and sky lo-
+cation (λGC, βGC) consistent with existing observational
+constraints on Sgr A* [35, 36, 38]. The spin magnitude s
+and its orientation (λs, βs) are assigned according to the
+latest results from the Event Horizon Telescope [38, 41].
+The mass of the brown dwarf m and the initial perias-
+tron distance Rp are chosen to be representative of typi-
+cal XMRI models discussed in the literature [1, 3, 4, 53].
+The remaining angular parameters {ι, α0, γ0, Φ0} are ran-
+domly drawn from their respective parameter ranges to
+ensure generality of the simulated signals.
+The total observing duration is set to 90 days.
+For
+the source parameters considered in this work, this cor-
+responds to a strong detection with a network signal-to-
+noise ratio of approximately SNR ≃132, which is al-
+ready sufficient to enable precise constraints on the key
+source parameters.
+Moreover, this duration naturally
+aligns with the “3+3” operating mode of TianQin, in
+which three months of continuous observation constitute
+a fundamental and self-contained analysis segment. For
+consistency with this mission configuration and to focus
+on a single uninterrupted observing window, we there-
+fore restrict our simulations and data analysis to the first
+three months of data in the “3+3” configuration. Longer
+period of observation would naturally lead to better con-
+straining ability.
+Given these parameters, the simulated data are con-
+structed through the following steps. First, the intrinsic
+GW signal emitted by the XMRI system is computed,
+including its multi-harmonic structure and the slow sec-
+ular evolution of the orbital parameters. The signal is
+then projected onto the TianQin detector using the full
+time-dependent detector response, which accounts for
+the satellite orbital motion, antenna pattern, polariza-
+tion response, and Doppler modulation.
+Instrumental
+noise is added at the level of the single-link phase mea-
+surements, after which the time-delay interferometry ob-
+servables are formed to obtain the A and E channels.
+The resulting TDI time series, containing both instru-
+mental noise and the injected XMRI signal with param-
+eters listed in Table I, are initially recorded with a time
+resolution of ∆t = 0.5 s and are subsequently downsam-
+pled to a cadence of 100 s for both the fully coherent and
+semi-coherent analyses. This corresponds to a Nyquist
+frequency of 0.005 Hz, which captures the dominant har-
+monic content of typical XMRI signals, with only ex-
+tremely high-eccentricity sources contributing apprecia-
+ble power near or above this frequency [1, 4]. The down-
+sampled data, therefore, retain the relevant signal power
+while significantly reducing the computational cost of the
+search and validation analyses.
+B.
+Efficient TDI Template Generation
+The practical implementation of a large-scale search,
+such as the PSO algorithm to be employed here, is funda-
+mentally constrained by the computational cost of wave-
+form generation. In our search configuration, each likeli-
+hood evaluation requires the generation of a three-month-
+long TDI template. To achieve a high-throughput search
+pipeline, we implement two key simplifications to accel-
+erate the waveform calculation, focusing on the orbital
+dynamics and the detector response, respectively.
+
+9
+TABLE I. Injected parameters of the simulated XMRI source
+and their physical meanings. The vector ⃗S denotes the direc-
+tions of the spin of Sgr A*.
+Symbol
+Value
+Description
+M (M⊙)
+4 × 106 Mass of Sgr A*
+m (M⊙)
+0.05
+Mass of the BD
+s
+0.9
+Spin of Sgr A*
+e0
+0.7
+Eccentricity at the initial time
+dL (kpc)
+8.0
+Luminosity distance to Sgr A*
+Rp (RS)
+4.5
+Initial periastron distance in
+units of the Schwarzschild radius
+(RS = 2GM/c2)
+λs (rad)
+1.8
+Ecliptic longitude of the spin vector ⃗S
+βs (rad)
+−0.3
+Ecliptic latitude of the spin vector ⃗S
+λGC (rad)
+4.6583
+Ecliptic longitude of Sgr A*
+βGC (rad) −0.0977 Ecliptic latitude of Sgr A*
+ι (rad)
+0.2618
+Inclination angle of the orbit
+α0 (rad)
+1.0
+Initial precession angle of
+the orbital plane
+γ0 (rad)
+2.0
+Initial argument of pericenter
+Φ0 (rad)
+3.0
+Initial orbital phase
+1.
+Stationary eccentricity approximation
+For XMRIs observed over a relatively short duration
+(Tc ≤90 days), the secular orbital evolution driven by
+radiation reaction is expected to be weak. In particular,
+the cumulative change in eccentricity over the observa-
+tion time is well below the effective resolution of Tian-
+Qin, which motivates treating the eccentricity as quasi-
+stationary, i.e. de/dt ≃0. Adopting this approximation
+significantly simplifies the orbital dynamics and leads to
+a substantial reduction in waveform generation cost.
+We
+have
+explicitly
+verified
+that
+this
+stationary-
+eccentricity approximation has a negligible impact on
+waveform fidelity within the scope of this work. For sys-
+tems with moderate eccentricity, the mismatch between
+templates constructed with and without eccentricity evo-
+lution is ≲10−9, while even in the high-eccentricity
+regime (e.g. e0 = 0.95), the fitting factor remains above
+0.9955. At the same time, the computational cost of tem-
+plate generation is reduced by a factor of ∼20, making
+this approximation particularly advantageous for large-
+scale searches. We note, however, that waveform model-
+ing for extremely high eccentricities remains intrinsically
+challenging, and the underlying waveform model itself
+becomes less accurate in this regime; this limitation is
+beyond the scope of this work and also does not qualita-
+tively affect our conclusions.
+2.
+Analytic TDI response
+The second computational bottleneck arises from the
+numerical evaluation of the TDI response.
+Using
+GWSpace [59], which performs time-domain integration
+of the constellation motion and individual inter-satellite
+link responses, generating a three-month-long template
+for a single harmonic typically requires several seconds.
+For a representative system with initial eccentricity e0 =
+0.7, adequate signal fidelity requires ∼40 harmonics. In
+a typical PSO-based analysis, the detection statistic must
+be evaluated on the order of O(105) times to ensure re-
+liable convergence [67, 70], which would result in a total
+computational cost of order O(107) s using the full nu-
+merical TDI response, rendering direct evaluation com-
+putationally intensive.
+To mitigate this challenge, we implement an analytic
+template construction based on a low-frequency approx-
+imation of the detector response.
+The main compli-
+cation arises from relativistic orbital precession, which
+splits each harmonic nf0 into multiple sidebands, mak-
+ing a full analytic treatment for each component com-
+plex. We therefore approximate the TDI response T as
+constant across the narrow frequency width of a single
+harmonic cluster, allowing the detector response to be
+effectively decoupled from the precession-induced modu-
+lation. Mathematically, we decompose the n-th harmonic
+signal into a precession-modulated part P(t), which is
+common to all harmonics and accounts for the evolution
+of angles α(t) and γ(t), and a raw GW phase component
+Hn(t), such that
+T [P(t)Hn(t)] ≈P(t) · T [Hn(t)],
+(40)
+where T [Hn(t)] is evaluated analytically at the central
+frequency of the n-th harmonic cluster.
+This approximation substantially reduces the per-
+harmonic template generation time, from 3.08 s for the
+full numerical approach to approximately 0.06 s using
+the analytic method, as measured on a single core of In-
+tel(R) Xeon(R) Gold 6330 CPUs (2.0 GHz). To verify
+that this efficiency does not compromise waveform ac-
+curacy, we compared the approximate templates against
+fully numerical TDI waveforms across the target param-
+eter space. As shown in Fig. 3, the agreement is high,
+with the fitting factor FF ≃0.998 at a GW frequency of
+0.1 mHz, and FF further improves for higher-frequency
+harmonics, indicating the approximation is robust across
+the measurement band.
+C.
+Hierarchical semi-coherent search pipeline
+Building on the simulated data and the efficient TDI
+template generation described above, we now present the
+hierarchical semi-coherent search pipeline used to iden-
+tify and characterize XMRI signals. The pipeline is de-
+signed to balance detection sensitivity and computational
+
+10
+10
+32
+10
+30
+10
+28
+10
+26
+Strain
+GWSpace template
+Analytic template
+Residual
+3f0
+10
+5
+10
+4
+10
+3
+Frequency [Hz]
+0
+2
+Phase [rad]
+FIG. 3. Comparison between the GWSpace template and the
+analytic template, obtained via direct Fourier transform of the
+time-domain signals. Upper panel: The strain of the n = 3
+harmonic for the GWSpace template (blue), the analytic tem-
+plate (grey), and their resulting strain residual (red).
+The
+vertical green dashed line marks the frequency 3f0, where
+f0 denotes the orbital frequency of the XMRI system, while
+the frequency sidebands surrounding the peak result from the
+combined effects of the XMRI orbital precession and the pe-
+riodic motion of TianQin. Lower panel: The phase evolution
+of the two templates and their corresponding phase residual
+(red). The close agreement between the templates, especially
+near the peak frequency, demonstrates the reliability of the
+analytic approximation used in our search pipeline.
+efficiency, and its overall structure is illustrated in Fig. 4.
+The search proceeds through three stages with progres-
+sively increasing coherence time, allowing the parameter
+space to be iteratively refined. We use Θi to denote the
+subset of parameters whose search ranges are refined at
+Stage i within the hierarchical pipeline.
+All stages of the search employ a PSO algorithm with
+a fixed configuration.
+Each PSO run uses a swarm of
+100 particles and a maximum of 6000 iterations.
+The
+cognitive and social acceleration coefficients are set to
+c1 = c2 = 2 following Engelbrecht [77].
+For the iner-
+tia weight ω, while the literature suggests a linear de-
+crease from 0.9 to 0.4, we have slightly tuned this range to
+0.92–0.5 in our implementation to suit the XMRI search
+better. To mitigate fluctuation raised by the stochastic
+evolution and to improve robustness, each semi-coherent
+stage consists of 10 independent PSO runs executed in
+parallel.
+We now turn to the computational aspects of evaluat-
+ing the F-statistic within each PSO iteration. To reduce
+the computational cost while retaining the dominant sig-
+nal power, the harmonic content included in the match
+filter is restricted adaptively based on the sampled or-
+bital parameters and the sensitive band of the detector.
+For a given sampled orbital frequency fs, we first de-
+fine the detector-limited harmonic range [nf,min, nf,max],
+where nf,min = ⌈0.1 mHz/fs⌉and nf,max = ⌊1 Hz/fs⌋,
+corresponding to the sensitive frequency band of Tian-
+Qin.
+Simultaneously, for a sampled initial eccentricity
+e0,s, we utilize Eq. (29) to identify the SNR-dominant
+harmonic range [ne,min, ne,max] that accounts for 99% of
+the total SNR. Consequently, for each PSO particle, the
+effective range of harmonics evaluated in the likelihood is
+set as [nmin, nmax], with nmin = max(nf,min, ne,min) and
+nmax = min(nf,max, ne,max). This dual-filtering approach
+ensures that only physically significant and detectable
+components are computed, thereby substantially reduc-
+ing the computational cost of the likelihood evaluation.
+Stage I: 15-day semi-coherent search. The first
+stage performs a semi-coherent search with a coherence
+time of Tc = 15 days. The PSO explores the parame-
+ter set {f0, e0, s, M, m, λs, βs, ι, α0, γ0}, with search range
+listed in Table II. In this work, we restrict the search
+to systems with e0 ≤0.9, as higher eccentricities would
+produce hundreds of or even thousands of detectable har-
+monics, leading to a prohibitive computational cost.
+Among the 10 PSO runs, the five candidates with the
+highest values of the detection statistic 2F are retained.
+For each candidate, the corresponding orbital frequency
+f0 is recorded, and an independent estimate of the initial
+eccentricity is obtained using the harmonic-based esti-
+mator. Assuming approximate normality, we define the
+search range for the subsequent stage by constructing
+99.7% confidence intervals for f0 and e0 using a Stu-
+dent’s t distribution with Ns−1 degrees of freedom, where
+Ns denotes the number of recovered parameter samples
+used in the estimation. This procedure accounts for the
+finite size of the available samples and provides a ro-
+bust containment region for the refined search ranges over
+ΘI = {f0, e0}.
+Stage II: 30-day semi-coherent search.
+In the
+second stage, the coherence time is increased to Tc = 30
+days.
+Motivated by the weak sensitivity of the detec-
+tion statistic to the BD mass m and the initial argument
+of pericenter γ0 over the explored parameter space (Ap-
+pendix A), these two parameters are fixed at the values
+that maximize 2F in Stage I. The search ranges for the
+orbital frequency f0 and the initial eccentricity e0 are
+then restricted according to the statistical localization
+achieved in Stage I.
+The remaining parameters, excluding m and γ0, are
+refined using PSO through 10 independent runs.
+The
+resulting set of f0 estimates, together with the corre-
+sponding eccentricity values e0 inferred via the harmonic-
+based method, is treated as a statistical ensemble. From
+this ensemble, 99.7% confidence intervals are constructed
+using a Student’s t distribution. These intervals define
+the localized search ranges for the subsequent stage over
+ΘII = {f0, e0, M, s, λs, βs, ι, α0}.
+
+11
+XMRI search pipeline
+ search 
+ Analytic TDI 
+Downsample
+Data
+Template
+Data and 
+-statistic
+ Semi-coherent 
+ 
+ d
+ d
+ d
+ Estimate 
+: 
+ vs. 
+ 
+Hierarchical semi-coherent PSO search
+Stage I
+10 x PSO
+5 highest 2
+ runs
+ 
+t-distribution 
+= 15 d
+Estimate 
+ 
+Refine parameter space
+Stage II
+10 x PSO
+All runs
+t-distribution 
+= 30 d
+Estimate 
+ 
+Refine parameter space
+Stage III
+10 x PSO
+Highest 2
+ runs
+Final result: 
+;
+= 90 d
+Estimate
+FIG. 4.
+Schematic of the hierarchical semi-coherent search pipeline for XMRI signals. The top panels illustrate the foundational
+components: (left) the generation of the F-statistic using downsampled data and analytic TDI templates; (center) the evolution
+of the 2F peak as the coherence time Tc increases from 15 to 90 days. The broader peaks at shorter Tc provide a larger capture
+range that facilitates the initial global search, while the narrower peaks at longer Tc yield significantly higher parameter
+precision, motivating our hierarchical semi-coherent approach; and (right) the use of the multi-harmonic power distribution
+2Fn to provide an initial probe of the initial eccentricity e0.
+The bottom panel details the three-stage hierarchical PSO
+workflow. Stage I (Tc = 15 d) focuses on the initial localization of orbital frequency f0 and initial eccentricity e0. Stage II
+(Tc = 30 d) performs an intermediate refinement to break parameter degeneracies among the intrinsic parameters. Stage III
+(Tc = 90 d) executes the final fully coherent search to obtain high-precision estimates for the complete parameter set, including
+the analytically inferred extrinsic parameters. At each transition, the parameter space is refined based on a t-distribution
+analysis of the best-performing PSO runs.
+Stage III: 90-day coherent search. The final stage
+of the pipeline consists of a fully coherent search with an
+integration time of Tc = 90 days. The search is carried
+out within the localized parameter ranges determined in
+Stage II. Within this framework, the candidate parame-
+ters that maximize the coherent 2F statistic are identi-
+fied as our best-fit estimates, representing the maximum-
+likelihood solution for the XMRI signal. While the in-
+trinsic parameters are directly optimized via PSO, the
+remaining extrinsic parameters, namely the amplitude
+factor h0 and the phase parameter, are analytically recon-
+structed from the maximum-likelihood estimators Aµ
+ML,n
+using the F-statistic. The physical parameters associated
+with these extrinsic quantities, in particular the BD mass
+m, are then derived following the procedure outlined in
+Appendix B. Given the demonstrated weak sensitivity
+of the detection statistic to the initial argument of peri-
+center γ0 (Appendix A), and the fact that its effect is
+absorbed into the analytically resolved phase, we treat
+γ0 as a nuisance parameter and do not further optimize
+
+12
+it. The true initial orbital phase Φ0 is recovered following
+the procedure described in Appendix B.
+This hierarchical strategy enables efficient convergence
+of the search while maintaining high detection sensitiv-
+ity and a manageable computational cost. The computa-
+tional cost of the search pipeline was assessed on a high-
+performance computing cluster using 50 cores of Intel(R)
+Xeon(R) Gold 6330 CPUs (2.0 GHz). For a represen-
+tative PSO run with 100 particles and 6,000 iterations,
+corresponding to approximately 6 × 105 likelihood evalu-
+ations, the total wall-clock time was about 820 minutes
+(∼13.7 h).
+V.
+RESULTS
+In this section, we present the results obtained by ap-
+plying the hierarchical semi-coherent search pipeline to
+simulated TianQin data.
+A.
+Stage I
+We first apply the hierarchical search pipeline to the
+simulated TianQin data using a coherent integration time
+of Tc = 15 days.
+This initial stage aims to identify
+promising candidate regions in the multi-dimensional pa-
+rameter space and to assess which source parameters can
+already be constrained at this coherence time.
+The top five candidates, ranked by the semi-coherent
+2F statistic and obtained from ten independent PSO
+runs, are summarized in Table II. At this stage, the
+orbital frequency f0 is consistently recovered with high
+precision, exhibiting a fractional error of order O(10−4)
+across all leading candidates. In contrast, several other
+parameters—including the initial eccentricity e0, Sgr A*
+spin s, and mass M-remain weakly constrained.
+This
+behavior is consistent with the strong parameter degen-
+eracies inherent in the F-statistic landscape, as discussed
+in Appendix A.
+Despite these degeneracies, the recovered candidates
+exhibit a high degree of consistency in their inferred or-
+bital initial eccentricity when analyzed using the multi-
+harmonic eccentricity estimator introduced in Sec. III C.
+Applying this estimator to the five leading candidates
+yields the initial eccentricity estimates
+eest = {0.6999, 0.6996, 0.6988, 0.7012, 0.6983}.
+Based on a Student’s t-distribution of these samples, we
+derive a refined search interval for the initial eccentricity
+at the 99.7% confidence level
+e0 ∈[0.6963, 0.7028],
+corresponding to a reduction of the effective eccentricity
+search range by nearly two orders of magnitude relative
+to the original one. A similar refinement is obtained for
+the orbital frequency, with the updated interval
+f0 ∈[4.9163, 4.9175] × 10−5 Hz.
+These refined parameter ranges are adopted as the
+search ranges for the subsequent search stage with a
+longer coherent integration time.
+By substantially re-
+stricting the explored parameter space, the initial 15-day
+semi-coherent search provides a well-localized starting
+point for the more computationally intensive refinement
+carried out in the subsequent stage of the pipeline.
+B.
+Stage II
+In the second stage of the hierarchical pipeline, the
+coherent integration time is increased to Tc = 30 days,
+leading to improved parameter localization and a par-
+tial reduction of the dominant degeneracies identified in
+Stage I.
+Table III summarizes the best-fit results obtained from
+Stage II. Compared to Stage I, the recovered values of
+f0 and e0 exhibit substantially reduced uncertainty, re-
+flecting the combined effect of the longer coherent inte-
+gration time and the refined eccentricity range. The in-
+trinsic parameters associated with Sgr A*, including the
+mass M and spin s, are also more tightly constrained,
+although residual scatter remains.
+Notably, while the
+search ranges for these parameters remained identical to
+those in Stage I, their recovery precision is markedly im-
+proved. This is primarily attributed to the refined ec-
+centricity range, which effectively breaks the parameter
+degeneracies between e0 and the central black hole prop-
+erties that previously hampered the search.
+The improvement in parameter recovery achieved in
+Stage II is further illustrated in Fig. 5, which compares
+the distributions of the recovered orbital inclination an-
+gle ι and spin s across independent searches for Stage I
+and Stage II. For both parameters, Stage II results show
+a significantly reduced spread and a clear clustering to-
+ward the injected parameters, in contrast to the broader
+and more scattered distributions obtained at the shorter
+coherence time. This behavior reflects the combined im-
+pact of the refined eccentricity range, which mitigates the
+dominant parameter degeneracies, and the longer coher-
+ent integration time, which enhances the resolving power
+of the templates.
+Despite this substantial improvement, residual scatter
+persists in the recovered values of s, ι, and other corre-
+lated parameters, indicating that the search has not yet
+reached the precision expected from a fully coherent anal-
+ysis of the full dataset. Stage II, therefore, plays a crucial
+intermediate role in the hierarchical pipeline: it signifi-
+cantly refines the parameter space and stabilizes the re-
+covery across independent searches, thereby providing a
+substantially narrower search range for the subsequent
+fully coherent stage to resolve the remaining degenera-
+cies.
+
+13
+TABLE II. Summary of the five leading candidates from Stage I (Tc = 15 d), selected from 10 independent PSO runs and
+ranked by the detection statistic 2F. The second and third columns list the injected parameters and the initial search ranges,
+respectively.
+Parameter
+True Value Search Range PSO 1 (18559) PSO 2 (18404) PSO 3 (18392) PSO 4 (18302) PSO 5 (17202)
+f0 (10−5 Hz)
+4.917112
+[1, 10]
+4.91708
+4.91659
+4.91706
+4.91703
+4.91700
+e0
+0.7
+[0.01, 0.90]
+0.72960
+0.69129
+0.73404
+0.74071
+0.75378
+s
+0.9
+[0.01, 0.99]
+0.80045
+0.90480
+0.78163
+0.77376
+0.73388
+M (106M⊙)
+4
+[3.80, 4.20]
+3.94835
+4.12118
+3.95939
+3.87172
+3.82274
+m (M⊙)
+0.05
+[0.01, 0.09]
+0.01132
+0.01521
+0.04630
+0.05564
+0.01513
+λs (rad)
+1.8
+[0.01, 6.28]
+2.05213
+1.32045
+2.02913
+2.05185
+1.45748
+βs (rad)
+-0.3
+[-1.57,1.57]
+-0.10605
+0.30814
+-0.22193
+-0.23195
+0.54892
+α0 (rad)
+1
+[0.00, 6.28]
+4.15304
+1.01621
+4.15645
+4.16102
+4.13167
+γ0 (rad)
+2
+[0.00, 6.28]
+4.33559
+4.12391
+3.52814
+3.39812
+2.78439
+ι (rad)
+0.2617
+[0.00, 3.14]
+2.63236
+0.32546
+2.52525
+2.49349
+2.30081
+TABLE III. Best-fit parameter recovery for Stage II (Tc = 30
+d). The search ranges for the orbital frequency f0 and initial
+eccentricity e0 are refined based on Stage I, while the search
+ranges for all other parameters remain unchanged. The rela-
+tive errors are calculated with respect to the injected param-
+eters.
+Parameter
+Search
+Range
+Best-fit
+Value
+Relative
+Error
+f (10−5 Hz) [4.9163, 4.9175] 4.917120 1.6 × 10−6
+e
+[0.6963, 0.7028]
+0.6977
+3.3 × 10−3
+s
+[0.01, 0.99]
+0.9051
+5.7 × 10−3
+M (106M⊙)
+[3.80, 4.20]
+4.0149
+3.7 × 10−3
+λs (rad)
+[0.01, 6.28]
+2.2736
+2.6 × 10−1
+βs (rad)
+[−1.57, 1.57]
+-0.0900 7.0 × 10−1
+α0 (rad)
+[0.00, 6.28]
+1.0071
+7.1 × 10−3
+ι (rad)
+[0.00, 3.14]
+0.3034
+1.6 × 10−1
+C.
+Stage III
+In the final stage of our hierarchical pipeline, the co-
+herent integration time is extended to its maximum of
+Tc = 90 days.
+The objective of this stage is twofold:
+to achieve the ultimate precision in the localization of
+intrinsic parameters within the previously constrained
+search range, and to analytically reconstruct the extrin-
+sic parameters—including the BD mass m and the initial
+orbital phase Φ0—from the maximum-likelihood estima-
+tors. This transition from a semi-coherent search to a
+fully coherent refinement allows us to break the remain-
+ing degeneracies, providing the final convergence required
+for high-precision parameter recovery.
+The recovered intrinsic parameters and analytically re-
+constructed extrinsic parameters from Stage III are sum-
+marized in Table IV. Overall, the recovered values are
+consistent with the injected parameters within the es-
+timated uncertainties. For the intrinsic parameters, the
+primary quantities (f0, e0, s, M) are recovered with a pre-
+cision of O(10−3) or better, with the orbital frequency
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+ι [rad]
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+PSO Run Index
+ι = 0.2617
+ι (15d)
+ι (30d)
+s (15d)
+s (30d)
+0.0
+0.2
+0.4
+0.6
+0.8
+s
+s = 0.9
+FIG. 5. Recovered values of the orbital inclination angle ι
+(blue circles) and Sgr A* spin s (red squares) from ten in-
+dependent PSO runs for Stage I (open) and Stage II (filled).
+The results obtained in Stage II exhibit a substantially re-
+duced scatter and cluster more closely around the injected
+parameters (vertical dashed lines), although a residual spread
+remains.
+reaching a relative error of < 10−6. The angular parame-
+ters (λs, βs, α0, ι) are constrained to within a few percent.
+Regarding the extrinsic parameters, the analytical recon-
+struction yields ˆm = 0.0501 M⊙and ˆΦ0 = 2.8617 rad.
+The mass m achieves a relative error of 2×10−3, demon-
+strating that our weighted estimator effectively leverages
+information across multiple harmonics.
+Compared to
+Stage I and Stage II, the dominant improvement achieved
+at this final stage is the substantial enhancement in pa-
+rameter precision.
+The efficiency of the search in this high-precision
+regime is illustrated in Fig. 6, which displays the evo-
+lution of the fully coherent 2F statistic.
+The trajec-
+tory shows a rapid and stable climb toward the theo-
+
+14
+0
+2000
+4000
+6000
+Iterations
+6000
+8000
+10000
+12000
+14000
+16000
+18000
+2F
+PSO result
+2Ftheory = 17660
+FIG. 6.
+Evolution of the fully coherent 2F statistic as a
+function of PSO iteration for the optimal chain in Stage III
+(Tc = 90 d). The solid blue curve represents the best-fit like-
+lihood encountered by the swarm, while the red dashed line
+denotes the theoretical 2Ftheory for the injected signal. The
+monotonic increase and subsequent saturation toward the ex-
+pected value confirm that the PSO has successfully navigated
+the high-dimensional likelihood surface to the global maxi-
+mum.
+TABLE IV. Best-fit parameter recovery for Stage III (Tc =
+90 d).
+Intrinsic parameters are recovered via PSO search,
+while m and Φ0 are analytically reconstructed. The search
+ranges are refined from Stage II. The relative errors are cal-
+culated with respect to the injected parameters.
+Parameter
+Search
+Range
+Best-fit
+Value
+Relative
+Error
+f (10−5 Hz) [4.91706, 4.91720] 4.917112
+< 10−6
+e
+[0.6978, 0.7010]
+0.6992
+1.1 × 10−3
+s
+[0.8956, 0.9347]
+0.9009
+1.0 × 10−3
+M (106M⊙)
+[3.85, 4.04]
+4.0076
+1.9 × 10−3
+λs (rad)
+[1.15, 2.18]
+1.8314
+1.7 × 10−2
+βs (rad)
+[−0.460, 0.563]
+−0.3094 3.1 × 10−2
+α0 (rad)
+[0.069, 2.700]
+1.0101
+1.0 × 10−2
+ι (rad)
+[0.220, 0.513]
+0.2702
+3.1 × 10−2
+m (M⊙)
+—
+0.0501
+2.0 × 10−3
+Φ0 (rad)
+—
+2.8617
+4.6 × 10−2
+retical value, 2Ftheory = 17660, saturating at the global
+maximum within the first few thousand iterations. This
+unambiguous localization in Stage III indicates that the
+earlier-stage filtering has effectively eliminated secondary
+maxima that typically hinder fully coherent searches.
+To further visualize the power of the hierarchical ap-
+proach, Fig. 7 compares the parameter localization across
+all three stages. The progressive contraction of the search
+range for the spin s and mass M illustrates how incremen-
+tal coherence and refined search range break the parame-
+ter degeneracies that are otherwise unresolved in Stage I.
+While the initial stage provides a rough localization, the
+transition to Stage III yields a dramatic sharpening of
+the parameter best fit values, localized precisely on the
+injected parameters (red dotted lines).
+Stage III represents the final outcome of the hierar-
+chical search. It delivers parameter estimates with suffi-
+cient accuracy and provides a clear validation of the pro-
+posed semi-coherent strategy. Moreover, the systematic
+improvement observed across increasing coherence times
+indicates that the method can be straightforwardly ex-
+tended to even longer data sets, enabling high-precision
+inference for long-lived XMRI signals observed by space-
+based gravitational-wave detectors.
+VI.
+DISCUSSION
+In this work, we have demonstrated that hierarchi-
+cal semi-coherent searches provide a viable and robust
+framework for the detection of long-lived XMRI signals.
+By progressively refining the search range, the method
+effectively overcomes the multimodal challenges of the
+likelihood surface, guiding the search toward the global
+maximum despite significant parameter degeneracies.
+The present analysis assumes relatively strong signals
+and isolated sources to focus on the intrinsic performance
+of the hierarchical strategy. In this regime, an accurate
+determination of the orbital eccentricity plays a crucial
+role, as it strongly constrains the harmonic structure and
+mitigates the dominant degeneracies that would other-
+wise compromise the fidelity of parameter recovery. Be-
+yond the technical feasibility of detection, the high pre-
+cision achieved in measuring the secondary mass m –
+reaching a relative error of O(10−3) – holds significant
+astrophysical implications.
+Should a population of XMRIs be detected in the fu-
+ture, such high-fidelity mass measurements would pro-
+vide unprecedented constraints on the mass function of
+compact objects within the Galactic Center [1, 10]. This
+would enable us to refine dynamical evolution models of
+the nuclear star cluster [11] and probe the local stellar
+environment [12], including potential interactions with
+accretion disks or dark matter spikes surrounding Sgr A*
+[79]. Moreover, the high-precision determination of the
+spin orientation—constrained to within an absolute error
+of 1.8◦—offers a unique window into the angular momen-
+tum evolution of the Galactic Center, potentially reveal-
+ing the alignment history between the supermassive black
+hole and its host galaxy [44].
+The proposed framework is intrinsically scalable to
+longer observational baselines. By its design, the pipeline
+can be straightforwardly extended to multi-year datasets
+without structural modifications.
+While this study fo-
+cuses on moderately eccentric systems, the methodol-
+
+15
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+s
+15 days (Stage I)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+30 days (Stage II)
+0.90
+0.91
+0.92
+0.93
+90 days (Stage III)
+0
+2000
+4000
+Iterations
+3.8
+3.9
+4.0
+4.1
+4.2
+M [M⊙]
+×106
+0
+2000
+4000
+Iterations
+3.8
+3.9
+4.0
+4.1
+4.2
+×106
+0
+2000
+4000
+Iterations
+3.85
+3.90
+3.95
+4.00
+×106
+FIG. 7. Multistage parameter localization for the Sgr A* spin s (top) and mass M (bottom) across the hierarchical pipeline.
+From left to right, the columns illustrate the progressive contraction of the search range and the corresponding enhancement
+in parameter precision as Tc increases from 15 to 90 days. The blue solid curves show the PSO trajectories as a function of
+iteration number. The red dotted lines indicate the injected parameters, s = 0.9 and M = 4 × 106 M⊙. In Stages I and II, the
+green dashed lines represent the search ranges adopted for the subsequent stage: the bounds are inherited from the previous
+stage when no further restriction is applied, and are tightened once sufficient localization is achieved. Gray dashed connectors
+illustrate how these search ranges are propagated between successive stages. Gray dashed lines visualize the propagation of
+search ranges between successive stages. The convergence toward the injected parameters (red dotted lines) underscores the
+robustness of the strategy in mitigating parameter degeneracies through incremental coherence.
+ogy is principally generalizable to higher eccentricities.
+Specifically, the framework remains valid for systems
+with e ≲0.95, a regime that ensures the stability of the
+stationary eccentricity approximation. Although higher
+eccentricities necessitate the inclusion of a larger num-
+ber of harmonics—thereby increasing the computational
+overhead—the underlying hierarchical strategy remains
+an efficient pathway for the high-precision characteriza-
+tion of long-lived XMRI signals.
+VII.
+CONCLUSION
+In this work, we have developed a three-stage hierar-
+chical semi-coherent pipeline for the search of long-lived
+XMRI signals, specifically focusing on a brown dwarf or-
+biting Sgr A*.
+Using simulated TianQin observations,
+we demonstrate that the pipeline robustly recovers the
+full set of parameters characterizing the system. Our re-
+sults show that with a 90-day observation window, the
+intrinsic parameters (f0, e0, s, M) are determined with a
+precision of O(10−3) or better. Notably, the recovered
+Sgr A* mass and spin magnitude achieve relative errors
+of 0.19% and 0.1%, respectively, while the spin orienta-
+tion is localized with an absolute precision of 1.8◦.
+Furthermore, we show that the extrinsic parameters
+can be consistently reconstructed from the maximum-
+likelihood estimators, with the secondary mass m achiev-
+ing a relative error of 2 × 10−3. This level of precision
+complements current electromagnetic constraints on the
+mass of Sgr A* derived from stellar orbits [35, 49] and sig-
+nificantly surpasses the resolution of spin estimates (both
+
+16
+in magnitude and direction) obtained from horizon-scale
+imaging [38]. Such gravitational-wave measurements pro-
+vide a purely gravity-based probe of black hole proper-
+ties, offering a unique and high-precision test of the Kerr
+metric in the strong-field regime without the systematic
+uncertainties inherent in astrophysical modeling of elec-
+tromagnetic emissions.
+In conclusion, hierarchical semi-coherent strategies
+offer
+a
+computationally
+efficient
+and
+reliable
+solu-
+tion for analyzing long-duration signals in space-based
+gravitational-wave data.
+This approach is directly ex-
+tensible to longer observing times and more complex sys-
+tems, providing a foundation for high-precision galactic
+archaeology and fundamental physics tests in the era of
+space-borne detectors.
+ACKNOWLEDGMENTS
+The authors thank Xian Chen, Chang-Qing Ye, Jian-
+dong Zhang, En-Kun Li, Jianwei Mei for their inspiring
+discussions. This work has been supported by the Na-
+tional Key Research and Development Program of China
+(No.
+2023YFC2206700), the science research grants
+from the China Manned Space Project (CMS-CSST-
+2025-A13), and the Fundamental Research Funds for the
+Central Universities, Sun Yat-sen University, Hebei Nat-
+ural Science Foundation (No. A2023201041), Postdoc-
+toral Fellowship Program of CPSF (GZC20240366).
+Generative AI was used to improve the clarity of lan-
+guage, and all outputs were reviewed and verified for ac-
+curacy by the authors.
+Appendix A: Structure and degeneracies of the
+F-statistic
+In this appendix, we examine the structure of the de-
+tection statistic 2F in the parameter space of XMRI to
+elucidate the challenges encountered during the stochas-
+tic search. The following numerical results provide the
+physical basis for the observed parameter insensitivity
+and degeneracies.
+1.
+Parameter insensitivity to m and γ0
+Fig. 8 presents the response of 2F to variations in indi-
+vidual parameters while keeping other parameters fixed
+at their true values. As shown in Fig. 8 (a), the 2F dis-
+tribution is remarkably flat across the mass range. Phys-
+ically, the BD mass m enters the signal evolution primar-
+ily through the frequency derivative ˙f.
+Given our three-month observation window, the con-
+straint on ˙f remains weak, which directly leads to the
+observed insensitivity of the detection statistic to m.
+In contrast, Fig. 8 (b) displays a primary peak at the
+true value and a prominent secondary peak at γ0,true +π,
+0.00
+0.02
+0.04
+0.06
+0.08
+0.10
+m [M⊙]
+0
+2500
+5000
+7500
+10000
+12500
+15000
+17500
+2F
+m = 0.05
+(a)
+0
+1
+2
+3
+4
+5
+6
+γ0 [rad]
+5.0
+5.5
+6.0
+6.5
+7.0
+2F
++1.763 × 104
+γ0,true
+γ0,true + π
+(b)
+FIG. 8. One-dimensional profiles of 2F obtained by varying a
+single parameter while keeping all other parameters fixed at
+their injected parameters. The vertical red lines indicate the
+injected parameter values. (a) 2F as a function of the BD
+mass m, showing a flat distribution. (b) 2F as a function of
+the initial argument of pericenter γ0, exhibiting a secondary
+peak at γ0,true + π resulting from the inherent phase-shift
+degeneracy.
+representing an inherent phase-shift degeneracy.
+Al-
+though peaks are present, the relative variation in 2F
+is extremely small, typically on the order of O(1).
+In
+a realistic data stream with Gaussian noise, such sub-
+tle variations can be easily obscured.
+Within the F-
+statistic framework, variations in γ0 are found to have
+only a marginal impact on the detection statistic, effec-
+tively rendering this parameter extrinsic-like.
+Although γ0 is not analytically partitioned into the
+extrinsic set in our formal derivation,
+the analyti-
+cally resolved phase—obtained by maximizing the F-
+statistic—effectively compensates for variations in γ0,
+representing a combined contribution from Φ0,n and γ0.
+This observation further motivates the tailored approach
+adopted in Appendix B for determining the true initial
+orbital phase Φ0 in the context of XMRI. Consequently,
+the impact of γ0 is largely absorbed during the analytical
+maximization process, leading to the observed insensitiv-
+ity of the 2F surface to this parameter.
+For other intrinsic parameters, the 2F surface gener-
+
+17
+ally exhibits a complex multi-modal structure with nu-
+merous secondary peaks; however, these results are not
+presented here for the sake of brevity.
+2.
+Correlations and degeneracies of e0 with M and s
+Fig. 9 illustrates the two-dimensional 2F surfaces in
+the e0-M and e0-s planes, revealing strong correlations
+between the initial eccentricity and other intrinsic pa-
+rameters.
+As depicted in both panels of Fig. 9, the high-2F re-
+gions do not appear as isolated points but rather as elon-
+gated, tilted ridges.
+These “degeneracy tracks” imply
+that a deviation in e0 can be largely compensated by
+corresponding shifts in Sgr A* mass M (see Fig. 9 (a))
+or spin s (see Fig. 9 (b)), maintaining a high statistic
+value.
+We note that the maximum 2F values in these surfaces
+are slightly lower than the theoretical expectation. This
+discrepancy arises from the finite resolution of the sam-
+pling grid, which may not perfectly align with the global
+maximum.
+Nevertheless, the surfaces in Fig. 9 clearly
+demonstrate a complex multi-modal landscape with mul-
+tiple secondary local maxima, necessitating robust global
+optimization strategies.
+Appendix B: Analytical recovery of extrinsic
+parameters
+As discussed in Sec. III B, the log-likelihood ln Λn is
+maximized analytically with respect to the extrinsic am-
+plitude parameters Aµ
+n. Once the optimal intrinsic pa-
+rameters are determined, the maximum-likelihood esti-
+mators for the extrinsic amplitudes are analytically re-
+constructed following Eq. (21).
+In this appendix, we
+describe the procedure for extracting the physical BD
+mass m and the initial orbital phase Φ0 from the multi-
+harmonic amplitude parameters recovered via the F-
+statistic.
+1.
+Estimation of the BD mass
+For the n-th harmonic, the two extrinsic amplitude
+parameters obtained from the F-statistic can be written
+as
+A1
+n = h0 cos Φ0,n,
+A2
+n = h0 sin Φ0,n,
+(B1)
+where the harmonic phase satisfies
+Φ0,n = nΦ0.
+(B2)
+The overall amplitude factor h0 is given by
+h0 = −Gµ ω2
+n
+dLc4
+≃G m (2πnf0)2
+dLc4
+,
+(B3)
+0.2
+0.4
+0.6
+0.8
+e0
+3.60
+3.80
+4.00
+4.20
+4.40
+M [106 M⊙]
+True value (0.7, 4.0)
+0
+1758
+3516
+5274
+7032
+8790
+10548
+12306
+14064
+15822
+2F
+(a)
+0.2
+0.4
+0.6
+0.8
+e0
+0.2
+0.4
+0.6
+0.8
+s
+True value (0.7, 0.9)
+0
+1538
+3075
+4613
+6151
+7688
+9226
+10763
+12301
+13839
+2F
+(b)
+FIG. 9. Two-dimensional 2F surfaces evaluated over selected
+intrinsic-parameter subspaces. The surfaces are obtained by
+scanning the parameters shown on the axes, while keeping all
+remaining parameters fixed at their injected values. The cyan
+plus signs indicate the injected parameter locations. (a) 2F
+surface in the e0–M plane. (b) 2F surface in the e0–s plane.
+where µ denotes the reduced mass and we have used
+µ ≃m, as adopted throughout this work. From the two
+extrinsic amplitude parameters, we obtain
+h2
+0 = (A1
+n)2 + (A2
+n)2.
+(B4)
+This allows us to infer an estimate of the companion mass
+from each harmonic,
+mn =
+p
+(A1n)2 + (A2n)2
+dLc4
+G(2πnf0)2 .
+(B5)
+To optimally combine the information from multiple har-
+monics, we construct a weighted average using the corre-
+sponding F-statistic values,
+ˆm =
+X
+n
+2Fn
+P
+n 2Fn
+mn ,
+(B6)
+which downweights harmonics with lower signal-to-noise
+ratio.
+
+18
+2.
+Estimation of the initial orbital phase
+As detailed in Appendix A, the phase resolved directly
+from the extrinsic parameters represents a combined ef-
+fect of the initial orbital phase Φ0,n and an offset in-
+troduced by the argument of pericenter γ0. In the F-
+statistic framework, the orbital phase Φ0,n of each indi-
+vidual harmonic can be analytically recovered, but re-
+mains subject to a constant shift dependent on γ0. To
+resolve this ambiguity, we utilize the phase difference be-
+tween adjacent harmonics. This differencing technique
+effectively cancels the common γ0-dependent offset, al-
+lowing for a robust and unambiguous determination of
+the true Φ0 for XMRI signals.
+Φ0,n+1 −Φ0,n = Φ0.
+(B7)
+Using the recovered amplitude parameters, the phase dif-
+ference can be written as
+(Φ0)n = arctan
+A1
+nA2
+n+1 −A2
+nA1
+n+1
+A1nA1
+n+1 + A2nA2
+n+1
+
+.
+(B8)
+Finally, we combine the phase estimates from different
+harmonics using the same F-statistic weighting scheme,
+ˆΦ0 =
+X
+n
+2Fn
+P
+n 2Fn
+(Φ0)n,
+(B9)
+yielding a robust estimator for the initial orbital phase.
+[1] P. Amaro-Seoane, Phys. Rev. D 99, 123025 (2019),
+arXiv:1903.10871 [astro-ph.GA].
+[2] E. Gourgoulhon,
+A. Le Tiec,
+F. H. Vincent, and
+N. Warburton, Astron. Astrophys. 627, A92 (2019),
+arXiv:1903.02049 [gr-qc].
+[3] V. Vazquez-Aceves, Y. Lin, and A. Torres-Orjuela, As-
+trophys. J. 952, 139 (2023), arXiv:2206.14399 [astro-
+ph.HE].
+[4] V. V´azquez-Aceves, Y. Lin, and A. Torres-Orjuela, As-
+trophys. J. 987, 208 (2025), arXiv:2412.20738 [astro-
+ph.HE].
+[5] P.
+Amaro-Seoane,
+arXiv
+preprint
+arXiv:2510.20898
+(2025), arXiv:2510.20898 [astro-ph.HE].
+[6] P.
+A.
+Seoane
+and
+S.-D.
+Zhao,
+JCAP
+11,
+015,
+arXiv:2504.20147 [astro-ph.CO].
+[7] H.-M. Fan, A. Torres-Orjuela, V. V´azquez-Aceves, T.-
+X. Wang, and T.-F. Feng, arXiv e-prints
+(2025),
+arXiv:2511.08221 [gr-qc].
+[8] P. Amaro-Seoane, in Handbook of Gravitational Wave
+Astronomy, edited by C. Bambi, S. Katsanevas, and
+K. D. Kokkotas (Springer Singapore, 2020).
+[9] P. Amaro-Seoane, J. R. Gair, M. Freitag, M. Cole-
+man Miller, I. Mandel, C. J. Cutler, and S. Babak, Class.
+Quant. Grav. 24, R113 (2007), arXiv:astro-ph/0703495.
+[10] A. Eckart, R. Genzel, T. Ott, and R. Sch¨odel, Monthly
+Notices of the Royal Astronomical Society, v.331, 917-934
+(2002) 331 (2002).
+[11] R. Genzel, F. Eisenhauer, and S. Gillessen, Reviews of
+Modern Physics 82, 3121 (2010), arXiv:1006.0064 [astro-
+ph.GA].
+[12] R. Genzel, C. Pichon, A. Eckart, O. E. Gerhard, and
+T. Ott, Mon. Not. Roy. Astron. Soc. 317, 348 (2000),
+arXiv:astro-ph/0001428.
+[13] P. Kroupa, C. Weidner, J. Pflamm-Altenburg, I. Thies,
+J. Dabringhausen, M. Marks, and T. Maschberger, in
+Planets, Stars and Stellar Systems. Volume 5: Galac-
+tic Structure and Stellar Populations, Vol. 5, edited by
+T. D. Oswalt and G. Gilmore (2013) p. 115.
+[14] H. Baumgardt, P. Amaro-Seoane, and R. Sch¨odel, As-
+tron. Astrophys. 609, A28 (2018), arXiv:1701.03818
+[astro-ph.GA].
+[15] R. Sch¨odel, A. Feldmeier, N. Neumayer, L. Meyer, and
+S. Yelda, Classical and Quantum Gravity 31, 244007
+(2014), arXiv:1411.4504 [astro-ph.GA].
+[16] H.
+Bartko
+et
+al.,
+Astrophys.
+J.
+708,
+834
+(2010),
+arXiv:0908.2177 [astro-ph.GA].
+[17] M. Preto and P. Amaro-Seoane, Astrophys. J. Lett. 708,
+L42 (2010), arXiv:0910.3206 [astro-ph.GA].
+[18] P. Amaro-Seoane et al., arXiv e-prints , arXiv:1702.00786
+(2017), arXiv:1702.00786 [astro-ph.IM].
+[19] M.
+Colpi
+et
+al.
+(LISA),
+arXiv
+e-prints
+(2024),
+arXiv:2402.07571 [astro-ph.CO].
+[20] J. Luo et al. (TianQin), Class. Quant. Grav. 33, 035010
+(2016), arXiv:1512.02076 [astro-ph.IM].
+[21] J. Mei et al. (TianQin), PTEP 2021, 05A107 (2021),
+arXiv:2008.10332 [gr-qc].
+[22] Y. Gong, J. Luo, and B. Wang, Nature Astron. 5, 881
+(2021), arXiv:2109.07442 [astro-ph.IM].
+[23] H.-T. Wang, Z. Jiang, A. Sesana, E. Barausse, S.-J.
+Huang, Y.-F. Wang, W.-F. Feng, Y. Wang, Y.-M. Hu,
+J. Mei, and J. Luo, Phys. Rev. D 100, 043003 (2019),
+arXiv:1902.04423 [astro-ph.HE].
+[24] S.-J. Huang, Y.-M. Hu, V. Korol, P.-C. Li, Z.-C. Liang,
+Y. Lu, H.-T. Wang, S. Yu, and J. Mei, Phys. Rev. D 102,
+063021 (2020), arXiv:2005.07889 [astro-ph.HE].
+[25] S. Liu, Y.-M. Hu, J.-d. Zhang, and J. Mei, Phys. Rev. D
+101, 103027 (2020), arXiv:2004.14242 [astro-ph.HE].
+[26] H.-M. Fan, Y.-M. Hu, E. Barausse, A. Sesana, J.-d.
+Zhang, X. Zhang, T.-G. Zi, and J. Mei, Phys. Rev. D
+102, 063016 (2020), arXiv:2005.08212 [astro-ph.HE].
+[27] Z.-C. Liang,
+Y.-M. Hu,
+Y. Jiang,
+J. Cheng,
+J.-d.
+Zhang, and J. Mei, Phys. Rev. D 105, 022001 (2022),
+arXiv:2107.08643 [astro-ph.CO].
+[28] C.-Q. Ye, H.-M. Fan, A. Torres-Orjuela, J.-d. Zhang,
+and Y.-M. Hu, Phys. Rev. D 109, 124034 (2024),
+arXiv:2310.03520 [gr-qc].
+[29] X. Lyu, E.-K. Li, and Y.-M. Hu, Phys. Rev. D 108,
+083023 (2023), arXiv:2307.12244 [gr-qc].
+[30] H.-Y. Chen, X.-Y. Lyu, E.-K. Li, and Y.-M. Hu, Science
+China Physics, Mechanics, and Astronomy 67, 279512
+(2024), arXiv:2309.06910 [gr-qc].
+[31] X.-T. Zhang, N. Korsakova, M. L. Chan, C. Messen-
+ger, and Y.-M. Hu, Phys. Rev. D 110, 103034 (2024),
+
+19
+arXiv:2406.07336 [astro-ph.SR].
+[32] P. A. Seoane et al. (LISA), Living Rev. Rel. 26, 2 (2023),
+arXiv:2203.06016 [gr-qc].
+[33] E.-K. Li et al., Rept. Prog. Phys. 88, 056901 (2025),
+arXiv:2409.19665 [astro-ph.GA].
+[34] R. A. Daly, M. Donahue, C. P. O’Dea, B. Sebastian,
+D. Haggard, and A. Lu, Mon. Not. Roy. Astron. Soc.
+527, 428 (2023), arXiv:2310.12108 [astro-ph.GA].
+[35] A. M. Ghez et al., Astrophys. J. 689, 1044 (2008),
+arXiv:0808.2870 [astro-ph].
+[36] S. Gillessen, F. Eisenhauer, S. Trippe, T. Alexander,
+R. Genzel, F. Martins, and T. Ott, Astrophys. J. 692,
+1075 (2009), arXiv:0810.4674 [astro-ph].
+[37] G. Fragione and A. Loeb, Astrophys. J. Lett. 901, L32
+(2020), arXiv:2008.11734 [astro-ph.GA].
+[38] K. Akiyama et al. (Event Horizon Telescope), Astrophys.
+J. Lett. 930, L12 (2022), arXiv:2311.08680 [astro-ph.HE].
+[39] K. Akiyama et al. (Event Horizon Telescope), Astrophys.
+J. Lett. 930, L13 (2022), arXiv:2311.08679 [astro-ph.HE].
+[40] K. Akiyama et al. (Event Horizon Telescope), Astrophys.
+J. Lett. 930, L16 (2022), arXiv:2311.09478 [astro-ph.HE].
+[41] K. Akiyama et al. (Event Horizon Telescope), Astrophys.
+J. Lett. 930, L14 (2022), arXiv:2311.09479 [astro-ph.HE].
+[42] K. Akiyama et al. (Event Horizon Telescope), Astrophys.
+J. Lett. 930, L15 (2022), arXiv:2311.08697 [astro-ph.HE].
+[43] K. Akiyama et al. (Event Horizon Telescope), Astrophys.
+J. Lett. 964, L25 (2024).
+[44] A. Ciurlo and M. R. Morris, arXiv e-prints
+(2025),
+arXiv:2503.20081 [astro-ph.GA].
+[45] M. Maggiore, Gravitational Waves. Vol. 1: Theory and
+Experiments (Oxford University Press, 2007).
+[46] P. C. Peters and J. Mathews, Phys. Rev. 131, 435 (1963).
+[47] L. Barack and C. Cutler, Phys. Rev. D 69, 082005 (2004),
+arXiv:gr-qc/0310125.
+[48] C. Moreno-Garrido, E. Mediavilla, and J. Buitrago, Mon.
+Not. R. Astron. Soc. 274, 115 (1995).
+[49] GRAVITY
+Collaboration,
+R.
+Abuter,
+A.
+Amorim,
+M. Baub¨ock, J. P. Berger, H. Bonnet, W. Brandner,
+Y. Cl´enet, V. Coud´e Du Foresto, P. T. de Zeeuw, J. Dex-
+ter, G. Duvert, A. Eckart, F. Eisenhauer, N. M. F¨orster
+Schreiber, P. Garcia, F. Gao, E. Gendron, R. Genzel,
+O. Gerhard, S. Gillessen, M. Habibi, X. Haubois, T. Hen-
+ning, S. Hippler, M. Horrobin, A. Jim´enez-Rosales, L. Jo-
+cou, P. Kervella, S. Lacour, V. Lapeyr`ere, J.-B. Le
+Bouquin, P. L´ena, T. Ott, T. Paumard, K. Perraut,
+G. Perrin, O. Pfuhl, S. Rabien, G. Rodriguez Coira,
+G. Rousset, S. Scheithauer, A. Sternberg, O. Straub,
+C. Straubmeier,
+E. Sturm,
+L. J. Tacconi,
+F. Vin-
+cent, S. von Fellenberg, I. Waisberg, F. Widmann,
+E. Wieprecht, E. Wiezorrek, J. Woillez, and S. Yazici,
+Astron. Astrophys. 625, L10 (2019), arXiv:1904.05721
+[astro-ph.GA].
+[50] M. J. Reid, K. M. Menten, A. Brunthaler, X. W. Zheng,
+T. M. Dame, Y. Xu, J. Li, N. Sakai, Y. Wu, K. Im-
+mer, B. Zhang, A. Sanna, L. Moscadelli, K. L. J.
+Rygl, A. Bartkiewicz, B. Hu, L. H. Quiroga-Nu˜nez, and
+H. J. van Langevelde, Astrophys. J. 885, 131 (2019),
+arXiv:1910.03357 [astro-ph.GA].
+[51] R. Abuter et al. (GRAVITY), Astron. Astrophys. 615,
+L15 (2018), arXiv:1807.09409 [astro-ph.GA].
+[52] P. C. Peters, Physical Review (U.S.) Superseded in part
+by Phys. Rev. A, Phys. Rev. B: Solid State, Phys.
+Rev. C, and Phys. Rev. D Vol:
+136, 10.1103/Phys-
+Rev.136.B1224 (1964).
+[53] Y. Lin, Identifying Extreme-Mass-Ratio Inspirals at the
+Galactic Center, Bachelor’s thesis, Peking University,
+Beijing, China (2022).
+[54] A. Stroeer and A. Vecchio, Class. Quant. Grav. 23, S809
+(2006), arXiv:astro-ph/0605227.
+[55] T. A. Prince, M. Tinto, S. L. Larson, and J. W.
+Armstrong, Phys. Rev. D 66, 122002 (2002), arXiv:gr-
+qc/0209039.
+[56] N. J. Cornish and L. J. Rubbo, Phys. Rev. D 67, 022001
+(2003), [Erratum:
+Phys.Rev.D 67,
+029905 (2003)],
+arXiv:gr-qc/0209011.
+[57] J. W. Armstrong, F. B. Estabrook, and M. Tinto, Astro-
+phys. J. 527, 814 (1999).
+[58] M. Tinto and S. V. Dhurandhar, Living Rev. Rel. 24, 1
+(2021).
+[59] E.-K. Li et al., Class. Quant. Grav. 42, 165005 (2025),
+arXiv:2309.15020 [gr-qc].
+[60] P.-P. Wang and C.-G. Shao, Springer Proc. Phys. 428,
+103 (2025).
+[61] P. Jaranowski, A. Krolak, and B. F. Schutz, Phys. Rev.
+D 58, 063001 (1998), arXiv:gr-qc/9804014.
+[62] N. J. Cornish and S. L. Larson, Phys. Rev. D 67, 103001
+(2003), arXiv:astro-ph/0301548.
+[63] C. Cutler and B. F. Schutz, Phys. Rev. D 72, 063006
+(2005), arXiv:gr-qc/0504011.
+[64] R. Prix, Gravitational waves from spinning neutron stars,
+in Neutron Stars and Pulsars, edited by W. Becker
+(Springer Berlin Heidelberg, Berlin, Heidelberg, 2009)
+pp. 651–685.
+[65] R. Prix and B. Krishnan, Class. Quant. Grav. 26, 204013
+(2009), arXiv:0907.2569 [gr-qc].
+[66] P. B. Covas and R. Prix, Phys. Rev. D 105, 124007
+(2022), arXiv:2203.08723 [gr-qc].
+[67] Y. Fu, Y. Wang, and S. D. Mohanty, Phys. Rev. D 111,
+043026 (2025), arXiv:2407.10797 [astro-ph.IM].
+[68] D. Bandopadhyay and C. J. Moore, Phys. Rev. D 110,
+103026 (2024).
+[69] D. Bratton and J. Kennedy, in 2007 IEEE Swarm Intel-
+ligence Symposium (2007) pp. 120–127.
+[70] S. Mohanty, Swarm Intelligence Methods for Statistical
+Regression (CRC Press).
+[71] L. S. Finn, Phys. Rev. D 46, 5236 (1992), arXiv:gr-
+qc/9209010.
+[72] C. Cutler and E. E. Flanagan, Phys. Rev. D 49, 2658
+(1994), arXiv:gr-qc/9402014.
+[73] B. J. Owen, Phys. Rev. D 53, 6749 (1996), arXiv:gr-
+qc/9511032.
+[74] T. Wagg, T. Wagg, K. Breivik, K. Breivik, S. E.
+de Mink, and S. E. de Mink, Astrophys. J. Supp. 260,
+52 (2022), [Erratum: Astrophys.J.Supp. 262, 35 (2022)],
+arXiv:2111.08717 [astro-ph.HE].
+[75] L. S. Finn and K. S. Thorne, Phys. Rev. D 62, 124021
+(2000), arXiv:gr-qc/0007074.
+[76] J. Kennedy and R. Eberhart, in Proceedings of ICNN’95
+- International Conference on Neural Networks, Vol. 4
+(1995) pp. 1942–1948 vol.4.
+[77] A. Engelbrecht, Fundamentals of Computational Swarm
+Intelligence (2005).
+[78] Y. Shi and R. Eberhart, in Proceedings of the 1999
+Congress on Evolutionary Computation-CEC99 (Cat.
+No. 99TH8406), Vol. 3 (1999) pp. 1945–1950 Vol. 3.
+[79] P. Gondolo and J. Silk, Phys. Rev. Lett. 83, 1719 (1999),
+arXiv:astro-ph/9906391.

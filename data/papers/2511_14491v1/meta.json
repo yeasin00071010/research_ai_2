@@ -1,0 +1,25 @@
+{
+  "rank": 12,
+  "score": 0.4137825667858124,
+  "paper_id": "2511_14491v1",
+  "title": "Secondary electron topographical contrast formation in scanning transmission electron microscopy",
+  "published": "2025-11-18T13:33:49Z",
+  "pdf_url": "https://arxiv.org/pdf/2511.14491v1",
+  "arxiv_id": "http://arxiv.org/abs/2511.14491v1",
+  "authors": [
+    "Evgenii Vlasov",
+    "Wouter Heyvaert",
+    "Tom Stoops",
+    "Sandra Van Aert",
+    "Johan Verbeeck",
+    "Sara Bals"
+  ],
+  "categories": [
+    "physics.app-ph"
+  ],
+  "summary": "Secondary electron (SE) imaging offers a powerful complementary capabilities to conventional scanning transmission electron microscopy (STEM) by providing surface-sensitive, pseudo-3D topographic information. However, contrast interpretation of such images remains empirical due to complex interactions of emitted SE with the magnetic field in the objective field of TEM. Here, we propose an analytical physical model that takes into account the physics of SE emission and interaction of the emitted SEs with magnetic field. This enables more reliable image interpretation and potentially lay the foundation for novel 3D surface reconstruction algorithms.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

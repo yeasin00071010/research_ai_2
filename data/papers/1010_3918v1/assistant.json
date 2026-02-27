@@ -1,0 +1,15 @@
+{
+  "paper_title": "Dark Matter Experimental Overview",
+  "one_line": "Review of experiments searching for Dark Matter particles in the form of WIMPs.",
+  "problem": "The mysterious entity called Dark Matter constitutes around 95% of the mass-energy of the Universe and has not been observed in particle physics.",
+  "method": "Experimental methods include both direct detection in underground laboratories and indirect detection using experiments that search for decay or annihilation products in the night sky.",
+  "key_results": "This document provides an overview of recent results from selected Dark Matter searches, but specific results are not detailed.",
+  "limitations": "Limitations are not stated clearly.",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 50,
+  "kid_explanation": "Dark Matter is like an invisible substance that we can't see but we know it exists because of its gravitational pull. Scientists use special experiments to look for this mysterious stuff, some in deep underground labs and others in the sky. The experiments are ongoing, but they haven't found Dark Matter yet. We don't have clear details about the limits of these experiments or the exact results they've found."
+}

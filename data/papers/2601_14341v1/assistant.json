@@ -1,0 +1,13 @@
+{
+  "paper_title": "Relativistic electron dynamics in ultra-intense lasers",
+  "one_line": "Abstract These couple of lectures at WiSILS-2024 will focus on the Relativistic charge particle dynamics in ultra-intense laser pulses. We will be learning abou",
+  "problem": "Abstract These couple of lectures at WiSILS-2024 will focus on the Relativistic charge particle dynamics in ultra-intense laser pulses. We will be learning about the rela- tivistic equations of motion, Radiation-Reaction, Thomson scattering, Ponderomo- tive scattering, and its usage as the potential diagnostic tool. A simulation code LEADS will address the relativistic electron dynamics in the int",
+  "method": "Not clearly stated",
+  "key_results": "Abstract These couple of lectures at WiSILS-2024 will focus on the Relativistic charge particle dynamics in ultra-intense laser pulses. We will be learning about the rela- tivistic equations of motion, Radiation-Reaction, Thomson scattering, Ponderomo- tive scattering, and its usage as the potential diagnostic tool. A simulation code LEADS will address the relativistic electron dynamics in the intense-laser pulse. Contents 1 Relativistic equation of Motion 3 1.1 Lagrangian Formulation . . . . . ",
+  "limitations": "Mentions limitations or future work",
+  "missing_info": [],
+  "reliability_score": 87,
+  "kid_explanation": "Abstract These couple of lectures at WiSILS-2024 will focus on the Relativistic charge particle dynamics in ultra-intense laser pulses. We will be learning about the rela- tivistic equations of motion, Radiation-Reaction, Thomson scattering, Ponderomo- tive scattering, and its usage as the potential diagnostic tool. A simulation code LEADS will address the relativistic electron dynamics in the intense-laser pulse. Contents 1 Relativistic equation of Motion 3 1.1 Lagrangian Formulation . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 1.2 Relativistic Lorentz force equation in covariant form . . . . . . . . . . . . 3 1.3 0th Component of the Lorentz Force . . . . . . . . . . . . . . . .",
+  "status": "baseline",
+  "reason": "unsupported_provider"
+}

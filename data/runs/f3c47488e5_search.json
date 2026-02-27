@@ -1,0 +1,10 @@
+{
+  "run_id": "f3c47488e5",
+  "query_text": "brain cancer",
+  "arxiv_query": "(ti:\"brain cancer\" OR abs:\"brain cancer\") AND (cat:physics.plasm-ph OR cat:physics.app-ph OR cat:physics.flu-dyn OR cat:physics.acc-ph OR cat:physics.space-ph OR cat:astro-ph.IM OR cat:eess.SP OR cat:eess.SY OR cat:cs.RO OR cat:cs.AI)",
+  "created_at": "2026-02-07 15:01:57",
+  "wide_candidates": 0,
+  "top_k": 20,
+  "auto_parse_top_n": 0,
+  "results": []
+}

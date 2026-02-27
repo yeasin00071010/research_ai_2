@@ -1,0 +1,2652 @@
+Three dimensional black bounces in f(R) gravity
+Marcos V. de S. Silva,1, ∗Manuel E. Rodrigues,2, 3, † and C. F. S. Pereira4, ‡
+1Department of Theoretical Physics, Atomic and Optics, Campus Miguel Delibes,
+University of Valladolid UVA, Paseo Belén, 7, 47011 - Valladolid, Spain
+2Faculdade de Ciências Exatas e Tecnologia, Universidade Federal do Pará
+Campus Universitário de Abaetetuba, 68440-000, Abaetetuba, Pará, Brazil
+3Faculdade de Física, Programa de Pós-Graduação em Física,
+Universidade Federal do Pará, 66075-110, Belém, Pará, Brazil
+4Departamento de Física e Química, Universidade Federal do Espírito Santo,
+Av.Fernando Ferrari, 514, Goiabeiras, Vitória, ES 29060-900, Brazil.
+We investigate the existence of black bounce solutions in 2 + 1 dimensions within the framework of
+f(R) gravity. We analyze whether black bounce geometries originally obtained in general relativity
+can be consistently generalized to f(R) theories and identify the matter sources capable of supporting
+such solutions. We also construct a new class of solutions by imposing a vanishing curvature scalar.
+In the matter sector, we consider models involving a coupling between a scalar field and nonlinear
+electrodynamics, while in the gravitational sector we analyze both the Starobinsky model and more
+general forms of f(R). We further examine the viability conditions of the f(R) models that give rise
+to these spacetimes, including the behavior of the scalaron mass. Finally, we study the associated
+energy conditions, in order to assess the degree of exoticity of the matter content required to sustain
+these black bounce solutions and how the f(R) theory modifies the energy conditions.
+I.
+INTRODUCTION
+There is broad consensus in the literature that the theory of general relativity (GR), proposed by Albert Einstein,
+admits a variety of models that exhibit issues related to geodesic singularities, thereby motivating the search for
+more general theories of gravity [1–10]. From this perspective, conceptually, the singularities present in black holes
+(BHs) naturally emerge within the context of the of GR through the so-called gravitational collapse that occurs as a
+possibility for the final stage of a supermassive star. The simplest possible model proposed to describe a compact,
+spherically symmetric, and static object with such characteristics was presented by Karl Schwarzschild in 1916, as
+the geometric representation for a vacuum region [11–14]. Subsequently, other solutions were proposed, such as the
+electrically charged Reissner-Nordström spacetime model representing the electrovacuum, models with a cosmological
+constant, and rotation scenarios such as the Kerr and Kerr-Newman geometries [13, 14]. From the perspective of
+models whose purpose is to remove singularities inside the BH, there are a variety of solutions for regular BHs that
+emerged around the 1970s. The first model was proposed by James Bardeen 1968 and the regulation parameter
+around the 2000s with Ayon-Beato and Garcia, gained an interpretation as being the charge of the magnetic monopole
+with a nonlinear electrodynamics (NED) [10, 15]. In addition to this model proposed by Bardeen, a wide variety of
+other regular geometries have been proposed over the years, with Rodrigues and Silva recently numerically developing
+Bardeen’s version of electrically charged matter for spacetime [16]. Beyond Bardeen’s model, regular BHs solutions
+have been widely explored in a wide variety of scenarios [17–30].
+In addition to the regular BH solutions discussed above, Simpson and Visser recently proposed a new class of
+regular geometries, known as black bounce (BB) [31], constructed through a regularization procedure that removes
+geodesic singularities. The causal structure of these solutions depends strongly on the relationship between the free
+parameters of the model, in particular between the regularization parameter a and the mass m. For a > 2m, the
+geometry describes a traversable wormhole (WH) with bidirectional passage. In the limiting case a = 2m, one obtains
+a critical configuration corresponding to a unidirectional WH, whose throat is located at the origin of the coordinate
+system r = 0. For a < 2m, the solution represents a WH possessing two symmetrically positioned event horizons.
+In this context, this class of regular solutions has been widely investigated in several physical scenarios, including
+gravitational lensing, field dynamics, and stability analyses [32–53]. Such analyses were expanded to modified gravity
+scenarios as per the f(R) theories in (3+1) dimensions, where the approach was initiated by the authors in Ref.[54]
+and subsequently an extended version was constructed [55]. The cases investigated also included f(T), f(R, Rµ,ν)
+[56, 57], and f(G) gravity [58, 59], as well as k-essence theories [60–63]. Still within the context of modified gravity, BB
+∗marcos.sousa@uva.es
+† esialg@gmail.com
+‡ carlosfisica32@gmail.com
+arXiv:2601.17848v1  [gr-qc]  25 Jan 2026
+
+2
+solutions were explored for systems where Cotton gravity is coupled to NED and scalar fields, as well as for conformal
+Killing gravity for the same couplings [64, 65].
+Regarding the investigation of BB solutions in (2+1) dimensions, the authors in [66] analyzed the geometric scenarios
+starting from the BTZ BH model and then introduced the regularization process proposed by Simpson and Vissser
+[31]. In this work, the authors investigate both the usual case and the charged case, finding interesting results for
+geodesic stability for massive or non-massive particles. They showed that stable orbitals are only possible for the
+charged system, and an analysis of the energy conditions was also explored. Still in (2+1) dimensions, now in the
+context of modified gravity f(R, Rµ,ν), new BB solutions were analyzed for the asymptotically flat (zero cosmological
+constant) and asymptotically anti-de Sitter (AdS) cases. The authors investigated the matter source associated with
+the electrically charged system, where the need for the existence of NED, as well as a nonlinear scalar field, was verified.
+Finally, they analyzed the energy and stability conditions for the asymptotically flat case [57]. Additionally, within the
+context of GR, the authors of Ref. [67] analyze the appropriate scenario regarding the matter sources associated with
+electrically charged BH solutions, considering the regularized BTZ and Einstein–CIM geometries in (2+1) dimensions.
+In Section II of this work, we present the general relations and the derivation of the field equation for spherically
+symmetric spacetime in (2+1) dimensions. In Section III, we analyze 4 types of f(R) functions as well as the physical
+and geometric quantities for the electrically charged BB configuration obtained from the regularized BTZ BH. In
+Sections IV and V, the viability conditions, the mass of the scalaron, and the energy conditions are analyzed. Finally,
+in the VI section, we present the final considerations and conclusions.
+II.
+EQUATIONS OF MOTIONS IN 2+1 DIMENSIONS
+We are interested in studying BBs in three dimensions within the framework of f(R) gravity. It is common, at least
+in GR, that these objects have as their field sources a nonlinear electrodynamic minimally coupled to a scalar field.
+Therefore, we will consider the theory described by the action:
+S =
+Z p
+|g|d3x[f(R) −2h(ϕ)gµν∂µϕ∂νϕ + 2V (ϕ) + L(F)],
+(1)
+where f(R) is a function of the Ricci scalar R = gµνRµν, ϕ is the scalar field, V (ϕ) is potential associated to the scalar
+field, L(F) is the NED Lagrangian, F = F µνFµν is the electromagnetic scalar with F µν being the Maxwell-Faraday
+tensor, and h(ϕ) is a function that determines where the scalar field is phantom (h(ϕ) < 0) or canonical (h(ϕ) > 0).
+To obtain the equations of motion, we must vary the action (1) with respect to Aµ, ϕ and gµν, and we get the
+following equations, respectively
+∇µ(LF F µν) =
+1
+p
+|g|
+∂µ(
+p
+|g|LF F µν) = 0,
+(2)
+2h(ϕ)∇µ∇µϕ + dh(ϕ)
+dϕ ∂µϕ∂µϕ = −dV (ϕ)
+dϕ
+,
+(3)
+fRRµν −1
+2gµνf(R) + (gµν□−∇µ∇ν)fR = T[ϕ]µν + T[F]µν,
+(4)
+where LF = dL/dF, fR = df(R)/dR, and T[ϕ]µν and T[F]µν are the stress-energy tensors of the scalar and
+electromagnetic fields, given by
+T[F]µν = 1
+2gµνL(F) −2LF F α
+ν Fµα,
+(5)
+T[ϕ]µν = 2h(ϕ)∂µϕ∂νϕ −gµν(h(ϕ)∂αϕ∂αϕ −V (ϕ)).
+(6)
+To begin solving the equations of motion, we must choose the form of our line element. We will choose the line
+element describing a static spacetime, written as:
+ds2 = A(r)dt2 −
+1
+A(r)dr2 −Σ2(r)dφ2.
+(7)
+
+3
+where the functions A(r) and Σ(r) are, in principle, arbitrary functions of the radial coordinate.
+It is possible to approach the problem in two different ways: we can either impose the source fields and the f(R)
+gravity model to find the components of the metric tensor, or we can impose the components of the metric tensor and
+determine which functions for the source fields and the gravitational theory are most suitable to describe such solutions.
+Since modified gravitational theories like f(R) involve fourth-order derivatives of the metric tensor components, it
+becomes more feasible to work with the second option.
+Since we are working with spacetimes in 2 + 1 dimensions, it is more appropriate to consider that our object is
+electrically charged. Thus, considering that our solution has an electric charge and the line element (7), the only
+non-zero component of the Maxwell-Faraday tensor is F 10 = −F 01. From the modified Maxwell equations (2), we find
+1
+p
+|g|
+∂
+∂r
+hp
+|g|LF F 10i
+= 0,
+⇒
+ΣLF F 10 = q = constant,
+(8)
+where q is the electric charge. The electromagnetic scalar is written as
+F(r) = −2q2
+Σ2L2
+F
+.
+(9)
+With these considerations, the remaining equations of motion are given by:
+−2h(ϕ)A′ϕ′ −Aϕ′(r)h′(ϕ) −2Ah(ϕ)Σ′ϕ′
+Σ
+−2Ah(ϕ)ϕ′′ = −V ′
+ϕ′ ,
+(10)
+1
+2fRA′′ −1
+2A′f ′
+R + fRA′Σ′
+2Σ
+−Af ′′
+R −Af ′
+RΣ′
+Σ
+−Ah(ϕ)ϕ′2 −f
+2 = L
+2 +
+2q2
+LF Σ2 + V,
+(11)
+1
+2fRA′′ −1
+2A′f ′
+R + fRA′Σ′
+2Σ
+−Af ′
+RΣ′
+Σ
++ AfRΣ′′
+Σ
++ Ah(ϕ)ϕ′2 −f
+2 = L
+2 +
+2q2
+LF Σ2 + V,
+(12)
+−A′f ′
+R + fRA′Σ′
+Σ
+−Af ′′
+R + AfRΣ′′
+Σ
+−Ah(ϕ)ϕ′2 −f
+2 = L
+2 + V.
+(13)
+where “ ′ ” represents the derivative with respect to the radial coordinate.
+From equation (12) and (13), we find the form of L(r) and LF (r), which are given by
+L(r) = −2A′f ′
+R + 2fRA′Σ′
+Σ
+−2Af ′′
+R + 2AfRΣ′′
+Σ
+−2Ah(ϕ)ϕ′2 −f −2V,
+(14)
+LF (r) = −
+4q2
+Σ (−fRΣA′′ −ΣA′f ′
+R + fRA′Σ′ −2AΣf ′′
+R + 2Af ′
+RΣ′ −4AΣh(ϕ)ϕ′2).
+(15)
+Using equations (14) and (15), the equation (11) becomes
+h(ϕ)ϕ′2 = −Σf ′′
+R + fRΣ′′
+2Σ
+.
+(16)
+Through this relation, we can infer the behavior of h(ϕ)ϕ′2. As is customary in this type of situation, we will impose
+that our scalar field behaves as ϕ = arctan(r/a), where a is a constant that will be related with the regularization of
+the solutions, and we will determine the behavior of h(ϕ), which is written as
+h(ϕ) = −
+ a2 + r22 (Σf ′′
+R + fRΣ′′)
+2a2Σ
+.
+(17)
+With this relation, it is possible to deduce the behavior of h(ϕ) once we know the f(R) theory we are dealing with and
+the g22 coefficient of the metric.
+An additional equation that we must take into account is the consistency relation, given by:
+LF
+dF
+dr −dL
+dr = 0.
+(18)
+This equation acts as a constraint that the electromagnetic functions must satisfy.
+Thus, we have established all the necessary equations to solve our problem. In the next section, we will propose
+different approaches to address this problem.
+
+4
+III.
+BBS IN 2+1 DIMENSIONS
+As mentioned earlier, in general it is difficult to solve the field equations of f(R) gravity to obtain a metric, since
+these equations involve fourth-order derivatives of the metric. However, we can exploit the functional freedom in the
+model to determine which sources would generate given metrics for specific f(R) models.
+For most of the approaches we will consider, it is quite feasible to use the regularized version of the BTZ metric,
+which is described by the line element (7) with
+A(r) = −M + r2 + a2
+l2
+,
+and
+Σ2(r) = r2 + a2,
+(19)
+where l is related with the cosmological constant by Λ = −1/l2. In the context of GR, this spacetime has been
+extensively studied, and we will adopt it as our model to carry out the generalizations in f(R) gravity.
+The curvature scalar related with this solution is written as
+R = 4a4 + 10a2r2 + 6r4
+l2 (a2 + r2)2
+−
+2a2M
+(a2 + r2)2 .
+(20)
+This expression will be important later.
+A.
+Model fR = 1 + a2r2
+Intuitively, the first attempt to generalize a solution would be to propose a f(R) theory model and check whether
+our spacetime is a solution. However, we will consider a different approach.
+As in [68], we can consider different types of fR instead of working directly with the function f(R). The function
+f(R(r)) will be obtained by
+f(R(r)) =
+Z
+fR
+dR
+dr
+
+dr.
+(21)
+In [69, 70], the authors show that, due to the symmetries of the field equations in f(R) gravity and the form of the
+line element, the function fR = 1 + a1r naturally arises from subtracting the components of the field equations. In our
+case, since the line element is more general and the field equations are more involved, this function does not arise
+naturally, which gives us a certain freedom in choosing it. An example of this type of proposal would be to consider
+the function fR as fR = 1 + anrn. However, geometric expressions become quite complicated, making it clearer to
+consider particular cases. At this moment, we will analyze the case fR = 1 + a2r2. One advantage of this form is that
+it is symmetric under the transformation r →−r. The function f(R(r)) for this case is written as
+f(R(r)) = −2a2  a2 + l2M + r2
+l2 (a2 + r2)2
++ 2a2
+l2
+ 
+a2 ln
+r2
+a2 + 1
+
+−r2  a4 + r2  a2 −l2M
+
+(a2 + r2)2
+!
+,
+(22)
+while the functions related to the field sources are
+F(r) = −
+a4M 2
+2q2 (a2 + r2)3 −a2
+2M 2r4  3a2 + 2r22
+2q2 (a2 + r2)3
+−a2M 2a2r2  3a2 + 2r2
+q2 (a2 + r2)3
+,
+(23)
+L(r) =
+4
+l2 −
+3a2M
+2 (a2 + r2)2 −2a2M ln
+r2
+a2 + 1
+
+−a2M
+ 8a2r2 + 5r4
+2 (a2 + r2)2
+,
+(24)
+LF (r) =
+2q2  a2 + r2
+M (a2 (3a2r2 + 1) + 2a2r4),
+(25)
+ϕ(r) = arctan
+r
+a
+
+,
+h(r) = −1
+2 −a2
+a4 + r4
+a2
++ 5r2
+2
+
+,
+(26)
+V (r) = a2  2a2 + l2M + 2r2
+4l2 (a2 + r2)2
++
+a2
+4l2 (a2 + r2)2
+ −4a6 + 2a4  2l2M −9r2
+−4
+ a2 + r22  a2 −l2M
+
+ln
+r2
+a2 + 1
+
++ 2a2  5l2Mr2 −13r4
++ 5l2Mr4 −12r6
+
+.
+(27)
+
+5
+-300
+-250
+-200
+-150
+-100
+-50
+ 0
+ 0
+ 1
+ 2
+ 3
+ 4
+ 5
+F(r)
+r
+a2=0
+a2=1
+a2=-1
+-40
+-30
+-20
+-10
+ 0
+ 10
+ 20
+-1000
+-800
+-600
+-400
+-200
+ 0
+L
+F
+a2=0
+a2=1
+a2=-1
+FIG. 1. Behavior of the function F(r) (left panel) and the electromagnetic Lagrangian L(F) (right panel) for the parameters
+M = 1, q = a = 0.2, l = 10, and different values of a2 considering the model fR = 1 + a2r2.
+Expanding the function h(r) for r →0, we obtain
+h(r) ≈−1
+2
+ 1 + 2a2a2
+
++ O(r2).
+(28)
+If the constant a2 is positive, the scalar field will always be phantom. If a2 takes negative values and if −a2a2 > 1/2,
+then we have a canonical scalar field.
+We can also invert the scalar field ϕ(r) and, consequently, express the functions V (ϕ) and h(ϕ), which are given by
+h(ϕ) = −1
+2 + a2a2
+4
+ 2 −(cos 2ϕ + 5) sec4 ϕ
+
+,
+(29)
+V (ϕ) = cos2 ϕ
+ 4a2 + l2M cos 2ϕ + l2M
+
+8a2l2
+−a2
+32l2
+ 4 cos 2ϕ
+ 2a2 + l2M
+
++ 32a2  3 sec2 ϕ + ln
+ sec2 ϕ
+
+−72a2 + l2M
+ cos 4ϕ −32 log
+ sec2 ϕ
+
+−37l2M
+
+.
+(30)
+The corrections from the f(R) theory require much more nonlinearity in the matter sector compared to GR.
+Although inverting ϕ(r) to express the functions in terms of the scalar field is straightforward, the situation is
+different in the electromagnetic sector. To clarify this point, we examine the behavior of F(r) and L(F) in Fig. 1. As
+seen, for a2 = 0 the function F(r) has a minimum at r = 0 and increases while tending to zero as r grows. In principle,
+this case would allow us to invert and obtain r(F), thereby deriving the behavior of L(F) analytically. However,
+when the coupling term with f(R) gravity is included, the behavior of F(r) changes and F(r) develops a maximum.
+Whenever F(r) features maxima or minima, L(F) becomes multivalued, precisely what we observe in Fig. 1.
+Due to the simplicity of the model, it is possible to invert the function R(r) and thereby obtain the function f(R)
+associated with our problem, which is given by
+f(R) = −6
+l2 + R + 2a2M −
+2a2
+p
+a4 −2a2l2M (−6 + l2R) + a2a2
+
+6 −l2R + 2 ln
+
+−
+a2+√
+a4−2a2l2M(−6+l2R)
+a2(−6+l2R)
+
+l2
+. (31)
+Thus, our model features a linear term, corresponding to GR, a term associated with the cosmological constant (since
+the solution is not asymptotically flat), and, finally, the nonlinear terms of the theory.
+B.
+Model fR = 1 + aΣΣ
+Another type of model we can consider is a function fR given by fR = 1 + aΣΣn. This model is motivated by
+the regularization of Simpson-Visser, where r →
+√
+r2 + a2, and, as in the previous case, it is symmetric under the
+transformation r →−r. For simplicity, let’s choose the case n = 1. In this way, the function f(R(r)) is given by
+f(R(r)) = −2a2  a2 + l2M + r2
+l2 (a2 + r2)2
+−4a2aΣ
+ 3a2 + 2l2M + 3r2
+3l2 (a2 + r2)3/2
+.
+(32)
+
+6
+-250
+-200
+-150
+-100
+-50
+ 0
+ 0
+ 0.5
+ 1
+ 1.5
+ 2
+ 2.5
+ 3
+ 3.5
+ 4
+F(r)
+r
+aΣ=0
+aΣ=1
+aΣ=-1
+-30
+-25
+-20
+-15
+-10
+-5
+ 0
+-350
+-300
+-250
+-200
+-150
+-100
+-50
+ 0
+L
+F
+aΣ=0
+aΣ=1
+aΣ=-1
+FIG. 2. Behavior of the function F(r) (left panel) and the electromagnetic Lagrangian L(F) (right panel) for the parameters
+M = 1, q = a = 0.2, l = 10, and different values of aΣ, considering the model fR = 1 + aΣΣ.
+The functions related to the field sources are given by
+F(r) = −
+a4M 2
+2q2 (a2 + r2)3 −
+a2aΣM 2
+q2 (a2 + r2)3/2 −a2
+ΣM 2
+2q2 ,
+(33)
+L =
+4
+l2 −
+3a2M
+2 (a2 + r2)2 ,
+LF =
+2q2
+M
+
+aΣ
+√
+a2 + r2 +
+a2
+a2+r2
+,
+(34)
+ϕ(r) = arctan
+r
+a
+
+,
+h(r) = −1
+2 −aΣ
+p
+a2 + r2,
+(35)
+V (r) = a2  2a2 + l2M + 2r2
+4l2 (a2 + r2)2
++ a2aΣ
+ 9a2 + l2M + 9r2
+3l2 (a2 + r2)3/2
+.
+(36)
+As in the previous cases, the presence of f(R) theory requires more nonlinearities than in the case of GR. The analytical
+expressions for this case are relatively simpler than those in the previous cases. It is important to note that the
+constant aΣ does not appear in the function L(r). What happens is that, for a general n, the contributions from f(R)
+theory in the function L(r) are proportional to n −1, so that, for this specific case, the contribution is zero. The
+functions f(R), V , and L exhibit divergences for n = 2 and n = 4. However, the combination f(R) + L + 2V , as it
+appears in the action of the theory, does not present these divergences. For positive aΣ, the scalar field will always be
+phantom, whereas for negative aΣ and if −aaΣ > 1/2, the scalar field will be canonical.
+We can also write the functions h(ϕ) and V (ϕ) as
+h(ϕ) = −1
+2 −aΣa sec2 ϕ,
+(37)
+V (ϕ) = 1
+4 cos2 ϕ
+M cos2 ϕ
+a2
++ 2
+l2
+
++ aΣ cos ϕ
+ 9a2 + l2M cos2 ϕ
+
+3l2a
+.
+(38)
+For the functions in the electromagnetic sector, we observe the same type of behavior as in the first case. In Fig. 2,
+we show the behavior of F(r) and the Lagrangian L(F). We note that, for aΣ = 0, there are no maxima or minima
+and the function tends to zero at infinity; consequently, L(F) is not multivalued. For aΣ = 1, F(r) tends to a constant
+at infinity and likewise exhibits no extrema. However, for aΣ = −1, F(r) has a maximum, and thus we again observe a
+multivalued behavior in L(F).
+Thus, we managed to find all the functions related to the source fields for this fR function model.
+Once again we can find the form of the f(R) function of our theory, which is given by
+f(R) = −6
+l2 + R +
+4a2aΣ
+ l2R −6
+
+r
+a2+√
+a4−2a2l2M(l2R−6)
+6−l2R
+
+3a2 + 3
+p
+a4 −2a2l2M (l2R −6) −2l4MR + 12l2M
+
+3l2
+
+a2 +
+p
+a4 −2a2l2M (l2R −6)
+2
+.
+(39)
+We have the term associated with the cosmological constant, the linear term corresponding to GR, and the nonlinear
+correction terms of the f(R) theory.
+
+7
+C.
+Model f(R) = R + aRR2
+We now consider a different approach. We will still use the regularized BTZ model, but instead of assuming a form
+for fR(r), we will adopt a known f(R) gravity model. In this case, we consider the Starobinsky model, whose f(R)
+function is given by:
+f(R) = R + aRR2,
+(40)
+where aR is a constant. In the limit aR << 1 we recover GR. The choice of the Starobinsky model is not accidental.
+This model stands out in the literature as one of the simplest and most successful extensions of GR [71]. Originally
+proposed to explain primordial inflation in a purely geometric way, it reproduces the observational data of the cosmic
+microwave background with remarkable accuracy. Moreover, the quadratic term in R naturally arises as an effective
+quantum correction to the Einstein–Hilbert action, which provides the model with a strong theoretical motivation
+[72]. In the context of astrophysical solutions, the Starobinsky model has been widely employed to investigate BHs,
+compact stars, and the effects of high-curvature corrections in f(R) theories [73, 74].
+The function fR, in this case, is
+fR = df(R)
+dr
+dR
+dr
+−1
+,
+or
+fR = 1 + 2aRR.
+(41)
+Thus, with (20), we have all necessary to determine the functions associated with the source fields, which are given by:
+F(r) = −
+a4M 2
+2q2 (a2 + r2)3 −4a4aRM 2  2a4 + a2  7r2 −l2M
+
++ 4l2Mr2 + 5r4
+l2q2 (a2 + r2)5
+−8a4a2
+RM 2  2a4 + a2  7r2 −l2M
+
++ 4l2Mr2 + 5r42
+l4q2 (a2 + r2)7
+,
+(42)
+L(r) = −2
+l2 −
+3a2M
+2 (a2 + r2)2 + aR
+ 
+12
+l4 −
+30a2M
+l2 (a2 + r2)2 + 20a2M
+ 3a2 −4l2M
+
+3l2 (a2 + r2)3
++ 35a4M 2
+(a2 + r2)4
+!
+,
+(43)
+LF (r) =
+2l2q2  a2 + r23
+a2M
+
+l2 (a2 + r2)2 + 4aR (2a4 + a2 (7r2 −l2M) + 4l2Mr2 + 5r4)
+,
+(44)
+ϕ(r) = arctan
+r
+a
+
+,
+h(r) = −1
+2 −2aR
+ 4a4 + a2  3l2M + r2
+−20l2Mr2 −3r4
+l2 (a2 + r2)2
+,
+(45)
+V (r) = a2  2a2 + l2M + 2r2
+4l2 (a2 + r2)2
+−a2aR
+ 
+3M
+l2 (a2 + r2)2 + 2M
+ 9a2 + 40l2M
+
+3l2 (a2 + r2)3
++
+6
+l4 (a2 + r2) −
+207a2M 2
+6 (a2 + r2)4
+!
+.(46)
+Since we have chosen a specific form for the function f(R), and consequently for fR(R), and the solution we are
+working with is not asymptotically flat, a constant term in the action is necessary. This is the reason why the constant
+term appears in L(r).
+If we expand h(r), we find that
+h(r) ≈−1
+2 −6aRM
+a2
+−8aR
+l2
++ O
+ r2
+,
+(47)
+h(r) ≈−1
+2 + 6aR
+l2
++ O
+ 1
+r2
+
+.
+(48)
+If we disregard the corrections from f(R), i.e., the case of GR, the scalar field will always be phantom. When
+corrections from the f(R) theory are considered, the sign and value of aR will be fundamental in determining the
+regions where the scalar field will be phantom. If aR > 0, the scalar field will be phantom in more central regions and
+exhibit canonical behavior at infinity if 12aR > l2. If aR < 0, the scalar field can exhibit canonical behavior near r = 0
+if −aR > a2l2/(16a2 + 12l2M) and will be phantom at infinity.
+
+8
+-3×106
+-2.5×106
+-2×106
+-1.5×106
+-1×106
+-500000
+ 0
+ 0
+ 0.1  0.2  0.3  0.4  0.5  0.6  0.7  0.8
+F(r)
+r
+aR=1
+aR=-1
+-2000
+-1000
+ 0
+ 1000
+ 2000
+-500000 -400000 -300000 -200000 -100000
+ 0
+L
+F
+aR=1
+aR=-1
+FIG. 3. Behavior of the function F(r) (left panel) and the electromagnetic Lagrangian L(F) (right panel) for the parameters
+M = 1, q = a = 0.2, l = 10, and different values of aR, considering the Starobinsky gravity.
+It is possible to write h(ϕ) and V (ϕ) analytically, which are given by:
+h(ϕ) = −1
+2 + aR
+
+−cos 2ϕ
+3M
+a2 + 7
+l2
+
+−23M cos 4ϕ
+4a2
++ 11M
+4a2 −1
+l2
+
+,
+(49)
+V (ϕ) = 1
+4 cos2 ϕ
+M cos2 ϕ
+a2
++ 2
+l2
+
++ aR cos2 ϕ
+6l4
+ 
+l2M cos2 ϕ
+ −4 cos2 ϕ
+ 9a2 + 40l2M
+
+−18a2 + 207l2M cos4 ϕ
+
+a4
+−36
+!
+.
+(50)
+As seen from Eqs. (42) and (43), the expressions in the electromagnetic sector are even more involved than in
+the previous cases. In Fig. 3, the function F(r) now exhibits one maximum and one minimum; consequently, three
+branches of F(r) arise, separated by these two points. These three branches lead to three distinct behaviors in the
+Lagrangian L(F), making the multivalued character even more evident than in the previous cases.
+Thus, we demonstrate that the regularized BTZ solution can be obtained through the f(R) theory if we consider
+the coupling with a scalar field along with a NED. It becomes evident that the presence of the nonlinear term in the
+gravitational theory further necessitates complexities in the matter sector.
+D.
+Model using R=0
+We now adopt a different approach as the final case. We still consider the Starobinsky model, but we impose that
+our solution has vanishing curvature scalar, i.e., R = 0. Accordingly, in Starobinsky gravity, the function f(R) and its
+derivative are given by
+f(R) = 0,
+and
+fR(R) = 1.
+(51)
+Considering again that the area function is given by Σ2 = r2 + a2 and using all the equations of motion with the
+equation of consistence (18), we find that A(r) is given by
+A(r) = c1 cos
+√
+2 tan−1 r
+a
+
++ c2 sin
+√
+2 tan−1 r
+a
+
+,
+(52)
+where c1 and c2 are constants.
+We can attempt to determine the constants by imposing asymptotic limits on the solution. However, neither the
+BTZ solution nor its charged version could be used. An alternative is to consider the cosmological constant free version
+of the Einstein-CIM solution, given by
+A(r) = −M −Q
+2r,
+Σ = r,
+Q := (2q2)3/4,
+(53)
+
+9
+-4
+-3
+-2
+-1
+ 0
+ 1
+ 2
+ 3
+ 4
+-3
+-2
+-1
+ 0
+ 1
+ 2
+ 3
+A(r)
+r
+a=0.1
+a=1
+FIG. 4. Behavior of the function A(r), Eq. (54), in terms of the radial coordinate with M = Q = 1.
+where M plays the role of an effective mass, and q is the electric charge. Thus, assuming that our solution behaves as
+Einstein-CIM at large distances, we obtain
+A(r) = −M cos
+ 
+π −2 tan−1   r
+a
+
+√
+2
+!
+−
+√
+2Q sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+4a
+.
+(54)
+We can also expand this expression for r →0 and obtain
+A(r) ≈−
+4aM cos
+
+π
+√
+2
+
++
+√
+2Q sin
+
+π
+√
+2
+
+4a
++
+r
+
+Q cos
+
+π
+√
+2
+
+−2
+√
+2aM sin
+
+π
+√
+2
+
+2a2
++ O
+ r2
+.
+(55)
+This shows that the metric coefficients are regular at r = 0.
+In Fig. 4, we show the behavior of the function A(r) as a function of the radial coordinate. It can be seen that,
+depending on the choice of parameters, the horizon may lie in the region r > 0 or r < 0. It is noteworthy that A(r) < 0
+for r larger than the horizon radius, thereby yielding an inverted BH model. This type of solution has been studied
+previously in the context of cylindrical BHs [75–77].
+To assess the regularity of the spacetime, we can analyze the Kretschmann scalar of this solution. The analytic
+expression is somewhat involved, but we can consider the following limits:
+K ≈
+
+4aM cos
+
+π
+√
+2
+
++
+√
+2Q sin
+
+π
+√
+2
+2
+2a6
++ O (r) ,
+if
+r →0,
+K ≈3Q2
+2r6 −18
+ a2MQ
+
+r7
++ O
+ 1
+r8
+
+,
+if
+r →∞.
+(56)
+Thus, we conclude that there are no curvature singularities in this spacetime.
+
+10
+The functions related to the field sources are given by
+F(r) = −
+ 8a2M −3Qr
+
+cos
+
+π−2 tan−1( r
+a)
+√
+2
+
++ 2
+√
+2a(3Mr + Q) sin
+
+π−2 tan−1( r
+a)
+√
+2
+2
+32q2 (a2 + r2)3
+,
+(57)
+L(r) = −
+1
+28a3 (a2 + r2)2
+"
+2a
+ 46a4M + 2a2r(9Mr −13Q) + 9r3(2Mr −Q)
+
+cos
+ 
+π −2 tan−1   r
+a
+
+√
+2
+!
++
+√
+2
+ a4(104Mr + 23Q) + 9a2r2(4Mr + Q) + 9Qr4
+sin
+ 
+π −2 tan−1   r
+a
+
+√
+2
+!#
+,
+(58)
+LF (r) =
+8q2  a2 + r2
+(8a2M −3Qr) cos
+
+π−2 tan−1( r
+a)
+√
+2
+
++ 2
+√
+2a(3Mr + Q) sin
+
+π−2 tan−1( r
+a)
+√
+2
+,
+(59)
+ϕ(r) = arctan
+r
+a
+
+,
+h(r) = −1
+2,
+(60)
+V (r) =
+ 4a4M + 6a2r(3Mr −2Q) + 9r3(2Mr −Q)
+
+cos
+
+π−2 tan−1( r
+a)
+√
+2
+
+28a2 (a2 + r2)2
++
+ 2a4(24Mr + Q) + 9a2r2(4Mr + Q) + 9Qr4
+sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+28
+√
+2a3 (a2 + r2)2
+.
+(61)
+As we can see, this solution features a scalar field that is always phantom.
+We can still invert the scalar field ϕ(r) and thereby obtain an analytic expression for the potential V (ϕ), which is
+given by
+α(ϕ) ≡π −2ϕ
+√
+2
+,
+(62)
+V (ϕ) =
+1
+112 a3
+h cos2(2ϕ) −7 cos(2ϕ) + 10
+
+4aM cos α +
+√
+2 Q sin α
+
++ sin(2ϕ)
+ 7 + cos(2ϕ)
+
+−3Q cos α + 6
+√
+2 aM sin α
+i
+.
+(63)
+As for the electromagnetic sector, it is not possible to write an analytic form for L(F). Nevertheless, we can discuss it
+further using Figure 5. We see that the electromagnetic scalar F(r) has several extrema, and each extremum implies a
+change in the behavior of the Lagrangian L(F), as can also be seen in the figure. Thus, both in the behavior of V (ϕ)
+and of L(F), we see that the matter sector requires several nonlinearities to sustain this BB solution.
+Thus, we have shown that a combination of NED with a phantom scalar field can, within f(R) gravity, yield a
+spacetime representing an inverted BH whose curvature scalar vanishes.
+IV.
+VIABILITY CONDITION AND SCALARON MASS
+For an f(R) model to be phenomenologically viable, it must satisfy a set of standard consistency requirements. The
+conditions are fR(R) ≡df(R)/dR > 0, ensuring a positive effective gravitational coupling (and excluding ghost-like
+tensor modes), and fRR(R) ≡d2f(R)/dR2 > 0, which avoids the Dolgov–Kawasaki instability. Further insight into
+the stability of a given background is provided by the scalaron (the extra scalar degree of freedom in f(R) gravity),
+whose effective mass is [78]
+m2
+ψ = 1
+3
+
+1
+fRR(R) −
+R
+fR(R)
+
+.
+(64)
+The sign of m2
+ψ controls the local curvature of the scalaron effective potential around the background: m2
+ψ > 0
+corresponds to a local minimum and signals stability against scalar perturbations, whereas m2
+ψ < 0 indicates tachyonic
+behavior.
+
+11
+-1.4
+-1.2
+-1
+-0.8
+-0.6
+-0.4
+-0.2
+ 0
+ 0
+ 0.5
+ 1
+ 1.5
+ 2
+F(r)
+r
+-0.0003
+-0.00025
+-0.0002
+-0.00015
+-0.0001
+-5×10-5
+ 0
+ 2
+ 3
+ 4
+ 5
+ 6
+ 7
+ 8
+ 9
+ 10
+F(r)
+r
+-3.5
+-3
+-2.5
+-2
+-1.5
+-1
+-0.5
+ 0
+ 0.5
+-1.4
+-1.2
+-1
+-0.8
+-0.6
+-0.4
+-0.2
+ 0
+L
+F
+-1.294
+-1.292
+-1.29
+-1.288
+-1.286
+-1.284
+-5×10-5-4×10-5-3×10-5-2×10-5-1×10-5
+ 0
+L
+F
+FIG. 5. Behavior of the function F(r) and the electromagnetic Lagrangian L(F) for the parameters M = 1 = q = a = 1,
+considering the Starobinsky gravity and R = 0.
+A.
+Model fR = 1 + a2r2
+For case fR = 1 + a2r2, the first viability condition, fR > 0, is trivially satisfied provided that a2 > 0. To verify the
+second condition, fRR > 0, we first need to obtain fRR, which is given by
+fRR =
+a2l2  a2 + r23
+2a2 (a2 + 2l2M + r2).
+(65)
+For M > 0 and a2 > 0, condition fRR > 0 is always satisfied.
+In relation to the mass of the scalaron, we find
+m2
+ψ =
+2
+3a2l2 (a2 + r2)3 (1 + a2r2)
+h
+Ma2l2
+2 + a2(a2 + 3r2)
+
++ (a2 + r2)
+
+a2 −a2 (2a4 + 4a2r2 + 3r4)
+i
+.
+(66)
+Expanding to r →∞, we find that
+m2
+ψ ≈−
+2
+r2a2l2 + 4a2a2 + 6
+3a2
+2l2r4
++ O
+ 1
+r6
+
+.
+(67)
+If a2 > 0 (and l2 > 0), then m2
+ψ inevitably becomes negative for sufficiently large r. Therefore, there is no choice of
+parameters (M, a, l) that makes this expression positive for all spacetime.
+B.
+Model fR = 1 + aΣΣ
+For the case fR = 1 + aΣr2, the first viability condition, fR > 0, is trivially satisfied provided that aΣ > 0.
+
+12
+We find that the function fRR is given by
+fRR =
+aΣl2  a2 + r25/2
+4a2 (a2 + 2l2M + r2).
+(68)
+This implies that the condition fRR > 0 is satisfied when M > 0 and aΣ > 0.
+Checking now the scalaron mass, we obtain that
+m2
+ψ = 1
+3l2
+"
+4a2  a2 + r2 + 2l2M
+
+aΣ (a2 + r2)5/2
+−2
+ 2a4 + a2  5r2 −l2M
+
++ 3r4
+(a2 + r2)2  aΣ
+√
+a2 + r2 + 1
+
+#
+.
+(69)
+Expanding to r →∞, we find that
+m2
+ψ ≈−
+2
+r (aΣl2) +
+2
+a2
+Σl2r2 + O
+ 1
+r3
+
+.
+(70)
+Therefore, with aΣ > 0 and l2 > 0, the expression becomes negative for sufficiently large r and cannot remain positive
+throughout the entire spacetime.
+C.
+Model f(R) = R + aRR2
+For the Starobinsky model,
+f(R) = R + aRR2,
+(71)
+the viability conditions take a particularly simple form. One finds
+fR(R) = df
+dR = 1 + 2aRR,
+fRR(R) = d2f
+dR2 = 2aR.
+(72)
+Hence, the requirements fR > 0 and fRR > 0 imply
+1 + 2aRR > 0
+⇐⇒
+R > −1
+2aR
+.
+(73)
+Moreover, substituting these expressions into Eq. (64) yields the scalaron mass
+m2
+ψ = 1
+3
+
+1
+fRR(R) −
+R
+fR(R)
+
+=
+1
+6aR (1 + 2aRR).
+(74)
+Therefore, in the Starobinsky case one has m2
+ψ > 0 whenever aR > 0 and fR(R) > 0, so the absence of tachyonic
+modes is ensured in the same domain where the standard conditions fR > 0 and fRR > 0 are satisfied.
+D.
+Model R = 0
+We can use the results from the previous subsection to verify the case where R = 0. Therefore, at R = 0 the viability
+conditions reduce to fR(0) = 1 > 0 and fRR(0) = 2aR > 0, implying aR > 0. Moreover, Eq. (64) gives
+m2
+ψ
+
+R=0 = 1
+3
+ 1
+2aR
+−0
+
+=
+1
+6aR
+,
+(75)
+so that m2
+ψ > 0 provided aR > 0 (i.e., no tachyonic scalaron at R = 0).
+
+13
+V.
+ENERGY CONDITIONS
+A central requirement for assessing the physical viability of f(R) gravity models is the explicit verification of
+the energy conditions. In these theories, the field equations can be reinterpreted through an effective stress-energy
+tensor, necessitating a detailed analysis of the resulting fluid components. Such an investigation is relevant for BB
+geometries, which are characterized by their ability to bridge the transition between regular BHs and WHs. Since
+these configurations typically remove the singularities found in GR at the cost of violating classical energy conditions
+[31, 79, 80], it is essential to determine if these violations persist when the gravitational action is modified.
+Consequently, we analyze the null (NEC), weak (WEC), strong (SEC), and dominant (DEC) energy conditions
+by treating the source as an effective anisotropic fluid. With the energy density ρ, radial pressure pr, and tangential
+pressure pt as the components of the stress-energy tensor, the conditions are defined as [81]:
+NEC1,2 ⇐⇒ρ + pr,t ≥0,
+(76)
+WEC1,2 ⇐⇒ρ ≥0 and ρ + pr,t ≥0,
+(77)
+SEC1,2 ⇐⇒ρ + pr,t ≥0,
+SEC3 ⇐⇒ρ + pr + pt ≥0,
+(78)
+DEC1,2 ⇐⇒ρ ≥0 and ρ −|pr,t| ≥0 ⇐⇒(ρ ± pr,t ≥0),
+(79)
+WEC3 = DEC3 ⇐⇒ρ ≥0.
+(80)
+The subscripts 1 and 2 denote relations involving the radial and tangential components, while 3 corresponds to the
+energy density alone or the specific trace-related combinations.
+The functions {ρ, pr, pt} are derived from the mixed components of the effective stress-energy tensor. In the exterior
+regions or where A(r) > 0, we adopt the standard identification
+T µ
+ν = diag[ρ, −pr, −pt, −pt] .
+(81)
+However, in regions where A(r) < 0, the causal roles of the time and radial coordinates are interchanged. To maintain
+a consistent physical interpretation in these regions, the tensor components are defined as
+T µ
+ν = diag[−pr, ρ, −pt, −pt] .
+(82)
+We now examine how each energy condition behaves for the models considered in this work.
+A.
+Model fR = 1 + a2r2
+Let us now analyze the energy conditions for the case where fR = 1 + a2r2. For regions where A(r) > 0, we have:
+ρ + pr = −a2  a2 −l2M + r2
+l2 (a2 + r2)2
+−a2
+ 2a2 + r2  a2 + 2r2  a2 −l2M + r2
+l2 (a2 + r2)2
+,
+(83)
+ρ + pt =
+a2M
+(a2 + r2)2 + a2M
+ 3a2r2 + 2r4
+(a2 + r2)2
+,
+(84)
+ρ + pr + pt =
+a2M
+(a2 + r2)2 −
+a2
+a2+r2 + 2
+l2
++
+a2
+
+a6 + a4  3r2 −l2M
+
++ 4a2r4 + a2  a2 + r22 ln
+ a2 + r2
++ 2r6
+l2 (a2 + r2)2
+,
+(85)
+
+14
+ρ −pr =
+a2
+a2+r2 + 4
+l2
++
+a2M
+(a2 + r2)2
+(86)
+−
+a2
+
+4a6 + a4  13r2 −4l2M
+
++ a2  15r4 −11l2Mr2
++ 2a2  a2 + r22 ln
+ a2 + r2
+−6l2Mr4 + 6r6
+l2 (a2 + r2)2
+,
+ρ −pt =
+4
+l2 +
+a2M
+(a2 + r2)2
+(87)
+−
+a2
+
+6a6 + a4  20r2 −6l2M
+
++ a2  22r4 −13l2Mr2
++ 2a2  a2 + r22 ln
+ a2 + r2
+−6l2Mr4 + 8r6
+l2 (a2 + r2)2
+,
+ρ =
+2
+l2 +
+a2M
+(a2 + r2)2
+(88)
+−
+a2
+
+3a6 + a4  10r2 −3l2M
+
++ a2  11r4 −8l2Mr2
++ a2  a2 + r22 ln
+ a2 + r2
+−4l2Mr4 + 4r6
+l2 (a2 + r2)2
+.
+In regions where A(r) < 0, we have
+ρ + pr = a2  a2 −l2M + r2
+l2 (a2 + r2)2
++ a2
+ 2a2 + r2  a2 + 2r2  a2 −l2M + r2
+l2 (a2 + r2)2
+,
+(89)
+ρ + pt =
+a2
+l2 (a2 + r2) + a2
+ 2a4 + a2  5r2 −2l2M
+
++ 2r4
+l2 (a2 + r2)
+,
+(90)
+ρ + pr + pt = −a4 + a2  l2M + 3r2
++ 2r4
+l2 (a2 + r2)2
+(91)
++
+a2
+
+5a6 + a4  17r2 −5l2M
+
++ 2a2r2  9r2 −5l2M
+
++ a2  a2 + r22 ln
+ a2 + r2
+−4l2Mr4 + 6r6
+l2 (a2 + r2)2
+,
+ρ −pr =
+a2
+a2+r2 + 4
+l2
++
+a2M
+(a2 + r2)2
+(92)
+−
+a2
+
+4a6 + a4  13r2 −4l2M
+
++ a2  15r4 −11l2Mr2
++ 2a2  a2 + r22 ln
+ a2 + r2
+−6l2Mr4 + 6r6
+l2 (a2 + r2)2
+,
+ρ −pt =
+a2
+a2+r2 + 4
+l2
+−a2
+ 4a4 + a2  9r2 −4l2M
+
++ 2a2  a2 + r2
+ln
+ a2 + r2
+−4l2Mr2 + 6r4
+l2 (a2 + r2)
+,
+(93)
+ρ =
+a2
+a2+r2 + 2
+l2
+−a2
+ a4 + a2  2r2 −l2M
+
++ a2  a2 + r2
+ln
+ a2 + r2
+−2l2Mr2 + 2r4
+l2 (a2 + r2)
+.
+(94)
+The analytic expressions for this model are quite complex, and it is more feasible to study these combinations through
+plots, Fig. 6. What we observe is that, depending on the sign of a2, some of the combinations become strictly positive.
+The issue is that not all combinations are positive for the same sign of a2. For instance, ρ + pr is positive if a2 < 0,
+whereas ρ + pt is negative over most of the spacetime. Thus, the energy conditions will always be violated in some
+regions; it is not possible to satisfy all of them simultaneously for a single sign of a2.
+
+15
+-1
+-0.5
+ 0
+ 0.5
+ 1
+-8
+-6
+-4
+-2
+ 0
+ 2
+ 4
+ 6
+ 8
+ρ+pr
+r
+a2=0
+a2=1
+a2=-1
+-2
+-1.5
+-1
+-0.5
+ 0
+ 0.5
+ 1
+ 1.5
+ 2
+-10
+-5
+ 0
+ 5
+ 10
+ρ+pt
+r
+a2=0
+a2=1
+a2=-1
+-20
+-15
+-10
+-5
+ 0
+ 5
+ 10
+ 15
+ 20
+-10
+-5
+ 0
+ 5
+ 10
+ρ-pr
+r
+a2=0
+a2=1
+a2=-1
+-20
+-15
+-10
+-5
+ 0
+ 5
+ 10
+ 15
+ 20
+-10
+-5
+ 0
+ 5
+ 10
+ρ-pt
+r
+a2=0
+a2=1
+a2=-1
+-20
+-15
+-10
+-5
+ 0
+ 5
+ 10
+ 15
+ 20
+-10
+-5
+ 0
+ 5
+ 10
+ρ
+r
+a2=0
+a2=1
+a2=-1
+-10
+-5
+ 0
+ 5
+ 10
+-10
+-5
+ 0
+ 5
+ 10
+ρ+pr+pt
+r
+a2=0
+a2=1
+a2=-1
+FIG. 6. Combinations of the stress-energy tensor components for the fR = 1 + a2r2 model as a function of the radial coordinate,
+with a = l = 2 and M = 1, for different values of a2. The combinations are invariant under r →−r, due to the symmetry of fR.
+For the chosen set of parameters, the horizon is located at the same point as the throat, at r = 0.
+B.
+Model fR = 1 + aΣΣ
+In this case, where fR = 1 + aΣΣ, we have, outside any possible horizon, A(r) > 0, that the following combinations
+for the functions ρ, pr, and pt are
+ρ + pr = −a2  a2 −l2M + r2
+l2 (a2 + r2)2
+−2a2aΣ
+ a2 −l2M + r2
+l2 (a2 + r2)3/2
+,
+(95)
+ρ + pt =
+a2M
+(a2 + r2)2 +
+aΣM
+√
+a2 + r2 ,
+(96)
+ρ + pr + pt = −
+a2
+a2+r2 + 2
+l2
++
+a2M
+(a2 + r2)2 + 2a2aΣ
+ −6a2 + l2M −6r2
+3l2 (a2 + r2)3/2
+,
+(97)
+
+16
+ρ −pr =
+4
+l2 +
+a2
+l2 (a2 + r2) +
+a2M
+(a2 + r2)2 + 2aΣ
+ 9a4 + a2  4l2M + 9r2
++ 3l2Mr2
+3l2 (a2 + r2)3/2
+,
+(98)
+ρ −pt =
+a2M
+(a2 + r2)2 + 4
+l2 + aΣ
+ 
+4a2
+l2√
+a2 + r2 +
+8a2M
+3 (a2 + r2)3/2 +
+M
+√
+a2 + r2
+!
+,
+(99)
+ρ =
+a2M
+(a2 + r2)2 + 2
+l2 + aΣ
+ 
+2a2
+l2√
+a2 + r2 +
+4a2M
+3 (a2 + r2)3/2 +
+M
+√
+a2 + r2
+!
+.
+(100)
+Whereas, for A < 0, we have:
+ρ + pr =
+a2M
+(a2 + r2)2 + 2
+l2 + aΣ
+ 
+2a2
+l2√
+a2 + r2 +
+4a2M
+3 (a2 + r2)3/2 +
+M
+√
+a2 + r2
+!
+,
+(101)
+ρ + pt =
+a2
+l2 (a2 + r2) + aΣ
+ 2a4 −a2l2M + 2a2r2 + l2Mr2
+l2 (a2 + r2)3/2
+,
+(102)
+ρ + pr + pt = −a2 + 2r2
+l2 (a2 + r2) −
+a2M
+(a2 + r2)2 −
+10a2aΣM
+3 (a2 + r2)3/2 ,
+(103)
+ρ −pr =
+4
+l2 +
+a2
+l2 (a2 + r2) +
+a2M
+(a2 + r2)2 + 2aΣ
+ 9a4 + a2  4l2M + 9r2
++ 3l2Mr2
+3l2 (a2 + r2)3/2
+,
+(104)
+ρ −pt =
+a2
+a2+r2 + 4
+l2
++ aΣ
+ 18a4 + a2  5l2M + 18r2
++ 3l2Mr2
+3l2 (a2 + r2)3/2
+,
+(105)
+ρ =
+a2
+a2+r2 + 2
+l2
++ aΣ
+ 12a4 + a2  l2M + 12r2
++ 3l2Mr2
+3l2 (a2 + r2)3/2
+.
+(106)
+The combinations for the model fR = 1 + aΣ, Σ are simpler than in the previous case. From the analytic expressions,
+we see that, outside the event horizon, we can ensure the positivity of ρ + pt, ρ −pr, ρ −pt, and ρ, provided aΣ > 0.
+Inside the horizon, we can ensure the positivity of almost all combinations if 2a2 > l2M, except for ρ + pr + pt, still
+with aΣ > 0. Thus, inside the horizon all energy conditions can be satisfied except the strong energy condition.
+C.
+Model f(R) = R + aRR2
+Let us now consider the corrections to the energy conditions for the model f(R) = R + aRR2. In regions where
+A(r) > 0, we have
+ρ + pr = −a2  a2 −l2M + r2
+l2 (a2 + r2)2
+−4a2aR
+ a2 −l2M + r2  4a4 + a2  3l2M + r2
+−20l2Mr2 −3r4
+l4 (a2 + r2)4
+, (107)
+ρ + pt =
+a2M
+(a2 + r2)2 + 4a2aRM
+ 2a4 + a2  7r2 −l2M
+
++ 4l2Mr2 + 5r4
+l2 (a2 + r2)4
+,
+(108)
+ρ + pr + pt = −
+a2
+l2 (a2 + r2) +
+a2M
+(a2 + r2)2
++ aR
+ 
+12a2
+l4 (a2 + r2) +
+52a2M
+l2 (a2 + r2)2 −
+14a4
+l4 (a2 + r2)2 −
+36a4M
+l2 (a2 + r2)3 −
+6a4M 2
+(a2 + r2)4 −6
+l4
+!
++ 1
+l2 , (109)
+
+17
+-0.3
+-0.2
+-0.1
+ 0
+ 0.1
+ 0.2
+ 0.3
+-10
+-5
+ 0
+ 5
+ 10
+ρ+pr
+r
+aR=0
+aR=1
+aR=-1
+-0.4
+-0.2
+ 0
+ 0.2
+ 0.4
+ 0.6
+-10
+-5
+ 0
+ 5
+ 10
+ρ+pt
+r
+aR=0
+aR=1
+aR=-1
+-0.6
+-0.4
+-0.2
+ 0
+ 0.2
+-10
+-5
+ 0
+ 5
+ 10
+ρ-pr
+r
+aR=0
+aR=1
+aR=-1
+-1.2
+-1
+-0.8
+-0.6
+-0.4
+-0.2
+ 0
+ 0.2
+-10
+-5
+ 0
+ 5
+ 10
+ρ-pt
+r
+aR=0
+aR=1
+aR=-1
+-0.6
+-0.5
+-0.4
+-0.3
+-0.2
+-0.1
+ 0
+ 0.1
+ 0.2
+-10
+-5
+ 0
+ 5
+ 10
+ρ
+r
+aR=0
+aR=1
+aR=-1
+-0.4
+-0.2
+ 0
+ 0.2
+ 0.4
+ 0.6
+ 0.8
+ 1
+ 1.2
+-10
+-5
+ 0
+ 5
+ 10
+ρ+pr+pt
+r
+aR=0
+aR=1
+aR=-1
+FIG. 7. Combination of the stress-energy tensor components for the model f(R) = R + aRR2, as a function of the radial
+coordinate, for M = 1, a = l = 2, and different values of aR. For the chosen set of parameters, the horizon is located at the same
+point as the throat, at r = 0. Depending on the value of the constant aR, the regions where these combinations are positive or
+negative may change.
+
+18
+ρ −pr = −2
+l2 +
+a2
+l2 (a2 + r2) +
+a2M
+(a2 + r2)2
++ aR
+ 
+−
+12a2
+l4 (a2 + r2) +
+4a2M
+l2 (a2 + r2)2 −16a2M
+ a2 + 3l2M
+
+l2 (a2 + r2)3
++ 64a4M 2
+(a2 + r2)4 + 12
+l4
+!
+,
+(110)
+ρ −pt = −2
+l2 +
+a2M
+(a2 + r2)2 + 4aR
+
+4a2M 2  2a2 −9r2
+(a2 + r2)4
++
+3 −
+7a4
+(a2+r2)2
+l4
++ 13a2Mr2 −4a4M
+l2 (a2 + r2)3
+
+,
+(111)
+ρ = −1
+l2 +
+a2M
+(a2 + r2)2 + 2aR
+
+−2a2M
+ a2 −9r2
+l2 (a2 + r2)3
++ a2M 2  7a2 −32r2
+(a2 + r2)4
++
+3 −
+7a4
+(a2+r2)2
+l4
+
+.
+(112)
+In regions where A(r) < 0, we have
+ρ + pr = a2  a2 −l2M + r2
+l2 (a2 + r2)2
++ 4a2aR
+ a2 −l2M + r2  4a4 + a2  3l2M + r2
+−20l2Mr2 −3r4
+l4 (a2 + r2)4
+,
+(113)
+ρ + pt =
+a2
+l2 (a2 + r2)
++ 4a2aR
+ 4a6 + a4l2M −4a2l4M 2 −2r4  a2 + 6l2M
+
++ r2  5a4 −11a2l2M + 24l4M 2
+−3r6
+l4 (a2 + r2)4
+,(114)
+ρ + pr + pt =
+1
+l2 +
+a2
+l2 (a2 + r2) −
+a2M
+(a2 + r2)2
++ aR
+ 
+−
+12a2
+l4 (a2 + r2) + 4a2M
+ 23a2 + 40l2M
+
+l2 (a2 + r2)3
++ 42a4 −84a2l2M
+l4 (a2 + r2)2
+−190a4M 2
+(a2 + r2)4 −6
+l4
+!
+,
+(115)
+ρ −pr = −2
+l2 +
+a2
+l2 (a2 + r2) +
+a2M
+(a2 + r2)2
++ aR
+ 
+−
+12a2
+l4 (a2 + r2) +
+4a2M
+l2 (a2 + r2)2 −16a2M
+ a2 + 3l2M
+
+l2 (a2 + r2)3
++ 64a4M 2
+(a2 + r2)4 + 12
+l4
+!
+,
+(116)
+ρ −pt = −2
+l2 +
+a2
+l2 (a2 + r2) + aR
+ 
+12
+l4 −
+12a2
+l4 (a2 + r2) −
+16a2M
+l2 (a2 + r2)2 −4a2M
+ a2 + 16l2M
+
+l2 (a2 + r2)3
++ 84a4M 2
+(a2 + r2)4
+!
+,
+(117)
+ρ = −
+r2
+l2 (a2 + r2)
+(118)
++
+2aR
+
+a2r4  7a2 −16l2M
+
++ 6a2r6 + a4  l2M −2a22 + 4a2r2  2a4 −5a2l2M + 2l4M 2
++ 3r8
+l4 (a2 + r2)4
+.
+As we can see, the combinations for this model are more involved than in the previous cases and therefore an analytic
+analysis is unfeasible. Thus, we will examine the combinations through plots Fig. 7. As we can see, almost all
+combinations, for both aR > 0 and aR < 0, exhibit negative regions, so the energy conditions for this model are
+violated even more than in the previous models.
+
+19
+-1.5
+-1
+-0.5
+ 0
+ 0.5
+ 1
+-4
+-2
+ 0
+ 2
+ 4
+r
+ρ+pr
+ρ+pt
+ρ-pr
+ρ-pt
+ρ
+ρ+pr+pt
+FIG. 8. Combination of the stress-energy tensor components for the model R = 0, as a function of the radial coordinate, for
+M = a = q = 1.
+D.
+Model R = 0
+Let us now analyze the energy conditions for the final model, R = 0. In the regions where A > 0, we have
+ρ + pr =
+a
+
+4aM cos
+
+π−2 tan−1( r
+a)
+√
+2
+
++
+√
+2Q sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+4 (a2 + r2)2
+,
+(119)
+ρ + pt =
+ 8a2M −3Qr
+
+cos
+
+π−2 tan−1( r
+a)
+√
+2
+
++ 2
+√
+2a(3Mr + Q) sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+4 (a2 + r2)2
+,
+(120)
+ρ + pr + pt =
+ 4a2M −Qr
+
+cos
+
+π−2 tan−1( r
+a)
+√
+2
+
++
+√
+2a(2Mr + Q) sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+2 (a2 + r2)2
+,
+(121)
+ρ −pr =
+ 4a2M −2Qr
+
+cos
+
+π−2 tan−1( r
+a)
+√
+2
+
++
+√
+2a(4Mr + Q) sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+4 (a2 + r2)2
+,
+(122)
+ρ −pt =
+r
+
+Q cos
+
+π−2 tan−1( r
+a)
+√
+2
+
+−2
+√
+2aM sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+4 (a2 + r2)2
+,
+(123)
+ρ =
+ 4a2M −Qr
+
+cos
+
+π−2 tan−1( r
+a)
+√
+2
+
++
+√
+2a(2Mr + Q) sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+4 (a2 + r2)2
+.
+(124)
+
+20
+In regions where A < 0, we have
+ρ + pr = −
+a
+
+4aM cos
+
+π−2 tan−1( r
+a)
+√
+2
+
++
+√
+2Q sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+4 (a2 + r2)2
+,
+(125)
+ρ + pt =
+ 4a2M −3Qr
+
+cos
+
+π−2 tan−1( r
+a)
+√
+2
+
++
+√
+2a(6Mr + Q) sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+4 (a2 + r2)2
+,
+(126)
+ρ + pr + pt =
+r
+
+2
+√
+2aM sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+−Q cos
+
+π−2 tan−1( r
+a)
+√
+2
+
+2 (a2 + r2)2
+,
+(127)
+ρ −pr =
+ 4a2M −2Qr
+
+cos
+
+π−2 tan−1( r
+a)
+√
+2
+
++
+√
+2a(4Mr + Q) sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+4 (a2 + r2)2
+,
+(128)
+ρ −pt =
+ Qr −4a2M
+
+cos
+
+π−2 tan−1( r
+a)
+√
+2
+
+−
+√
+2a(2Mr + Q) sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+4 (a2 + r2)2
+,
+(129)
+ρ =
+r
+
+2
+√
+2aM sin
+
+π−2 tan−1( r
+a)
+√
+2
+
+−Q cos
+
+π−2 tan−1( r
+a)
+√
+2
+
+4 (a2 + r2)2
+.
+(130)
+Since the curvature scalar vanishes for this model, the energy conditions do not depend on the constant aR, as expected.
+The behavior of the combinations of the stress-energy tensor components is shown in Fig. 8. We observe that ρ + pr is
+always negative, so the NEC is always violated and, consequently, the other energy conditions are violated as well.
+VI.
+CONCLUSIONS AND DISCUSSION
+In this work, we focused on investigating BB solutions in 2 + 1 dimensions within the framework of f(R) gravity. We
+examined which types of matter sources are capable of sustaining such exotic geometries in modified gravity theories.
+One of our main approaches was to determine which f(R) models and source fields can generate a regularized BTZ
+solution. A second approach was to explore the possibility of constructing a solution with vanishing curvature scalar
+for a given f(R) model.
+Our results show that it is indeed possible to obtain a regularized BTZ solution in f(R) gravity if one considers a
+NED source coupled to a partially phantom scalar field. This is a noteworthy result when compared to GR, where the
+regularized BTZ solution necessarily requires a scalar field that is always phantom.
+In the first case, we adopted the function fR = 1 + anrn, which represents a generalization inspired by the forms that
+naturally arise in regular BH solutions in f(R) and f(G) theories, where typically fR = 1 + a1r. Since the resulting
+functions become highly involved in the general case, we focused on the illustrative example n = 2. We found that the
+functions associated with the source fields are more complicated than in GR, with the corrections induced by f(R)
+gravity being controlled by the constant a2. A notable feature of this example is the symmetry under r →−r, which
+implies that the source-field functions are also symmetric. We showed that a canonical scalar field can be obtained if a2
+takes negative values and satisfies −a2a2 > 1/2. However, the f(R) model satisfies the viability conditions fR > 0 and
+fRR > 0 throughout the spacetime only if a2 > 0. Consequently, the viability requirements enforce a scalar field that is
+partially phantom. Moreover, the condition a2 > 0 implies that, in some regions, at least asymptotically, the scalaron
+mass becomes negative. Concerning the energy conditions, we found that negative values of a2 allow the inequality
+associated with NEC1, which is always satisfied in GR, to be fulfilled. However, this choice simultaneously implies that
+other inequalities are violated even more strongly than in the GR case. Thus, in a global sense, the energy conditions
+remain violated, even though some of the inequalities that were violated in GR can now be at least partially satisfied.
+Another proposal for fR arises from applying the Simpson–Visser regularization procedure directly to the function
+fR that appears in regular BH models. In fact, this construction can be made even more general by considering
+fR = 1 + aΣΣn. As a simple illustrative example, we analyzed the case n = 1 and derived the corresponding source
+field functions. In general, the functions obtained for fR = 1 + aΣΣ are simpler than those arising in the case
+fR = 1 + a2r2. The associated scalar field can be everywhere canonical if aΣ takes negative values and satisfies the
+condition −aΣa > 1/2. In the electromagnetic sector, it is not possible to invert F(r) due to the complexity of this
+
+21
+function; however, in some cases the Lagrangian L(F) is not multivalued. In this approach, we were able to obtain an
+analytic expression for f(R), which is not always feasible, especially in 3 + 1 dimensions. When analyzing the viability
+conditions of this f(R) model, we found that fR > 0 and fRR > 0 are satisfied if aΣ > 0. However, this choice implies
+that the scalaron mass becomes negative in some regions and that the scalar field associated with the solution is at
+least partially phantom. Concerning the energy conditions, we observed that the inequality associated with the strong
+energy condition is the one for which positivity can never be guaranteed, either inside or outside the event horizon. By
+contrast, inside the horizon it is possible to ensure the positivity of all remaining combinations. Thus, apart from the
+strong energy condition, the energy conditions can be satisfied inside the horizon if aΣ > 0. In this sense, the choice
+aΣ > 0 contributes simultaneously to satisfying both the energy conditions (with the exception of the strong one) and
+the viability conditions of the f(R) theory.
+We also considered the case of the Starobinsky model, in which the form of f(R), and consequently fR. In this
+scenario, the functions associated with the matter sector are considerably more involved than in the previous cases. The
+electromagnetic invariant F(r) develops both maxima and minima, which renders the Lagrangian L(F) multivalued
+and prevents us from writing it in closed analytic form. For the scalar field, it is never possible to enforce a condition
+that makes it canonical throughout the entire spacetime: if aR > 0, the scalar field can be canonical in asymptotic
+regions but becomes phantom in more central regions, whereas for aR < 0 this behavior is reversed. When examining
+the viability conditions of the f(R) theory, we found that the model can easily satisfy fR > 0 and fRR > 0, which
+ensures that the scalaron mass remains positive, provided that aR > 0. From the perspective of the energy conditions,
+however, the coupling to f(R) gravity leads to an even stronger violation of the energy conditions, in many cases more
+severe than in GR. The advantage of this coupling is that some inequalities that were always violated in GR can now
+be satisfied, but only in restricted regions of the spacetime.
+As a final case, we considered the situation in which R = 0. In this scenario, we were able to solve Einstein’s
+equations and, by imposing that the solution should behave asymptotically as the Einstein–CIM model, we related the
+integration constants to the mass and charge of the BH. To some extent, the resulting geometry can be regarded as a
+BB solution, since it exhibits both a throat and horizons. However, we found that in asymptotic regions with r > 0
+the metric function satisfies A(r) < 0, so that the solution actually describes an inverted BH, with the static region
+located inside the event horizon. Depending on the values of the parameters, this horizon may lie either in the region
+r > 0 or r < 0. We also determined the matter sources for this model and showed once again that a combination of a
+phantom scalar field (in this case always phantom) with NED can sustain the solution. In the electromagnetic sector,
+the function F(r) is highly nontrivial, displaying several maxima and minima, and the corresponding Lagrangian
+L(F) exhibits multiple branches, thus being a multivalued function. The viability conditions are easily satisfied, since
+fR = 1 > 0 and fRR = 2aR > 0, with the scalaron mass also being positive, m2
+ψ = 1/(6aR) > 0. When analyzing the
+energy conditions, however, we found that all inequalities are violated in some region of the spacetime, and in fact
+some of them are violated everywhere. Consequently, this solution violates all the standard energy conditions.
+In this way, we have shown that it is indeed possible to obtain BB solutions in 2 + 1 dimensions within f(R) gravity.
+These solutions can be described by a combination of NED and a scalar field. Depending on the specific solution and
+on the choice of parameters, the scalar field can be always phantom, partially phantom, or canonical. However, scalar
+fields that are everywhere canonical typically violate the viability conditions of the f(R) theory. In order to satisfy the
+viability requirements, one is therefore led to impose that the scalar field be phantom. The source-field models are
+more involved and more nonlinear than in the general-relativistic case. From the perspective of the energy conditions,
+it is only possible to guarantee that they are partially satisfied in some cases, while in others they are always violated
+in at least some region of the spacetime.
+As perspectives for future works it would be of interest to investigate whether the qualitative features found here
+persist for other classes of BB geometries in 2 + 1 dimensions and for different functional forms of f(R). In addition,
+a more detailed study of perturbative stability, quasinormal modes, and possible observational signatures, such as
+shadow properties or lensing effects,in the context of 2 + 1-dimensional BBs in modified gravity would provide further
+insight into the physical relevance of these solutions.
+ACKNOWLEDGMENTS
+M.S. thanks Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq, Brazil, CNPQ/PDE
+200218/2025-5, for financial support. MER thanks Conselho Nacional de Desenvolvimento Científico e Tecnológico -
+
+22
+CNPq, Brazil, for partial financial support.
+[1] Roger Penrose, “Gravitational collapse and space-time singularities,” Phys. Rev. Lett. 14, 57–59 (1965).
+[2] S. W. Hawking and R. Penrose, “The Singularities of gravitational collapse and cosmology,” Proc. Roy. Soc. Lond. A 314,
+529–548 (1970).
+[3] Emanuele Berti et al., “Testing General Relativity with Present and Future Astrophysical Observations,” Class. Quant.
+Grav. 32, 243001 (2015), arXiv:1501.07274 [gr-qc].
+[4] Timothy Clifton, Pedro G. Ferreira, Antonio Padilla, and Constantinos Skordis, “Modified Gravity and Cosmology,” Phys.
+Rept. 513, 1–189 (2012), arXiv:1106.2476 [astro-ph.CO].
+[5] Salvatore Capozziello and Mariafelicia De Laurentis, “Extended Theories of Gravity,” Phys. Rept. 509, 167–321 (2011),
+arXiv:1108.6266 [gr-qc].
+[6] Antonio De Felice and Shinji Tsujikawa, “f(R) theories,” Living Rev. Rel. 13, 3 (2010), arXiv:1002.4928 [gr-qc].
+[7] Francisco S. N. Lobo, “The Dark side of gravity: Modified theories of gravity,” (2008), arXiv:0807.1640 [gr-qc].
+[8] Jose Beltran Jimenez, Lavinia Heisenberg, Gonzalo J. Olmo, and Diego Rubiera-Garcia, “Born–Infeld inspired modifications
+of gravity,” Phys. Rept. 727, 1–129 (2018), arXiv:1704.03351 [gr-qc].
+[9] S. Nojiri, S.D. Odintsov, and V.K. Oikonomou, “Modified gravity theories on a nutshell: Inflation, bounce and late-time
+evolution,” Physics Reports 692, 1–104 (2017).
+[10] J. M. Bardeen, “Non-singular general relativistic gravitational collapse,” in Proceedings of the International Conference GR5
+(Tbilisi, U.S.S.R., 1968).
+[11] Karl Schwarzschild, “On the gravitational field of a mass point according to Einstein’s theory,” Sitzungsber. Preuss. Akad.
+Wiss. Berlin (Math. Phys. ) 1916, 189–196 (1916), arXiv:physics/9905030.
+[12] Roger Penrose, “Gravitational collapse and space-time singularities,” Phys. Rev. Lett. 14, 57–59 (1965).
+[13] Robert M. Wald, General Relativity (Chicago Univ. Pr., Chicago, USA, 1984).
+[14] R. d’Inverno, Introducing Einstein’s relativity (1992).
+[15] Eloy Ayon-Beato and Alberto Garcia, “The Bardeen model as a nonlinear magnetic monopole,” Phys. Lett. B 493, 149–152
+(2000), arXiv:gr-qc/0009077.
+[16] Manuel E. Rodrigues and Marcos V. de Sousa Silva, “Bardeen Regular Black Hole With an Electric Source,” JCAP 06, 025
+(2018), arXiv:1802.05095 [gr-qc].
+[17] Eloy Ayon-Beato and Alberto Garcia, “Regular black hole in general relativity coupled to nonlinear electrodynamics,” Phys.
+Rev. Lett. 80, 5056–5059 (1998), arXiv:gr-qc/9911046.
+[18] Eloy Ayon-Beato and Alberto Garcia, “New regular black hole solution from nonlinear electrodynamics,” Phys. Lett. B 464,
+25 (1999), arXiv:hep-th/9911174.
+[19] K. A. Bronnikov, “Comment on ‘Regular black hole in general relativity coupled to nonlinear electrodynamics’,” Phys. Rev.
+Lett. 85, 4641 (2000).
+[20] Kirill A. Bronnikov, “Regular magnetic black holes and monopoles from nonlinear electrodynamics,” Phys. Rev. D 63,
+044005 (2001), arXiv:gr-qc/0006014.
+[21] Irina Dymnikova, “Regular electrically charged structures in nonlinear electrodynamics coupled to general relativity,” Class.
+Quant. Grav. 21, 4417–4429 (2004), arXiv:gr-qc/0407072.
+[22] Eloy Ayon-Beato and Alberto Garcia, “Four parametric regular black hole solution,” Gen. Rel. Grav. 37, 635 (2005),
+arXiv:hep-th/0403229.
+[23] Sean A. Hayward, “Formation and evaporation of regular black holes,” Phys. Rev. Lett. 96, 031103 (2006), arXiv:gr-
+qc/0506126.
+[24] Nami Uchikata, Shijun Yoshida, and Toshifumi Futamase, “New solutions of charged regular black holes and their stability,”
+Phys. Rev. D 86, 084025 (2012), arXiv:1209.3567 [gr-qc].
+[25] Leonardo Balart and Elias C. Vagenas, “Regular black holes with a nonlinear electrodynamics source,” Phys. Rev. D 90,
+124045 (2014), arXiv:1408.0306 [gr-qc].
+[26] Leonardo Balart and Elias C. Vagenas, “Regular black hole metrics and the weak energy condition,” Phys. Lett. B 730,
+14–17 (2014), arXiv:1401.2136 [gr-qc].
+[27] Hristu Culetu, “Nonsingular black hole with a nonlinear electric source,” Int. J. Mod. Phys. D 24, 1542001 (2015).
+[28] Kirill A. Bronnikov, “Comment on “Construction of regular black holes in general relativity”,” Phys. Rev. D 96, 128501
+(2017), arXiv:1712.04342 [gr-qc].
+[29] J. Ponce de Leon, “Regular Reissner-Nordström black hole solutions from linear electrodynamics,” Phys. Rev. D 95, 124015
+(2017), arXiv:1706.03454 [gr-qc].
+[30] Manuel E. Rodrigues, Ednaldo L.B. Junior, and Marcos V. de S. Silva, “Using dominant and weak energy conditions for
+build new classe of regular black holes,” Journal of Cosmology and Astroparticle Physics 2018, 059 (2018).
+[31] Alex Simpson and Matt Visser, “Black-bounce to traversable wormhole,” JCAP 02, 042 (2019), arXiv:1812.07114 [gr-qc].
+[32] Manuel E. Rodrigues and Marcos V. de S. Silva, “Embedding regular black holes and black bounces in a cloud of strings,”
+Phys. Rev. D 106, 084016 (2022), arXiv:2210.05383 [gr-qc].
+[33] Pedro Cañate, “Black bounces as magnetically charged phantom regular black holes in Einstein-nonlinear electrodynamics
+gravity coupled to a self-interacting scalar field,” Phys. Rev. D 106, 024031 (2022), arXiv:2202.02303 [gr-qc].
+
+23
+[34] Hyat Huang and Jinbo Yang, “Charged Ellis Wormhole and Black Bounce,” Phys. Rev. D 100, 124063 (2019),
+arXiv:1909.04603 [gr-qc].
+[35] Francisco S. N. Lobo, Manuel E. Rodrigues, Marcos V. de Sousa Silva, Alex Simpson, and Matt Visser, “Novel black-
+bounce spacetimes: wormholes, regularity, energy conditions, and causal structure,” Phys. Rev. D 103, 084052 (2021),
+arXiv:2009.12057 [gr-qc].
+[36] Kirill A. Bronnikov and Rahul Kumar Walia, “Field sources for Simpson-Visser spacetimes,” Phys. Rev. D 105, 044039
+(2022), arXiv:2112.13198 [gr-qc].
+[37] Kirill A. Bronnikov, Manuel E. Rodrigues, and Marcos V. de S. Silva, “Cylindrical black bounces and their field sources,”
+Phys. Rev. D 108, 024065 (2023), arXiv:2305.19296 [gr-qc].
+[38] A. Lima, G. Alencar, R. N. Costa Filho, and R. R. Landim, “Charged black string bounce and its field source,” Gen. Rel.
+Grav. 55, 108 (2023), arXiv:2306.03029 [gr-qc].
+[39] A. Lima, G. Alencar, and Diego Sáez-Chillon Gómez, “Regularizing rotating black strings with a new black-bounce solution,”
+Phys. Rev. D 109, 064038 (2024), arXiv:2307.07404 [gr-qc].
+[40] Arthur Menezes Lima, Geová Maciel de Alencar Filho, and Job Saraiva Furtado Neto, “Black String Bounce to Traversable
+Wormhole,” Symmetry 15, 150 (2023), arXiv:2211.12349 [gr-qc].
+[41] Alex Simpson, Prado Martin-Moruno, and Matt Visser, “Vaidya spacetimes, black-bounces, and traversable wormholes,”
+Class. Quant. Grav. 36, 145007 (2019), arXiv:1902.04232 [gr-qc].
+[42] Edgardo Franzin, Stefano Liberati, Jacopo Mazza, Alex Simpson, and Matt Visser, “Charged black-bounce spacetimes,”
+JCAP 07, 036 (2021), arXiv:2104.11376 [gr-qc].
+[43] Manuel E. Rodrigues and Marcos V. de S. Silva, “Source of black bounces in general relativity,” Phys. Rev. D 107, 044064
+(2023), arXiv:2302.10772 [gr-qc].
+[44] Jacopo Mazza, Edgardo Franzin, and Stefano Liberati, “A novel family of rotating black hole mimickers,” JCAP 04, 082
+(2021), arXiv:2102.01105 [gr-qc].
+[45] J. R. Nascimento, A. Yu. Petrov, P. J. Porfirio, and A. R. Soares, “Gravitational lensing in black-bounce spacetimes,” Phys.
+Rev. D 102, 044021 (2020), arXiv:2005.13096 [gr-qc].
+[46] Naoki Tsukamoto, “Gravitational lensing by two photon spheres in a black-bounce spacetime in strong deflection limits,”
+Phys. Rev. D 104, 064022 (2021), arXiv:2105.14336 [gr-qc].
+[47] Naoki Tsukamoto, “Gravitational lensing in the Simpson-Visser black-bounce spacetime in a strong deflection limit,” Phys.
+Rev. D 103, 024033 (2021), arXiv:2011.03932 [gr-qc].
+[48] Naoki Tsukamoto, “Retrolensing by two photon spheres of a black-bounce spacetime,” Phys. Rev. D 105, 084036 (2022),
+arXiv:2202.09641 [gr-qc].
+[49] Saptaswa Ghosh and Arpan Bhattacharyya, “Analytical study of gravitational lensing in Kerr-Newman black-bounce
+spacetime,” JCAP 11, 006 (2022), arXiv:2206.09954 [gr-qc].
+[50] Guansheng He, Yi Xie, Chunhua Jiang, and Wenbin Lin, “Gravitational lensing of massive particles by a black-bounce-
+Schwarzschild black hole,” Phys. Rev. D 110, 064008 (2024), arXiv:2402.01548 [gr-qc].
+[51] C. F. S. Pereira, A. R. Soares, M. V. de S. Silva, R. L. L. Vitória, and H. Belich, “Light deflection and gravitational lensing
+effects in acoustic black-bounce spacetime,” Phys. Rev. D 112, 064012 (2025), arXiv:2505.12577 [gr-qc].
+[52] Haroldo C. D. Lima Junior, Carolina L. Benone, and Luís C. B. Crispino, “Scalar scattering by black holes and wormholes,”
+Eur. Phys. J. C 82, 638 (2022), arXiv:2211.09886 [gr-qc].
+[53] Albert Duran-Cabacés, Diego Rubiera-Garcia, and Diego Sáez-Chillón Gómez, “Quasinormal modes and echoes of generalized
+black hole bounces and their correspondence with shadows,” Phys. Rev. D 112, 044016 (2025), arXiv:2506.10814 [gr-qc].
+[54] Júlio C. Fabris, Ednaldo L. B. Junior, and Manuel E. Rodrigues, “Generalized models for black-bounce solutions in f(R)
+gravity,” Eur. Phys. J. C 83, 884 (2023), arXiv:2310.00714 [gr-qc].
+[55] Marcos V de S Silva, T M Crispim, G Alencar, R R Landim, and Manuel E Rodrigues, “Generalized black-bounces solutions
+in f(r) gravity and their field sources,” Classical and Quantum Gravity 43, 015005 (2025).
+[56] Ednaldo L. B. Junior and Manuel E. Rodrigues, “Black-bounce in f(T) gravity,” Gen. Rel. Grav. 55, 8 (2023), arXiv:2203.03629
+[gr-qc].
+[57] G. Alencar, M. Nilton, Manuel E. Rodrigues, and Marcos V. de S. Silva, “Field sources for f(R,Rµν) black-bounce solutions:
+The case of K-gravity,” Phys. Dark Univ. 49, 102060 (2025), arXiv:2409.12101 [gr-qc].
+[58] Marcos V. de Sousa Silva and Manuel E. Rodrigues, “Regular black holes in f(G) gravity,” Eur. Phys. J. C 78, 638 (2018),
+arXiv:1808.05861 [gr-qc].
+[59] Manuel E. Rodrigues and Marcos V. de S. Silva, “Regular multihorizon black holes in f(g) gravity with nonlinear
+electrodynamics,” Phys. Rev. D 99, 124010 (2019).
+[60] Carlos F. S. Pereira, Denis C. Rodrigues, Júlio C. Fabris, and Manuel E. Rodrigues, “Black-bounce solution in k-essence
+theories,” Phys. Rev. D 109, 044011 (2024), arXiv:2309.10963 [gr-qc].
+[61] Carlos F. S. Pereira, Denis C. Rodrigues, Ébano L. Martins, Júlio C. Fabris, and Manuel E. Rodrigues, “New sources of
+ghost fields in k-essence theories for black-bounce solutions,” Class. Quant. Grav. 42, 015001 (2025), arXiv:2405.07455
+[gr-qc].
+[62] Carlos F. S. Pereira, Marcos V. de S. Silva, H. Belich, Denis C. Rodrigues, Júlio C. Fabris, and Manuel E. Rodrigues,
+“Black-bounce solutions in a k-essence theory under the effects of bumblebee gravity,” Phys. Rev. D 111, 124005 (2025),
+arXiv:2503.09920 [gr-qc].
+[63] Carlos F. S. Pereira, Denis C. Rodrigues, Marcos V. de S. Silva, Júlio C. Fabris, Manuel E. Rodrigues, and H. Belich,
+“Magnetically charged black-bounce solution via nonlinear electrodynamics in a k-essence theory,” Phys. Rev. D 111, 084025
+(2025), arXiv:2409.09182 [gr-qc].
+
+24
+[64] Ednaldo L. B. Junior, José Tarciso S. S. Junior, Francisco S. N. Lobo, Manuel E. Rodrigues, Diego Rubiera-Garcia,
+Luís F. Dias da Silva,
+and Henrique A. Vieira, “Black bounces in Cotton gravity,” Eur. Phys. J. C 84, 1190 (2024),
+arXiv:2407.21649 [gr-qc].
+[65] José Tarciso S. S. Junior, Francisco S. N. Lobo, and Manuel E. Rodrigues, “Black bounces in conformal Killing gravity,”
+Eur. Phys. J. C 84, 557 (2024), arXiv:2405.09702 [gr-qc].
+[66] Job Furtado and Geová Alencar, “BTZ Black-Bounce to Traversable Wormhole,” Universe 8, 625 (2022), arXiv:2210.06608
+[gr-qc].
+[67] G. Alencar, Kirill A. Bronnikov, Manuel E. Rodrigues, Diego Sáez-Chillón Gómez, and Marcos V. de S. Silva, “On black
+bounce space-times in non-linear electrodynamics,” Eur. Phys. J. C 84, 745 (2024), arXiv:2403.12897 [gr-qc].
+[68] Marcos V. de S. Silva, T. M. Crispim, G. Alencar, R. R. Landim, and Manuel E. Rodrigues, “Generalized black-bounces
+solutions in f(R) gravity and their field sources,” Class. Quant. Grav. 43, 015005 (2026), arXiv:2502.19186 [gr-qc].
+[69] Manuel E. Rodrigues, Ednaldo L. B. Junior, Glauber T. Marques, and Vilson T. Zanchin, “Regular black holes in f(R)
+gravity coupled to nonlinear electrodynamics,” Phys. Rev. D 94, 024062 (2016), [Addendum: Phys.Rev.D 94, 049904 (2016)],
+arXiv:1511.00569 [gr-qc].
+[70] Manuel E. Rodrigues, Julio C. Fabris, Ednaldo L. B. Junior, and Glauber T. Marques, “Generalisation for regular black
+holes on general relativity to f(R) gravity,” Eur. Phys. J. C 76, 250 (2016), arXiv:1601.00471 [gr-qc].
+[71] Alexei A. Starobinsky, “A New Type of Isotropic Cosmological Models Without Singularity,” Phys. Lett. B 91, 99–102
+(1980).
+[72] N. D. Birrell and P. C. W. Davies, Quantum Fields in Curved Space, Cambridge Monographs on Mathematical Physics
+(Cambridge University Press, Cambridge, UK, 1982).
+[73] Gonzalo J. Olmo, Diego Rubiera-Garcia, and Aneta Wojnar, “Stellar structure models in modified theories of gravity:
+Lessons and challenges,” Phys. Rept. 876, 1–75 (2020), arXiv:1912.05202 [gr-qc].
+[74] Thomas P. Sotiriou and Valerio Faraoni, “f(R) Theories Of Gravity,” Rev. Mod. Phys. 82, 451–497 (2010), arXiv:0805.1726
+[gr-qc].
+[75] Kirill A. Bronnikov, Manuel E. Rodrigues, and Marcos V. de S. Silva, “Cylindrical black bounces and their field sources,”
+Phys. Rev. D 108, 024065 (2023), arXiv:2305.19296 [gr-qc].
+[76] K. Bronnikov, N. O. Santos, and Anzhong Wang, “Cylindrical Systems in General Relativity,” Class. Quant. Grav. 37,
+113002 (2020), arXiv:1901.06561 [gr-qc].
+[77] K. A. Bronnikov, “Inverted black holes and anisotropic collapse,” Sov. Phys. J. 22, 594–600 (1979).
+[78] Yuri Shtanov, “Initial conditions for the scalaron dark matter,” JCAP 10, 079 (2022), arXiv:2207.00267 [astro-ph.CO].
+[79] Francisco S. N. Lobo, Manuel E. Rodrigues, Marcos V. de Sousa Silva, Alex Simpson, and Matt Visser, “Novel black-
+bounce spacetimes: wormholes, regularity, energy conditions, and causal structure,” Phys. Rev. D 103, 084052 (2021),
+arXiv:2009.12057 [gr-qc].
+[80] Kirill A. Bronnikov, “Scalar fields as sources for wormholes and regular black holes,” Particles 1, 56–81 (2018),
+arXiv:1802.00098 [gr-qc].
+[81] Matt Visser, Lorentzian wormholes: From Einstein to Hawking (1995).

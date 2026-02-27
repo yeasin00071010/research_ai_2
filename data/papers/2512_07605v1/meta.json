@@ -1,0 +1,22 @@
+{
+  "rank": 5,
+  "score": 0.43364542722702026,
+  "paper_id": "2512_07605v1",
+  "title": "Efficient Simulation of Electron-Positron Pair Production in Foam Targets in the low χ-Regime",
+  "published": "2025-12-08T14:55:43Z",
+  "pdf_url": "https://arxiv.org/pdf/2512.07605v1",
+  "arxiv_id": "http://arxiv.org/abs/2512.07605v1",
+  "authors": [
+    "Oliver Mathiak",
+    "Lars Reichwein",
+    "Alexander Pukhov"
+  ],
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "summary": "The generation of electron-positron pairs using direct laser-accelerated electrons and a cone-shaped reflector target for the generation of strong electromagnetic fields is investigated using particle-in-cell simulations. A newly implemented sub-sampling routine for the code vlpl is presented which allows for a better description of quantum electrodynamical processes which would otherwise come at a high computational cost.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

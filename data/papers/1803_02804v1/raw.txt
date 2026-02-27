@@ -1,0 +1,804 @@
+FERMILAB-PUB-18-066-A
+Severely Constraining Dark Matter Interpretations of the 21-cm Anomaly
+Asher Berlina,∗Dan Hooperb,c,d,† Gordan Krnjaicb,‡ and Samuel D. McDermottb§
+aSLAC National Accelerator Laboratory, Menlo Park CA, 94025, USA
+bFermi National Accelerator Laboratory, Theoretical Astrophysics Group, Batavia, IL, USA
+cUniversity of Chicago, Kavli Institute for Cosmological Physics, Chicago IL, USA and
+dUniversity of Chicago, Department of Astronomy and Astrophysics, Chicago IL, USA
+(Dated: March 8, 2018)
+The EDGES Collaboration has recently reported the detection of a stronger-than-expected ab-
+sorption feature in the global 21-cm spectrum, centered at a frequency corresponding to a redshift
+of z ∼17. This observation has been interpreted as evidence that the gas was cooled during this
+era as a result of scattering with dark matter. In this study, we explore this possibility, applying
+constraints from the cosmic microwave background, light element abundances, Supernova 1987A,
+and a variety of laboratory experiments. After taking these constraints into account, we ﬁnd that
+the vast majority of the parameter space capable of generating the observed 21-cm signal is ruled
+out. The only range of models that remains viable is that in which a small fraction, ∼0.3 −2%, of
+the dark matter consists of particles with a mass of ∼10 −80 MeV and which couple to the photon
+through a small electric charge, ϵ ∼10−6 −10−4. Furthermore, in order to avoid being overproduced
+in the early universe, such models must be supplemented with an additional depletion mechanism,
+such as annihilations through a Lµ −Lτ gauge boson or annihilations to a pair of rapidly decaying
+hidden sector scalars.
+I.
+INTRODUCTION
+The Experiment to Detect the Global Epoch of reion-
+ization Signature (EDGES) Collaboration [1] has re-
+cently reported the measurement of a feature in the ab-
+sorption proﬁle of the sky-averaged radio spectrum, cen-
+tered at a frequency of 78 MHz and with an amplitude
+of 0.5 K. Although such a feature was anticipated to re-
+sult from the 21-cm transition of atomic hydrogen (at
+z ∼17), the measured amplitude of this signal is signiﬁ-
+cantly larger than expected, at a conﬁdence level of 3.8σ.
+If conﬁrmed, this measurement would indicate that ei-
+ther the gas was much colder during the dark ages than
+expected, or that the temperature of the background ra-
+diation was much hotter. It has been argued [2] that stan-
+dard astrophysical mechanisms [1–7] cannot account for
+this discrepancy, and that the only plausible explanations
+for this observation are those which rely on interactions
+between the primordial gas and light dark matter parti-
+cles, resulting in a signiﬁcant cooling of the gas [1, 2, 4]
+(see also Refs. [8, 9]).
+In order for the dark matter to cool the gas eﬃciently,
+it must have some rather speciﬁc characteristics. Firstly,
+equipartition requires that the dark matter particles be
+fairly light, with masses no larger than a few GeV. Sec-
+ondly, if the cross section for dark matter scattering with
+gas is independent of velocity, a variety of constraints, in-
+cluding those from observations of the cosmic microwave
+background (CMB), would restrict the couplings to well
+below the values required to explain the observed ampli-
+∗ORCID: http://orcid.org/0000-0002-1156-1482
+† ORCID: http://orcid.org/0000-0001-8837-4127
+‡ ORCID: http://orcid.org/0000-0001-7420-9577
+§ ORCID: http://orcid.org/0000-0001-5513-1938
+tude of the absorption feature. Velocity-dependent scat-
+tering can relax such constraints, however, as the aver-
+age velocities of baryons and dark matter particles were
+at approximately their minimum value during the cos-
+mic dark ages (due to higher temperatures and having
+fallen into the gravitational potential of dark matter ha-
+los at earlier and later times, respectively). With this
+in mind, we can maximize the impact of dark matter-
+baryon scattering during this era by considering mod-
+els in which σ(v) ∝v−4.
+In terms of model building,
+this consideration directs us towards models in which the
+dark matter-baryon interactions are mediated by a parti-
+cle that is much lighter than the temperature at z ∼17,
+corresponding to mmed <∼10−3 eV. Experimental con-
+straints on ﬁfth forces are very stringent in this mass
+range [10, 11], however, and rule out a new light medi-
+ator with couplings in the range required to explain the
+observed absorption feature. Furthermore, such a par-
+ticle would invariably contribute to the energy density
+of radiation during recombination at a level well above
+current constraints [12]. In light of these considerations,
+the only options available are models in which the dark
+matter carries a small quantity of electric charge (i.e. a
+millicharge), and thus couples weakly to the photon [13–
+19].
+II.
+MODEL-INDEPENDENT CONSTRAINTS
+ON MILLICHARGED DARK MATTER
+Based on the results presented in Ref. [2], it follows
+that millicharged dark matter particles could cool the
+gas at z ∼17 to a level consistent with the EDGES
+measurement (Tb ≈4 K) if the following condition is
+arXiv:1803.02804v1  [hep-ph]  7 Mar 2018
+
+2
+FIG. 1.
+Constraints on Dirac fermion millicharged dark matter from Supernova 1987A (grey) [20], the SLAC millicharge
+experiment (blue) [21], the light element abundances produced during Big Bang Nucleosynthesis (red, labeled ∆Neﬀ) [22], and
+on the impact on the cosmic microwave background of dark matter scattering with baryons (pink, labeled CMB, KD) [13]
+and dark matter annihilations (purple, labeled CMB ann.) [23]. These results are shown for four values of the fraction of the
+dark matter abundance that consists of millicharged particles, fDM. In each frame, the solid black regions represent the range
+of parameter values that could explain the amplitude of the observed 21-cm absorption feature as reported by the EDGES
+Collaboration [2].
+The dashed black line denotes where the thermal relic abundance corresponds to quoted value of fDM,
+assuming only millicharge interactions. The fact that the solid black regions do not coincide with the dashed curves indicates
+that the dark matter must be depleted in the early universe by another kind of interaction. Although these results are shown
+for the speciﬁc case of dark matter in the form of a Dirac fermion, most of these constraints would change only very slightly if
+we were instead to consider a complex scalar. The exception to this are the constraints from dark matter annihilation during
+the epoch of recombination [23], which are much weaker in the complex scalar case, due to the p-wave suppression of the
+annihilation cross section.
+met [24]:
+ϵ ≈1.7 × 10−4
+
+mχ
+300 MeV
+10−2
+fDM
+3/4
+,
+(1)
+where ϵ ≡eχ/e is the electric charge of the dark matter,
+mχ is the mass of the millicharged dark matter candidate,
+and fDM is the fraction of the dark matter that consists of
+millicharged particles. This expression is valid for mχ <∼
+(20 −40) MeV × (fDM/10−2), above which much larger
+values of ϵ are required. We also note that this expression
+applies to millicharged dark matter in either the form of
+a Dirac fermion or a complex scalar.
+Millicharged dark matter is subject to a wide range
+of experimental and astrophysical constraints, some of
+which we summarize in Fig. 1. Here, we show constraints
+derived from observation of Supernova 1987A (grey) [20],
+
+3
+from the SLAC millicharge experiment (blue) [21], and
+from the light element abundances produced during Big
+Bang Nucleosynthesis (BBN), assuming entropy transfer
+to electrons and photons (red) [22] (see also Refs. [25,
+26]).
+We note that the BBN constraints shift only at
+the tens of percent level if we had instead considered en-
+tropy transfers to neutrinos. We also show constraints
+from measurements of the CMB based on dark matter
+annihilation in the epoch of recombination (purple) [23]
+(see also Ref. [12]), and on dark matter scattering with
+baryons (pink) [13]. Note that we have modiﬁed the con-
+straint from Ref. [13] by rescaling the limits on ϵ by a
+factor of
+p
+fDMΩdm/Ωb.
+We also note that Ref. [27]
+has recently presented an even more stringent constraint
+on low-velocity dark matter-baryon scattering. Although
+these results are shown for the speciﬁc case of dark matter
+in the form of a Dirac fermion, most of these constraints
+would change only very slightly if we were instead to con-
+sider a complex scalar. The exception to this are those
+constraints from dark matter annihilation during recom-
+bination [23], which are much weaker in the case of a
+complex scalar, due to the p-wave suppression of the an-
+nihilation cross section.
+Analytical constraints on dark matter scattering with
+baryons during recombination were presented in Ref. [13]
+for the case of fDM = 1. For fDM ≳0.02, these con-
+straints can be straightforwardly rescaled. For smaller
+values of fDM, however, one cannot apply this bound,
+because the energy density of this component of the dark
+matter is smaller than the diﬀerence between the (95%
+CL) upper limit on the baryon density from CMB [12]
+and the (95% CL) lower limit on the baryonic density
+based on BBN [28]. In this case, the millicharged parti-
+cles themselves could contribute to the apparent baryonic
+density as derived from the CMB, evading the CMB con-
+straint even if tightly coupled to the baryon ﬂuid. For
+this reason, the CMB kinetic decoupling bounds do not
+apply for fDM ≲0.02.
+The solid black regions in Fig. 1 represent the param-
+eter space in which the reported amplitude of the 21-cm
+absorption feature can be explained. For fDM = 1, we
+take this region as presented in Ref. [2]. For fDM < 1, we
+shift these regions in ϵ and mχ as found in the numerical
+solutions presented in Ref. [24] (see Eq. 1).
+In light of the constraints presented in Fig. 1, we are
+forced to consider millicharged dark matter in a relatively
+narrow range of parameter space: mχ ∼10 −80 MeV,
+ϵ ∼10−6 −10−4, and fDM ∼0.003 −0.02.
+For the
+remainder of this paper, we will focus on this range of
+scenarios.
+We will not assume that the millicharge is
+accompanied by an extremely light dark photon [29].
+We note that although a millicharged particle with
+a mass and coupling in this range could not have free-
+streamed out of Supernova 1987A, and thus was not
+deemed to be ruled out in Ref. [20], such a particle
+would be in chemical equilibrium in the proto-neutron
+star. By equipartion, this would lower the temperature
+of the supernova core, with likely ramiﬁcations for the
+observed neutrino signal. It is possible that these consid-
+erations could be used to rule out this range of parame-
+ter space, although no high-resolution numerical studies
+have deﬁnitively addressed this issue within this class of
+scenarios.
+III.
+DEPLETING THE DARK MATTER
+ABUNDANCE
+A major challenge for millicharged dark matter models
+which can explain the reported amplitude of the observed
+21-cm absorption feature is avoiding overproduction in
+the early universe. The annihilation cross section for a
+pair of millicharged particles is given by:
+σvχ¯χ→f ¯
+f = πα2ϵ2
+m2χ
+κ
+
+1 −
+m2
+f
+m2χ
+1/2 
+1 +
+m2
+f
+2m2χ
+
+, (2)
+where κ = 1 or v2/6 (where v is the relative velocity of
+the dark matter particles) for dark matter in the form of a
+Dirac fermion or a complex scalar, respectively. The dark
+matter will be maintained in chemical equilibrium with
+the Standard Model bath if its annihilation rate exceeds
+that associated with Hubble expansion. Performing this
+comparison at T ∼mχ (when the rate is approximately
+maximal) yields the following condition for equilibrium:
+nχσvχ¯χ→f ¯
+f ∼m3
+χ
+πϵ2α2
+m2χ
+κ > 1.66√g∗
+m2
+χ
+MPl
+,
+(3)
+where g∗is the number of relativistic degrees of freedom
+in the thermal bath, and MPl is the Planck mass. This
+in turn implies that if
+ϵ ≳g1/4
+∗
+α
+r mχ
+mPl
+1
+κ1/2 ∼10−8 
+mχ
+10 MeV
+1/2
+1
+κ1/2 ,
+(4)
+then nχ will reach its equilibrium value in the early uni-
+verse, and thus must be depleted through eﬃcient annihi-
+lations in order to avoid exceeding the desired density of
+millicharged particles, fDMΩCDM. In particular, equilib-
+rium is reached over the entirety of the parameter space
+for which dark matter can explain the amplitude of the
+observed 21-cm absorption feature.
+Once equilibrium is reached, the thermal relic abun-
+dance is determined by the dark matter’s annihilation
+cross section.
+For the cross section given in Eq. 2,
+this leads to a thermal abundance that makes up the
+following fraction of the dark matter density: fDM ≈
+0.04 × (10−3/ϵ)2 × (mχ/30 MeV)2 × κ−1 [30]. In Fig. 1,
+the dashed black lines indicate the regions of parameter
+space in which the thermal relic abundance corresponds
+to quoted value of fDM, assuming only millicharge inter-
+actions. The fact that the solid regions do not coincide
+with the dashed curves in the allowed regions of mil-
+licharge parameter space indicates that the dark matter
+must be depleted by an interaction other than annihila-
+tions through photon exchange.
+
+4
+10-14
+10-13
+10-12
+10-11
+10-10
+10-9
+10-8
+10-7
+FIG. 2. Constraints on a scenario in which millicharged dark
+matter, χ, annihilates to Standard Model leptons through the
+exchange of a vector mediator, V , that couples universally to
+all three generations of charged leptons. The blue band de-
+notes the approximate region of parameter space which can
+explain the amplitude of the observed 21-cm absorption fea-
+ture as reported by the EDGES Collaboration.
+This case
+is ruled out by constraints from the BABAR [31–33] and
+E137 [32, 34] experiments, along with BBN, over the en-
+tire range of parameter space that is capable of generating
+the reported 21-cm signal. Also shown as dashed lines are
+the projected constraints of the Belle II [35], BDX [32, 36]
+and LDMX [35, 37] experiments.
+Here we have adopted
+mV = 3mχ and gχ = 1. We note that for other choices of this
+coupling and mass ratio, the constraints are generically more
+restrictive than those presented here.
+To deplete the thermal abundance of millicharged dark
+matter to an acceptable level, we consider the possibil-
+ities of either annihilations directly to Standard Model
+particles or to particles within a hidden sector. In either
+case, we require such annihilations to take place through
+p-wave processes, as measurements of the CMB rule out
+dark matter candidates lighter than ∼10 GeV if they
+freeze-out primarily through s-wave annihilations (with
+the exception of annihilation to neutrinos) [23].
+A.
+Annihilation to Standard Model Fermions
+For the case of annihilation directly to Standard Model
+states, we consider two options for p-wave processes: dark
+matter in the form of a scalar or a fermion which anni-
+hilates through a new vector, V (fermionic annihilation
+through a scalar mediator also leads to p-wave ampli-
+tudes, but is more constrained). In both of these cases,
+the vector must be heavier than the dark matter itself
+(in order for annihilations to Standard Model fermions
+to dominate over those to V V ). First, we consider the
+following interactions which lead to p-wave suppressed
+annihilations:
+Lf ⊃Vµ(gχ ¯χγµγ5χ + gf ¯fγµf),
+(5a)
+Ls ⊃Vµ(igχχ∗∂µχ + gf ¯fγµf + h.c.),
+(5b)
+where the dark matter candidate, χ, is a scalar or a
+fermion, respectively.
+Although for a Dirac fermion it
+is also possible to have p-wave χ¯χ →f ¯f annihilation
+through scalar s-channel exchange, this possibility is
+strongly excluded in simple models [45]. For the model of
+Eq. 5a or 5b, we can write the annihilation cross section
+as follows:
+σv =
+g2
+fg2
+χm2
+χv2
+6π(4m2χ −m2
+V )2 ,
+(6)
+where we have taken the mχ ≫mf limit.
+In Fig. 2, we plot constraints on models deﬁned as
+in Eqs. 5a and 5b in which the millicharged dark mat-
+ter annihilates through a vector mediator that couples
+universally to all three species of charged leptons (for de-
+tails, see Ref. [46]). In this case, constraints from the
+BABAR [31–33] and E137 [32, 34] experiments, along
+with BBN, exclude the entire range of parameter space
+that is capable of generating the reported 21-cm signal
+(mχ ∼10 −80 MeV and fDM ∼0.003 −0.02).
+We also consider scenarios in which dark matter can
+annihilate predominantly to neutrinos (as opposed to
+e+e−), with either s- or p-wave annihilation:
+Lf ⊃Vµ(gχ ¯χγµχ + gν ¯νLγµνL),
+(7a)
+Ls ⊃Vµ(igχχ∗∂µχ + gν ¯νLγµνL + h.c.).
+(7b)
+These models have the annihilation cross section,
+σv =
+g2
+νg2
+χm2
+χκ
+2π(4m2χ −m2
+V )2 ,
+(8)
+to a given neutrino ﬂavor where κ = 1 or v2/6 for a
+fermion or scalar, respectively.
+A concrete example of
+this would be a model in which the vector is associ-
+ated with the anomaly-free gauge group U(1)Lµ−Lτ and
+thus couples to muons, taus, and their respective neu-
+trino species [47, 48]. We show in Fig. 3 the parameter
+space of such a model for either a fermionic dark mat-
+ter candidate with interactions as deﬁned in Eq. 7a or a
+scalar dark matter candidate with interactions as deﬁned
+in Eq. 7b. (If we had included a γ5 in Eq. 7a to make
+the annihilation p-wave suppressed, the results would be
+almost indistinguishable from the scalar case.) Because
+this mediator does not directly couple to electrons, the
+experimental constraints are considerably less restrictive
+in this case, potentially allowing the dark matter to be
+suﬃciently depleted in the early universe. We note that
+in the scalar dark matter case, this model predicts a con-
+tribution to the magnetic moment of the muon, (g −2)µ,
+that is capable of explaining the measured anomaly [39–
+42]. The same is true in the fermionic case, but for a
+somewhat lower value of gχ. It is anticipated that fu-
+ture measurements by SPS [38] will be sensitive to this
+scenario [49].
+
+5
+FIG. 3. Constraints on a scenario in which millicharged dark matter, χ, annihilates to Standard Model leptons through the
+exchange of a vector mediator, V , which couples to muon minus tau number, associated with the gauge group U(1)Lµ−Lτ .
+The blue band denotes the approximate region of parameter space which can explain the amplitude of the observed 21-cm
+absorption feature as reported by the EDGES Collaboration. Because this mediator does not directly couple to electrons, the
+experimental constraints are considerably less restrictive in this case, potentially allowing the dark matter to be suﬃciently
+depleted in the early universe. Future measurements by SPS [38] are expected to be sensitive to this scenario. Also shown are
+the regions that are capable of explaining the observed value of the muon’s magnetic moment, (g −2)µ [39–42], as well as those
+that are ruled out by the CCFR experiment [43, 44]. In each frame, we have adopted mV = 3mχ and gχ = 1.
+B.
+Annihilation to Hidden Sector Particles
+Next we turn our attention to scenarios in which the
+dark matter annihilates to unstable particles that reside
+within a hidden sector. In light of the p-wave require-
+ment, we focus on annihilations to a pair of real scalars,
+φ, which we take to be lighter than the dark matter it-
+self. We motivate this choice by the fact that a real scalar
+leads to the smallest contribution to the energy density
+of dark radiation (i.e. the number of eﬀective neutrino
+species, Neﬀ). The dark matter annihilation cross sec-
+tion to a pair of these dark scalars is given by:
+σvχ¯χ→φφ =
+3y4v2
+128πm2χ
+,
+(9)
+where y is the φ¯χχ yukawa coupling and v is the relative
+velocity of the annihilating particles. This cross section
+leads to a relic abundance equal to the following fraction
+of the measured dark matter abundance:
+fDM ≈0.008
+0.03
+y
+4 
+mχ
+30 MeV
+2 0.1
+v2
+
+,
+(10)
+where we assume that a thermal relic Dirac fermion at-
+tains the observed abundance with σv ≃6×10−26cm3/s.
+The dark matter models under consideration here are
+strongly constrained by observations of the CMB and
+the successful predictions of BBN (see, for example,
+Refs. [50, 51]).
+If the φ population is relativistic dur-
+ing BBN, it will contribute ∆Neﬀ= 4/7, in excess of
+the range of values allowed by measurements of the light
+element abundances [28]. On the other hand, if the φ
+population is non-relativistic and decays after BBN, this
+will ruin the concordance of the baryon-to-photon ratio
+as measured during BBN and recombination.
+In order to evade this constraint, the φ abundance must
+be transferred prior to BBN into Standard Model par-
+ticles, which then reach equilibrium with both photons
+and neutrinos, thereby preserving the Standard Model
+prediction Neﬀ= 3.046 [52]. This could be facilitated,
+for example, through the rapid decay of the φ. Unless we
+include additional particle content into our model, the φ
+population will decay predominantly to a pair of photons
+through a χ loop, with a width that is given by:
+Γφ→γγ =
+y2ϵ4α2m3
+φ
+256π3m2χ
+A1/2(mφ, mχ)
+2 ,
+(11)
+where
+A1/2 ≡8m2
+χ
+m2
+φ
+
+1 +
+
+1 −4m2
+χ
+m2
+φ
+
+arcsin2
+ mφ
+2mχ
+ 
+. (12)
+We ﬁnd that there is no combination of parameters that
+can account for the observed amplitude of the 21-cm
+absorption feature for which this decay will take place
+prior to BBN (τφ <∼1 s). Thus to avoid the stringent
+constraints from BBN, we must introduce an additional
+mechanism to more rapidly deplete the φ abundance,
+such as through the decay to Standard Model fermions
+through mixing with the Higgs. Alternatively, we could
+
+6
+also consider interactions which deplete the φ abundance
+through 3-to-2 processes [53–55].
+We have not been entirely exhaustive in consider-
+ing the possibilities for depleting the density of mil-
+licharged dark matter in the early universe.
+Other
+model building options include annihilation to “forbid-
+den” [56] or “impeded” [57] ﬁnal states, which can evade
+CMB constraints by suppressing annihilation at low-
+velocities; processes in which the dark matter freezes out
+through 4-to-2 processes [58]; and scenarios featuring ad-
+ditional reheating after dark matter freeze-out but prior
+to BBN [59–63].
+IV.
+SUMMARY AND CONCLUSIONS
+The recently reported detection by the EDGES Col-
+laboration of a feature at 78 MHz in the sky-averaged
+radio spectrum marks a potentially momentous occasion
+for astrophysics. The possibility that such a signal is not
+compatible with standard astrophysics is even more ex-
+citing, potentially pointing to a strong coupling between
+the baryons and dark matter at a redshift of z ∼17.
+This striking possibility merits substantial investigation
+and scrutiny.
+In this paper, we have pointed out several very strin-
+gent constraints on dark matter candidates potentially
+capable of producing the reported 21-cm feature. Since
+a mediator that communicates a new long-range force
+with couplings of the required size is ruled out by both
+laboratory and cosmological considerations, we are forced
+to consider models in which the dark matter itself pos-
+sesses a small electric charge.
+Such models are highly
+constrained, however, by measurements of the cosmic
+microwave background, light element abundances, and
+Supernova 1987A. In particular, if such a particle consti-
+tutes more than 2% of the dark matter, it would damp
+baryon density perturbations at the time of recombina-
+tion to an unacceptable degree. After applying these con-
+straints, we ﬁnd that the only range of models that could
+potentially explain the reported 21-cm signal are those in
+which a small fraction ∼0.3−2% of the dark matter con-
+sists of particles with a mass of ∼10−80 MeV and which
+couple to the photon through a small electric charge of
+ϵ ∼10−6 −10−4.
+Furthermore, throughout this range of models, the
+dark matter is predicted to have reached thermal equi-
+librium with the Standard Model in the early universe,
+thus requiring that the model be supplemented with an
+additional mechanism to deplete the dark matter abun-
+dance to an acceptable level. We consider scenarios in
+which the dark matter annihilates through a new vector
+to neutrinos, or to particles within a hidden sector which
+are themselves depleted through rapid decays or 3-to-2
+processes. Speciﬁc possibilities include annihilations to
+neutrinos through a U(1)Lµ−Lτ gauge boson, which is
+expected to be within the reach of future measurements
+by the SPS experiment.
+ACKNOWLEDGMENTS
+We would like to thank Kimberly Boddy,
+Cora
+Dvorkin, Rouven Essig, Vera Gluscevic, Wayne Hu and
+Marc Kamionkowski for helpful communication. Some of
+the results presented in this work utilized PackageX [64].
+AB is supported by the U.S. Department of Energy un-
+der Contract No. DEAC02-76SF00515. This manuscript
+has been authored by Fermi Research Alliance, LLC un-
+der Contract No.
+DE-AC02-07CH11359 with the U.S.
+Department of Energy, Oﬃce of Science, Oﬃce of High
+Energy Physics. The United States Government retains
+and the publisher, by accepting the article for publica-
+tion, acknowledges that the United States Government
+retains a non-exclusive, paid-up, irrevocable, world-wide
+license to publish or reproduce the published form of this
+manuscript, or allow others to do so, for United States
+Government purposes.
+[1] J. Bowman, A. Rogers, R. Monsalve, T. Mozdzen, and
+N. Mahesh, Nature 555, 67 (2018).
+[2] R. Barkana, Nature 555, 71 (2018).
+[3] A. Cohen, A. Fialkov, R. Barkana,
+and M. Lotem,
+Mon.
+Not.
+Roy.
+Astron.
+Soc.
+472,
+1915
+(2017),
+arXiv:1609.02312 [astro-ph.CO].
+[4] A. Fialkov,
+R. Barkana,
+and A. Cohen,
+(2018),
+arXiv:1802.10577 [astro-ph.CO].
+[5] C. Feng and G. Holder, (2018), arXiv:1802.07432 [astro-
+ph.CO].
+[6] A. Ewall-Wice, T. C. Chang, J. Lazio, O. Dore, M. Seif-
+fert,
+and R. A. Monsalve,
+(2018), arXiv:1803.01815
+[astro-ph.CO].
+[7] J. Mirocha, G. J. A. Harker, and J. O. Burns, Astrophys.
+J. 813, 11 (2015), arXiv:1509.07868 [astro-ph.CO].
+[8] H. Tashiro, K. Kadota,
+and J. Silk, Phys. Rev. D90,
+083522 (2014), arXiv:1408.2571 [astro-ph.CO].
+[9] J. B. Mu˜noz, E. D. Kovetz,
+and Y. Ali-Ha¨ımoud,
+Phys. Rev. D92, 083528 (2015), arXiv:1509.00029 [astro-
+ph.CO].
+[10] E. G. Adelberger, B. R. Heckel, S. A. Hoedl, C. D. Hoyle,
+D. J. Kapner,
+and A. Upadhye, Phys. Rev. Lett. 98,
+131104 (2007), arXiv:hep-ph/0611223 [hep-ph].
+[11] D. J. Kapner, T. S. Cook, E. G. Adelberger, J. H. Gund-
+lach, B. R. Heckel, C. D. Hoyle,
+and H. E. Swan-
+son, Phys. Rev. Lett. 98, 021101 (2007), arXiv:hep-
+ph/0611184 [hep-ph].
+[12] P. A. R. Ade et al. (Planck), Astron. Astrophys. 594,
+A13 (2016), arXiv:1502.01589 [astro-ph.CO].
+[13] S. D. McDermott, H.-B. Yu,
+and K. M. Zurek, Phys.
+Rev. D83, 063509 (2011), arXiv:1011.2907 [hep-ph].
+[14] S. Davidson, S. Hannestad,
+and G. Raﬀelt, JHEP 05,
+003 (2000), arXiv:hep-ph/0001179 [hep-ph].
+[15] L. Chuzhoy and E. W. Kolb, JCAP 0907, 014 (2009),
+
+7
+arXiv:0809.0436 [astro-ph].
+[16] C. Dvorkin, K. Blum, and M. Kamionkowski, Phys. Rev.
+D89, 023519 (2014), arXiv:1311.2937 [astro-ph.CO].
+[17] A.
+D.
+Dolgov,
+S.
+L.
+Dubovsky,
+G.
+I.
+Rubtsov,
+and I. I. Tkachev, Phys. Rev. D88, 117701 (2013),
+arXiv:1310.2376 [hep-ph].
+[18] S. L. Dubovsky, D. S. Gorbunov,
+and G. I. Rubtsov,
+JETP Lett. 79, 1 (2004), [Pisma Zh. Eksp. Teor.
+Fiz.79,3(2004)], arXiv:hep-ph/0311189 [hep-ph].
+[19] D. Feldman, Z. Liu,
+and P. Nath, Phys. Rev. D75,
+115001 (2007), arXiv:hep-ph/0702123 [HEP-PH].
+[20] J. H. Chang, R. Essig,
+and S. D. McDermott, (2018),
+arXiv:1803.00993 [hep-ph].
+[21] A. A. Prinz et al., Phys. Rev. Lett. 81, 1175 (1998),
+arXiv:hep-ex/9804008 [hep-ex].
+[22] C. Boehm, M. J. Dolan, and C. McCabe, JCAP 1308,
+041 (2013), arXiv:1303.6270 [hep-ph].
+[23] T.
+R.
+Slatyer,
+Phys.
+Rev.
+D93,
+023527
+(2016),
+arXiv:1506.03811 [hep-ph].
+[24] J. B. Mu˜noz and A. Loeb,
+(2018), arXiv:1802.10094
+[astro-ph.CO].
+[25] K. M. Nollett and G. Steigman, Phys. Rev. D91, 083505
+(2015), arXiv:1411.6005 [astro-ph.CO].
+[26] G. Steigman and K. M. Nollett, Proceedings, 13th Inter-
+national Conference on Topics in Astroparticle and Un-
+derground Physics (TAUP 2013): Asilomar, California,
+September 8-13, 2013, Phys. Procedia 61, 179 (2015),
+arXiv:1402.5399 [astro-ph.CO].
+[27] W. L. Xu,
+C. Dvorkin,
+and A. Chael,
+(2018),
+arXiv:1802.06788 [astro-ph.CO].
+[28] R. H. Cyburt, B. D. Fields, K. A. Olive, and T.-H. Yeh,
+Rev. Mod. Phys. 88, 015004 (2016), arXiv:1505.01076
+[astro-ph.CO].
+[29] E. Izaguirre and I. Yavin, Phys. Rev. D92, 035014
+(2015), arXiv:1506.04760 [hep-ph].
+[30] G. Steigman, B. Dasgupta,
+and J. F. Beacom, Phys.
+Rev. D86, 023506 (2012), arXiv:1204.3622 [hep-ph].
+[31] J. P. Lees et al. (BaBar), Phys. Rev. Lett. 119, 131804
+(2017), arXiv:1702.03327 [hep-ex].
+[32] E. Izaguirre, G. Krnjaic, P. Schuster, and N. Toro, Phys.
+Rev. D88, 114015 (2013), arXiv:1307.6554 [hep-ph].
+[33] R. Essig, J. Mardon, M. Papucci, T. Volansky, and Y.-M.
+Zhong, JHEP 11, 167 (2013), arXiv:1309.5084 [hep-ph].
+[34] J. D. Bjorken, S. Ecklund, W. R. Nelson, A. Abashian,
+C. Church, B. Lu, L. W. Mo, T. A. Nunamaker,
+and
+P. Rassmann, Phys. Rev. D38, 3375 (1988).
+[35] E. Izaguirre, G. Krnjaic, P. Schuster, and N. Toro, Phys.
+Rev. D91, 094026 (2015), arXiv:1411.1404 [hep-ph].
+[36] M. Battaglieri et al. (BDX),
+(2016), arXiv:1607.01390
+[hep-ex].
+[37] M. Battaglieri et al., (2017), arXiv:1707.04591 [hep-ph].
+[38] S. N. Gninenko, N. V. Krasnikov,
+and V. A. Matveev,
+Phys. Rev. D91, 095015 (2015), arXiv:1412.1400 [hep-
+ph].
+[39] G. W. Bennett et al. (Muon g-2), Phys. Rev. D73, 072003
+(2006), arXiv:hep-ex/0602035 [hep-ex].
+[40] K.
+Hagiwara,
+R.
+Liao,
+A.
+D.
+Martin,
+D.
+No-
+mura,
+and T. Teubner, J. Phys. G38, 085003 (2011),
+arXiv:1105.3149 [hep-ph].
+[41] M. Davier, A. Hoecker, B. Malaescu,
+and Z. Zhang,
+Eur. Phys. J. C71, 1515 (2011), [Erratum: Eur. Phys.
+J.C72,1874(2012)], arXiv:1010.4180 [hep-ph].
+[42] F. Jegerlehner and A. Nyﬀeler, Phys. Rept. 477, 1 (2009),
+arXiv:0902.3360 [hep-ph].
+[43] W. Altmannshofer, S. Gori, M. Pospelov, and I. Yavin,
+Phys. Rev. Lett. 113, 091801 (2014), arXiv:1406.2332
+[hep-ph].
+[44] S. R. Mishra et al. (CCFR), Phys. Rev. Lett. 66, 3117
+(1991).
+[45] G.
+Krnjaic,
+Phys.
+Rev.
+D94,
+073009
+(2016),
+arXiv:1512.04119 [hep-ph].
+[46] E. Izaguirre, G. Krnjaic, P. Schuster, and N. Toro, Phys.
+Rev. Lett. 115, 251301 (2015), arXiv:1505.00011 [hep-
+ph].
+[47] S. Baek, N. G. Deshpande, X. G. He, and P. Ko, Phys.
+Rev. D64, 055006 (2001), arXiv:hep-ph/0104141 [hep-
+ph].
+[48] M.
+Pospelov,
+Phys.
+Rev.
+D80,
+095002
+(2009),
+arXiv:0811.1030 [hep-ph].
+[49] Y. Kahn, G. Krnjaic, N. Tran, and A. Whitbeck, (2018),
+arXiv:180X.XXXXX [hep-ph].
+[50] H. Vogel and J. Redondo, JCAP 1402, 029 (2014),
+arXiv:1311.2600 [hep-ph].
+[51] C. Brust, D. E. Kaplan, and M. T. Walters, JHEP 12,
+058 (2013), arXiv:1303.5379 [hep-ph].
+[52] G. Mangano, G. Miele, S. Pastor, and M. Peloso, Phys.
+Lett. B534, 8 (2002), arXiv:astro-ph/0111408 [astro-ph].
+[53] E. D. Carlson, M. E. Machacek, and L. J. Hall, Astro-
+phys. J. 398, 43 (1992).
+[54] Y. Hochberg, E. Kuﬂik, H. Murayama, T. Volansky,
+and J. G. Wacker, Phys. Rev. Lett. 115, 021301 (2015),
+arXiv:1411.3727 [hep-ph].
+[55] D. Pappadopulo, J. T. Ruderman,
+and G. Trevisan,
+Phys. Rev. D94, 035005 (2016), arXiv:1602.04219 [hep-
+ph].
+[56] R. T. D’Agnolo and J. T. Ruderman, Phys. Rev. Lett.
+115, 061301 (2015), arXiv:1505.07107 [hep-ph].
+[57] J. Kopp, J. Liu, T. R. Slatyer, X.-P. Wang, and W. Xue,
+JHEP 12, 033 (2016), arXiv:1609.02147 [hep-ph].
+[58] J.
+Herms,
+A.
+Ibarra,
+and
+T.
+Toma,
+(2018),
+arXiv:1802.02973 [hep-ph].
+[59] A. Berlin, D. Hooper, and G. Krnjaic, Phys. Rev. D94,
+095019 (2016), arXiv:1609.02555 [hep-ph].
+[60] L. Randall, J. Scholtz,
+and J. Unwin, JHEP 03, 011
+(2016), arXiv:1509.08477 [hep-ph].
+[61] H. Davoudiasl, D. Hooper, and S. D. McDermott, Phys.
+Rev. Lett. 116, 031303 (2016), arXiv:1507.08660 [hep-
+ph].
+[62] G. Gelmini, P. Gondolo, A. Soldatenko,
+and C. E.
+Yaguna, Phys. Rev. D74, 083514 (2006), arXiv:hep-
+ph/0605016 [hep-ph].
+[63] G. Kane, K. Sinha, and S. Watson, Int. J. Mod. Phys.
+D24, 1530022 (2015), arXiv:1502.07746 [hep-th].
+[64] H. H. Patel, Comput. Phys. Commun. 197, 276 (2015),
+arXiv:1503.01469 [hep-ph].

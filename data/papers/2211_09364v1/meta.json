@@ -1,0 +1,20 @@
+{
+  "rank": 3,
+  "score": 0.605965256690979,
+  "paper_id": "2211_09364v1",
+  "title": "Analysis and Particle-in-Cell Simulation of Gridded ICRH Plasma Thruster",
+  "published": "2022-11-17T06:33:51Z",
+  "pdf_url": "https://arxiv.org/pdf/2211.09364v1",
+  "arxiv_id": "http://arxiv.org/abs/2211.09364v1",
+  "authors": [
+    "Ishaan Mishra"
+  ],
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "summary": "Large-payload deep space missions are impractical with current rocket propulsion technologies in use. Chemical thrusters yield a high thrust but low efficiency while ion thrusters are efficient but provide too little thrust for large satellites and manned spacecraft. Plasma propulsion is a viable alternative with a higher thrust than electric ion thrusters and specific impulse far exceeding those of chemical rocket engines. In this paper, a hybrid thruster is explored which affords the high mass flow rate of plasma thrusters while maximizing the specific impulse. The two primary processes of this system are the ion cyclotron resonance heating of plasma and subsequent electrostatic acceleration of ions with gridded electrodes. Through a particle-in-cell simulation of these two components, the exhaust velocities of Xenon, Argon, and Helium are compared. It has been found that while the combination of systems results in a far greater exhaust velocity, the acceleration is largely from the gridded electrodes, and thus Xenon is the most suitable propellant with a specific impulse upward of 4200 s. Advancements in nuclear fusion and fission technologies will facilitate the deployment of high-power plasma thrusters that will enable spacecraft to travel farther and faster in the solar system.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

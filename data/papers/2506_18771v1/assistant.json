@@ -1,0 +1,14 @@
+{
+  "paper_title": "To Flow or Not To Flow? The granular Bond number to predict clogging in low gravity",
+  "one_line": "A study introduces a new dimensionless bond number to predict clogging of granular materials in reduced gravities, using lunar regolith simulants.",
+  "problem": "Clogging is a common problem in the flow of granular materials, and predicting it accurately in low gravity is essential for space exploration. Previous results are conflicting.",
+  "method": "The study uses a partial gravity platform called GraviTower Bremen Pro at ZARM (Bremen, Germany) to simulate lunar gravity. The experiment measures the clogging probability of multiple lunar regolith simulants under both Earth and Moon gravitational accelerations.",
+  "key_results": "The study reveals that low gravity significantly increases clogging risk compared to Earth gravity. A new dimensionless bond number (B) is introduced, which unifies scattered results into a state diagram predicting clogging across materials and gravitational accelerations.",
+  "limitations": "No specific limitations are mentioned in the provided abstract.",
+  "missing_info": [
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 77,
+  "kid_explanation": "This study looks at how gravity affects clogging (a stopping of flow) in sand-like materials called regolith. They use a machine that can create lunar gravity on Earth to test different types of regolith and find out that it clogs more easily in lower gravities. To make predictions easier, they introduce a new number called the bond number. However, details on how to reproduce this study are not provided.",
+  "status": "llm"
+}

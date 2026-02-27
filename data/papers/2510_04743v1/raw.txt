@@ -1,0 +1,500 @@
+Low-energy single-electron detector with
+sub-micron resolution
+Luis Alfredo Ixquiac M´endez,†,‡ Martino Zanetti,†,‡ Tilman Kraeft,†,‡ and
+Thomas Juffmann∗,†,‡
+†University of Vienna, Faculty of Physics, VCQ, 1090 Vienna, Austria
+‡University of Vienna, Max Perutz Labs, 1030 Vienna, Austria
+E-mail: thomas.juffmann@univie.ac.at
+Abstract
+Single-electron detectors are a key component of electron microscopes and advanced
+electron optics experiments. We present a YAG:Ce scintillator-based single-electron
+detector with a spatial resolution of 0.9 µm at an electron energy of 17 keV. Single-
+electron detection events are identified with an efficiency and purity larger than 0.8
+at an electron energy of 17 keV, reaching 0.96 at 30 keV. We show that the detector
+enables electron diffraction studies with a sample-detector distance comparable to the
+mean free path of electrons at atmospheric pressure, potentially enabling atmospheric
+electron diffraction studies.
+Introduction
+Electron detectors are a crucial component of electron microscopes, electron spectroscopy
+setups, and quantum electron optics experiments. High spatial and temporal resolution, low
+noise, and single electron detection efficiency are among the key features of modern electron
+detectors.
+1
+arXiv:2510.04743v1  [physics.ins-det]  6 Oct 2025
+
+The high sensitivity and speed of direct electron detectors (DED) 1 have revolutionized
+dose-sensitive applications such as cryo-electron microscopy or tomography,2 and DEDs are
+now the gold standard in most electron microscopy and spectroscopy applications.3 At low
+electron energies typical for scanning electron microscopy (SEM, 1 to 30 keV), DEDs are
+often employed in the form of hybrid array detectors. While they enable single electron
+detection, their spatial resolution is limited by their pixel size which is typically 55 µm4 or
+larger.5 Monolithic active pixel sensors offer a pixel size down to 5 µm6–8 and have been
+employed at energies down to 4 keV.7 While they are commercially available, they are often
+prohibitively expensive.
+Here, we demonstrate single electron detection and counting based on a YAG:Ce scintil-
+lator9 that is imaged with an optical microscope. Using a high numerical aperture objective,
+we collect an average of 26 photons per 30 keV electron, yielding an efficiency and purity
+in classifying single-electron events of 0.96. We demonstrate single electron detection in an
+energy range between 17 keV and 30 keV, obtaining a spatial resolution of 0.9 µm (2.3 µm)
+at 17 keV (30 keV), respectively. This is 5× better than state-of-the-art direct electron de-
+tectors at the same electron energy. Finally, we show that our new detector enables electron
+diffraction studies at sub-mm distances between the sample and the screen. This poten-
+tially enables miniature diffraction and spectroscopy setups, as well as diffraction studies at
+atmospheric pressure, avoiding the need for transferring the samples into vacuum.
+Setup
+The new detector is sketched in Figure 1 (a). Electrons from a modified FEI XL30 Scan-
+ning Electron Microscope (SEM) hit an Yttrium Aluminum Garnet scintillator doped with
+Cerium (YAG:Ce, Crytur9). The scintillator is 200 µm thin. The electrons deposit energy
+in the material leading to scintillation light at wavelengths around λ = 550 nm. To enable
+high-efficiency light-collection, the scintillator is imaged from behind using an oil-immersion
+2
+
+objective of high numerical aperture (Olympus 40X UPlanXApo, NA=1.4). Similar to the
+design in,10 the scintillator serves as a window for the vacuum chamber, allowing the ob-
+jective to be mounted in air. The oil immersion (noil = 1.51) is crucial as it significantly
+increases the critical angle beyond which light is trapped within the scintillator material
+(ns = 1.82). To further increase light collection efficiency, the scintillator is coated with a
+25 nm Aluminium layer on the vacuum side, which acts as a mirror for the scintillation light
+(reflectance R = 0.84 at λ = 550 nm11). Overall, we expect a light collection efficiency of
+ηL = 0.38, assuming isotropic emission from the scintillator (see the Supporting Information
+(SI)).
+The objective and a tube lens (Thorlabs AC254-050-A-ML) form an infinity-corrected
+system that images the scintillation light onto a CMOS camera (Hamamatsu Orca Quest,
+pixel width 4.6 µm) at a measured effective magnification of M = 11.4 X.
+To minimize
+read noise, the camera is cooled to −34 ◦C, and operated in photon number resolving mode,
+yielding a read noise of 0.13 counts rms (see the SI).
+Simulation
+When an electron hits the scintillator, it deposits its kinetic energy through multiple col-
+lisions,12,13 leading to a random electron trajectory as sketched in Figure 1b, and to the
+emission of scintillation light facilitated by the Ce dopants.14,15
+We perform Monte Carlo simulations using the CASINO simulation software16 to better
+understand the consequences of these random trajectories on our detector (see the SI). We
+first calculate the transverse radius σG into which 68% of the energy is deposited, which sets
+a lower bound on the point-spread function of our detector. The purple line in Figure 1c
+shows σG as a function of the kinetic energy Kin of the incoming electron. We see that it
+increases with Kin, but it remains below 1 µm for energies below 30 keV. Next, we simulate
+the median distance ˜dic between the transverse position rin at which the electron enters the
+3
+
+x
+z
+y
+TL
+qCMOS
+Oil  
+YAG:Ce 
+Al
+Vacuum
+Air
+Obj
+YAG:Ce 
+(a)
+(b)
+(c)
+Figure 1: (a) Schematic of the setup: an incident electron e−hits the YAG:Ce scintilla-
+tor, where a part of its kinetic energy is converted into luminescent photon emission. The
+resulting signal is relayed by an infinity-corrected optical system onto the CMOS camera sen-
+sor. (b) Zoomed-in illustration of the electron trajectory in the YAG:Ce scintillator (black
+solid line) and the emitted photons (green arrows): rin and rc denote the coordinates of the
+electron incidence point and of the center of deposited energy, respectively. The distance
+between them is dic. (c) Radius σG enclosing 68% of the emitted photons (purple line, round
+markers), and median distance ˜dic between rin and rc (blue line, square markers), both shown
+as a function of the electrons’ initial kinetic energy.
+4
+
+scintillator and the center of deposited energy rc (blue line in Figure 1c). Again, we see
+a non-linear increase with Kin with a maximum value of ˜dic = 1009 nm at 30 keV. This
+distance limits the accuracy for localizing single-electron detection events.
+Results
+Detection of single 30 keV electrons: Figure 2a shows raw data for the detection of
+30 keV electrons. While read noise leads to a random distribution of single photon counts,
+the electron beam induces localized detection events.
+To identify these events, we first
+subtract an averaged background image from the raw data, which we recorded with the
+electron beam off. We then apply a Gaussian filter of radius σG, yielding the image shown
+in Figure 2b, which shows distinct event detection candidates (details in the SI). To decide
+which of them correspond to single-electron detection events, we identify the local maxima in
+the image and calculate the total number of detected photons Σph within a circle of diameter
+dref = 5.2 µm (corresponding to 13 pixels) centred at each maximum. We ignore spurious
+events and events close to dead pixels of the camera (details in the SI). This yields the
+histogram in Figure 2d, which shows two distinct peaks. The one to the left, at lower values
+of Σph, is due to read noise and is also present in individual background frames (see the SI).
+Empirically, we find that it can be fitted with a log-normal distribution. The one at higher
+values of Σph corresponds to single-electron detection events. It can be fitted with a normal
+distribution with a mean photon number of Σph = 26.
+We can now use the fitted distributions to find a threshold that optimally discriminates
+between noise and single-electron detection events. For a given threshold, we calculate the
+confusion matrix, i.e., true (T) and false (F) positives (P) and negatives (N) (see the SI).
+The efficiency η = TP/(TP + FN) describes the probability that an electron is correctly
+classified, while the purity p = TP/(TP + FP) gives the ratio of detected events that
+actually correspond to an electron. Choosing a classification threshold involves a compromise
+5
+
+(a)
+(b)
+(c)
+(e)
+(d)
+Figure 2: Data analysis for 30 keV electrons: (a) Zoom-in of a square subregion of the
+raw data frame; (b) Same subregion after applying a Gaussian filter. (c) purity p versus
+efficiency η curve, with the maximum F1-score indicated. (d) Histogram of photon counts
+within a circle of diameter dref, centered on local maxima in the Gaussian-filtered image.
+The histogram is fit with a linear combination of Log-Normal and Normal distributions.
+The confusion matrix for binary classification is calculated with a threshold Trm = 17 counts,
+which optimizes the purity and is used to select events for computing the average PSF. (e)
+Cross section of the average PSF (S, green line) with corresponding FWHM = 1.04 µm, and
+the average background (B, blue line).
+6
+
+between η and p, as indicated in Figure 2c. It is a common choice to find the compromise
+by maximizing the F1-score, F1 := 2ηp
+η+p. In our case, this maximization yields F1 = 0.96 for
+a threshold at Σph = 15, which corresponds to an efficiency η = 0.96, and a purity p = 0.96,
+as indicated by the red dot in Figure 2c.
+To further characterize the optical detection scheme, we sum up 89275 detection events
+with their local maxima superposed, yielding a proxy for the point-spread function (PSF) of
+the optical system. To minimize the influence of FP events on the PSF, we choose a threshold
+of Σph = 17 (vertical dashed line in Figure 2c), corresponding to p = 0.99. The PSF cross
+section is shown in Figure 2e (S, green line), together with the average background (B, blue
+line), computed as the average across all pixels of the averaged background image. We obtain
+a full width at half maximum FWHM= 1.04 µm, assuming linear interpolation between pixel
+values, see Figure 2e. To get an estimate of the spatial resolution of our detector at 30 keV,
+we also have to consider the random walk-off ˜dic discussed previously.
+Adding them in
+quadrature, yields a resolution estimate of δx =
+q
+FWHM2 + (2 ˜dic)2 = 2.3 µm
+Detection characteristics as a function of electron energy: Figure 3 illustrates
+the detector’s characteristics as a function of the electron energy Kin. First, Figure 3a shows
+that the measured FWHM increases with Kin, which is due to the increased size of the
+scintillation plume σG. At energies below 20 keV the curve levels off, mainly due to the
+effective pixel size in the scintillator plane (0.4 µm). If we again combine this measurement
+with the simulated walk-off from Figure 1c, we obtain a resolution estimate of δx = 0.9 µm
+at an electron energy of 17 keV.
+This increased spatial resolution comes at the cost of a higher classification error due to
+the lower number of photons detected per incoming electron. Figure 3b shows the dependence
+of the mean photon number Σph on Kin. A linear fit yields a slope of 0.67 detected photons
+per keV, and an intercept of 4.8 photons, in good agreement with the measured Σph of the
+background in the SI.
+The lower number of photons per event at lower energies leads to slightly decreased
+7
+
+(a)
+(c)
+(b)
+(d)
+Figure 3: (a) Measured FWHM of the PSF as a function of energy. (b) Average photon
+counts per detected event as a function of energy (blue line, round markers) and linear fit
+(orange line). The linear fit has a slope of 0.67 photons/keV and an intercept of 4.8 photons.
+(c) purity-efficiency curves for electron energies between 17 keV and 30 keV. (d) Best F1-score
+and corresponding purity p and efficiency η as a function of electron energy.
+8
+
+sensitivity and purity, as shown in Figure 3c. The best F1 score at each energy is shown in
+Figure 3d, along with the respective efficiency and purity. As an example, at Kin = 17 keV,
+we obtain F1 = 0.8. Note that in practice, a maximal F1 score does not necessarily represent
+the optimal condition for a specific experiment.
+Au
+e- 
+L
+Al
+YAG:Ce
+[001]
+200
+220
+020
+(a)
+(b)
+000
+Figure 4: (a) Diffraction pattern of a [001]-oriented single gold crystal, obtained with a
+30 keV electron beam. Scale bar: 15 µm in the detection plane. (b) Measurement scheme:
+The gold crystal (Au) is on a 300 mesh gold TEM grid (omitted in sketch) and placed on
+top of the YAG:Ce scintillator with a plastic spacer in between, leading to a sample-screen
+distance of L = 380 µm.
+Towards electron diffraction at atmospheric pressures: Lastly, we use our detector
+for diffraction studies in which the sample-detector distance has to be minimized. Figure 4
+shows the diffraction pattern obtained with 30 keV electrons from a standard oriented gold
+crystal (Edge Scientific, EM-Tec TC1) usually employed for transmission electron microscopy
+calibration.
+From the positions of the diffraction peaks, we calculate the distance between the crystal
+and the screen to be L = 380 µm, comparable to the mean free path length of 30 keV
+electrons in air (∼75 µm) or helium (∼800 µm).17 Fitting the diffraction orders with a
+Gaussian yields a FWHM of 4.2 µm. This is slightly larger than the resolution estimate δx,
+likely due to finite coherence, electromagnetic stray fields, and mechanical vibrations in our
+setup, where the detector is mounted at a distance of 0.7 m below the objective lens of the
+9
+
+SEM.18 Nevertheless, the distance between two diffraction orders can be determined with a
+precision much better than δx. Specifically, using 2D Gaussians to determine the positions
+of the diffraction peaks, we can measure the distance between the 0th diffraction order and
+the 020-peak with a precision 60 nm, given by the standard deviation from 25 measurements.
+This corresponds to an angular precision of 160 µrad.
+Discussion and Conclusion
+We have demonstrated a single-electron detector with an energy-dependent spatial resolution
+on the order of 1 µm in the energy range 17 keV - 30 keV. The detector offers high efficiency
+and purity in distinguishing single-electron detection events from background noise.
+We
+have shown that the detector enables electron diffraction studies with a distance between the
+sample and the screen as short as 380 µm. This is on the order of the mean free path of 30 keV
+electrons in air (∼75 µm), and Helium (∼800 µm).17 Combined with vacuum-sealed electron
+guns,19 our detector thus enables diffraction studies at atmospheric pressures, complementing
+atmospheric scanning (transmission) electron microscopy.17,19 This potentially enables high-
+throughput studies and quality-control applications in which the samples no longer have to
+be transferred into vacuum. Importantly, we demonstrated that the narrow point-spread
+function of the imaging system enables high precision in localizing the diffraction orders.
+Specifically, we showed that we can determine the angle between diffraction orders with a
+precision of 160 µrad. This enables high-precision miniature diffraction and spectroscopy
+applications.20–22
+The use of a scintillator with custom optical detection setups enables experimental flex-
+ibility in terms of detector specifications. For example, our detector would be compatible
+with event-based cameras,23 which could enable fast acquisition at a low data acquisition
+rate. Considering the fast temporal response of the YAG:Ce scintillator material (rise time
+down to 1 ns, decay time down to 85 ns24), our detector can also be an excellent choice for
+10
+
+time-resolved studies, especially when combined with fast camera technology, such as gated
+intensifiers or fluorescence lifetime imaging cameras.25–27 Future implementations might also
+use GAGG(Ce) scintillators, which offer higher photon yield and material density, potentially
+leading to a higher signal-to-noise and a smaller detection plume, respectively.
+The high resolution of our detector also lowers the demand for magnification in electron
+optical setups. This will enable more sensitive quantum electron optics experiments, such
+as ponderomotive electron wavefront shaping in a low-intensity limit.18 It can also benefit
+compact electron optics setups, such as tabletop low-energy TEMs.28,29
+Acknowledgement
+We thank Peter Kunnas and Philipp Haslinger for fruitful discussions. We thank the Electron
+Microscopy Facility of the Vienna BioCenter Core Facilities GmbH (VBCF), member of the
+Vienna BioCenter (VBC), Austria, for providing TEM calibration samples. We thank the
+University Service Centre for Electron Microscopy (USTEM) at the TU Wien and Isobel
+Bicket for TEM measurements of the gold sample and for fruitful discussions.
+This project has received funding from the European Union’s Horizon 2020 research and
+innovation program under grant agreement N.101017902.
+11
+
+Supporting Information Available
+Collection efficiency of the optical system
+To calculate the efficiency of the optical system, note that due to space constraints, a 45o
+mirror (Thorlabs PF10-03-P01P) is inserted in the optical path, and the camera is placed
+at 90o to the objective. The overall efficiency of the optical system is
+ηL = ηcoll · (1 + R) · ηobj · ηmirr · ηT.L. · DQE
+where η are respectively the collection efficiency (ηcoll =
+Ω
+4π ∼0.31, for NA=1.40), the
+objective transmission efficiency (ηobj = 0.90), the 45o mirror reflectance (ηmirr = 0.90) and
+the transmittance of the tube lens (ηT.L. = 0.97). Furthermore, R=0.84 is the reflectance of
+the Aluminium layer deposited on the scintillator,11 and DQE=0.8 is the detector quantum
+efficiency of the camera. All the parameters are estimated at the scintillation wavelength of
+547 nm, resulting in ηL = 0.38.
+Monte Carlo simulation
+The Monte Carlo simulation is performed using the CASINO simulation software.16 The sim-
+ulation models 7×105 electrons with kinetic energy of 30 keV impinging at a right angle on the
+Al coating surface on top of the scintillator. The incident electrons move in the +z direction.
+For each electron, the simulation yields a trajectory of N points ((xi, yi, zi) : i ∈{1, . . . , N}),
+with corresponding kinetic energies Ei. For each electron trajectory, we calculate the center
+of deposited energy as rc = (xc, yc) :=
+PN
+i=2(xi,yi)·(Ei−1−Ei)
+E1
+Figure 5a(b) shows the deposited energy, integrated along the z(y) axis. The distribution
+represents the average across all simulated trajectories, normalized to the total energy. Note
+that the distributions of individual electrons are aligned with respect to their centers of
+12
+
+deposited energy rc. The solid lines denote the areas that contain 25, 50, 68/75, and 90% of
+the total deposited energy in a/b, respectively. These calculations are repeated for different
+energies, providing the data for the purple line in Figure 1c.
+Figure 5c shows a histogram of the distances between the coordinate of the incoming
+electrons and their simulated rc for two different energies. The median of the distributions is
+indicated by the vertical dashed lines. These calculations are repeated for different energies,
+providing the data for the blue line in Figure 1c.
+b)
+(a)
+(b)
+(c)
+Figure 5: Monte Carlo simulation: (a) and (b) normalized x-y and y-z projections of the
+spatial distribution of energy deposited by the electrons on the scintillator. Electron trajec-
+tories used in the computation are aligned with respect to their centre of deposited energy
+rcoel = (xc, yc). (c) Distributions of dic (distance of the center of deposited energy from the
+entrance point) for 30 keV electrons (blue, right) and 20 keV electrons (orange, left). The
+dotted lines mark the medians of each distribution.
+13
+
+Image processing and event detection
+Image analysis is performed on a circular region of interest (ROI) with a diameter of 320 µm.
+To obtain a background image, we average 200 images with the electron gun off. From the
+same set of images, we calculate the standard deviation in background counts on each pixel.
+Pixels above the 99.99 th percentile of the mean and standard deviation are considered dead
+pixels. After background subtraction, Gaussian filtering is performed. We use the radius
+of the distribution of simulated deposited energy (σG, see Figure 1c) as the width of the
+Gaussian, defined on a circular kernel of diameter 2 (round(2σG/(0.4 µm))) + 1 px .
+After finding all local maxima, we reject those that are closer than dref/2 to a dead
+pixel.
+Similarly, if two local maxima are at a distance smaller than dref, the weaker is
+rejected. Furthermore, we reject spurious detection events, defined as maxima with more
+than 7 counts. These are statistically very unlikely from single-electron events.
+Characterizing Background Noise
+Performing the above procedure on the data set of background images, we obtain the his-
+togram with the photon number distribution of dark counts shown in Figure 6. We found
+empirically that they follow a log-normal distribution.
+The read noise is calculated on a set of 740 images taken with the gun off across the
+whole chip of the camera. We calculate the standard deviation in the number of detected
+photons for each pixel throughout the images, and calculate the average standard deviation
+across all pixels. This yields 0.13 counts rms.
+Binary classification
+With the electron gun on, we obtain the histogram in Figure 2d.
+Binary classification
+requires defining a threshold Trm of photon counts to select single-electron detection events
+14
+
+2.5
+5.0
+7.5
+10.0
+12.5
+15.0
+17.5
+ph
+0
+10000
+20000
+30000
+40000
+50000
+60000
+Counts
+Log-Normal
+Figure 6: Background photon number distribution: histogram of candidate events with Σph
+photons contained in a circle of diameter dref = 5.2 µm centered at local maxima coordinates
+of gaussian filtered images of dark background, and Log-Normal fit of the distribution.
+(Σph ≥Trm) and reject the dark counts (Σph < Trm).
+The true positives (TP), false positives (FP), true negatives (TN), and false negatives
+(FN) are defined on the fitted distributions and are given by
+TP :=
+Z ∞
+Trm
+N(x)dx
+FP :=
+Z Trm
+0
+N(x)dx
+TN :=
+Z Trm
+0
+LN(x)dx
+FN :=
+Z ∞
+Trm
+LN(x)dx
+where N and LN are, respectively, the fitted normal and log-normal distributions. These
+four numbers define the confusion matrix of the binary classification, which is shown in
+Figure 2d.
+References
+(1) McMullan,
+G.;
+Faruqi,
+A.
+R.;
+Henderson,
+R.
+In
+Methods
+in
+Enzymology;
+Crowther, R. A., Ed.; The Resolution Revolution: Recent Advances In cryoEM; Aca-
+demic Press, 2016; Vol. 579; pp 1–17.
+(2) Glaeser, R. M. How Good Can Single-Particle Cryo-EM Become?
+What Remains
+15
+
+Before It Approaches Its Physical Limits?
+Annual Review of Biophysics 2019, 48,
+45–61, Publisher: Annual Reviews.
+(3) Levin, B. D. A. Direct detectors and their applications in electron microscopy for materi-
+als science. Journal of Physics: Materials 2021, 4, 042005, Publisher: IOP Publishing.
+(4) Llopart, X.; Alozy, J.; Ballabriga, R.; Campbell, M.; Casanova, R.; Gromov, V.;
+Heijne, E. H. M.; Poikela, T.; Santin, E.; Sriskaran, V.; Tlustos, L.; Vitkovskiy, A.
+Timepix4, a large area pixel detector readout chip which can be tiled on 4 sides pro-
+viding sub-200 ps timestamp binning. Journal of Instrumentation 2022, 17, C01044,
+Publisher: IOP Publishing.
+(5) Philipp, H. T.; Tate, M. W.; Shanks, K. S.; Mele, L.; Peemen, M.; Dona, P.; Hartong, R.;
+van Veen, G.; Shao, Y.-T.; Chen, Z.; Thom-Levy, J.; Muller, D. A.; Gruner, S. M.
+Very-High Dynamic Range, 10,000 Frames/Second Pixel Array Detector for Electron
+Microscopy. Microscopy and Microanalysis 2022, 28, 425–440.
+(6) Wilkinson, A. J.; Moldovan, G.; Britton, T. B.; Bewick, A.; Clough, R.; Kirkland, A. I.
+Direct Detection of Electron Backscatter Diffraction Patterns. Physical Review Letters
+2013, 111, 065506, Publisher: American Physical Society.
+(7) Wang, F.; Echlin, M. P.; Taylor, A. A.; Shin, J.; Bammes, B.; Levin, B. D. A.;
+De Graef, M.; Pollock, T. M.; Gianola, D. S. Electron backscattered diffraction using a
+new monolithic direct detector: High resolution and fast acquisition. Ultramicroscopy
+2021, 220, 113160.
+(8) Clabbers, M. T.; Martynowycz, M. W.; Hattne, J.; Nannenga, B. L.; Gonen, T.
+Electron-counting MicroED data with the K2 and K3 direct electron detectors. Journal
+of Structural Biology 2022, 214, 107886.
+(9) spol. s r.o., C. YAG:Ce Scintillator Material. 2025; https://www.crytur-usa.com/
+materials/yagce/, Accessed: 2025-09-08.
+16
+
+(10) Juffmann, T.; Milic, A.; M¨ullneritsch, M.; Asenbaum, P.; Tsukernik, A.; T¨uxen, J.;
+Mayor, M.; Cheshnovsky, O.; Arndt, M. Real-time single-molecule imaging of quantum
+interference. Nature Nanotechnology 2012, 7, 297–300, Publisher: Nature Publishing
+Group.
+(11) Corporation, K. Filmetrics Reflectance Calculator. 2025;
+https://www.kla.com/
+products/instruments/reflectance-calculator, Accessed: 2025-09-08.
+(12) Andreo, P.; Burns, D. T.; Nahum, A. E.; Seuntjens, J.; Attix, F. H. Fundamentals of
+Ionizing Radiation Dosimetry; Wiley-VCH: Weinheim, 2017.
+(13) Podgorsak, E. B. Radiation Physics for Medical Physicists, 3rd ed.; Graduate Texts in
+Physics; Springer International Publishing: Cham, Switzerland, 2016.
+(14) Knoll, G. F. Radiation Detection and Measurement, 4th ed.; John Wiley & Sons: Hobo-
+ken, NJ, 2010; p 864.
+(15) Birks, J. B. The Theory and Practice of Scintillation Counting; Pergamon Press: Ox-
+ford, UK, 1964.
+(16) Demers, H.; Poirier-Demers, N.; R´eal Couture, A.; Joly, D.; Guilmain, M.; de Jonge, N.;
+Drouin, D. Three-dimensional electron microscopy simulation with the CASINO Monte
+Carlo software. Scanning 2011, 33, 135–146.
+(17) Nguyen, K. X.; Holtz, M. E.; Richmond-Decker, J.; Muller, D. A. Spatial Resolution in
+Scanning Electron Microscopy and Scanning Transmission Electron Microscopy With-
+out a Specimen Vacuum Chamber. Microscopy and Microanalysis 2016, 22, 754–767.
+(18) Chirita Mihaila, M. C.; Weber, P.; Schneller, M.; Grandits, L.; Nimmrichter, S.; Juff-
+mann, T. Transverse Electron-Beam Shaping with Light. Phys. Rev. X 2022, 12,
+031043.
+17
+
+(19) Han, Y.; Nguyen, K. X.; Ogawa, Y.; Park, J.; Muller, D. A. Atomically thin graphene
+windows that enable high contrast electron microscopy without a specimen vacuum
+chamber. Nano letters 2016, 16, 7427–7432, Publisher: ACS Publications.
+(20) Khursheed, A.; Karuppiah, N.; Osterberg, M.; Thong, J. T. L. Add-on transmission
+attachments for the scanning electron microscope. Review of Scientific Instruments
+2003, 74, 134–140.
+(21) Shiloh, R.; Chlouba, T.; Hommelhoff, P. Quantum-Coherent Light-Electron Interac-
+tion in a Scanning Electron Microscope. Physical Review Letters 2022, 128, 235301,
+Publisher: American Physical Society.
+(22) Tripathi, A.; Zaefferer, S. On the resolution of EBSD across atomic density and accel-
+erating voltage with a particular focus on the light metal magnesium. Ultramicroscopy
+2019, 207, 112828.
+(23) Gallego, G.; Delbr¨uck, T.; Orchard, G.; Bartolozzi, C.; Taba, B.; Censi, A.; Leuteneg-
+ger, S.; Davison, A. J.; Conradt, J.; Daniilidis, K.; Scaramuzza, D. Event-Based Vision:
+A Survey. IEEE Transactions on Pattern Analysis and Machine Intelligence 2022, 44,
+154–180.
+(24) Zapadl´ık, O.; Nikl, M.; Pol´ak, J.; Pr˚uˇsa, P.; Linhart, V. Engineering of YAG:Ce to
+improve its scintillation properties. Optical Materials: X 2022, 15, 100165.
+(25) Chen, H.; Holst, G.; Gratton, E. Modulated CMOS camera for fluorescence life-
+time microscopy. Microscopy Research and Technique 2015, 78, 1075–1081,
+eprint:
+https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/pdf/10.1002/jemt.22587.
+(26) Bowman, A. J.; Klopfer, B. B.; Juffmann, T.; Kasevich, M. A. Electro-optic imag-
+ing enables efficient wide-field fluorescence lifetime microscopy. Nature communications
+2019, 10, 4561–4561, Type: Journal article.
+18
+
+(27) Marchand, R.; Ortkrass, H.; Aziz, D.; Pfanner, F.; Abbas, E.; Rizzoli, S. O.;
+H¨ubner, W.; Bowman, A.; Huser, T.; Juffmann, T. Super-resolution Live-cell Fluores-
+cence Lifetime Imaging. 2025; http://arxiv.org/abs/2502.16672, arXiv:2502.16672
+[physics].
+(28) Drummy, L. F. Electron microscopy of organic–inorganic interfaces: Advantages of low
+voltage. Ultramicroscopy 2014, 145, 74–79.
+(29) Dazon, C.; Maxit, B.; Witschger, O. Comparison between a low-voltage benchtop elec-
+tron microscope and conventional TEM for number size distribution of nearly spherical
+shape constituent particles of nanomaterial powders and colloids. Micron 2019, 116,
+124–129.
+19

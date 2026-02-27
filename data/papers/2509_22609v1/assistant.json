@@ -1,0 +1,14 @@
+{
+  "paper_title": "Overview of the ESCAPE Dark Matter Test Science Project for Astronomers",
+  "one_line": "The paper discusses a project that aims to bridge the gap between astrophysics and particle physics in the search for dark matter, focusing on indirect detection methods like gamma rays and neutrinos.",
+  "problem": "Challenges in interpreting results of dark matter particle physics experiments for astrophysical scales",
+  "method": "Constraining dark matter through indirect detection methods, such as gamma rays and neutrinos from decay or annihilation products.",
+  "key_results": "Not stated",
+  "limitations": "Limitations are not stated clearly",
+  "missing_info": [
+    "Limitations are not stated clearly"
+  ],
+  "reliability_score": 75,
+  "kid_explanation": "The project uses space-based gamma ray detectors like Fermi LAT to search for an excess of gamma rays that could indicate dark matter. However, the complex astrophysical backgrounds make this challenging and require sophisticated techniques.",
+  "status": "llm"
+}

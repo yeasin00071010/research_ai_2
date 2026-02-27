@@ -1,0 +1,27 @@
+{
+  "rank": 6,
+  "score": 0.4202505350112915,
+  "paper_id": "2205_11476v2",
+  "title": "An analogical model for the stationary black holes by the flow field of space-time fluid around a 3-dimensional point sink",
+  "published": "2022-05-23T17:25:00Z",
+  "pdf_url": "https://arxiv.org/pdf/2205.11476v2",
+  "arxiv_id": "http://arxiv.org/abs/2205.11476v2",
+  "authors": [
+    "Behzad Ataei",
+    "Ali Ayatollah Rafsanjani",
+    "Alireza Bahrampour",
+    "Mohammad Taeibi Rahni",
+    "Mohammadreza Salimi",
+    "Mehdi Golshani"
+  ],
+  "categories": [
+    "gr-qc",
+    "hep-th",
+    "physics.flu-dyn"
+  ],
+  "summary": "Recent researches suggest an analogy between the theory of general relativity (GR) and fluid dynamics. As a result of this analogy, the Navier-Stokes equations and Einstein field equations are the same, and it is possible to study the properties of space-time by using fluid mechanics. In this paper, we present a new model to describe gravitational phenomena by an inviscid and compressible fluid called space-time fluid (STF). The analogy method is used to obtain the gravity field of both static and rotating masses from the flow field of STF around static and rotating point sinks. In addition, event horizons and the ergosphere of stationary black holes are defined based on our STF model. Then, we compare hydrodynamic forces exerted on a test particle with gravitational forces in the gravitoelectromagnetic approximation of the GR. As a natural consequence, it is shown that inertial and gravitational masses are equivalent in this analogy. Finally, using the aspect of fluid dynamics, Mach's principle, weak equivalence principle, and information discontinuity on the event horizon are discussed.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

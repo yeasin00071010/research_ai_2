@@ -1,0 +1,29 @@
+{
+  "rank": 10,
+  "score": 0.41854220628738403,
+  "paper_id": "2505_17229v1",
+  "title": "Modification of the uniform electron gas polarizational stopping power due to the interaction of the projectile with new collective modes at moderate and strong coupling",
+  "published": "2025-05-22T19:11:05Z",
+  "pdf_url": "https://arxiv.org/pdf/2505.17229v1",
+  "arxiv_id": "http://arxiv.org/abs/2505.17229v1",
+  "authors": [
+    "S. A. Syzganbayeva",
+    "A. V. Filinov",
+    "Jesus Ara",
+    "A. B. Ashikbayeva",
+    "A. Askaruly",
+    "L. T. Yerimbetova",
+    "M. D. Barriga-Carrasco",
+    "Y. V. Arkhipov",
+    "I. M. Tkachenko"
+  ],
+  "categories": [
+    "physics.plasm-ph",
+    "quant-ph"
+  ],
+  "summary": "This paper presents a detailed study of the polarizational stopping power of a homogeneous electron gas in moderate and strong coupling regimes using the self-consistent version of the method of moments as the key theoretical approach capable of expressing the dynamic characteristics of the system in terms of the static ones, which are the moments. We develop a robust framework that relies on nine sum rules and other exact relationships to analyze electron-electron interactions and their impact on energy-loss processes. We derive an expression for the stopping power that takes into account both quantum statistical effects and electron correlation phenomena. Our results demonstrate significant deviations from classical stopping power predictions, especially under the strong coupling conditions when electron dynamics is highly dependent on collective behavior and a projectile interacts with the system collective modes revealed in Phys. Rev. B 107, 195143 (2023). This work not only advances the theoretical understanding of the homogeneous electron gas but also has implications for practical applications in fields such as plasma physics and materials science.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

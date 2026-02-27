@@ -1,0 +1,2636 @@
+Generated using the official AMS LATEX template v6.0
+Gravity Wave Interactions in the Stratocumulus-Topped Boundary Layer
+Arun Balakrishna,a Hao Fu,b Parviz Moin,a Morgan O’Neillc
+a Center for Turbulence Research, Stanford University, California, USA
+1
+b School of the Atmospheric Sciences, Nanjing University, Jiangsu, China
+2
+c Department of Physics, University of Toronto, Ontario, Canada
+3
+Corresponding author: Arun Balakrishna, arun.balakrishna23@gmail.com
+4
+1
+arXiv:2601.17635v1  [physics.flu-dyn]  24 Jan 2026
+
+ABSTRACT: This work studies the breakup propensity of the stratocumulus-topped boundary
+layer (STBL) interacting with gravity waves using large-eddy simulation with a uniform vertical
+grid of 5 m and horizontal spacing of 30 m. A radiative-convective equilibrium (RCE) state is
+constructed to enforce stationarity in the STBL, and the gravity waves are introduced via a vertical
+momentum forcing mimicking a packet of plane waves. A nondimensionalization involving the
+inversion height and mean horizontal base wind as length and velocity scales is proposed to provide
+a framework to analyze the forcing parameter space. The magnitude of the scaled forcing amplitude
+(A) is critical in understanding various STBL breakup conditions. Classification of breakup was
+based on the reduction of the liquid water path for each forced STBL case. We found that breakup
+did not occur for A < 1 and observed modest reductions in cloud for 1 < A < 2, but the deck
+recovered to the stationary state slowly after the single-period forcing ceased.
+Fixing A ∼2
+showed that forcings with longer duration and wider locality promote breakup. However, when the
+forcing is a linear combination of waves of two different periods, the percentage of cleared cloud
+dramatically increases, though recovery of RCE is still observed in some cases. A ≥2.5 marks a
+critical threshold by which the STBL breaks up entirely and remains patchy. We further explore
+the connection between these bulk breakup results and the turbulent state by examining energy
+budgets and the anisotropy induced by the forcing.
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+2
+
+1. Introduction
+Stratocumulus clouds are low-altitude clouds that extensively cover Earth’s subtropical and
+midlatitude oceans. Consequently, stratocumuli play an important role in regulating the radiative-
+exchange budget of the atmosphere by cooling the surface via reflection of sunlight, while minimally
+impacting terrestrial longwave radiation (Wood 2012). Previous studies have shown that modest
+increases in low cloud coverage can theoretically balance greenhouse gas induced warming (Randall
+et al. 1984; Slingo 1990; Goldblatt et al. 2021). Given the role stratocumulus and other low-altitude
+clouds play in regulating the climate, it is important to study the factors that lead to their breakup,
+which can result in significant warming (Balakrishna et al. 2024, 2025).
+Field campaigns (e.g., Slingo et al. 1982; Albrecht et al. 1988; Stevens et al. 2003a) of the
+stratocumulus-topped boundary layer (STBL) have formed the basis for understanding stratocu-
+mulus physics. One theory of STBL breakup was attributed to cloud-top entrainment instability
+(CTEI, Randall 1980; Deardorff 1980) where turbulence at cloud top promotes runaway deepening
+of the cloud layer if the change in equivalent potential temperature outweighed latent heating ef-
+fects across the inversion. However, subsequent studies of observations (Kuo and Schubert 1988;
+Stevens et al. 2003b) and numerical simulations have systematically shown that CTEI cannot be
+a mechanism for breakup (see section 5.1 in Mellado 2017, and references therein). Large-eddy
+simulations have also relied on field campaigns as benchmarks for validating numerical calcula-
+tions (e.g., Stevens et al. 2005b, hereafter S05). In S05, an ensemble of sixteen LESs with varying
+numerical discretizations, turbulence closures, grid spacing, etc. was compared to the first research
+flight (RF01) of the Dynamics and Chemistry of Marine Stratocumulus (DYCOMS-II) field cam-
+paign, which took place near the California coast. The suite of simulations captured observed
+thermodynamic and moisture quantities relatively well, but predictions of vertical velocity flux and
+skewness exhibited a wider spread. We will utilize the numerical framework established by S05 to
+study stratocumulus as these clouds lay “on a knife edge between solid or broken regimes (. . .)
+[and] are also most susceptible to perturbation (. . .)” (Stevens et al. 2005b).
+Documented cases of breakup include the existence of open cellular structures within the cloud
+deck as well as transition of the STBL to a sporadic cumulus state (Albrecht et al. 1995; de Roode
+and Duynkerke 1997). The sustenance of these pockets of open cells (POC) has been linked to
+precipitation (Bretherton et al. 2004; Stevens et al. 2005a; Wood et al. 2011; Smalley et al. 2022)
+3
+
+and weaker entrainment rates (Berner et al. 2011; Yamaguchi and Feingold 2013). Stratocumulus-
+to-cumulus transition (SCT), however, is mediated by an increase in sea surface temperature (SST)
+along the transition direction (Pincus et al. 1997), which results in large surface latent heat fluxes
+decoupling the STBL from the mixed layer (Bretherton and Wyant 1997; Yamaguchi et al. 2017).
+SCT is also sensitive to atmospheric aerosol injection (Chun et al. 2025).
+STBL breakup can also be induced by external perturbations. Previous modeling work in this
+vein involves varying the background aerosol concentration profile, which can delay breakup
+timing (Goren et al. 2019). Thermodynamic forcings have also been explored via the modulation
+of the base state moisture or temperature profiles (Bohnert 1994; Wang et al. 2010; Mechem et al.
+2012) in addition to climatic forcings like doubling carbon dioxide concentrations within the STBL
+(Bretherton et al. 2013; Bretherton and Blossey 2014; Schneider et al. 2019).
+A relatively unexplored perturbation mechanism is atmospheric gravity wave (AGW) passage
+through the STBL. These waves transfer momentum and energy to the global circulation, exhibit
+a broadband spectrum of wavelengths and periods, and are generated by a variety of atmospheric
+sources (Achatz et al. 2024). Recent satellite observations during the VOCALS campaign (e.g.
+Allen et al. 2013; Yuter et al. 2018) revealed trains of horizontally propagating wave packets that
+led to the formation of POC. LES is an attractive paradigm to explore the wave parameter space
+as mean convective, turbulence, and moisture effects can be resolved without excessive resolution
+to capture dissipation and droplet-scale processes (Balakrishna et al. 2025). The first LESs of
+gravity waves impinging on stratocumulus have stemmed from the VOCALS campaign, where the
+wavelength of these packets was estimated on the order of 100 km (Jiang and Wang 2012; Connolly
+et al. 2013). Because of the long horizontal wavelength relative to the domain size, previous studies
+have modeled the wave as a subsidence velocity forcing with a prescribed amplitude and period.
+Jiang and Wang (2012) (hereafter JW12) have shown that these gravity waves, whose period is
+some fraction of the diurnal cycle, augmented precipitation in the cloud leading to cellularization.
+Connolly et al. (2013) (hereafter C13) further estimated wave properties like amplitude and
+period from VOCALS brightness temperature traces, but again treated the wave as a large-scale
+vertical velocity. They investigated the effects of amplitude, wave timing, and cloud condensation
+nuclei (CCN) concentration on reducing the cloud liquid water path (LWP). Most simulations in
+C13 showed a delayed reduction in cloud condensate hours after the wave was introduced, with
+4
+
+sensitivity to CCN concentration and wave timing due to the interplay between the diurnal cycle and
+decoupling of the boundary layer, which precludes stationarity and masks the breakup dynamics
+due to the wave alone.
+We seek to conduct an additional parametric study of gravity waves incident on stratocumulus.
+In our study, the forcing waves of interest are in the short-wavelength/period regime, rather than a
+globally felt subsidence forcing as in JW12 and C13. These short waves have been documented as
+long-lasting in cloud boundary layers (with periods ∼O(10) min, Jia et al. 2019). We systematically
+control for nonstationary effects like the diurnal cycle by constructing a novel radiative-convective
+equilibrium (RCE) framework for the STBL. We also employ fine vertical resolution throughout the
+STBL to capture entrainment scales (Bretherton et al. 1999), which, to our knowledge, is the first
+to do so in wave-STBL flows. This study seeks to thoroughly characterize the wave-forced STBL
+through detailed examination of wave-mean flow interactions, energy budgets, and the turbulent
+stress state, thereby furthering our understanding of this potential breakup regime (Balakrishna
+et al. 2025).
+This paper is structured as follows: §2 details the methods and summarizes the means by which
+we obtain a steady-state STBL, §3 describes the results from the parameter sweep varying the
+AGW forcing properties. Lastly, we present a summary and future outlook in §4.
+2. Methodology
+a. Model setup
+We perform cloud-permitting LES with Cloud Model 1 (CM1, Bryan and Fritsch 2002). The
+governing equations for mass conservation and momentum in a compressible framework are as
+follows in tensor notation:
+𝜕𝜌∗
+𝜕𝑡∗+ 𝜕
+𝜕𝑥∗
+𝑗
+(𝜌∗𝑢∗
+𝑗) = 0,
+(1)
+𝜕𝑢∗
+𝑖
+𝜕𝑡∗+𝑢∗
+𝑗
+𝜕𝑢∗
+𝑖
+𝜕𝑥∗
+𝑗
+= −𝑐𝑝𝜃∗
+𝜌
+𝜕𝜋′
+𝜕𝑥∗
+𝑖
+−2𝜖𝑖𝑗𝑘Ω𝑗(𝑢∗
+𝑘−𝑢∗𝐺
+𝑘) + 𝑔
+𝜃∗
+𝜌0
+𝜃′∗
+𝜌𝛿𝑖3 +𝑇∗
+𝑖+𝑊∗
+𝑖+ 𝑁∗
+𝑖.
+(2)
+Here 𝑐𝑝is the dry air specific heat; Ω is Earth’s rotation rate; 𝜌∗is the density of the moist
+parcel; 𝑢∗
+𝑖is the velocity in the three ordinate directions; 𝜃∗
+𝜌= 𝜃∗(1 + 𝑞𝑣/𝜖)/(1 + 𝑞𝑣+ 𝑞𝑙) is the
+5
+
+density potential temperature as a function of the potential temperature and specific humidities for
+vapor and liquid; 𝜋= (𝑝∗/𝑝0)𝑅/𝑐𝑝is the Exner function; 𝑇∗
+𝑖is the subgrid scale (SGS) stress term;
+𝑊∗
+𝑖is the contribution due to the externally-imposed large-scale subsidence field; and lastly 𝑁∗
+𝑖
+is the damping due to any imposed sponge layer. Primes denote deviations from the base state
+(indicated by a subscript 0) and asterisked quantities indicate dimensional variables. See the CM1
+documentation for a detailed description of the prognostic moisture, temperature, and pressure
+equations and the modified Deardorff (1980) SGS model utilized in this study (Balakrishna et al.
+2025).
+A few key forcings are necessary to maintain the structure of the simulated STBL. A mean
+wind of 𝑢𝑜= 7 m/s and 𝑣𝑜= −5.5 m/s in the boundary layer was chosen based on observation
+(Stevens et al. 2005b) and enforced as the geostrophic component, 𝑢∗𝐺
+𝑘
+in the Coriolis term of Eq.
+2. To model the impact of circulation on the boundary layer, a large-scale subsidence velocity is
+prescribed
+𝑤∗
+𝐿𝑆= −𝐷𝑧∗
+(3)
+where 𝐷> 0 is a constant indicative of the bulk divergence. We choose 𝐷= 3.75×10−6 s−1 and
+this velocity is added as a source term:
+𝑊∗
+𝑖= 𝑤∗
+𝐿𝑆
+ 𝜕𝜙
+𝜕𝑧∗𝛿𝑖1 + 𝜕𝜙
+𝜕𝑧∗𝛿𝑖2
+
+(4)
+for 𝜙= [𝑢∗,𝑣∗,𝜃∗,𝑞𝑣,𝑞𝑙] following S05 (Balakrishna et al. 2025).
+We initialize the STBL based on the DYCOMS-II field campaign-derived potential temperature
+and vapor specific humidity (Stevens et al. 2003a, 2005b). These are plotted in Fig. 1; the sharp
+change in 𝜃∗at 0.8 km marks the initial position of the mean inversion height.
+The domain
+has a horizontal length of 𝐿𝑥= 𝐿𝑦= 4𝜋km and height 𝐿𝑧= 1.5 km to support a wide range of
+wavelengths with potential for horizontal propagation. A grid of Δ𝑥= Δ𝑦= 30.0 m and Δ𝑧= 5 m
+leads to approximately 5 grid points across the inversion seen in Fig.
+1, commensurate with
+the entrainment resolving guidelines given in Bretherton et al. (1999). We use fifth-order finite
+differencing and CM1’s low-storage mixed explicit-implicit RK3-Crank-Nicholson time integration
+scheme with a maximum time step of Δ𝑡= 1 s bounded by a Courant number of 1 for numerical
+stability (Balakrishna et al. 2025).
+6
+
+290
+295
+300
+305
+3$ (K)
+0
+0.5
+1
+1.5
+2
+4
+6
+8
+10
+qv (g/kg)
+0
+0.5
+1
+1.5
+z$ (km)
+Fig. 1. Initial profiles of potential temperature (black) and water vapor specific humidity (blue), which is the
+same as S05.
+22
+23
+Boundary conditions in the horizontal directions are periodic. The bottom boundary condition
+is a neutral log law wall model for the ocean surface with a constant sea surface temperature of
+292.5 K, again following S05, along with corresponding surface sensible and latent heat fluxes
+determined via exchange coefficients for enthalpy and momentum. The top boundary condition is a
+free-slip condition with a Rayleigh damping layer that relaxes the flow field towards the horizontal
+average in the upper 300 m to prevent spurious downward wave reflection (Balakrishna et al. 2025).
+b. Gravity wave forcing
+Our gravity wave model is a third imposed forcing acting directly on the vertical momentum
+equation
+F ∗
+𝑖= 𝐴𝑒−  𝑥∗−𝑥𝑐
+𝑎
+2
+−  𝑧∗−𝑧𝑐
+𝑏
+2
+sin(−𝜔𝑡∗)𝛿𝑖3
+(5)
+where 𝐴is the amplitude, 𝑎,𝑏are the half-widths in the 𝑥∗and 𝑧∗directions, 𝜔is the temporal
+frequency, and (𝑥𝑐,𝑧𝑐) is the center location of the forcing. The form of Eq. 5 is inspired by a
+7
+
+plane wave packet; the Gaussian term also ensures a smooth spatial decay in the forcing. Each
+parameter constitutes a member of the parameter sweep in this study as 𝐴dictates the strength of
+the forcing, choice of (𝑥𝑐,𝑧𝑐) exposes the forcing to differing regions of stratification in the STBL,
+and 𝜔implicitly sets the wavenumber spectrum excited by the forcing. In the limit of 𝑎,𝑏→∞
+and oscillatory period of ∼1 hr, the forcing form approaches the (global) subsidence forcing in
+C13. The use of Eq. 5 is further validated as this forcing captures the linear dispersion relation of
+internal gravity waves in a dry, stably stratified setup (Balakrishna et al. 2025). See Appendix A
+for more details.
+c. RCE
+A stationary STBL must be established before introducing gravity waves to isolate the forcing
+effect. The initial state is highly susceptible to strong convective warming, so an adequate radiative-
+cooling model is needed to reach radiative-convective equilibrium (Balakrishna et al. 2025). Based
+on the domain-averaged turbulent kinetic energy, S05 observed stationarity in their ensemble after
+3 hours of model spinup. We propose a stricter measure of stationarity as defined by an unchanging
+vertical profile of the average equivalent potential temperature
+𝜃
+∗
+𝑒(𝑧∗,𝑡∗) =
+1
+𝐿𝑥𝐿𝑦
+∫
+𝐿𝑥
+0
+∫
+𝐿𝑦
+0
+𝜃∗
+𝑒𝑑𝑥∗𝑑𝑦∗
+(6)
+where 𝜃𝑒is defined following Emanuel (1994). Atmospheric soundings with positive 𝜕𝜃∗
+𝑒/𝜕𝑧∗
+indicate an environment stable to moist adiabatic displacement and unstable if this gradient is
+negative (Emanuel 1994). Specifically, we require that our RCE convergence criterion 𝑐satisfies
+𝑐= max
+𝜃
+∗
+𝑒(𝑧∗)|𝑡∗+T −𝜃
+∗
+𝑒(𝑧∗)|𝑡∗
+𝜃
+∗
+𝑒(𝑧∗)|𝑡∗
+
+≤0.25%,
+(7)
+where T is some subsequent time after a given averaged profile at time 𝑡∗. We calculated 𝑐using T
+≥12 hr.
+With these definitions in mind, we replicate the STBL calculation performed in S05 with the same
+spatial discretization as our setup to see if their spinup time is consistent with our RCE/stationarity
+metric in Eq. 7. The averaged equivalent potential temperature and cloud condensate specific
+humidity profiles through time for the S05 case are shown in Fig. 2. The boundary layer is initially
+8
+
+20
+40
+60
+80
+100
+120
+t$ (hr)
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+z$ (km)
+(a)
+305
+310
+315
+320
+325
+330
+3$
+e (K)
+20
+40
+60
+80
+100
+120
+t$ (hr)
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+z$ (km)
+(b)
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+qc (g/kg)
+Fig. 2. Spatiotemporal contour of (a) equivalent potential temperature and (b) liquid water specific humidity
+for the Stevens et al. (2005b) case.
+24
+25
+statically unstable, so this promotes convective warming near the surface. A quasi-steady state
+can be observed over a short time horizon (𝑡∗< 10 hr), consistent with the reported stationarity
+time in S05. However as time progresses, an observed thinning of the cloud top is accompanied
+by a strong increase in 𝜃∗
+𝑒near the surface along with oscillation of the mean inversion layer. Not
+surprisingly, this leads to no liquid water in the domain after 𝑡∗> 60 hr (Balakrishna et al. 2024).
+We can better understand this behavior through analysis of S05’s radiation model:
+𝐹𝑟𝑎𝑑= 𝐹𝑜exp
+
+−𝜅
+∫∞
+𝑧∗
+𝜌∗𝑟𝑙𝑑𝑧∗
+
+cloud-top cooling
++𝐹1 exp
+
+−𝜅
+∫𝑧∗
+0
+𝜌∗𝑟𝑙𝑑𝑧∗
+
+cloud-base warming
++ 𝜌𝑖𝑐𝑝𝐷𝛼𝑧
+1
+4 (𝑧∗−𝑧𝑖)4/3 + 𝑧𝑖(𝑧∗−𝑧𝑖)1/3
+
+free-troposphere cooling
+.
+(8)
+The first two liquid water path terms represent cloud-top cooling and cloud-base warming while
+the third term in Eq. 8 is the free-troposphere cooling contribution. As prescribed, the radiative
+fluxes due to cloud-top cooling and cloud-base warming are exponential functions of 𝑞𝑙leading
+to markedly smaller radiative fluxes imposed through time and thus are unable to counteract the
+9
+
+50
+100
+150
+t$ (hr)
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+z$ (km)
+(a)
+306
+308
+310
+312
+314
+316
+318
+3$
+e (K)
+50
+100
+150
+t$ (hr)
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+z$ (km)
+(b)
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0.35
+qc (g/kg)
+RCE
+RCE
+Fig. 3. Spatiotemporal contour of (a) equivalent potential temperature and (b) cloud condensate specific
+humidity for the current setup. The onset of radiative-convective equilibrium is denoted by the black dashed line.
+26
+27
+28
+positive feedback of convective heating aiding evaporation. Dissipation of cloud clearly shows that
+the S05 STBL was not in RCE and that this radiation model is insufficient to balance the strong
+convective warming within the boundary layer (Balakrishna et al. 2023).
+RCE is crucial as a non-stationary STBL would confound effects of any wave forcing for an
+idealized mechanism study. Our radiation model retains the LWP radiative terms in Eq. 8 but
+neglects the third term. We instead model free-troposphere cooling with a prescribed newtonian
+cooling term
+¤𝑄∗
+𝜃= 𝜃′∗
+𝜏𝑐
+(9)
+acting over a constant time scale 𝜏𝑐. This term is analogous to the clear-sky cooling term in
+Chung et al. (2012), however we constrain Eq. 9 to the region above the inversion layer. Note
+that radiation models such as RRTMG (Iacono et al. 2008) are incompatible with the fine vertical
+resolution utilized in this work (G. Bryan, private communication). Addition of Eq. 9 to the
+radiative model does indeed lead to a stationary cloud deck as shown in Fig. 3. Here we have
+chosen a cooling timescale 𝜏𝑐= 3 hr. With this free-troposphere cooling model, Fig. 4 shows
+the total water and vertical velocity flux profiles at the same comparison time as in S05 and once
+10
+
+0
+2
+4
+6
+8
+10
+12
+qt (g/kg)
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+z$ (km)
+(a)
+t$ = [3; 4] hr
+RCE
+DYCOMS-II
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+w0$w0$ (m2/s2)
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+z$ (km)
+(b)
+t$ = [3; 4] hr
+RCE
+DYCOMS-II
+S05 LES suite
+Fig. 4. Vertical profiles of a) total water specific humidity and b) vertical velocity flux averaged over the same
+time window (from 3-4 hr) as S05 which is compared against the profiles averaged during the RCE period and
+the field data from DYCOMS-II first research flight (digitized from S05). The red “errorbar” in b) shows the
+widest spread in the LES ensemble range from S05 at 578 m.
+29
+30
+31
+32
+RCE was attained. Both the early total water and momentum flux profiles show fair agreement
+with the field data, which further supports the choice of 𝜏𝑐. However, the RCE profile departs
+from the observations, but this is expected as RCE is an idealized state and not truly representative
+of the STBL, given the diurnal cycle and variable SSTs. Here we argue that the early transient
+development of the numerical STBL corresponds with the observations (taken at some finite period
+in time) on the way to an idealized equilibrium. Note that the attained RCE state still maintains
+the canonical sharp inversion layer, and the RCE 𝑤′∗𝑤′∗profile in Fig. 4b exhibits the same level
+of fidelity of the S05 LES ensemble as indicated by the red “error bar”.
+d. Recasting the governing equations
+It is helpful to understand the relative magnitude of these forcings in the context of a nondi-
+mensionalized momentum equation. We take a velocity scale 𝑈∼
+√︁
+𝑢2𝑜+𝑣2𝑜, length scale 𝐿∼𝑧𝑖
+where 𝑧𝑖is the average inversion height defined by the 𝑞𝑡= 𝑞𝑙+ 𝑞𝑣= 8 g/kg isoline (Stevens et al.
+2005b), temperature scale 𝜃𝑠∼𝜃𝜌0, the Coriolis parameter 𝑓to normalize Ω∗, and an advective
+11
+
+Run ID
+A = 𝐴𝑧𝑖/𝑈2
+𝑧𝑐/𝑧𝑖
+𝜔/𝜔𝑟𝑒𝑓
+𝑡𝑓𝜔/2𝜋
+Base
+0.11
+0.5
+1
+1
+A1
+0.56
+0.5
+1
+1
+A2
+1.13
+0.5
+1
+1
+A3
+1.97
+0.5
+1
+1
+A3T1
+1.97
+0.5
+1.5
+1
+A3T2
+1.97
+0.5
+3
+1
+A3T3
+1.97
+0.5
+6
+1
+A3CF
+1.97
+0.83
+1
+1
+A2B
+1.13
+0.5
+(6,1)
+(6,1)
+A3B
+1.97
+0.5
+(6,1)
+(6,1)
+A4
+2.82
+0.5
+1
+1
+Table 1. Gravity wave forcing parameter sweep runs.
+time scale 𝑡𝑠∼𝑧𝑖/𝑈(Balakrishna et al. 2025). Applying the normalization in this manner leads to
+the dimensionless momentum equations
+𝜕𝑢𝑖
+𝜕𝑡+𝑢𝑗
+𝜕𝑢𝑖
+𝜕𝑥𝑗
+= −Ja𝑚𝜃𝜌
+𝜕𝜋′
+𝜕𝑥𝑖
+−2
+Ro𝜖𝑖𝑗𝑘Ω𝑗(𝑢𝑘−𝑢𝐺
+𝑘) + 1
+Fr2 𝜃′
+𝜌𝛿𝑖3 + 𝑧𝑖
+𝑈2
+
+F ∗𝛿𝑖3 +𝑇∗
+𝑖+ 𝑁∗
+𝑖+𝑊∗
+𝑖
+
+(10)
+with the three nondimensional parameters being the Froude number (Fr), Rossby number (Ro),
+and what we term a moist Jakob number1 (Ja𝑚) defined as
+Ja𝑚= 𝑐𝑝𝜃𝜌0
+𝑈2 ,
+(11)
+Ro = 𝑈
+𝑓𝑧𝑖
+,
+(12)
+and
+Fr =
+𝑈
+√︁
+𝑔𝑧𝑖
+.
+(13)
+Table 1 summarizes the simulations performed in terms of the nondimensional amplitude, vertical
+location, frequency, and number of periods forced. The experimental run Base has wave parameters
+1In multiphase flow, the Jakob number is the ratio of sensible heat to the enthalpy of vaporization
+12
+
+whose values are observationally grounded: we define a reference period of T𝑟𝑒𝑓= 1.5 hr (such
+that 𝜔𝑟𝑒𝑓= 2𝜋/T𝑟𝑒𝑓) which is the same as the satellite-derived measurements in C13. Choice of
+Base forcing’s amplitude is based on an order-of-magnitude analysis. In C13, the peak forced
+subsidence velocity occurred at 𝑧𝑖with a corresponding value of O(10−1) m/s. Assuming the
+acceleration timescale is also 𝑡𝑠∼O(101) s, this leads to a dimensional amplitude estimate of
+10−2 m/s2 (Balakrishna et al. 2025).
+Subsequent runs involve varying the amplitude (A1-A4), varying the period with fixed amplitude
+(A3T1-A3T3), constraining the forcing within the cloud region (A3CF), and investigating the effect
+of a bichromatic forcing (A2B-A3B). The half-widths are chosen to constrain the forcing below
+the inversion so as not to energize the non-turbulent free-troposphere. The forcing is explicitly set
+to 0 above 𝑧∗= 𝑧𝑖, because 𝑧𝑖is dynamic depending on the level of vertical displacement induced
+by the forcing itself. In the 𝑥direction, all experiments utilized 𝑥𝑐/𝑧𝑖= 3.36 and 𝑎/𝑧𝑖= 1.12.
+This ensures a sufficient distance from the streamwise boundaries allowing the forced waves to
+propagate horizontally, and keeps the forcing region relatively localized in 𝑥over a distance of 2 km,
+respectively. In 𝑧, we center the forcing halfway in the STBL (𝑧𝑐/𝑧𝑖= 0.5) and choose 𝑏/𝑧𝑖= 0.223
+allowing for a smooth decay in F by 𝑧∗= 𝑧𝑖. The one exception is for A3CF which had 𝑏/𝑧𝑖= 0.087
+to constrain the forcing to the cloud layer itself. The chosen forcing location represents a theoretical
+impingement location from a generic wave source like a convective disturbance or orography (Sun
+et al. 2015).
+Fig.
+5 illustrates a Hovm¨oller diagram of the dimensionless forcing amplitude
+parameter space. All runs have an active forcing time of one integer period. Note that for each
+of the forced calculations, Rayleigh damping on the velocity fields is additionally applied 300 m
+from each boundary to prevent re-entrant waves with a relaxation time scale of 30 s. Note that
+𝑧𝑖= 894 m in the RCE state of the STBL.
+e. Base state for wave-forced calculations
+In CM1, the base state is defined via the initial condition. While Fig. 1 initialized the RCE
+simulations, we want the RCE profile to be the base state upon which the wave-forcing is introduced
+and the reference state from which flow deviations are calculated in Eq. 10. Hence, a simple restart
+from the RCE period is not appropriate; rather, the RCE vertical profiles of 𝜃and 𝑞𝑣are extracted
+into a custom input sounding profile. In addition, we modify the source code to account for a
+13
+
+0
+20
+40
+60
+"t
+0
+0.5
+1
+1.5
+z
+Base
+(a)
+-0.2
+-0.15
+-0.1
+-0.05
+0
+0.05
+0.1
+0.15
+0.2
+F
+0
+20
+40
+60
+"t
+0
+0.5
+1
+1.5
+z
+A1
+(b)
+-0.2
+-0.15
+-0.1
+-0.05
+0
+0.05
+0.1
+0.15
+0.2
+F
+0
+20
+40
+60
+"t
+0
+0.5
+1
+1.5
+z
+A2
+(c)
+-0.2
+-0.15
+-0.1
+-0.05
+0
+0.05
+0.1
+0.15
+0.2
+F
+0
+20
+40
+60
+"t
+0
+0.5
+1
+1.5
+z
+A3
+(d)
+-0.2
+-0.15
+-0.1
+-0.05
+0
+0.05
+0.1
+0.15
+0.2
+F
+Fig. 5. Spatiotemporal contour of the nondimensional forcing for the amplitude simulations: Base, A1, A2,
+and A3. Note how the A3 forcing is depressed near Δ𝑡= 15 as a result of a lower 𝑧𝑖.
+33
+34
+nonzero base state 𝑞𝑐in order to reestablish the RCE cloud deck. We then run this new calculation
+now “anchored” to the STBL RCE state in Fig. 3 for a brief spin-up period because of the introduced
+transients on account of the horizontal sponge. After the transients in this RCE-anchored STBL
+are flushed, we impose the various forcings in Table 1.
+3. Results
+a. Gravity wave forcing sweep
+A simple statistic to compare the various cases in the forcing parameter sweep is the percentage
+of cloud cleared during the simulation time period. A cloud-free column is defined as having an
+LWP < 10−3 kg/m2. Fig. 6 shows the time trace of cleared cloud for the four cases in which
+the amplitude was varied. Here, Δ𝑡denotes the time relative to the forcing onset normalized by
+14
+
+0
+50
+100
+150
+200
+250
+300
+"t
+0
+1
+2
+3
+4
+5
+6
+% cleared
+Amplitude sweep
+A = 1.97 (A3)
+A = 1.13 (A2)
+A = 0.56 (A1)
+A = 0.11 (Base)
+Fig. 6. Total cloud cleared percentage as a function of time since the forcing onset for Base, A1, A2, and A3.
+The red dashed lines denote the time window in which the forcings were active.
+35
+36
+𝑡𝑠(Δ𝑡= 0); a negative Δ𝑡refers to the RCE period (when the cloud deck coverage was 100%).
+The observationally derived forcing (Base, A = 0.11) led to no change in the cloud deck, as did a
+forcing whose amplitude was five times larger. Some weak signature of breakup is observed for
+A = 1.13, which supports the nondimensionalization choice to derive Eq. 10: an 𝑂(1) term is
+necessary to overcome the RCE balance. Increasing the amplitude further to A = 1.97 leads to
+a pronounced signal and a peak breakup of nearly 6%. Curiously for A3, there is a second peak
+within 5 time units of the first peak at Δ𝑡= 33 before the recovery of the cloud deck after the
+forcing ceased. This second peak is not correlated with the zero-crossing of the forcing nor with
+the time trace of entrainment velocity, suggesting the behavior is likely attributable to additional
+nonlinear effects between the forcing and STBL (Balakrishna et al. 2025). All four cases exhibit an
+adjustment back to the stationary state by Δ𝑡= 300, though the STBL under the largest amplitude
+forcing experiences another slight uptick in clearing near Δ𝑡= 120. After this uptick, there is
+a decaying oscillation-like behavior with a period of approximately (𝐿𝑥/𝑧𝑖) sec(𝑣𝑜/𝑢𝑜), which is
+15
+
+0
+50
+100
+150
+200
+250
+300
+"t
+0
+1
+2
+3
+4
+5
+6
+% cleared
+Period sweep
+(a)
+T = 1 (A3)
+T = 0.67 (A3T1)
+T = 0.33 (A3T2)
+T = 0.17 (A3T3)
+0
+50
+100
+150
+200
+250
+300
+"t
+0
+1
+2
+3
+4
+5
+6
+% cleared
+Location sweep
+(b)
+zc=zi = 0:5 (A3)
+zc=zi = 0:83 (A3CF)
+Fig. 7. Total cloud cleared percentage for A = 1.97 varying (a) period and (b) vertical center location of the
+forcing.
+37
+38
+the “recirculation” time for a cloud parcel to re-enter the domain due to the periodic boundary
+conditions (Balakrishna et al. 2025). This signature is characteristic of the other experiments as
+well.
+Given that the A3 case exhibited the strongest breakup, we will fix this amplitude (and thus the
+wave energy) when analyzing the effect of the forcing period and location. Fig. 7 depicts the
+overall clearing at this amplitude level as a function of period (T = 1/[𝜔/𝜔𝑟𝑒𝑓]) and location.
+While Fig. 7a suggests that longer period waves lead to more clearing, this is largely a function of
+the longer duration of forcing for those cases (since each case is only forced for one integer period).
+All four cases exhibit a similar trend in LWP reduction upon the onset of forcing at Δ𝑡= 0, but
+the RCE recovery for the shorter period forcings (T = 0.17,0.33) is faster than their longer period
+counterparts (T = 0.67,1). Curiously, A3T1 (T = 0.67) exhibits the same level of breakup as A3
+and a more pronounced “rebound” again near 𝑡= 120 before settling back to the full cloud deck.
+Another forcing sweep member of interest is the vertical location over which the forcing is active.
+A3CF featured a centered, constrained forcing within the cloud layer (i.e., region of nonzero 𝑞𝑐in
+Fig. 3b), subjecting the forcing near the strongest stratification in the STBL with 𝑁𝑚∼10−2 s−1 (not
+16
+
+0
+50
+100
+150
+200
+250
+300
+"t
+0
+5
+10
+15
+20
+25
+30
+35
+% cleared
+Bichromatic vs. single period forcings
+A2
+A2B
+A3
+A3B
+Fig. 8. Same as Figs. 6-7, but for the bichromatic forcing cases (A2B, A3B) compared against the monochro-
+matic experiments (A2, A3). Again, the vertical red dashed lines indicate the forcing active window.
+39
+40
+shown). However, Fig. 7b illustrates that despite A3CF being more suited to sustaining generated
+waves, the locality of the forcing attenuated its clearing ability, similar to the level observed in A2.
+Lastly, the impact of a forcing with the superposition of two frequencies was explored. This is
+seen in Fig. 8. Each bichromatic forcing was composed of the longest and shortest period wave
+tested in this study. For A2B, addition of this second frequency led to similar clearing levels as
+A3 alone. By contrast, A3B led to dramatic clearing of the deck with levels exceeding 30%. The
+underlying high frequency of the forcing is active for six cycles, augmenting the single period of
+the low frequency component thereby enhancing breakup.
+Figs. 9-10 illustrate the full liquid water path field through time. For A3, the panels show that
+open cellular structures are initially clustered together. As time progresses, these open cells are
+advected to the southeast by the mean winds forming a horizontal line of POC (Balakrishna et al.
+2025). In the bichromatic forcing case A3B, the area of depleted LWP is far larger than A3 with
+the cleared areas following the peaks/troughs of the excited waves during the forcing period (panels
+17
+
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 0
+(a)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 32.86
+(b)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 37.04
+(c)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 44.81
+(d)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 101.57
+(e)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 119.49
+(f)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 166.09
+(g)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 216.28
+(h)
+10!4
+10!3
+10!2
+10!1
+LWP (kg/m2)
+Fig. 9. Snapshots of LWP through time for case A3. Red plot titles indicate active forcing. Panel b) is at the
+max clearing time and f) is at the peak “rebound” point after the forcing ceased, as seen in Fig. 6.
+41
+42
+b-d in Fig. 10). After the forcing ceased, there is a persistent thick band of cloud interspersed
+between rectangular patches of clear sky.
+b. Energetics
+To better understand how the turbulent state is modulated by the forcing, we analyze budgets of
+the turbulent kinetic energy (TKE) equation,
+𝜕
+𝜕𝑡
+1
+2𝑢′
+𝑖𝑢′
+𝑖
+
+𝜕𝑘/𝜕𝑡
+= −𝑢′
+𝑖𝑢′
+𝑗
+𝜕𝑢𝑖
+𝜕𝑥𝑗
+P
+−Ja𝑚𝑢′
+𝑖𝜃𝜌
+𝜕𝜋′
+𝜕𝑥𝑖
+Π
+−𝑢𝑗
+𝜕
+𝜕𝑥𝑗
+1
+2𝑢′
+𝑖𝑢′
+𝑖
+
+−𝑢′
+𝑗
+𝜕
+𝜕𝑥𝑗
+1
+2𝑢′
+𝑖𝑢′
+𝑖
+
+𝜏
++ 1
+Fr2𝑢′
+𝑖𝜃′𝜌𝛿𝑖3
+B
++ 𝑧𝑖
+𝑈2
+ 𝑢′
+𝑖𝑇′∗
+𝑖+𝑢′
+𝑖𝑁′∗
+𝑖
+𝜀
++𝑢′
+𝑖F ′∗𝛿𝑖3
+Λ
+.
+(14)
+18
+
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 101.57
+(e)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 119.49
+(f)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 166.09
+(g)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 216.28
+(h)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 0
+(a)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 32.86
+(b)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 37.04
+(c)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 44.81
+(d)
+10!4
+10!3
+10!2
+10!1
+LWP (kg/m2)
+Fig. 10. LWP snapshots for case A3B at the same times as Fig. 9. Red plot titles indicate active forcing.
+The terms on the right-hand-side are production (P), pressure correlation (Π), combined mean and
+turbulent transport of TKE (𝜏), buoyancy generation/destruction (B), dissipation (𝜖), and forcing
+injection (Λ). Note that we neglect the TKE due to subsidence, as it is quite small relative to the
+other terms (Balakrishna et al. 2025). The TKE budget also closes as expected: see Appendix C for
+a more detailed discussion. Fig. 11 shows the various budget terms from Eq. 14 evolving through
+time and as a function of the vertical for cases A3 (left panels) and A3B (right panels). In terms of
+the temporal plots, the shape of the buoyancy curves has the same structure as the imposed forcing;
+Fig. 11a) illustrates B undergoing one periodic oscillation while Fig. 11b) shows six. For A3, the
+buoyancy term plays a dual role in draining TKE to the mean kinetic energy for the first 20 time
+units, while energizing the turbulence in the latter part of the active forcing window (Balakrishna
+et al. 2025). Similar behavior is observed for A3B except that the generation-destruction pattern
+follows that of the high-frequency component of the forcing. Turbulent dissipation in both cases
+lags the buoyancy term. Furthermore, the TKE production is close to zero for A3 and no more than
+half of B for A3B with P < 0 corresponding to the troughs of B. In the latter case, the magnitude
+19
+
+0
+20
+40
+60
+80
+"t
+-8
+-6
+-4
+-2
+0
+2
+4 #10!3
+A3
+(a)
+P
+B
+0
+0
+20
+40
+60
+80
+"t
+-8
+-6
+-4
+-2
+0
+2
+4 #10!3
+A3B
+(b)
+P
+B
+0
+-1
+-0.5
+0
+0.5
+1
+#10!2
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+1.6
+z
+A3
+(c)
+=
+&
+$
+-1
+-0.5
+0
+0.5
+1
+#10!2
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+1.6
+z
+A3B
+(d)
+=
+&
+$
+Fig. 11. Dimensionless TKE budget terms as a function of time upon volume averaging (a,b) and 𝑧averaging
+over three forcing periods. Panels (a,c) represent case A3 and (b,d) for A3B. Again, the red dashed line denotes
+the end of the forcing window in (a,b). Recall that P is shear production, B is buoyant production, 𝜀is dissipation,
+𝜏is turbulent transport, Π is the pressure correlation, and Λ is the TKE due to the forcing.
+43
+44
+45
+46
+of P is primarily due to vertical gradients in 𝑢and 𝑣near the surface; mean wind shear in the
+horizontal directions is not a factor.
+How TKE is distributed throughout the boundary layer can be understood by analyzing the
+transport and pressure correlation terms.
+These are shown in Fig.
+11c)-d) for A3 and A3B,
+respectively. Peak injection of TKE via the forcing at 𝑧∼0.5 is mediated by the pressure correlation
+transferring energy back to the mean flow and returning that energy to the turbulence near the
+inversion, 𝑧∼1. The combined transport term in both cases is largely opposite in sign to Π
+(Balakrishna et al. 2025).
+20
+
+-0.2
+-0.1
+0
+0.1
+0.2
+0.3
+0.4
+9
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0.35
+0.4
+2
+RCE
+A2
+A2B
+A3T3
+A3T2
+A3T1
+A3
+A3B
+A4
+Fig. 12. Lumley triangle diagram for all experiments. The anisotropy tensor is volume and time averaged over
+each experiment’s respective forcing period.
+47
+48
+Lastly, since the gravity wave forcing is introduced as a source term solely in the vertical direction,
+it is insightful to further characterize the anisotropy of the flow. This is quantified by the Reynolds
+stress anisotropy tensor
+𝑏𝑖𝑗=
+𝑢′
+𝑖𝑢′
+𝑗
+𝑢′
+𝑘𝑢′
+𝑘
+−1
+3𝛿𝑖𝑗.
+(15)
+Fig. 12 is a Lumley triangle visualization where 𝜉and 𝜂represent invariants of 𝑏𝑖𝑗which can
+be expressed in terms of its eigenvalues (Pope 2000). The (0,0) point represents the isotropic
+limit, whereas the right corner indicates that one diagonal component of the Reynolds stress is
+dominant (Yi and Koseff 2022). Conversely, the left corner marks where two components of 𝑏𝑖𝑖
+outweigh the third. The black lines of the “triangle” bound the possible turbulent states, providing
+a unifying way to compare the turbulent character of each type of STBL forcing and how the
+values of the invariants relate to breakup (Balakrishna et al. 2025). For each of the experiments,
+we perform a volume average and a temporal average of Eq.
+15 over one forced period and
+21
+
+then compute 𝜉and 𝜂. The various experiments are colored in shades of blue with darker colors
+representing cases that experienced greater reductions in LWP. The RCE case sits near the bottom
+of the axisymmetric 𝜂= +𝜉line. As the level of breakup increases from lower amplitude to higher
+amplitude experiments, their (𝜉,𝜂) coordinate translates toward the one-component “rodlike” limit.
+Analyzing the components of 𝑏𝑖𝑖as a function of 𝑧, the dominant component during the forcing
+period is 𝑢′𝑢′ (not shown). This leads to an attenuation in 𝑣′𝑣′ and 𝑤′𝑤′ on account of 𝑏𝑖𝑗being
+traceless, suggesting that the forcing primarily deposits TKE in the streamwise fluxes.
+Fig. 13 shows one such case (A4) where the STBL does not transition back to RCE. Not only
+does the cloud deck dramatically clear during active forcing seen in Fig. 13(b-d), this is sustained
+after the forcing ceases. This suggests that A4’s Lumley triangle coordinate is an upper bound of
+anisotropy for this type of forcing. Fig. 14 shows the full time progression of the invariants for
+A3 and A4. As forcing ensues for both cases, the (𝜂,𝜉) coordinate again approaches the top-right
+rodlike limit of 𝑏𝑖𝑗. After excitation ceases around 𝑡∼50, the A3 stress state converges back to
+the RCE point (Balakrishna et al. 2025). Not only does the cloud deck return to a closed cellular
+regime, but the mean turbulent state at the final time of A3 has no knowledge of the forced waves
+excited at an earlier time. In the case of A4 after forcing stops, its stress state appears to traverse
+towards the 𝜂= −𝜉disklike leg, where 𝑢′𝑢′ transfers its energy to briefly reenergize 𝑣′𝑣′ and 𝑤′𝑤′,
+before settling again near the rodlike leg. This behavior exemplifies the change in the turbulent
+state relative to its RCE counterpart in this largely cloud-free regime, occupying a final state closer
+to the isotropic limit.
+c. Amplitude scaling relationships
+As seen above in §3b, increasing the forcing wave energy leads to more clearing in a transient
+sense. A question that remains is whether there exists a critical minimum forcing amplitude that
+pushes the STBL away from RCE in a quasi-permanent manner (Balakrishna et al. 2025). Fig. 15
+shows the maximum fraction of cloud cleared for each forcing amplitude at any point during the
+simulation.
+Here, there is a clear demarcation between unbroken versus broken STBL based on whether
+the forcing amplitude A < 1 or A > 1, respectively.
+Again, Fig.
+15 lends support for the
+nondimensionalization in Eq. 10. The three highest amplitude cases are colored in red to indicate
+22
+
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 0
+(a)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 23.3
+(b)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 35.85
+(c)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 46
+(d)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 71.69
+(e)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 130.24
+(f)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 208.51
+(g)
+2
+4
+6
+8
+10
+12
+14
+x
+2
+4
+6
+8
+10
+12
+14
+y
+"t = 404.48
+(h)
+10!4
+10!3
+10!2
+10!1
+LWP (kg/m2)
+Fig. 13. LWP snapshots for case A4. Red plot titles indicate active forcing.
+-0.2
+-0.1
+0
+0.1
+0.2
+0.3
+0.4
+9
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0.35
+0.4
+2
+A3
+(a)
+0
+50
+100
+150
+200
+250
+300
+350
+400
+"t
+-0.2
+-0.1
+0
+0.1
+0.2
+0.3
+0.4
+9
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0.35
+0.4
+2
+A4
+(b)
+0
+50
+100
+150
+200
+250
+300
+350
+400
+"t
+Fig. 14. Lumley triangle diagram for case a) A3 and b) A4. Colored markers show progression through time.
+Red markers indicate active forcing time.
+49
+50
+simulations where a patchy cloud deck was sustained. It is apparent that A = 2.5 seems to be a
+23
+
+10!1
+100
+101
+A
+0
+0.2
+0.4
+0.6
+0.8
+1
+max clear fraction
+unbroken STBL
+breakup occurs
+Fig. 15. Maximum cloud clearing fraction versus forcing amplitude. The gray oval highlights simulations
+where the STBL remains unbroken while the blue oval shows the cases where breakup occurs. The red markers
+illustrate forcings that transitioned the STBL to a quasi-permanent broken regime.
+51
+52
+53
+critical amplitude that separates an STBL that transitions back to stationarity from one that becomes
+permanently broken.
+We can further assess the impact of cleared cloud by integrating Fig. 6 through time
+𝑅∝
+∫𝑡𝑓
+𝑡𝑖
+% cleared 𝑑𝑡
+(16)
+where 𝑅is a proxy for the disruption in cloud radiative cooling when breakup occurs. From 𝑅, we
+can also extract a characteristic clearing time scale 𝑡𝑐based upon the maximum fraction of cloud
+cleared during each run,
+𝑡𝑐=
+𝑅
+%𝑚𝑎𝑥
+.
+(17)
+These parameters are shown as a function of forcing amplitude in Fig. 16. Panel a) shows
+that for A < 2, this radiative cooling anomaly metric is essentially zero, which is as expected
+24
+
+0
+0.5
+1
+1.5
+2
+2.5
+3
+A
+0
+50
+100
+150
+200
+250
+300
+R
+(a)
+1.5
+2
+2.5
+A
+50
+100
+150
+200
+250
+300
+350
+tc
+(b)
+Fig. 16. a) Radiative cooling anomaly and b) characteristic clearing time scale versus forcing amplitude. The
+black dashed line in panel b indicates the imposed longwave cooling time scale 𝜏𝑐in Eq. 9 nondimensionalized
+by 𝑡𝑠.
+54
+55
+56
+since these cases transitioned back to RCE given sufficient time after forcing ceased. Only for
+A ≥2 do we begin to see significant values of 𝑅with the largest amplitude having a nearly 6
+times larger disruption of radiative cooling than the critical A = 2.5 case. Panel b) further informs
+the separation of STBL regimes in terms of the imposed longwave cooling time scale 𝜏𝑐in Eq.
+9. Having a long characteristic clearing time is emblematic of clearing that persists, which is
+again seen for the A > 2. For A < 2, the shorter 𝑡𝑐over which clearing occurs is less than 𝜏𝑐,
+indicating that eventual return to RCE is facilitated by the radiative cooling model reestablishing
+cloud liquid water near the inversion. Larger 𝑡𝑐in the corresponding cases indicates that this time
+scale dominates over 𝜏𝑐and thus leads to a broken, patchy regime even after forcing ceases. This
+trend in 𝑡𝑐is consistent with the bichromatic simulations as well (not shown).
+Lastly, the forcing influences the vertical structure of the cloud deck by inducing a train of
+streamwise-propagating waves. Supplemental movies S1-S2 show the excited gravity wave modes
+in the 𝑞𝑐field for A3 and A4, which cause the cloud deck to compress/thin. The vertical cloud-top
+compression is analogous to the level of dry air entrainment promoted by the forcing. Fig. 17
+25
+
+1
+1.5
+2
+2.5
+3
+A
+100
+150
+200
+250
+300
+350
+400
+hD (m)
+Fig. 17. Maximum cloud displacement height as function of forcing amplitude.
+shows the cloud displacement level (ℎ𝐷) as a function of forcing amplitude. The displacement
+is the maximum distance the cloud top traverses downwards relative to the RCE state over all 𝑥
+and during the negative phase of the forcing; ℎ𝐷is indicated in Fig. 18 for case A3. As forcing
+amplitude increases, ℎ𝐷increases in a near linear manner with exception of the highest amplitude
+value. For the patchy STBLs (A ≥2.5), these cases had downward displacement figures ranging
+from 200−400 m, corresponding to 22-44% of the RCE-average inversion height. More work is
+necessary to understand this scaling from a reduced order perspective.
+4. Summary and discussion
+We have explored the effect of a gravity wave forcing on the stratocumulus-topped boundary
+layer with LES. The forcing took the form of a plane wave and acted as a source term for the vertical
+momentum equation. In the limit of a dry, shear-free configuration, the forcing recovers the linear
+dispersion relation of internal gravity waves (Balakrishna et al. 2025). (For further information,
+see Appendix A.)
+26
+
+2
+4
+6
+8
+10
+12
+14
+x
+0.8
+1.6
+z
+"t = 11.352
+0
+0.5
+qc (g/kg)
+hD
+A3
+Fig. 18. Cloud condensate specific humidity averaged in 𝑦for case A3 at the time of maximum compression,
+labeled ℎ𝐷. The dashed rectangle shows the approximate forcing region.
+57
+58
+In order to ascertain the impact of the forcing itself, we constructed a novel radiative-convective
+equilibrium framework for the STBL by introducing a newtonian relaxation term in the area above
+the cloud that represents free-troposphere cooling. The degree of stationarity is measured by the
+equivalent potential temperature. Initializing the STBL with field-campaign derived profiles from
+Stevens et al. (2005b) leads to the onset of RCE after 125 hours of model spin-up (Balakrishna
+et al. 2025).
+The characteristics of a nominal forcing were estimated from satellite measurements of these
+wave packets in the southeastern Pacific (Connolly et al. 2013; Allen et al. 2013). From this
+baseline, we varied key parameters of the forcing such as its amplitude, period, locality, and
+chromaticity. Only forcings whose amplitude exceeded unity led to any large-scale change in the
+LWP which lends support for the proposed nondimensionalization in Eq. 10 (Balakrishna et al.
+2025).
+Upon fixing the amplitude above the unity breakup threshold, longer period forcings led to more
+breakup by virtue of each experiment having an active forcing window of one integer period, though
+A3T1 had the same level of clearing as A3 despite forcing for less time. The cases that led to the
+strongest breakup relative to a lower input wave energy were the bichromatic forcings; nonlinear
+interaction between the two forced frequencies promoted larger areas of clear sky that sustained for
+longer as well. Snapshots of the LWP illustrated large areas of clear skies that persisted through
+27
+
+time, suggesting that the entire gravity wave spectrum, if their energy is sufficient, can play a role
+in affecting mesoscale cloud structure. Further scaling analysis showed that forcing amplitudes
+larger than 2.5 led to a largely-cleared STBL even after the forcing ceased, suggesting that marked
+disruption of cloud-top cooling can occur via high-energy waves. Reduced order closures in global
+climate models should be refined to account for wave-induced cloud breakup and their dynamical
+interplay. Future observational studies are necessary to substantiate the wave amplitude range
+explored in this study as well as the choice of 𝑡𝑠as the wave acceleration time scale. Measurements
+of gravity waves within the boundary layer remain a challenge as it is difficult to disentangle their
+properties from the background turbulence (Jia et al. 2019). However, studies have shown the
+existence of strong vertical velocity updrafts (Ghate et al. 2010) and the potential for 𝑂(1) km
+gravity wave displacement amplitudes in stratocumulus systems (Li et al. 2013). If the acceleration
+timescale of these AGWs is near 𝑡𝑠, this lends more credence to the realism of the amplitude sweep.
+Lastly, we looked at turbulent kinetic energy budgets as well as the degree of anisotropy across
+all the forced simulations. Analysis of the A3 case and its bichromatic counterpart revealed the
+dominance of the buoyancy generation term relative to shear production. The degree of anisotropy
+was also revealed to be a criterion that can be connected to breakup, as stronger cleared cases
+developed towards the one-component limit of the Lumley triangle, while patchy STBLs lie near
+the isotropic limit. Future studies with this novel STBL RCE-wave framework should also consider
+the impact of an interactive radiation model that includes shortwave radiation (i.e. sunlight). In
+addition, assessing the impact of the inherent Doppler shift by the STBL base wind profile could
+provide more physical insight into the temporal signature of the forcing.
+It would also be illuminating to further dissect the flow field into a mean (𝑢𝑖), fluctuating (𝑢′
+𝑖), and
+wave components ( ˜𝑢𝑖) to better understand the interplay between the background and forcing modes
+superposed on the turbulent state. In order to construct ˜𝑢𝑖, one must identify a singular, distinct
+period to define a phase average (Hussain and Reynolds 1970). Performing this decomposition
+may also prove insightful to understand the forcing amplitude threshold that separates a temporary
+broken regime to one where the clouds are persistently patchy (Balakrishna et al. 2025).
+Acknowledgments.
+A.B. acknowledges support from a National Science Foundation Graduate Re-
+search Fellowship (Grant Number DGE-1656518). The authors acknowledge computing resources
+provided by the Stanford Research and Computing Center and Dr. George Bryan for maintaining
+28
+
+Cloud Model 1. A.B. also acknowledges fruitful discussions with Dr. Young R. Yi regarding the
+TKE budgets and Lumley triangle analyses presented in this study. Early versions of this work
+appear in the Center for Turbulence Research Annual Research Briefs (ARBs) written by A.B;
+duplicate portions of the ARB text are cited accordingly.
+Data availability statement.
+All files needed to reproduce the RCE, forcing, and grav-
+ity wave verification simulations are documented in the following Zenodo repository:
+https://doi.org/10.5281/zenodo.18331430.
+The version of of CM1 used in this study is 21.0.
+Also included in the repository are the analysis codes, post-processed data, and supplementary
+movies.
+APPENDIX A
+Gravity wave forcing verification
+In the absence of shear, inversion layers, and moisture, addition of Eq. 5 in a simply stratified setup
+should recover the linear dispersion relation for an internal gravity wave (Vallis 2017)
+𝜔= 𝑁cos𝛼
+(A1)
+where 𝛼is the angle the wavevector makes with the horizontal and 𝑁is the background stratification
+or buoyancy frequency. To test this, we ran a direct simulation of a dry, uniform 𝑁= 10−2 s−1
+(a typical tropospheric value) setup mimicking a “bobber” in a wave tank. The imposed forcing
+had an amplitude of 10−3 m/s2 and was applied in the center over an area approximately 0.5% of
+the total domain size. Two distinct frequencies smaller than the background buoyancy frequency
+were chosen corresponding to a 30° and 60° wavevector angle. The phase lines, visualized with
+the density perturbations, corresponding to those cases are shown in Fig. A1. Note that each case
+was forced for three integer periods. For further details, see the Zenodo repository in the Data
+Availability section for the CM1 source code and input files.
+Fig. A2 shows how the angle of the wavevector was extracted for the 𝛼= 60° case. The blue
+dots signify a contour level that is 50% of the maximum to isolate the x-shaped bands of the phase
+lines. Performing a linear regression on each branch and taking the complement of the arctangent
+29
+
+0.2
+0.4
+0.6
+0.8
+1
+x
+0.2
+0.4
+0.6
+0.8
+1
+z
+!=N =
+p
+3
+2 at t = 3T
+(a)
+-1
+0
+1
+;0$=;0
+#10!4
+0.2
+0.4
+0.6
+0.8
+1
+x
+0.2
+0.4
+0.6
+0.8
+1
+z
+!=N = 1
+2 at t = 3T
+(b)
+-1
+0
+1
+;0$=;0
+#10!4
+Fig. A1. Dry, uniformly stratified setup with Eq. 5 imposed in the center of the domain. Dimensionless
+density perturbation contour of a) a forcing whose relative frequency yields a measured wave vector angle of
+31.9° and b) 60.0° which agrees quite well to linear theory values of 30° and 60°, respectively. Both contours
+are shown after three periods of forcing. 𝑁denotes the background buoyancy frequency.
+59
+60
+61
+62
+0.2
+0.4
+0.6
+0.8
+1
+x
+0.2
+0.4
+0.6
+0.8
+1
+z
+!=N = 1
+2 at t = 3T
+-1
+0
+1
+;0$=;0
+#10!4
+Fig. A2. Density perturbation contour from Fig. A1b) overlaid with blue points that trace a constant contour
+value of 𝜌′ to compute the phase angle.
+63
+64
+30
+
+of the slope yields the 60.0° estimate for the phase angle which agrees exactly with the dispersion
+relation.
+APPENDIX B
+Background gravity wave modes in RCE
+As seen in Fig. 3a), the RCE state of the STBL has a baseline vertical stratification profile. This,
+along with the choice of domain size, can excite background gravity wave modes independent of the
+applied forcing. A simple way to detect these modes is to compute the two-point autocorrelation
+of the velocity field components
+𝑅𝑖𝑖(𝑟) = 𝑢′
+𝑖(𝑥𝑖)𝑢′
+𝑖(𝑥𝑖+𝑟)
+(B1)
+where the overline denotes averaging in the homogeneous dimensions and 𝑟is a separation distance
+in a particular homogeneous direction. If 𝑅𝑖𝑖decays to 0 by the half-domain length, then the
+turbulent statistics are sufficiently decorrelated and thus the box size is adequate (Kim et al. 1987).
+Notice that Fig. B1 largely illustrates the lack of decay of the horizontal autocorrelations for 𝑧> 1
+(i.e., above the inversion layer). This behavior is not remedied by grid refinement and/or increasing
+𝐿𝑥and 𝐿𝑦, suggesting the existence of background waves, as any strong modal signature in the
+flow (supported by the domain) will always be correlated with itself at some point downstream.
+In order to distinguish between (large-scale) wave modes and the underlying turbulent state,
+we compute the energy spectra, which is the Fourier transform of Eq. B1. Here in Fig. B2,
+as we enter the stably stratified portion of the STBL (𝑧> 1), there is a peak in 𝐸22 and 𝐸33
+at 𝑘∗
+𝑥= 𝑘∗
+𝑦= 0.0035 m−1. This is suggestive of a critical wavenumber (𝑘∗
+𝑐= 0.0035 m−1) that
+demarcates these wave modes from the general turbulent behavior of the STBL. Further, this
+𝑘∗
+𝑐seems to be robust across vertical locations in the region of stable stratification. Applying a
+high-pass filter at this critical wavenumber on the velocity fields leads to the convergence of the
+autocorrelation and thus illustrates the appropriateness of this choice of domain size (Fig. B3).
+Note that the presence of these background gravity waves did not impact stationarity as evinced by
+Fig. 3b) as their energy is far lower (Fig. B2) than what is required to cause breakup.
+31
+
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+rx
+-0.5
+0
+0.5
+1
+Rii
+Rii(rx) at z = 1.015
+(a)
+R11
+R22
+R33
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+ry
+-0.5
+0
+0.5
+1
+Rii
+Rii(ry) at z = 1.015
+(b)
+R11
+R22
+R33
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+rx
+-0.5
+0
+0.5
+1
+Rii
+Rii(rx) at z = 1.004
+(c)
+R11
+R22
+R33
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+ry
+-0.5
+0
+0.5
+1
+Rii
+Rii(ry) at z = 1.004
+(d)
+R11
+R22
+R33
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+rx
+-0.5
+0
+0.5
+1
+Rii
+Rii(rx) at z = 0.338
+(e)
+R11
+R22
+R33
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+ry
+-0.5
+0
+0.5
+1
+Rii
+Rii(ry) at z = 0.338
+(f)
+R11
+R22
+R33
+Fig. B1. Two-point autocorrelations normalized by the variance as a function of 𝑥and 𝑦within the strongly
+stratified cloud layer (a-d) and outside of it (e-f) at three 𝑧locations.
+65
+66
+APPENDIX C
+Turbulent kinetic energy budget closure
+Derivation of the TKE equations begins via a Reynolds decomposition of the flow field: 𝑢∗
+𝑖=
+𝑢∗
+𝑖+𝑢′∗
+𝑖. For simplicity, we will drop the ∗, but we are still referring to dimensional quantities. In
+the momentum equation, it is convenient to label the individual terms as
+𝜕𝑢𝑖
+𝜕𝑡= −𝑢𝑗
+𝜕𝑢𝑖
+𝜕𝑥𝑗
+𝐴𝑖
+−𝑐𝑝𝜃𝜌
+𝜕𝜋′
+𝜕𝑥𝑖
+𝑃𝑖
+−2𝜖𝑖𝑗𝑘Ω𝑗(𝑢𝑘−𝑢𝐺
+𝑘)
+𝐶𝑖
++ 𝑔
+𝜃𝜌0
+𝜃′
+𝜌
+𝐵
+𝛿𝑖3 + F 𝛿𝑖3 + 𝑁𝑖+𝑊𝑖.
+(C1)
+32
+
+10!3
+10!2
+10!1
+k$
+x (m!1)
+10!8
+10!6
+10!4
+10!2
+E
+z = 1.015
+(a)
+E11
+E22
+E33
+10!3
+10!2
+10!1
+k$
+y (m!1)
+10!8
+10!6
+10!4
+10!2
+E
+z = 1.015
+(b)
+E11
+E22
+E33
+10!3
+10!2
+10!1
+k$
+x (m!1)
+10!8
+10!6
+10!4
+10!2
+E
+z = 1.004
+(c)
+E11
+E22
+E33
+10!3
+10!2
+10!1
+k$
+y (m!1)
+10!8
+10!6
+10!4
+10!2
+E
+z = 1.004
+(d)
+E11
+E22
+E33
+10!3
+10!2
+10!1
+k$
+x (m!1)
+10!8
+10!6
+10!4
+10!2
+E
+z = 0.338
+(e)
+E11
+E22
+E33
+10!3
+10!2
+10!1
+k$
+y (m!1)
+10!8
+10!6
+10!4
+10!2
+E
+z = 0.338
+(f)
+E11
+E22
+E33
+Fig. B2. Energy spectra as a function of horizontal wavenumber at the same three vertical locations as Fig B1.
+The mean equation is then
+𝜕𝑢𝑖
+𝜕𝑡= −𝐴𝑖+ 𝑃𝑖−𝐶𝑖+ 𝐵𝛿𝑖3 + F 𝑖𝛿𝑖3 +𝑇𝑖+ 𝑁𝑖+𝑊𝑖.
+(C2)
+Subtracting Eq. C2 from Eq. C1 yields the turbulent momentum equation
+𝜕𝑢′
+𝑖
+𝜕𝑡= −𝐴′
+𝑖+ 𝑃′
+𝑖−𝐶′
+𝑖+ (𝐵′ + F ′)𝛿𝑖3 +𝑇′
+𝑖+ 𝑁′
+𝑖+𝑊′
+𝑖.
+(C3)
+Defining the TKE as 𝑘= 1
+2𝑢′
+𝑖𝑢′
+𝑖, we can multiply Eq. C3 by 𝑢′
+𝑖and average over the periodic
+dimensions (and time if applicable). Eq. C4 is expressed in this form to minimize any algebraic
+manipulations that may not hold discretely in order to ensure 𝜕𝑘/𝜕𝑡is equal to the sum of right-
+33
+
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+rx
+-0.5
+0
+0.5
+1
+Rii
+Rii(rx) at z = 1.015
+(a)
+R11
+R22
+R33
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+ry
+-0.5
+0
+0.5
+1
+Rii
+Rii(ry) at z = 1.015
+(b)
+R11
+R22
+R33
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+rx
+-0.5
+0
+0.5
+1
+Rii
+Rii(rx) at z = 1.004
+(c)
+R11
+R22
+R33
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+ry
+-0.5
+0
+0.5
+1
+Rii
+Rii(ry) at z = 1.004
+(d)
+R11
+R22
+R33
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+rx
+-0.5
+0
+0.5
+1
+Rii
+Rii(rx) at z = 0.338
+(e)
+R11
+R22
+R33
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+ry
+-0.5
+0
+0.5
+1
+Rii
+Rii(ry) at z = 0.338
+(f)
+R11
+R22
+R33
+Fig. B3. Same as Fig. B1 but with a high-pass filter applied to the fluctuating velocity fields.
+hand-side terms (what we will call the TKE tendency).
+𝜕𝑘
+𝜕𝑡= −𝑢′
+𝑖𝐴′
+𝑖+𝑢′
+𝑖𝑃′
+𝑖+ (𝑢′
+𝑖𝐵′ +𝑢′
+𝑖F ′)𝛿𝑖3 +𝑢′
+𝑖𝑇′
+𝑖+𝑢′
+𝑖𝑁′
+𝑖+𝑢′
+𝑖𝑊′
+𝑖
+(C4)
+Note that the Coriolis contribution to TKE is identically zero. The various terms on the right-hand
+side of Eq. C4 are computed via the domain diagnostic branch of CM1 (see the “resolved tke
+budget” variables). Of particular note is that the various budget terms (𝐴𝑖, 𝑃𝑖, etc.) are taken
+directly from the dynamic portion of the solve routines such that the user-selected discretization
+scheme is preserved. However, the budget terms are saved upon the last step of the RK3 routine,
+meaning that the terms themselves are determined via quantities evaluated at the second substep of
+34
+
+-4
+-2
+0
+2
+4
+#10!3
+0
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+1.6
+z
+u0
+iA0
+i
+u0
+iP 0
+i
+u0
+iB0/i3
+0
+tendency
+Fig. C1. TKE budget for the RCE state as a function of 𝑧. Terms were averaged in the horizontal directions as
+well as in time. The black “tendency” line denotes the sum of all budget terms.
+67
+68
+the time stepping routine. This necessitates an average in time between the “𝑛” and “𝑛+1” steps
+to compute 𝑢′
+𝑖. Closure is not achieved otherwise if no interpolation in time is performed. Fig. C1
+illustrates the budget terms as a function of height for the RCE simulation. In the stationary state,
+we expect the change in TKE to be zero, which should be reflected by the sum of the right-hand
+side of Eq. C4. The budget terms were calculated at a frequency of Δ𝑡∗= 0.5 s and averaged
+over a time period of 1.5 hr. We see that the closure level is excellent as the tendency term is
+𝑂(10−5), which is two orders of magnitude smaller than the various terms in the budget. There
+is a slight deviation from zero near the inversion layer, but that is attributable to the error caused
+by interpolation for conformal operations on a staggered grid. The error reduces over longer time
+averaging and calculating budget terms at shorter output frequencies. Note that the dissipation 𝜖is
+the sum of that due to the SGS model and sponge near the boundaries.
+In the case of a non-stationary STBL, we can demonstrate a similar level of closure for one of the
+forced experiments. Fig. C2 shows the agreement between the sum of budget terms (which now
+includes the contribution of the forcing and verifies its implementation) and the growth of TKE
+with time.
+35
+
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+"t$ (hr)
+-3
+-2
+-1
+0
+1
+2
+3
+4 #10!3
+u0
+iA0
+i
+u0
+iP 0
+i
+u0
+iB0/i3
+0
+u0
+iF0/i3
+tendency
+@k=@t
+Fig. C2. TKE budget for case A3. Here, a volume average was performed, and the closure is evaluated by
+comparing the black tendency and thin blue 𝜕𝑘/𝜕𝑡lines, which agree quite well.
+69
+70
+References
+Achatz, U., and Coauthors, 2024: Atmospheric gravity waves: Processes and parameterization. J.
+Atmos. Sci., 81 (2), 237–262.
+Albrecht, B. A., C. S. Bretherton, D. Johnson, W. H. Scubert, and A. S. Frisch, 1995: The Atlantic
+Stratocumulus Transition Experiment—ASTEX. Bull. Amer. Meteor. Soc., 76 (6), 889 – 904.
+Albrecht, B. A., D. A. Randall, and S. Nicholls, 1988: Observations of marine stratocumulus
+clouds during FIRE. Bull. Amer. Meteor. Soc., 69 (6), 618–626.
+Allen, G., and Coauthors, 2013: Gravity-wave-induced perturbations in marine stratocumulus.
+Quart. J. Roy. Meteor. Soc., 139 (670), 32–45.
+Balakrishna, A., H. Fu, P. Moin, and M. O’Neill, 2024: Radiative-convective equilibrium in the
+stratocumulus-topped boundary layer. Annual Research Briefs, Center for Turbulence Research,
+53–64.
+36
+
+Balakrishna, A., H. Fu, P. Moin, and M. E. O’Neill, 2025: Wave-cloud dynamics in the atmospheric
+boundary layer. Annual Research Briefs, Center for Turbulence Research, 231–241.
+Balakrishna, A., H. Fu, and M. E. O’Neill, 2023: Gravity wave interactions in the stratocumulus-
+topped boundary layer. Annual Research Briefs, Center for Turbulence Research, 217–226.
+Berner, A., C. Bretherton, and R. Wood, 2011: Large-eddy simulation of mesoscale dynamics
+and entrainment around a pocket of open cells observed in VOCALS-REx RF06. Atmos. Chem.
+Phys., 11 (20), 10 525–10 540.
+Bohnert, M. J., 1994: A numerical investigation of cloud-topped planetary boundary layers.
+Stanford University.
+Bretherton, C. S., and P. N. Blossey, 2014: Low cloud reduction in a greenhouse-warmed climate:
+Results from Lagrangian LES of a subtropical marine cloudiness transition. J. Adv. Mod. Earth.
+Sys., 6 (1), 91–114.
+Bretherton, C. S., P. N. Blossey, and C. R. Jones, 2013: Mechanisms of marine low cloud sensitivity
+to idealized climate perturbations: A single LES exploration extending the CGILS cases. J. Adv.
+Mod. Earth. Sys., 5 (2), 316–337.
+Bretherton, C. S., and M. C. Wyant, 1997: Moisture transport, lower-tropospheric stability, and
+decoupling of cloud-topped boundary layers. J. Atmos. Sci., 54 (1), 148–167.
+Bretherton, C. S., and Coauthors, 1999: An intercomparison of radiatively driven entrainment and
+turbulence in a smoke cloud, as simulated by different numerical models. Quart. J. Roy. Meteor.
+Soc., 125 (554), 391–423.
+Bretherton, C. S., and Coauthors, 2004: The EPIC 2001 stratocumulus study. Bull. Amer. Meteor.
+Soc., 85 (7), 967–978.
+Bryan, G. H., and J. M. Fritsch, 2002: A benchmark simulation for moist nonhydrostatic numerical
+models. Mon. Wea. Rev., 130 (12), 2917–2928.
+Chun, J.-Y., R. Wood, P. N. Blossey, and S. J. Doherty, 2025: Impact on the stratocumulus-to-
+cumulus transition of the interaction of cloud microphysics and macrophysics with large-scale
+circulation. Atmos. Chem. Phys., 25 (10), 5251–5271.
+37
+
+Chung, D., G. Matheou, and J. Teixeira, 2012: Steady-state large-eddy simulations to study the
+stratocumulus to shallow cumulus cloud transition. Journal of the Atmospheric Sciences, 69 (11),
+3264–3276.
+Connolly, P. J., G. Vaughan, P. Cook, G. Allen, H. Coe, T. W. Choularton, C. Dearden, and
+A. Hill, 2013: Modelling the effects of gravity waves on stratocumulus clouds observed during
+VOCALS-UK. Atmos. Chem. Phys., 13 (14), 7133–7152.
+de Roode, S. R., and P. G. Duynkerke, 1997: Observed Lagrangian transition of stratocumulus into
+cumulus during ASTEX: Mean state and turbulence structure. J. Atmos. Sci., 54 (17).
+Deardorff, J., 1980: Stratocumulus-capped mixed layers derived from a three-dimensional model.
+Bound. Layer. Meteor., 18, 495–527.
+Emanuel, K. A., 1994: Atmospheric convection. Oxford university press.
+Ghate, V. P., B. A. Albrecht, and P. Kollias, 2010: Vertical velocity structure of nonprecipitating
+continental boundary layer stratocumulus clouds. Journal of Geophysical Research: Atmo-
+spheres, 115 (D13).
+Goldblatt, C., V. L. McDonald, and K. E. McCusker, 2021: Earth’s long-term climate stabilized
+by clouds. Nature. Geo., 14 (3), 143–150.
+Goren, T., J. Kazil, F. Hoffmann, T. Yamaguchi, and G. Feingold, 2019: Anthropogenic air pollution
+delays marine stratocumulus breakup to open cells. Geophys. Res. Lett., 46 (23), 14 135–14 144.
+Hussain, A. K. M. F., and W. C. Reynolds, 1970: The mechanics of an organized wave in turbulent
+shear flow. J. Fluid Mech., 41 (2), 241–258.
+Iacono, M. J., J. S. Delamere, E. J. Mlawer, M. W. Shephard, S. A. Clough, and W. D. Collins,
+2008: Radiative forcing by long-lived greenhouse gases: Calculations with the AER radiative
+transfer models. J. Geophys. Res., 113 (D13).
+Jia, M., and Coauthors, 2019: Long-lived high-frequency gravity waves in the atmospheric bound-
+ary layer: observations and simulations. Atmos. Chem. Phys., 19 (24), 15 431–15 446.
+Jiang, Q., and S. Wang, 2012: Impact of gravity waves on marine stratocumulus variability. J.
+Atmos. Sci., 69 (12), 3633 – 3651.
+38
+
+Kim, J., P. Moin, and R. Moser, 1987: Turbulence statistics in fully developed channel flow at low
+reynolds number. J. Fluid Mech., 177, 133–166.
+Kuo, H.-C., and W. H. Schubert, 1988: Stability of cloud-topped boundary layers. Quart. J. Roy.
+Meteor. Soc., 114 (482), 887–916.
+Li, X., W. Zheng, X. Yang, J. A. Zhang, W. G. Pichel, and Z. Li, 2013: Coexistence of atmospheric
+gravity waves and boundary layer rolls observed by SAR. Journal of the Atmospheric Sciences,
+70 (11), 3448–3459.
+Mechem, D. B., S. E. Yuter, and S. P. De Szoeke, 2012: Thermodynamic and aerosol controls in
+southeast Pacific stratocumulus. J. Atmos. Sci., 69 (4), 1250–1266.
+Mellado, J. P., 2017: Cloud-top entrainment in stratocumulus clouds. Ann. Rev. Fluid. Mech.,
+49 (1), 145–169.
+Pincus, R., M. B. Baker, and C. S. Bretherton, 1997: What controls stratocumulus radiative
+properties? Lagrangian observations of cloud evolution. Journal of the Atmospheric Sciences,
+54 (17), 2215–2236.
+Pope, S. B., 2000: Turbulent Flows. Cambridge University Press.
+Randall, D., J. Coakley, C. Fairall, R. Kropfli, and D. Lenschow, 1984: Outlook for research on
+subtropical marine stratiform clouds. Bull. Amer. Meteor. Soc., 65 (12), 1290–1301.
+Randall, D. A., 1980: Conditional instability of the first kind upside-down. J. Atmos. Sci., 37 (1),
+125–130.
+Schneider, T., C. Kaul, and K. Pressel, 2019: Possible climate transitions from breakup of stra-
+tocumulus decks under greenhouse warming. Nature, 12, 163–167.
+Slingo, A., 1990: Sensitivity of the Earth’s radiation budget to changes in low clouds. Nature,
+343 (6253), 49–51.
+Slingo, A., S. Nicholls, and J. Schmetz, 1982: Aircraft observations of marine stratocumulus
+during JASIN. Quart. J. Roy. Meteor. Soc., 108 (458), 833–856.
+39
+
+Smalley, K. M., M. D. Lebsock, R. Eastman, M. Smalley, and M. K. Witte, 2022: A Lagrangian
+analysis of pockets of open cells over the southeastern Pacific. Atmos. Chem. Phys., 22 (12),
+8197–8219.
+Stevens, B., G. Vali, K. Comstock, R. Wood, M. C. Van Zanten, P. H. Austin, C. S. Bretherton, and
+D. H. Lenschow, 2005a: Pockets of open cells and drizzle in marine stratocumulus. Bull. Amer.
+Meteor. Soc., 86 (1), 51–58.
+Stevens, B., and Coauthors, 2003a: Dynamics and chemistry of marine stratocumulus—DYCOMS-
+II. Bull. Amer. Meteor. Soc., 84 (5), 579–594.
+Stevens, B., and Coauthors, 2003b: On entrainment rates in nocturnal marine stratocumulus.
+Quart. J. Roy. Meteor. Soc., 129 (595), 3469–3493.
+Stevens, B., and Coauthors, 2005b: Evaluation of large-eddy simulations via observations of
+nocturnal marine stratocumulus. Mon. Wea. Rev., 133 (6), 1443 – 1462.
+Sun, J., and Coauthors, 2015: Review of wave-turbulence interactions in the stable atmospheric
+boundary layer. Rev. Geophys., 53 (3), 956–993.
+Vallis, G. K., 2017: Atmospheric and oceanic fluid dynamics. Cambridge University Press.
+Wang, H., G. Feingold, R. Wood, and J. Kazil, 2010: Modelling microphysical and meteorological
+controls on precipitation and cloud cellular structures in southeast pacific stratocumulus. Atmos.
+Chem. Phys., 10 (13), 6347–6362.
+Wood, R., 2012: Stratocumulus clouds. Mon. Wea. Rev., 140 (8), 2373–2423.
+Wood, R., C. Bretherton, D. Leon, A. Clarke, P. Zuidema, G. Allen, and H. Coe, 2011: An aircraft
+case study of the spatial transition from closed to open mesoscale cellular convection over the
+southeast pacific. Atmos. Chem. Phys., 11 (5), 2341–2370.
+Yamaguchi, T., and G. Feingold, 2013: On the size distribution of cloud holes in stratocumulus
+and their relationship to cloud-top entrainment. Geophys. Res. Lett., 40 (10), 2450–2454.
+Yamaguchi, T., G. Feingold, and J. Kazil, 2017: Stratocumulus to cumulus transition by drizzle. J.
+Adv. Mod. Earth. Sys., 9 (6), 2333–2349.
+40
+
+Yi, Y. R., and J. R. Koseff, 2022: Dynamics and energetics underlying mixing efficiency in
+homogeneous stably stratified turbulence. Phys. Rev. Fluids, 7 (8), 084 801.
+Yuter, S. E., J. D. Hader, M. A. Miller, and D. B. Mechem, 2018: Abrupt cloud clearing of marine
+stratocumulus in the subtropical southeast atlantic. Science, 361 (6403), 697–701.
+41

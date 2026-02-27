@@ -1,0 +1,14 @@
+{
+  "paper_title": "Astrophysical Tests of Dark Matter with Maunakea Spectroscopic Explorer",
+  "one_line": "The paper discusses how the Maunakea Spectroscopic Explorer (MSE) can probe the particle nature of dark matter.",
+  "problem": "Understanding the nature of dark matter and its possible non-trivial dynamics in the dark sector.",
+  "method": "Not stated",
+  "key_results": "MSE will produce critical data for determining mass functions, phase-space distributions, and internal density profiles of dark matter halos. It will search for deviations from the cold and collisionless dark matter model, improve local dark matter density estimates for direct detection experiments, and enhance J-factor estimates for indirect searches.",
+  "limitations": "Limitations are not stated clearly",
+  "missing_info": [
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 62,
+  "kid_explanation": "The paper talks about using a powerful telescope called MSE to study dark matter, which we cannot see but know it makes up most of the universe. MSE will help find out more about this mysterious substance and if it behaves differently than what scientists currently think. This information is important for understanding how galaxies form."
+}

@@ -1,0 +1,23 @@
+{
+  "rank": 2,
+  "score": 0.4433667063713074,
+  "paper_id": "2507_08674v3",
+  "title": "Granular jamming and rheology in microgravity",
+  "published": "2025-07-11T15:14:17Z",
+  "pdf_url": "https://arxiv.org/pdf/2507.08674v3",
+  "arxiv_id": "http://arxiv.org/abs/2507.08674v3",
+  "authors": [
+    "Olfa D'Angelo",
+    "Qing Yu",
+    "Thorsten Pöschel"
+  ],
+  "categories": [
+    "cond-mat.soft",
+    "physics.space-ph"
+  ],
+  "summary": "Understanding how granular materials behave in low gravity is crucial for planetary science and space exploration. It can also help us understand granular phenomena usually hidden by gravity. On Earth, gravity dominates granular behavior, but disentangling its role from intrinsic particle interactions is challenging. We present a series of compression and shear experiments conducted in microgravity using the Center of Applied Space Technology and Microgravity (ZARM) drop tower and GraviTower Bremen (GTB). Our in-house developed experimental setup enables precise measurement of packing density and in-situ shear stress via a Taylor-Couette rheometer. We find that the jamming transition occurs at lower packing density in microgravity than on Earth, confirming that gravity promotes densification. Rheological measurements further reveal that in microgravity, the lack of a secondary force field and predominance of cohesive interparticle forces increase the stress needed for granular media to flow. These findings highlight gravity's dual role in enhancing both compaction and flow, and demonstrate the need for tailored granular models, valid in low- and microgravity environments.",
+  "parsed": false,
+  "saved_dir": "",
+  "parse_error": "",
+  "preview_text": ""
+}

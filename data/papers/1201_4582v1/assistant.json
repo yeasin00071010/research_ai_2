@@ -1,0 +1,14 @@
+{
+  "paper_title": "Technical aspects in dark matter investigations",
+  "one_line": "This paper discusses key theoretical and experimental factors affecting the study of direct dark matter.",
+  "problem": "Understanding the nature of dark matter and interpreting experimental results in a model-dependent manner.",
+  "method": "Not stated",
+  "key_results": "The paper presents arguments essential for evaluating model-dependent interpretations of experimental dark matter results.",
+  "limitations": "Limitations are not stated clearly",
+  "missing_info": [
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 60,
+  "kid_explanation": "This study looks at important factors that help us understand dark matter, a type of matter we can't see but know exists because of its effects on visible matter. However, it does not provide enough details for us to fully trust or reproduce the results."
+}

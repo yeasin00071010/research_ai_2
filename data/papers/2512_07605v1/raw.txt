@@ -1,0 +1,295 @@
+Efficient Simulation of Electron-Positron Pair
+Production in Foam Targets in the low χ-Regime
+Oliver Mathiak1, Lars Reichwein2,1 and Alexander Pukhov1
+1Institut f¨ur Theoretische Physik I, Heinrich-Heine-Universit¨at D¨usseldorf, 40225
+D¨usseldorf, Germany
+2Peter Gr¨unberg Institut (PGI-6), Forschungszentrum J¨ulich, 52425 J¨ulich, Germany
+E-mail: oliver.mathiak@hhu.de
+Abstract.
+The generation of electron-positron pairs using direct laser-accelerated
+electrons and a cone-shaped reflector target for the generation of strong electromag-
+netic fields is investigated using particle-in-cell simulations. A newly implemented
+sub-sampling routine for the code vlpl is presented which allows for a better de-
+scription of quantum electrodynamical processes which would otherwise come at a
+high computational cost.
+1
+Introduction
+With the advent of petawatt-class laser systems, such as ELI [1], XCELS [2] and SEL/SULF
+[3], probing new frontiers of ultra-high-energy laser-plasma interactions has come into reach.
+With such intensities, it is possible to approach the critical Sauter-Schwinger field Ecr = mc3/eℏ
+corresponding to an intensity ∼1023 W/cm2. In these regimes, strong field quantum electri-
+cal (SF-QED) effects not only become relevant, but might even dominate the dynamics of the
+system. Thus, classical descriptions of the interaction of particles with the fields are no longer
+sufficient, but a quantum-mechanical description is necessary. Such SF-QED effects are com-
+monly taken into account in particle-in-cell (PIC) codes by means of a semi-classical Monte
+Carlo scheme [4].
+As of now, various schemes for generating abundant electron-positron pairs have been pro-
+posed. Filipovic et al. proposed a setup in which two counter-propagating laser pulses irradiate
+a solid target at grazing incidence to extract a large number of electrons which can produce a
+QED cascade when colliding with the counter-propagating laser [5]. Samsonov et al. studied
+the generation of strong fields via the Inverse Faraday Effect when a circularly polarized laser
+pulses irradiates a solid cone target [6]. The mechanism was shown to generate a long-lasting
+electron-positron plasma.
+In this proceeding, we investigate the generation of electron-positron pairs using DLA in foam
+targets using PIC simulations. The driving laser pulse propagates through a foam, accelerating
+abundant electrons via DLA (cf. Fig. 1). Subsequently, the laser reaches a solid, cone-shaped
+arXiv:2512.07605v1  [physics.plasm-ph]  8 Dec 2025
+
+target which reflects the pulse. The electrons produce high-energy photons via non-linear inverse
+Compton scattering which can decay into electron-positron pairs in the non-linear Breit-Wheeler
+process. In the following section, we describe the SF-QED relevant in our parameter regime and
+discuss their numerical implementation in section 2. In particular, we present a subsampling
+algorithm that avoids the high computational cost of generating a high number of photons that
+do not subsequently decay into electron-positron pairs (and therefore would be considered not
+of interest). A comparison of subsampled and non-subsampled PIC simulation results for our
+proposed target geometry is presented in section 3.
+Figure 1: Depiction of the setup in PIC simulations. (a) The laser (red/blue) propagates through
+the homogenized foam (grey), accelerating electrons via DLA. (b) The laser pulse is reflected
+at the cone target (black) and high-energy photons (green) are produced.
+(c) The photons
+subsequently decay into electron-positron pairs (orange).
+2
+SF-QED Effects and Sub-Sampling Routine
+In the following, we first describe the SF-QED effects relevant to our parameter regime. Subse-
+quently, we detail the implementation of the sub-sampling routine in the particle-in-cell (PIC)
+code vlpl [7].
+2.1
+Strong-Field Quantum Electrodynamics
+The SF-QED effects arising at high intensities are the emission of a high-energy photon by an
+energetic lepton and the subsequent decay of such a photon into an electron-positron pair. The
+strength of QED processes is determined by the dimensionless quantum non-linearity parameter
+χ =
+eℏ
+m3ec4
+q
+(Fµνpν)2 =
+γ
+Ecr
+q
+(E + v × B)2 −(E · v/c)2 ,
+(1)
+where e is the electron charge, ℏthe reduced Planck constant, me the electron rest mass and
+c the speed of light.
+Further, let F µν be the electromagnetic field tensor, pν the particle’s
+four-momentum and γ the corresponding Lorentz factor.
+In the locally constant crossed field (LCFA) approximation, where we assume the fields to
+be orthogonal E ⊥B and locally constant in time B(t) = Bt over some time δt, the effects can
+be approximated as a single-particle interaction with the background field. The rate of photon
+
+emission via non-linear inverse Compton scattering can thus be written as [8]
+dWγ
+dχγ
+= 2
+3
+α2
+τe
+G(χ, χγ)
+χγ
+(2)
+with the fine structure constant α = e2/4πϵ0ℏc and the time associated with the classical electron
+radius τe = re/c, with re = e2/4πϵ0mec2 ≈2.82 fm. Here, χ and χγ are the quantum nonlin-
+earity parameters of the emitting lepton and the photon, respectively. The so-called quantum
+emissivity (or “Gaunt factor”) is defined as
+G(χ, χγ) =
+√
+3
+2π
+χγ
+χ
+Z ∞
+ν
+K5/3(y) dy + 2
+3χγνK2/3(ν)
+
+(3)
+with ν = 2χγ/[3χ(χ −χγ)] and Kν being the modified Bessel function of the second kind. This
+can be approximated as [9]
+Wγ =
+5
+2
+√
+3
+αχγ
+reγ
+1
+q
+1 + χ2/3
+γ
+∝χ1/3
+γ
+.
+(4)
+A high-energy photon can interact with multiple background photons to decay into an electron-
+positron pair. The corresponding rate is given by [8]
+dWPP
+dε±
+= αm2
+ec4
+√
+3πℏεγ
+"Z ∞
+ξ
+K1/3(y) dy + ε2
++ + ε2
+−
+ε+ε−
+K2/3(ν)
+#
+,
+(5)
+where εγ is the energy of the initial hard photon and ε± is the energy of the created positron
+and electron respectively, with ε+ + ε−= εγ. Similarly, one can find an approximation of the
+total pair creation rate [9],
+WPP ≈αm2
+e/ω
+(
+0.23χγ exp(−8/3χγ)
+χγ ≪1
+0.38χ2/3
+γ
+χγ ≫1 .
+(6)
+Evidently, the pair production rate is exponentially suppressed for χ ≪1. This is typically
+implemented in a classical PIC scheme as a quasi-classical Monte Carlo routine of a single-
+particle process. The rate (5) is used as a transition probability between two states in a single
+simulation time step as P = Rdt.
+2.2
+Sub-Sampling Routine for QED Processes
+From (6) it is evident that for small χ ≪1 the pair creation rate is much more strongly suppressed
+than the photon emission rate. In practice, that means that a lot more photons get created
+than pairs.
+Because the photons barely interact with the background plasma, their overall
+behaviour is largely uninteresting for PIC simulations, but still increases the computational
+cost. Therefore, we have implemented a subsampling routine which improves the computational
+efficiency considerably by decoupling the granularity of the photon and lepton macroparticles.
+The scheme is depicted in Fig. 2.
+Because a macroparticle generally represents many physical particles, it is possible to split
+a macroparticle into an arbitrary number of sub-particles. Each of these sub-particles may be
+simulated individually with regard to the SF-QED effects, without loss of physicality. Within
+a timestep, we can split a macroparticle into N sub-particles, do the random sample for each
+sub-particle individually and sum up the resulting photons and leptons. This leaves us with
+
+Figure 2: Schematics for the implementation of a process P (a) without sub-sampling and with
+sub-sampling (b).
+two macro-particles, each with a lower weight (i.e. number of represented physical particles)
+than the initial macroparticle, improving the resolution of the Breit-Wheeler process. Because
+the energy and fields within particles of the same macroparticles are identical, the transition
+probability is identical as well.
+This makes the subsampling in practice a number of i.i.d.
+Bernoulli experiments, which are collectively described by a binomial distribution. Accordingly,
+we can simplify the subsampling calculation as a single random sample of a binomial distribution.
+In fact, for N →∞this converges to the expectation value P. However, if one were to forgo
+the sampling step altogether and use the expectation value, this would produce a prohibitively
+large number of macroparticles with little weight, as each macroparticle would produce a new
+macroparticle in each timestep. Instead, a weight threshold would be necessary under which all
+resulting macroparticles are neglected. This, however, would distort the statistics of the process.
+In the case of finite subparticles, this threshold is satisfied naturally. The implementation of the
+subsampling algorithm in terms of pseudocode is shown in Alg. 1.
+Algorithm 1 Sub-sampling algorithm in the case of Breit-Wheeler pair production.
+Require: N, w, χ, εγ
+▷Split macroparticle into N sub-particles of weight w
+P = GetRate(χ, εγ)∆t
+if N > 1 then
+k ∈B(N, P)
+▷Sample from a binomial distribution
+if k = 0 then
+return
+end if
+ratio = k/N
+p, e = CreatePair()
+p.w, e.w = ratio × w
+w = (1 −ratio) × w
+else
+do normal Breit-Wheeler
+end if
+
+3
+Simulation results
+We conduct 2D and 3D PIC simulations using the code vlpl [7, 10] with the newly implemented
+subsampling routine. The considered setup is the following: a pre-ionized near-critical plasma
+is placed in front of a solid reflector target with a cone-shaped cavity. We irradiate the plasma
+with a strong 1.5kJ laser pulse of length 150 fs, spot size 2.5 µm and wavelength λL = 800 nm,
+corresponding to a normalised laser vector potential a0 ∼194. The laser pulse both accelerates
+electrons in the plasma and reflects off the target. It acts as both the acceleration mechanism to
+produce high-energy electrons and as the strong background field after reflection, which enables
+the SF-QED effects: electrons are accelerated to multiple GeV via direct laser acceleration
+(DLA) and interact with the reflected laser pulse to generate high-energy photons that quickly
+decay into electron-positron pairs. The scheme is depicted in Fig. 1.
+We consider a foam plasma of length L = 400 µm with a Gaussian channel to guide the laser
+pulse along the optical axis, retaining its shape and enabling higher field amplification in the
+cone target. The inner density is n0 = 0.3nc and outer density n1 = 1nc and width σ = 8µm.
+The simulation domain has a size of 240λL ×70λL, with grid resolution hx = 0.1λL, hy = 0.15λL.
+We simulate 4 macroparticles per cell, such that each macroparticle represents w ∼2 × 106
+physical particles. Within our subsampling scheme, we set a minimum weight of wmin = 250,
+resulting in a split of N ∼8000. We find that a setup optimized with respect to parameters
+like channel density and cone angle produces approx. 1011 electron-positron pairs using a 1.5
+kJ laser pulse. A more extensive discussion of the physical results can be found in our separate
+work [11]. The resulting positron energy spectrum is shown in Fig. 3. The subsampling scheme
+clearly improves the statistics while retaining the overall positron numbers and energy. With
+our subsampling routine we were able to improve the resolution of the energy spectrum from
+∼1500 macroparticles without subsampling to ∼106 with subsampling.
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+e + [GeV]
+0
+1
+2
+3
+4
+dN/d  [GeV
+1]
+1e10
+w/o subsampling
+w subsampling
+Figure 3: Energy spectrum of the produced Breit-Wheeler pairs with and without subsampling.
+4
+Conclusions
+In this proceeding, we have studied the effects of strong-field quantum electrodynamics in laser-
+plasma interactions. We studied the generation of electron-positron pairs in a single-laser setup,
+using particle-in-cell simulations. Our simple subsampling scheme is shown to vastly improve
+the resolution of the resulting spectrum while retaining physicality, at a very low computational
+cost.
+
+Acknowledgments
+The authors would like to thank Ke Jiang (SZTU) for fruitful discussions.
+This work has
+been supported by the Deutsche Forschungsgemeinschaft and by BMBF (Project 05P24PF1).
+The authors gratefully acknowledge the Gauss Centre for Supercomputing e.V. [12] for funding
+this project (lpqed) by providing computing time through the John von Neumann Institute
+for Computing (NIC) on the GCS Supercomputer JUWELS at J¨ulich Supercomputing Centre
+(JSC).
+References
+[1] G. Mourou and T. Tajima, “The extreme light infrastructure: Optics’ next horizon,” Opt.
+Photon. News, vol. 22, pp. 47–51, Jul 2011.
+[2] E. Khazanov, A. Shaykin, I. Kostyukov, V. Ginzburg, I. Mukhin, I. Yakovlev, A. Soloviev,
+I. Kuznetsov, S. Mironov, A. Korzhimanov, and et al., “eXawatt center for extreme light
+studies,” High Power Laser Science and Engineering, vol. 11, p. e78, 2023.
+[3] X. Liang, Y. Leng, R. Li, and Z. Xu, “Recent progress on the shanghai superintense ul-
+trafast laser facility (SULF) at SIOM,” in OSA High-brightness Sources and Light-driven
+Interactions Congress 2020 (EUVXRAY, HILAS, MICS), p. HTh2B.2, Optica Publishing
+Group, 2020.
+[4] N. V. Elkina, A. M. Fedotov, I. Y. Kostyukov, M. V. Legkov, N. B. Narozhny, E. N. Nerush,
+and H. Ruhl, “QED cascades induced by circularly polarized laser fields,” Phys. Rev. ST
+Accel. Beams, vol. 14, p. 054401, May 2011.
+[5] M. Filipovic and A. Pukhov, “QED effects at grazing incidence on solid-state targets,” The
+European Physical Journal D, vol. 76, Oct 2022.
+[6] A. Samsonov and A. Pukhov, “Production and magnetic self-confinement of e-e+ plasma
+by an extremely intense laser pulse incident on a structured solid target,” Matter and
+Radiation at Extremes, vol. 10, p. 057202, 08 2025.
+[7] A. Pukhov, “Three-dimensional electromagnetic relativistic particle-in-cell code VLPL (vir-
+tual laser plasma lab),” Journal of Plasma Physics, vol. 61, no. 3, p. 425–433, 1999.
+[8] V. I. Ritus, “Quantum effects of the interaction of elementary particles with an intense
+electromagnetic field,” J Russ Laser Res, vol. 6, no. 5, pp. 497–617, 1985.
+[9] K. Yokoya and P. Chen, “Beam-beam phenomena in linear colliders,” in Frontiers of Particle
+Beams: Intensity Limitations (M. Dienes, M. Month, and S. Turner, eds.), (Berlin, Heidel-
+berg), pp. 415–445, Springer Berlin Heidelberg, 1992.
+[10] A. Pukhov, “Particle-in-cell codes for plasma-based particle acceleration,” CERN Yellow
+Reports, pp. Vol 1 (2016): Proceedings of the 2014 CAS–CERN Accelerator School: Plasma
+Wake Acceleration, 2016.
+[11] O. Mathiak, L. Reichwein, and A. Pukhov, “Electron-positron pair generation using a single
+kj-class laser pulse in a foam-reflector setup,” 2025.
+[12] “Gauss Centre for Supercomputing.” https://www.gauss-centre.eu.

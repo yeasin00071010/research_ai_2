@@ -1,0 +1,16 @@
+{
+  "paper_title": "Direction for the Future - Successive Acceleration of Positive and Negative Ions Applied to Space Propulsion",
+  "one_line": "A new ion-ion thruster concept is proposed that aims to accelerate both positive and negative ions, eliminating the need for a neutralization system.",
+  "problem": "The paper addresses the drawbacks of existing electrical space thrusters, such as stability, lifetime, weight, and power consumption due to the need for an additional neutralization system.",
+  "method": "Not stated",
+  "key_results": "The PEGASES ion–ion thruster concept is introduced as a potential solution to reduce the drawbacks of existing electrical space thrusters.",
+  "limitations": "Limitations are not stated clearly",
+  "missing_info": [
+    "Uncertainty or statistical evidence is missing",
+    "Limitations are not stated clearly",
+    "Code or reproducibility details are missing"
+  ],
+  "reliability_score": 52,
+  "kid_explanation": "The new thruster concept could make space travel cheaper and longer. It works by using both positive and negative ions to create thrust, so no extra neutralization is needed. However, we don't know how well this idea works or if it has been tested yet.",
+  "status": "llm"
+}

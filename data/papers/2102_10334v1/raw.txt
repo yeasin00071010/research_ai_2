@@ -1,0 +1,978 @@
+1
+Incident-angle dependence of deformation characteristics of 
+aluminum surface under low-energy xenon-ion impact 
+Cheng Zhang,a,1, Jiang Zhou a, Weihua Xie a, Jiacong Yin a, Hongjiao Zhao b 
+a Institute of Telecommunication and Navigation Satellites, CAST, Beijing, 100094, China 
+bSchool of Aerospace Engineering, Key Laboratory for Thermal Science and Power 
+Engineering of Ministry of Education, Tsinghua University, Beijing 100084, China 
+ 
+Abstract 
+Ion thruster is a revolution technology with potential applications in space mission but the 
+thruster’s operation lifetime is limited by the sputtering from thruster components. In this 
+work, molecular dynamic simulations are performed to explore the dependence of 
+deformation characteristics of an aluminum surface on incident angle and kinetic energy 
+under low-energy xenon-ion impact. The fraction of non-12-coordinated atoms is used to 
+quantitatively characterize the microstructural evolution and defect density levels. It is found 
+that defect density level has a linear relation with incident energy, and there exists a critical 
+incident angle around 20, at which the aluminum surface has the maximum defect density 
+level. In addition, a collision model is developed to theoretically reveal the physical 
+mechanisms behind the dependence. Our findings may helpful in developing long endurance 
+electric propulsion devices for practical applications. 
+Keywords: electric propulsion; ion thruster; molecular dynamics; atomistic simulation; 
+xenon-ion 
+ 
+ 
+1 Author to whom correspondence should be addressed. Electronic mail: zhangcheng4@126.com 
+
+ 
+2
+1. Introduction 
+Electric propulsion, a key and revolutionary technology for the new generations of 
+satellites, has attracted considerable attention in recent years due to its outstanding advantages 
+such as superior fuel efficiency, unprecedented specific impulse, high thrust precision, low 
+costs, and long endurance [1–4]. These properties make it promising technology for potential 
+applications in a broad range of fields such as orbit correction and deep space exploration 
+[5,6]. 
+ To generate thrust, electric propulsion electrostatically accelerate xenon ions through 
+molybdenum grids, which becomes a common form of spacecraft propulsion. However, when 
+the ions fly outside the thruster, some collisions may happen with the screens because not all 
+ions move out the thruster cleanly [7]. Due to the kinetic energy of energetic ions, these 
+collisions will induce sputtering and further erosion. Then damage caused by impacts to the 
+solid surfaces of thruster may results in the formation of defects such as nanovoid, adatoms 
+and so on, which limits the thruster’s operation lifetime [8,9]. 
+A variety of theoretical methods such as empirical model [10,11] and analytical method 
+[12,13] have been developed toward exploring the sputtering. However, these models require 
+parameters from experiments and are unable to provide satisfactory description for 
+low-energy ions [7,14]. Molecular dynamics (MD) simulations can be a powerful tool to 
+explore electric propulsion with better accuracy for low-energy ion-crystal interactions. For 
+instance, Elliott et al. [7] measured sputter yields of twelve different elemental targets under 
+xenon-ion bombardment at normal incidence angles by performing atomistic simulations. 
+Their results have shown the details of the low-energy sputter yield as a function of ion 
+incidence angle, the kinetic energy distributions and probability density functions for the 
+
+ 
+3
+trajectories of sputtered atoms. Zhou et al. [8] utilized atomistic simulations to study the 
+low-energy (50-300 eV) normal incident xenon-ion sputtering on low index nickel surfaces. 
+Their results indicate the existence of a sputtering threshold ion energy of ~25 eV, below 
+which no sputtering occurs. Gen et al. [14] investigated the ion-wall reflection characteristics 
+by combining MD simulations and a practical model, and found that the surface roughness 
+effects should not be ignored in the extended Cercignani-Lampis-Lord model. Henriksson et 
+al. [15] performed sputtering simulations to demonstrate the size distribution and temperature 
+of clusters produced by 15 keV xenon-ion impacts on silver and 20 keV xenon-ion impacts on 
+gold. 
+Previous research on interaction between energetic particles and solid surfaces mainly 
+focus on sputter yields. To date, the deformation and damage characteristics of surface 
+induced by low-energy ion-crystal interactions is still open to further investigations. In the 
+present work, a MD approach is used to investigate the detailed deformation behavior of an 
+aluminum surface under the bombardment of xenon ion (Xe). The incident angle and kinetic 
+energy of Xe are considered to characterize the deformation. Moreover, insights from these 
+simulations are used to develop an analytical theory to reveal the underlying physical 
+mechanisms behind incident-angle and kinetic-energy dependence. 
+ 
+2. Methods 
+Our simulation method is illustrated in Fig. 1. A xenon ion is placed above an aluminum 
+substrate, which has a structure of face-centered cubic (FCC) single crystal with a lattice 
+constant of 4.05 Å and a size of 20×20×10 crystal cells. The Cartesian x-, y-, and z-axes are 
+taken along the [100], [010], and [001] crystallographic directions, respectively. Periodic 
+
+ 
+4
+boundary conditions are imposed in x- and y-axis directions, and free boundary conditions are 
+applied to the boundaries of z-axis. Aluminum atoms in the bottom two crystal cells height of 
+substrate are fixed. The initial distance between the xenon ion and the center of the substrate 
+surface is five crystal lattices. 
+Before impact, the system is allowed to relaxed to reach its minimum energy state by 
+using conjugate gradient method. Then a Nose-Hoover thermostat is employed to thermally 
+equilibrate the system for 2 ps. In order to avoid noise from thermal effects, simulations are 
+run at temperature of 1 K. After relaxation, impact is applied by emitting Xe to the center of 
+the aluminum substrate surface with a kinetic energy Ek at a chosen incident angle θ. To 
+investigate the dependence of deformation behaviors of the aluminum substrate on kinetic 
+energy and incident angle, the initial kinetic energy of Xe ranges from 10 eV to 100 eV and 
+the incident angle changes from 0 to 90. During simulations, the common neighbor 
+analysis (CNA) [16] is adopted to identify atoms in particular environment such as FCC, 
+hexagonal 
+close-packed 
+(HCP), 
+body-centered 
+cubic 
+(BCC), 
+icosahedral 
+and 
+non-12-coordinated environment in the aluminum substrate. 
+We perform MD simulations using LAMMPS package [17]. The embedded-atoms method 
+(EAM) potential developed by Zhou et al. [18] is applied to describe the interaction between 
+Al atoms. In the EAM model, the total energy EEAM is given by the following equation 
+( )
+(
+)
+EAM
+1
+2
+ij
+ij
+i
+i
+j i
+i
+E
+r
+F
+
+
+
+=
++
+
+
+, 
+(1) 
+where rij is the distance between atoms i and j, 
+ij
+ is the pair energy, and Fi is the embedding 
+energy associated with embedding an atom i into a local site with an electron density 
+i. 
+This potential is well fitted to basic material properties such as lattice constants, elastic 
+constants, bulk moduli, sublimation energies and vacancy formation energies [19]. 
+
+ 
+5
+Ziegler-Biersack-Littmark (ZBL) universal potentials are used for the Xe–Al interactions. 
+In the ZBL model, the potential energy between atoms i and j at a distance rij can be expressed 
+as 
+(
+)
+( )
+( )
+2
+0
+ZBL
+ZBL
+0.23
+0.23
+4
+ZBL
+1
+1
+4π
+0.4685
+i
+i
+j
+ij
+ij
+ij
+ij
+i
+j
+B x
+i
+i
+Z Z e
+E
+r
+a
+S r
+r
+a
+Z
+Z
+x
+Ae
+
+
+−
+=
+=
++
+=
++
+= 
+0ò
+, 
+(2) 
+where ϵ0 is the electrical permittivity of vacuum, e0 is the electron charge, Zi and Zj are the 
+nuclear charges of the two atoms, a is the screening length, and ϕZBL is the screening function 
+with coefficients A=[0.18175, 0.50986, 0.28022, 0.02817], B=[3.19980, −0.94229, −0.40290, 
+−0.20162]. S(rij) is an additional switching function which ramps the potential and force 
+smoothly to zero between the inner and outer cutoff distances. 
+( )
+(
+)
+(
+)
+2
+3
+4
+1
+1
+1
+2
+1
+0,
+,
+3
+4
+,
+a
+b
+c
+r
+r
+S
+S
+S r
+r
+r
+r
+r
+r
+r
+r
+S
+r
+r
+
+
+
+=
+−
++
+−
+
+
+
+
+
+
+, 
+(3) 
+where 
+( ) (
+)
+( )
+(
+)
+( ) (
+)
+( )
+(
+)
+( ) (
+)
+( )
+(
+)
+( )
+2
+2
+2
+1
+2
+2
+1
+3
+2
+2
+1
+2
+2
+1
+2
+2
+2
+1
+2
+2
+1
+2
+3 '
+''
+2 '
+''
+'
+/ 2
+''
+/12
+a
+b
+c
+S
+E r
+r
+r E
+r
+r
+r
+S
+E r
+r
+r E
+r
+r
+r
+S
+E r
+r
+r E r
+r
+r
+E
+r
+= −
++
+−
+−
+
+
+
+
+=
++
+−
+−
+
+
+
+
+= −
++
+−
+−
+−
+, 
+(4) 
+r1 and r2 are the inner cutoff and outer cutoff distance, respectively. The boundary conditions 
+applied to the smoothing function are as follows: 
+1
+1
+'( )
+''( )
+0
+S r
+S
+r
+=
+=
+, 
+2
+2
+( )
+( )
+S r
+E r
+= −
+, 
+2
+2
+'( )
+'( )
+S r
+E r
+= −
+ and 
+2
+2
+''( )
+''( )
+S
+r
+E r
+= −
+, where E(r) is the first term of the EZBL. Single and 
+double primes denote first and second derivatives with respect to r, respectively. The 
+
+ 
+6
+coefficients Sa, Sb, and Sc are computed to perform the shifting and smoothing. The inner 
+cutoff was set at 3 Å, and the outer cutoff was set at 4 Å. 
+ 
+3. Results and Discussion 
+3.1 Deformation behaviors and physical mechanisms 
+To investigate whether the deformation features of aluminum substrate depends on the 
+incident angle, we first study two cases with the same kinetic energy of 80 eV but different 
+incident angles, narrow-angle 10° and wide-angle 70°. Figures 2 and 3 capture sequences of 
+snapshots of the microstructural evolution of these two cases. Side elevations from x- and 
+y-axis are illustrated in the first and second rows in each figure, respectively. For a clearer 
+recognizing, perfect FCC atoms are not shown for viewing. It is observed that during impact 
+there are only non-12-coordinated atoms, and no HCP, BCC or icosahedral atoms appear. The 
+non-12-coordinated atoms usually appear in the free surface region or in the dislocation core 
+[20]. As a result, the microstructural evolution and defect density levels can be quantitatively 
+characterized by the fraction of new non-12-coordinated atoms inside the aluminum substrate 
+(FNA), which is defined as 
+n
+s
+a
+(
+) /
+N
+N
+N
+=
+−
+, where Nn is the number of 
+non-12-coordinated atoms, Ns is the number of atoms on the surface, and Na is the total 
+number of atoms in the substrate. The variations of FNA  with time for cases with different 
+incident angles are displayed in Fig. 4. For each case, FNA starts to increase from zero as Xe 
+reaches the substrate surface, which moment is defined as the beginning of the curve (time 
+zero).  
+A typical FNA-time curve for the case with a narrow incident angle 10° is shown as the 
+black line in Fig.4, which can be characterized by the following three regimes of distinct 
+
+ 
+7
+deformation behaviors. In the first regime (A1C1), the FNA  increases with time until the 
+maximum FNA 
+=3.96%
+m
+
+ at Point C1 is reached. As the time further increases, the 
+FNA-time curve enters the second regime (C1E1), which exhibits a negative slope. In the third 
+regime (E1F1), in which the time exceeds t=0.78 ps in the simulation, the FNA  remains 
+nearly the same. 
+Figure 2 presents a sequence of snapshots to display the microstructural evolution during 
+deformation. When Xe reaches the surface of aluminum substrate, new non-12-coordinated 
+atoms initially nucleate from surface (Fig. 2a). As the kinetic energy of Xe transferers to the 
+substrate, the number of non-12-coordinated atoms pronounced increase (Fig. 2b) to the 
+maximum FNA (Fig. 2c). It is noted that in Fig.2c, the length, width and depth of the region 
+of non-12-coordinated atoms in x-, y- and z-axis are 34.5 Å, 36.6 Å and 30.6 Å, respectively. 
+Beyond the peak value, FNA decreases as the time is further increased. As the velocity of Xe 
+changes from downward to upward, some non-12-coordinated atoms transform back to FCC 
+atoms (Fig. 2d) because the rapid release of stress caused by impact, resulting in the deceasing 
+of FNA in curve (Point D1). After the time exceeds a critical value of t=0.78 ps (Point E1), no 
+evident change is observed in the FNA (Fig. 2e), indicating that the distance between reflected 
+Xe and the surface is so far away. 
+Compared to case with narrow incident angle, the bombardment in a wide incident angle 
+shows less influence on the substrate. Considering the case with the kinetic energy of 80 eV 
+and incident angle of 70°, the microstructural evolution during impact is illustrated in Figs. 
+3a-f, and the FNA  as a function of time is plotted as the pink curve in Fig. 4. It appears 
+that the FNA-time curve and the microstructural evolution are similar to the case with 
+incident angle of 10°. However, the maximum value of FNA is 
+=1.04%
+m
+
+ (Point C2), which 
+
+ 
+8
+is 73.4% less than that of narrow-angle 10° case. The size of non-12-coordinated atoms region 
+in three dimensions at Point C2 are 12.4 Å, 22.7 Å and 16.3 Å, only 35.9%, 62.0% and 53.3% 
+of the narrow-angle 10° case, respectively. 
+3.2 Incident-angle and kinetic energy dependence 
+To discuss the influence of incident angle θ and kinetic energy Ek of Xe to the substrate, 
+the maximum FNA 
+m
+ for each case with various θ and Ek are calculated. Figure 5a shows 
+m
+ as a function of incident angle of cases with kinetic energy of Ek= 80 eV, 50 eV and 20 
+eV. Taking the case with Ek= 80 eV as the example, it is seen that as the incident angle rotates 
+from the direction perpendicular to substrate ( =0
+
+) to the direction parallel to substrate 
+( =90
+
+), the maximum FNA 
+m
+ oscillatingly increases to 4.25% at an incident angle of 
+20, then it continuously decreases to 0.19% at the incident angle of 80. The aluminum 
+substrate has the largest ratio 
+4.25%
+m
+=
+ at 
+=20
+
+, indicating that aluminum substrate 
+suffers largest deformation induced from the impact at this incident angle. 
+Figure 5b illustrates the relationship between the maximum FNA 
+m
+ and kinetic energy 
+Ek for cases with three different incident angles. It is demonstrated that 
+m
+ and Ek obey 
+approximately linear relation. By linearly fitting the 
+m
+~Ek curves, the coefficients for cases 
+with incident angle θ=0, 40 and 70 are 4.05, 3.57 and 1.43 eV-1/104, respectively. The 
+difference of coefficients between cases with θ= 40 and 70 is 4.46 times larger than that 
+between cases with θ=0 and 40, means the deformation of substrate induced by impact is 
+more sensitive to kinetic energy at the narrower incident angles. 
+Figure 6 shows the distribution of the maximum FNA 
+m
+ for each case with various 
+incident angles θ and kinetic energies Ek. It is observed that these cases can be divided into 
+three groups according to 
+m
+. In Group I, 
+m
+ is less than 1.0% and the impact has slight 
+
+ 
+9
+influence to the substrate. In this Group, the incident angle is larger than 70 or the incident 
+energy is less than 10 eV. In Group II, 
+m
+ is between 1.0% and 4.0%. Cases in Group III 
+have large 
+m
+ which is more than 4.0%. Interestingly, the maximum 
+m
+ is located at the 
+zone 
+(
+)
+k
+90,100
+E 
+ eV and 
+(
+)
+15 ,30
+
+
+, at which the aluminum surface has the 
+maximum defect density level, as indicated by the black dash box. 
+3.3 Modeling the ion impact on surface 
+In order to explain the dependence of maximum FNA 
+m
+ on the incident angle θ and 
+kinetic energy Ek, a theoretical model is proposed. As depicted in Fig. 7, Xe is considered as a 
+non-deformable rigid particle, which strikes the substrate with a velocity v at an incident angle 
+θ. After reflection, the velocity becomes v’ at an angle β. Collision process can be described 
+by impulse equations as follow 
+( )
+( )
+0
+0
+sin
+'sin
+cos
+'cos
+t
+f
+t
+N
+mv
+F
+t dt
+mv
+mv
+F
+t dt
+mv
+
+
+
+
+
+−
+=
+
+−
+= −
+
+
+
+, 
+(5) 
+where Ff(t) and Fn(t) are the forces between particle and substrate in tangent and normal 
+directions, respectively. For the sake of simplicity, we use 
+( )
+0
+t
+n
+N
+I
+F
+t dt
+= 
+ to represent the 
+impulse in the normal direction and assume Ff(t)=μFn(t) during impact, where μ is the friction 
+coefficient. Before and after the collision, the difference of kinetic energy can be expressed as, 
+(
+)
+2
+2
+1
+sin
+cos
+2
+n
+n
+E
+v
+I
+I
+m
+
+
+
+
+
++
+=
++
+−
+. 
+(6) 
+To measure of how much kinetic energy remains after the collision of two bodies, previous 
+collision models usually use the coefficient of restitution e [21–23], which is defined as the 
+ratio of the velocity components along the normal plane of contact after and before the 
+collision. Here, the coefficient of restitution is 
+'cos
+cos
+v
+e
+v
+
+
+=
+, so the impulse in the normal 
+
+ 
+10 
+direction can be expressed as 
+(
+)
+1+
+cos
+nI
+e mv
+
+=
+. 
+(7) 
+Using the Eq. (7), E can be written as 
+(
+)(
+)
+(
+) (
+)
+2
+2
+2
+2 1+
+sin
+cos
+cos
+1+
+1
+cos
+k
+E
+e
+e
+E
+
+
+
+
+
+
+
+
+
+=
++
+−
++
+
+
+. 
+(8) 
+During impact, the kinetic energy of particle is transformed to the deformation energy of 
+substrate, leading to the appearance of non-12-coordinated atoms. A larger kinetic energy 
+difference E indicates a more maximum FNA 
+m
+. According to Eq. (8), E has a linear 
+relation with incident energy 
+k
+E . Thus, the maximum FNA 
+m
+ shows a linear relation with 
+incident energy 
+k
+E , agrees with the observation in Fig. 5b. To get the dependence of E on 
+incident angle, the solutions for 
+/
+=0
+E
+
+
+
+
+ is derived 
+(
+)(
+)
+c
+2
+tan2
+1
+1
+1
+/ 2
+e
+
+
+
+=
+−
++
++
+. 
+(9) 
+When the incident angle θ is less than the critical incident angle θc, the energy E increases 
+as the incident angle θ increases. After the incident angle exceeds θc, the monotonicity of E 
+inverses. According to Eq.(9), the critical incident angle θc is determined by two parameters, 
+i.e., the friction coefficient μ and the restitution coefficient e. As can be seen from Fig. 7, 
+varying the friction coefficient μ and the restitution coefficient e only changes the value of 
+critical incident angle θc, but does not alter the shape of 
+/
+k
+E
+E
+
+ curves, which has a fairly 
+good agreement with the tendency in Fig. 5a. It is should be noted that in order to deduce the 
+damage caused by impacts to the solid surfaces, one can choose the surface a material which 
+has appropriate friction coefficient and restitution coefficient. 
+ 
+4. Conclusions 
+
+ 
+11 
+In summary, we have used MD simulations and erosion model analysis to investigate the 
+deformation behaviors and underlying physical mechanisms of an aluminum surface under Xe 
+impact with various incident angles and kinetic energies. The microstructural evolution and 
+defect density levels are quantitatively characterized by the fraction of non-12-coordinated 
+atoms inside the aluminum substrate. It is found that the defect density level obeys an 
+approximate linear relation with respect to kinetic energy. The results also indicate that as the 
+incident angle rotates from the direction perpendicular to substrate to the direction parallel to 
+substrate, the defect density levels oscillatingly increases to the peak at a critical incident 
+angle of 20, then they continuously decrease. It is expected that the research could promote 
+applications of ion thruster in engineering. 
+ 
+ 
+ 
+
+ 
+12 
+References 
+[1] I. Levchenko, S. Xu, G. Teel, D. Mariotti, M.L.R. Walker, M. Keidar, Recent progress 
+and perspectives of space electric propulsion systems based on smart nanomaterials, Nat. 
+Commun. 9 (2018) 1–19, https://doi.org/10.1038/s41467-017-02269-7. 
+[2] G.C. Potrivitu, Y. Sun, M.W.A. bin Rohaizat, O. Cherkun, L. Xu, S. Huang, S. Xu, A 
+review of low-power electric propulsion research at the space propulsion centre 
+Singapore, Aerospace 7 (2020) 67, https://doi.org/10.3390/AEROSPACE7060067. 
+[3] M.J. Duffy, S. Wakayama, R. Hupp, R. Lacy, M. Stauffer, A study in reducing the cost of 
+vertical flight with electric propulsion, 17th AIAA Aviat. Technol. Integr. Oper. Conf. 
+2017. (2017) 1–24, https://doi.org/10.2514/6.2017-3442. 
+[4] F.D. Kanellos, A. Anvari-Moghaddam, J.M. Guerrero, A cost-effective and 
+emission-aware power management system for ships with integrated full electric 
+propulsion, 
+Electr. 
+Power 
+Syst. 
+Res. 
+150 
+(2017) 
+63–75, 
+https://doi.org/10.1016/j.epsr.2017.05.003. 
+[5] K. Polzin, A. Martin, J. Little, C. Promislow, B. Jorns, J. Woods, State-of-the-art and 
+advancement paths for inductive pulsed plasma thrusters, Aerospace 7 (2020) 105, 
+https://doi.org/10.3390/AEROSPACE7080105. 
+[6] D. Lev, R.M. Myers, K.M. Lemmer, J. Kolbeck, H. Koizumi, K. Polzin, The 
+technological and commercial expansion of electric propulsion, Acta Astronaut. 159 
+(2019) 213–227, https://doi.org/10.1016/j.actaastro.2019.03.058. 
+[7] E.S. Wise, M.S. Liu, T. Miller, Sputtering of cubic metal crystals by low-energy 
+xenon-ions, 
+Comput. 
+Mater. 
+Sci. 
+107 
+(2015) 
+102–109, 
+https://doi.org/10.1016/j.commatsci.2015.05.008. 
+
+ 
+13 
+[8] X.W. Zhou, H.N.G. Wadley, S. Sainathan, Low energy sputtering of nickel by normally 
+incident xenon ions, Nucl. Instruments Methods Phys. Res. Sect. B 234 (2005) 441–457, 
+https://doi.org/10.1016/j.nimb.2005.02.016. 
+[9] S. V. Starikov, Z. Insepov, J. Rest, A.Y. Kuksin, G.E. Norman, V. V. Stegailov, A. V. 
+Yanilkin, Radiation-induced damage and evolution of defects in Mo, Phys. Rev. B 84 
+(2011) 104109, https://doi.org/10.1103/PhysRevB.84.104109. 
+[10] Y. Yamamura, H. Tawara, Energy dependence of ion-induced sputtering yields from 
+monatomic solids at normal incidence, At. Data Nucl. Data Tables, 62 (1996) 149–253. 
+https://doi.org/10.1006/adnd.1996.0005. 
+[11] N. Anspach, S.J. Linz, Modeling particle redeposition in ion-beam erosion processes 
+under normal incidence, J. Stat. Mech. Theory Exp. 06 (2010) P06023. 
+https://doi.org/10.1088/1742-5468/2010/06/P06023. 
+[12] H.E. Wilhelm, Quantum-Statistical Analysis of Low Energy Sputtering, Aust. J. Phys. 38 
+(1985) 125–133, https://doi.org/10.1071/PH850125. 
+[13] Y.I. Oka, S. Mihara, T. Yoshida, Impact-angle dependence and estimation of erosion 
+damage to ceramic materials caused by solid particle impact, Wear. 267 (2009) 129–135. 
+https://doi.org/10.1016/j.wear.2008.12.091. 
+[14] G. Ito, R. Kawashima, K. Komurasaki, H. Koizumi, Incident angle dependence of 
+reflected particles in low-energy xenon-ion impacts on metal surfaces, Comput. Mater. 
+Sci. 186 (2021) 109989, https://doi.org/10.1016/j.commatsci.2020.109989. 
+[15] K.O.E. Henriksson, K. Nordlund, J. Keinonen, Fragmentation of clusters sputtered from 
+silver and gold: Molecular dynamics simulations, Phys. Rev. B 71 (2005) 014117, 
+https://doi.org/10.1103/PhysRevB.71.014117. 
+
+ 
+14 
+[16] D. Faken, H. Jonsson, Systematic analysis of local atomic structure combined with 3D 
+computer graphics, Comput. Mater. Sci. 2 (1994) 279–286. 
+[17] S. Plimpton, Fast parallel algorithms for short-range molecular dynamics, J. Comput. 
+Phys. 117 (1995) 1–19, https://doi.org/10.1006/jcph.1995.1039. 
+[18] X.W. Zhou, H.N.G. Wadley, R.A. Johnson, D.J. Larson, N. Tabat, A. Cerezo, A.K. 
+Petford-Long, G.D.W. Smith, P.H. Clifton, R.L. Martens, T.F. Kelly, Atomic scale 
+structure of sputtered metal multilayers, Acta Mater. 49 (2001) 4005–4015, 
+https://doi.org/10.1016/S1359-6454(01)00287-7. 
+[19] X.W. Zhou, R.A. Johnson, H.N.G. Wadley, Misfit-energy-increasing dislocations in 
+vapor-deposited CoFe/NiFe multilayers, Phys. Rev. B - Condens. Matter Mater. Phys. 69 
+(2004) 144113, https://doi.org/10.1103/PhysRevB.69.144113. 
+[20] A.J. Cao, Y.G. Wei, S.X. Mao, Deformation mechanisms of face-centered-cubic metal 
+nanowires 
+with 
+twin 
+boundaries, 
+Appl. 
+Phys. 
+Lett. 
+90 
+(2007) 
+151909, 
+https://doi.org/10.1063/1.2721367. 
+[21] K.T. Chau, R.H.C. Wong, J.J. Wu, Coefficient of restitution and rotational motions of 
+rockfall 
+impacts, 
+Int. 
+J. 
+Rock 
+Mech. 
+Min. 
+Sci. 
+39 
+(2002) 
+69–77, 
+https://doi.org/10.1016/S1365-1609(02)00016-3. 
+[22] R. Seifried, W. Schiehlen, P. Eberhard, Numerical and experimental evaluation of the 
+coefficient of restitution for repeated impacts, Int. J. Impact Eng. 32 (2005) 508–524, 
+https://doi.org/10.1016/j.ijimpeng.2005.01.001. 
+[23] L. Li, S. Sun, S. Li, Q Zhang, C. Hu, S. Shi, Coefficient of restitution and kinetic energy 
+loss 
+of 
+rockfall 
+impacts, 
+KSCE 
+J. 
+Civ. 
+Eng. 
+20 
+(2016) 
+2297–2307, 
+https://doi.org/10.1007/s12205-015-0221-7. 
+
+ 
+15 
+Figures 
+ 
+Fig. 1 - Simulation model. (a) lateral view and (b) oblique view of the atomic configuration. A 
+xenon ion is placed above an aluminum substrate, which possesses {100} orientations in all 
+three directions. Impact is applied by emitting Xe to the center of the aluminum substrate 
+surface with a kinetic energy Ek at an incident angle θ. 
+ 
+
+ 
+16 
+ 
+ 
+Fig.2 – Microstructure Evolution of the case with kinetic energy of 80 eV and incident angle 
+of 10°. Atomic configurations at time (a) 0.01 ps, (b) 0.12 ps, (c) 0.22ps, (d) 0.42 ps, (e) 0.78 
+ps and (f) 1.02ps, corresponding to the Points A1, B1, C1, D1, E1 and F1 in Fig. 4, respectively. 
+Snapshots in top and bottom rows represent the lateral views from x- and y-axis. Atoms are 
+colored according to the CNA method. 
+ 
+ 
+
+ 
+17 
+ 
+Fig.3 – A sequence of snapshots for deformation of the case with kinetic energy of 80 eV and 
+incident angle of 70°. Evolution of microstructure with increasing time at (a) 0.01 ps, (b) 0.08 
+ps, (c) 0.17ps, (d) 0.33 ps, (e) 0.78 ps and (f) 1.02ps, corresponding to the Points A2, B2, C2, 
+D2, E2 and F2 in Fig. 4, respectively. Subfigures represented in top and bottom rows illustrate 
+the lateral views from x- and y-axis. Atoms are colored according to the CNA method. 
+ 
+
+ 
+18 
+ 
+Fig. 4 - FNA  as a function of time for cases with different incident angles. 
+
+ 
+19 
+ 
+Fig. 5 - Maximum FNA 
+m
+ as functions of (a) incident angle θ and (b) kinetic energy Ek. As 
+the incident angle rotates from the direction perpendicular to substrate ( =0
+
+) to the direction 
+parallel to substrate ( =90
+
+), 
+m
+ increases to the peak value at an critical incident angle, 
+then it decreases. 
+m
+ and Ek obey an approximately linear relation. 
+ 
+
+ 
+20 
+ 
+Fig. 6 - Distribution of 
+m
+ for each case with various incident angles θ and kinetic energies 
+Ek. The distribution is divided into three groups according to the value of 
+m
+: Group I, 
+1%
+m
+
+
+; Group II, 1%<
+4%
+m
+
+
+; Group III, 
+4%
+m
+
+
+. 
+ 
+ 
+Fig. 7 - Theoretical collision model used to explain the dependence of maximum FNA 
+m
+ 
+on the incident angle θ and kinetic energy Ek. 
+
+ 
+21 
+ 
+ 
+Fig. 8 - 
+/
+k
+E
+E
+
+ as a function of incident angle θ with various restitution coefficients e and 
+friction coefficients μ.
